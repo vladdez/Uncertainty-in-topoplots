@@ -964,9 +964,31 @@ ggsave_print(
   width = print_width[["full"]],
   height = 4.4
 )
+
+# Journal panels: one PDF per item, half the page width, no title (journal.typ
+# labels them "(a)"-"(d)" with the names used in the text, like the accuracy and
+# time figures). Every panel keeps its visualization labels and tick numbers;
+# the axis caption goes under the bottom row (c, d) only, so the panels within
+# a row have the same height.
+for (i in seq_along(question_columns)) {
+  panel <- make_likert_contrast_plot(question_columns[i], show_x = TRUE, print = TRUE) +
+    labs(title = NULL)
+  bottom_row <- i > 2
+  if (bottom_row) {
+    panel <- panel /
+      basic_axis_caption("Difference in expected rating vs", size = print_text$text) +
+      plot_layout(heights = c(1, 0.12))
+  }
+  ggsave_print(
+    project_path("figures", "print", sprintf("likert_contrast_%s_figure.pdf", names(question_labels)[i])),
+    panel,
+    width = print_width[["column"]],
+    height = if (bottom_row) 2.1 else 1.85
+  )
+}
 ```
 
-![Differences in expected ratings (typical participant) relative to Basic topoplot for the four rating items. Intervals are Dunnett-adjusted 95% confidence intervals (exact multivariate-t adjustment; family = the six contrasts against Basic within each item). Filled points: interval excludes zero; open grey points: interval includes zero.](../figures/likert_contrast_figure.png)
+![Differences in expected ratings (typical participant) relative to Basic topoplot for the four rating items. Intervals are Dunnett-adjusted 95% confidence intervals (exact multivariate-t adjustment; family = the six contrasts against Basic within each item). Filled points: interval excludes zero; open grey points: interval includes zero.](../figures/site/likert_contrast_figure.png)
 
 ```{r likert-contrast-summary}
 #| include: false

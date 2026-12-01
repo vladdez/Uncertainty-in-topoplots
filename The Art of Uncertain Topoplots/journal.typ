@@ -933,7 +933,19 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and animation
 #rating("A304", "Bivariate corner"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
 
 #figure(
-  image("figures/likert_contrast_figure.pdf", width: 100%),
+  grid(
+    columns: (1fr, 1fr),
+    column-gutter: 10pt,
+    row-gutter: 8pt,
+    [(a) Helpful for Task~1
+      #image("figures/likert_contrast_A301_figure.pdf", width: 100%)],
+    [(b) Helpful for Task~2
+      #image("figures/likert_contrast_A302_figure.pdf", width: 100%)],
+    [(c) Would use in publication or talk
+      #image("figures/likert_contrast_A303_figure.pdf", width: 100%)],
+    [(d) Aesthetically appealing
+      #image("figures/likert_contrast_A304_figure.pdf", width: 100%)],
+  ),
   caption: [Difference in expected rating from the basic topoplot for each item.
     Dunnett-adjusted 95% confidence intervals; filled points: the interval excludes zero.],
   placement: top,
