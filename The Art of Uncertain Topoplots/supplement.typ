@@ -1042,12 +1042,16 @@ elongated (mean aspect ratio 1.27, maximum 1.72). @fig:grid-labels shows the fin
 the region labels used in the data. Participants saw the grid without labels.
 
 #figure(
-  image("figures/candidate_comparison.png", width: 100%),
-  caption: [Six candidate grids of 64 regions. Each title gives the coefficient of
-    variation of the region areas, the mean and maximum aspect ratio, and the minimum
-    distance from an electrode (dots) to a region border. The selected layout is marked with
-    a star.],
-  placement: auto,
+  // Print PDF from the grid generator (UnfoldMakie worktree, uncertainty_project/working/
+  // grid/eeg_aligned_power_grid.jl, candidate_comparison_print_figure), copied to
+  // figures/print/task2_grid_candidates.pdf.
+  image("figures/task2_grid_candidates.pdf", width: 100%),
+  caption: [Six candidate grids of 64 regions, with 8 or 10 cells along the midline and
+    three row patterns each. All six have nearly equal region areas (coefficient of
+    variation 0.3%). Each panel gives the mean and maximum aspect ratio of the regions and
+    the minimum distance from an electrode (dots) to a region border, in head-template
+    units. The selected layout is marked with a star.],
+  placement: top,
   scope: "parent",
 ) <fig:grid-candidates>
 
