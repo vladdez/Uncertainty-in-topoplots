@@ -1274,6 +1274,25 @@ ggsave_print(
   width = print_width[["full"]],
   height = 2.6
 )
+
+# Journal panels: one column each, no title (journal.typ labels them "(a) Task 1"
+# and "(b) Task 2", like the accuracy figure), same x range in both.
+time_ratio_limits <- time_contrast_limits(
+  task1_time_contrasts$lower_ci, task1_time_contrasts$upper_ci,
+  task2_time_contrasts$lower_ci, task2_time_contrasts$upper_ci
+)
+ggsave_print(
+  project_path("figures", "print", "time_ratio_task1_figure.pdf"),
+  time_contrast_plot(task1_time_contrasts, time_estimates, print = TRUE, time_ratio_limits),
+  width = print_width[["column"]],
+  height = 2.5
+)
+ggsave_print(
+  project_path("figures", "print", "time_ratio_task2_figure.pdf"),
+  time_contrast_plot(task2_time_contrasts, task2_time_estimates, print = TRUE, time_ratio_limits),
+  width = print_width[["column"]],
+  height = 2.5
+)
 ```
 
 ## Summary of the completion-time results

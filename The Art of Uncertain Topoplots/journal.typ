@@ -846,8 +846,10 @@ material gives the rates per visualization.
   grid(
     columns: (1fr, 1fr),
     gutter: 10pt,
-    [(a) Task~1 #image("figures/comparison_accuracy_contrast_figure.pdf", width: 100%)],
-    [(b) Task~2 #image("figures/detection_score_contrast_figure.pdf", width: 100%)],
+    [(a) Task~1: Pattern comparison
+      #image("figures/comparison_accuracy_contrast_figure.pdf", width: 100%)],
+    [(b) Task~2: Uncertainty integration
+      #image("figures/detection_score_contrast_figure.pdf", width: 100%)],
   ),
   caption: [Difference from the basic topoplot in accuracy (a, Task~1) and in expected
     detection score (b, Task~2), in percentage points, averaged over participants and
@@ -887,9 +889,16 @@ the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
 #sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (#sref("sec:time-checks") of the supplementary material).
 
 #figure(
-  image("figures/time_ratio_figure.pdf", width: 100%),
+  grid(
+    columns: (1fr, 1fr),
+    gutter: 10pt,
+    [(a) Task~1: Pattern comparison
+      #image("figures/time_ratio_task1_figure.pdf", width: 100%)],
+    [(b) Task~2: Uncertainty integration
+      #image("figures/time_ratio_task2_figure.pdf", width: 100%)],
+  ),
   caption: [Ratio of each visualization's geometric mean completion time to the basic
-    topoplot in Task~1 (left) and Task~2 (right). Bars: Dunnett-adjusted 95% confidence
+    topoplot in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
     intervals. Dashed line: no difference.],
   placement: top,
   scope: "parent",
