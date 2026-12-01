@@ -869,25 +869,6 @@ material gives the rates per visualization.
   scope: "parent",
 ) <fig:performance>
 
-== Additional Finding: Centre Bias <sec:centre-bias>
-
-Participants avoided the edge of the head (@fig:centre-bias). In #nc.peak_border_stimuli of
-the #nc.n_stimuli stimuli, the peak lay on the border of the head. Yet border regions
-received only #nc.border_click_share of the clicks, about their share of the grid
-(#nc.border_region_share). For regions with the same score, a border region received
-#nc.ratio times as many clicks as an interior one (95% CI #(nc.lower)--#(nc.upper)). Every
-visualization showed this bias, from #nc.vistype_min for #lower(nc.vistype_min_name) to
-#nc.vistype_max for #lower(nc.vistype_max_name) (Table S9 of the supplementary material). This centre bias likely explains much of why exact
-hits were rare.
-
-#figure(
-  image("figures/centre_bias_head_map.pdf", width: 100%),
-  caption: [Clicks on each region relative to what its score predicts, pooled over all
-    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
-    less often.],
-  placement: auto,
-) <fig:centre-bias>
-
 == Completion Time
 
 Every uncertainty visualization took longer than the basic topoplot (@fig:time). The basic
@@ -913,6 +894,27 @@ the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
   placement: top,
   scope: "parent",
 ) <fig:time>
+
+== Additional Finding: Center Bias <sec:center-bias>
+
+Participants avoided the edge of the head (@fig:center-bias). In #nc.peak_border_stimuli of
+the #nc.n_stimuli stimuli, the peak lay on the border of the head. Yet border regions
+received only #nc.border_click_share of the clicks, about their share of the grid
+(#nc.border_region_share). For regions with the same score, a border region received
+#nc.ratio times as many clicks as an interior one (95% CI #(nc.lower)--#(nc.upper)). Every
+visualization showed this bias, from #nc.vistype_min for #lower(nc.vistype_min_name) to
+#nc.vistype_max for #lower(nc.vistype_max_name) (#sref("tab:hit-rates") of the supplementary material). This center bias likely explains much of why exact
+hits were rare.
+
+#figure(
+  image("figures/centre_bias_head_map.pdf", width: 100%),
+  caption: [Clicks on each region relative to what its score predicts, pooled over all
+    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
+    less often.],
+  // In the text flow, not a float: as a float (auto or top) Typst kept it on a page whose
+  // column had too little room left under Figures 5 and 7, fitted the image into a shorter
+  // frame and cut off the top and bottom of the head. In the flow it moves on instead.
+) <fig:center-bias>
 
 == Subjective Evaluation
 
@@ -975,7 +977,7 @@ None of the six uncertainty visualizations measurably impaired pattern compariso
 uncertainty to a topoplot therefore need not break the map that EEG researchers know how to
 read. However, no design clearly helped participants find the region with the strongest
 signal either. We see three likely reasons. First, participants avoided the edge of the
-head, where #nc.peak_border_stimuli of the #nc.n_stimuli peaks lay (@sec:centre-bias).
+head, where #nc.peak_border_stimuli of the #nc.n_stimuli peaks lay (@sec:center-bias).
 Second, some participants may have looked for the voltage peak rather than the SNR peak: for
 #n2.p3_low_modal_n of #n2.p3_n P3 stimuli, the most chosen region ranked only
 #n2.p3_rank_min to #n2.p3_rank_max by score. Third, participants are practiced at reading
@@ -1047,7 +1049,7 @@ after practice may differ.
 
 _Stimuli._ The stimuli were #nc.n_stimuli sampled ERP topographies, ten per pattern. The
 conclusions generalize to new stimuli only as far as these represent the topographies that
-researchers encounter. Most peaks lay on the rim of the head (@sec:centre-bias), which
+researchers encounter. Most peaks lay on the rim of the head (@sec:center-bias), which
 limits the hit rates.
 
 _Ratings._ The visualizations were listed in the same order in every rating item, with the

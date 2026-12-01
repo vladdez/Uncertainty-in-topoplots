@@ -704,7 +704,9 @@ ggsave_print(
       legend.text = element_text(size = print_text$small),
       legend.key.height = grid::unit(0.32, "cm"),
       legend.key.width = grid::unit(0.32, "cm"),
-      plot.margin = margin(0, 0, 0, 0)
+      # 2 pt above and below: the outline and nose are drawn up to the panel edge, and
+      # without a margin half their line width fell outside the PDF (clipped circle).
+      plot.margin = margin(2, 0, 2, 0)
     ),
   width = print_width[["column"]],
   height = 2.35
