@@ -208,3 +208,11 @@
     transition: none;
   }
 }
+
+/* Site title: wrap onto a second line on narrow screens instead of being cut off with
+   "..." (Quarto's .navbar-brand is nowrap + ellipsis; 1 Dec 2026). */
+.navbar-brand {
+  white-space: normal;
+  overflow: visible;
+  text-overflow: clip;
+}
