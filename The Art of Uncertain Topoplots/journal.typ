@@ -556,8 +556,18 @@ Participation was voluntary.
 A total of #ns.n_participants participants were included in the quantitative analysis.
 Country-of-work percentages were calculated from #ns.n_country_valid valid responses:
 #ns.n_country_refused_word participants selected "Prefer not to say," and
-#ns.n_country_occupation_word entered occupations rather than countries. #emph[TODO: Add
-remaining demographics, EEG experience, and exclusion criteria.]
+#ns.n_country_occupation_word entered occupations rather than countries. @fig:sample shows the participants' experience, research fields, countries of work, and software. #emph[TODO: Add remaining demographics, EEG experience, and exclusion criteria.]
+
+// Print version from pages/sample.qmd (export_artifacts: true), full journal width.
+#figure(
+  image("figures/participant_characteristics_icons_compact.pdf", width: 100%),
+  caption: [Participants (N = #ns.n_participants). (A) Self-assessed visualization experience
+    and research field. (B) Country of work, as a share of the #ns.n_country_valid valid
+    answers; flags show the country of work, not nationality. (C) Software used; several
+    answers were allowed, and an asterisk marks the answer "My own code in ...".],
+  placement: top,
+  scope: "parent",
+) <fig:sample>
 
 We screened for careless responding with two checks that were not preregistered: unusually
 fast completion (relative speed index above #nq.speed_cutoff @leiner2019too;

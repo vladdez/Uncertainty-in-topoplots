@@ -1492,7 +1492,11 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
     plot_layout(heights = c(0.42, 1.58)) +
     plot_annotation(
       tag_levels = "A",
-      theme = theme(plot.tag = element_text(face = "bold", size = s$tag))
+      theme = theme(
+        plot.tag = element_text(face = "bold", size = s$tag),
+        # Print: no outer margin, the paper puts its own gap before the caption.
+        plot.margin = if (print) margin(0, 0, 0, 0) else theme_get()$plot.margin
+      )
     )
 }
 
@@ -1518,7 +1522,9 @@ if (isTRUE(params$export_artifacts)) {
     project_path("figures", "print", "participant_characteristics_icons_compact.pdf"),
     make_participant_characteristics_icons_compact(print = TRUE),
     width = print_width[["full"]],
-    height = 5.6
+    # 4.8 in (was 5.6): the figure took more than half a page in the paper (30 Nov 2026);
+    # below about 4.6 in the two-line software logos in C run into each other.
+    height = 4.8
   )
 }
 ```
