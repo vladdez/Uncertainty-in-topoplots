@@ -180,14 +180,16 @@ This software gap has been reported across multiple visualization ecosystems and
 domains. Kay notes that support for uncertainty visualization in existing
 Grammar-of-Graphics implementations remains largely limited to conventional representations
 such as error bars, uncertainty bands, and density plots, while many techniques proposed in
-visualization research remain difficult to construct @kay2024ggdist. In geospatial
-visualization, Koo et al. identify a lack of uncertainty-visualization tools in standard GIS
-environments and implement dedicated uncertainty encodings as an ArcGIS extension
-@koo2018geovisualizing. Earlier work in GIS likewise observed that, despite a broad
-conceptual literature on uncertainty visualization, implemented tools and pilot projects
-remained rare @kubicek2011thematic. In medical visualization, Gillmann et al. further
-reported that, to their knowledge, no commercially available uncertainty-aware visualization
-technique was available in medical workstations @gillmann2021uncertainty.
+visualization research remain difficult to construct @kay2024ggdist. In R, the packages
+ggdist and tidybayes make common uncertainty charts, such as intervals and densities, easier
+to build @kay2024ggdist @kay2024tidybayes. In geospatial visualization, Koo et al. identify
+a lack of uncertainty-visualization tools in standard GIS environments and implement
+dedicated uncertainty encodings as an ArcGIS extension @koo2018geovisualizing. Earlier work
+in GIS likewise observed that, despite a broad conceptual literature on uncertainty
+visualization, implemented tools and pilot projects remained rare @kubicek2011thematic. In
+medical visualization, Gillmann et al. further reported that, to their knowledge, no
+commercially available uncertainty-aware visualization technique was available in medical
+workstations @gillmann2021uncertainty.
 
 == Visual Encodings for Spatial Uncertainty
 
