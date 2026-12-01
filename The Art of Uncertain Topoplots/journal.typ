@@ -92,12 +92,12 @@ time.
 EEG/ERP topographic plots are a useful case for studying this problem. EEG measures
 electrical potentials at electrodes distributed across the scalp. ERP or event-related
 potentials are averaged and time-locked EEG trials. A topographic plot or *topoplot* is a
-figure with ERP over a two-dimensional representation of the head, often interpolated.
-Colour usually represents the sign and magnitude of the estimated voltage, allowing
-researchers to inspect the spatial distribution of signals. Topoplots are also one of the
-most familiar visualization types in the EEG/ERP community. In our previous survey of 213
-M/EEG researchers, 82% of respondents (175) reported having previously plotted a topoplot,
-second only to conventional ERP waveform plots (88%, 187) @mikheev2024art.
+figure with ERP over a two-dimensional representation of the head, often interpolated. Color
+usually represents the sign and magnitude of the estimated voltage, allowing researchers to
+inspect the spatial distribution of signals. Topoplots are also one of the most familiar
+visualization types in the EEG/ERP community. In our previous survey of 213 M/EEG
+researchers, 82% of respondents (175) reported having previously plotted a topoplot, second
+only to conventional ERP waveform plots (88%, 187) @mikheev2024art.
 // Source: mikheev2024art, Fig. 6 (PDF p. 9), "previously plotted" bars; N = 213.
 
 Conventional topoplots generally show the estimated voltage without an accompanying measure
@@ -183,42 +183,42 @@ technique was available in medical workstations @gillmann2021uncertainty.
 
 == Visual Encodings for Spatial Uncertainty
 
-Visualising uncertainty in spatial data presents a challenge: viewers need to understand
+Visualizing uncertainty in spatial data presents a challenge: viewers need to understand
 both the estimated spatial pattern and how uncertain that estimate is. Different approaches
 address this challenge by adding uncertainty information to the original map, displaying it
 in separate maps, or showing possible outcomes through animation @maceachren1992visualizing
 @kinkeldey2014assess.
 
 We examine five approaches that can be adapted to EEG topoplots: markers and glyphs,
-bivariate colour maps, adjacent maps, interval-based representations, and hypothetical
+bivariate color maps, adjacent maps, interval-based representations, and hypothetical
 outcome plots. These approaches differ in how uncertainty is encoded, whether it is shown
 alongside or within the original data, and whether the representation is static or animated.
 
 _Markers_ and _glyphs_ represent uncertainty through graphical elements added to a spatial
-display. Their visual properties, such as size, colour, or opacity, can encode uncertainty
+display. Their visual properties, such as size, color, or opacity, can encode uncertainty
 independently of the underlying data @maceachren1992visualizing @brodlie2012review.
 
-_Bivariate colour maps_ show two variables in a single spatial view using a two-dimensional
-colour legend @strode2019operationalizing. An early example was the U.S. Census Bureau's
+_Bivariate color maps_ show two variables in a single spatial view using a two-dimensional
+color legend @strode2019operationalizing. An early example was the U.S. Census Bureau's
 bivariate choropleth maps based on the 1970 Census @meyer1975census. These maps combined two
-colour scales, making some colours hard to distinguish and match to the legend
+color scales, making some colors hard to distinguish and match to the legend
 @strode2019operationalizing. Early studies found that readers made more errors when
 identifying values at specific locations and had more difficulty judging correlations
 between variables than with two separate maps @wainer1980colormaps @olson1981spectrally.
-MacEachren @maceachren1992visualizing later proposed using bivariate colour maps to show
-data values and their uncertainty together, with hue representing the data and colour
-saturation indicating uncertainty.
+MacEachren @maceachren1992visualizing later proposed using bivariate color maps to show data
+values and their uncertainty together, with hue representing the data and color saturation
+indicating uncertainty.
 
 _Adjacent_ or _juxtaposed maps_ or _map pairs_ display an estimate and its uncertainty in
 separate, spatially aligned views @brodlie2012review @maceachren1992visualizing. Each
-quantity can use its own colour scale, allowing viewers to compare the two maps.
+quantity can use its own color scale, allowing viewers to compare the two maps.
 
 _Interval-based representations_ display an estimate together with its lower and upper
 bounds. For spatial data, these bounds can be shown as separate maps alongside the estimate
 @gerslova2026diegr. Depending on the statistical method, the bounds may represent confidence
 intervals or 1 +- standard error.
 
-_Hypothetical outcome plots_ use animation to display samples from a modelled distribution
+_Hypothetical outcome plots_ use animation to display samples from a modeled distribution
 @hullman2015hypothetical. For spatial data, each frame shows a possible spatial pattern,
 communicating uncertainty through variation across successive frames.
 
@@ -228,11 +228,11 @@ whereas results for single-variable judgments were mixed. In particular, HOPs pr
 greater error than error bars and violin plots when participants estimated the mean of a
 high-variance distribution @hullman2015hypothetical.
 
-Within the studies reviewed here, the most favourable results for HOPs came from
+Within the studies reviewed here, the most favorable results for HOPs came from
 one-dimensional scalar or temporal domains, including ordering judgments and trend
 discrimination @hullman2015hypothetical @kale2019hypothetical. Comparable positive evidence
 for HOP-style animation in spatial domains remains limited: a systematic review of
-geospatial uncertainty visualisation found no consistent advantage for dynamic displays over
+geospatial uncertainty visualization found no consistent advantage for dynamic displays over
 static alternatives @kinkeldey2014assess. Benefits observed in one-dimensional tasks
 therefore should not be assumed to transfer directly to spatial fields such as topoplots.
 
@@ -606,7 +606,7 @@ $ "SNR" = abs("Voltage" / "Standard Error"). $
 
 Responses were collected using a separate 64-region selectable scalp layout displayed next
 to the stimulus. We constructed this layout as a fixed SVG representation of the scalp
-divided into 64 individually selectable polygonal regions, labelled internally from R01 to
+divided into 64 individually selectable polygonal regions, labeled internally from R01 to
 R64. The regions have nearly equal area, are mirrored left to right, and are aligned with
 the electrode montage; the same layout was used for every trial. Section 1.8 and Figure S3
 of the supplementary material show how the layout was chosen. Participants selected one
@@ -707,7 +707,7 @@ comparisons (Dunnett). When the overall test was not significant, we treat singl
 comparisons as exploratory. Accuracy, scores and hit rates are averaged over participants,
 stimuli and images. Ratings are expected values for a typical participant on the 1--5 scale.
 
-The centre-bias analysis was exploratory. A quasi-Poisson model of the clicks per region,
+The center-bias analysis was exploratory. A quasi-Poisson model of the clicks per region,
 with one intercept per stimulus and visualization, asked whether regions on the edge of the
 head were chosen less often than their score predicts.
 
@@ -771,7 +771,7 @@ of the supplementary material.
 )
 #assert(
   nc.ratio_below_one and nc.all_vistypes_below_one,
-  message: "The centre bias no longer holds for all visualizations; update Centre Bias",
+  message: "The center bias no longer holds for all visualizations; update Center Bias",
 )
 #assert(
   ntm.task1.all_slower and ntm.task2.all_slower and ntm.task1.slowest == "Bivariate corner"
@@ -932,7 +932,7 @@ adjacent plots were positive. Animation split opinion: on interpretability,
   image("figures/a305_intensity_distribution_figure.pdf", width: 100%),
   caption: [Open-ended comments by theme and visualization. Each dot is one participant, in
     the row of their median evaluation intensity (+2 at the top, −2 at the bottom); cell
-    colour is the median across participants.],
+    color is the median across participants.],
   placement: top,
   scope: "parent",
 ) <fig:feedback>
@@ -948,7 +948,7 @@ signal either. We see three likely reasons. First, participants avoided the edge
 head, where #nc.peak_border_stimuli of the #nc.n_stimuli peaks lay (@sec:centre-bias).
 Second, some participants may have looked for the voltage peak rather than the SNR peak: for
 #n2.p3_low_modal_n of #n2.p3_n P3 stimuli, the most chosen region ranked only
-#n2.p3_rank_min to #n2.p3_rank_max by score. Third, participants are practised at reading
+#n2.p3_rank_min to #n2.p3_rank_max by score. Third, participants are practiced at reading
 plain topoplots and had little time to learn the new designs.
 
 Uncertainty did cost time: every design was slower than the basic topoplot, by up to
@@ -967,10 +967,10 @@ participants, and its value depends on the medium.
 
 == Reading the Edge of a Topoplot
 
-The centre bias suggests that EEG researchers discount maxima at the rim of a topoplot. This
+The center bias suggests that EEG researchers discount maxima at the rim of a topoplot. This
 may be sensible, because values there are extrapolated beyond the outermost electrodes.
 Designs could make this explicit, for example by marking the extrapolated area. Future
-studies of topoplot reading should balance target positions between the centre and the rim.
+studies of topoplot reading should balance target positions between the center and the rim.
 
 == Recommendations
 
@@ -1033,8 +1033,8 @@ _Feedback coding._ The comments were coded with language-model assistance and ch
 against the coding rules, but not yet coded by a second human coder. We therefore report no
 agreement statistic.
 
-_Exploratory analyses._ The centre-bias analysis was not planned. It should be confirmed
-with stimuli whose peaks are balanced between the centre and the rim.
+_Exploratory analyses._ The center-bias analysis was not planned. It should be confirmed
+with stimuli whose peaks are balanced between the center and the rim.
 
 = Conclusion
 

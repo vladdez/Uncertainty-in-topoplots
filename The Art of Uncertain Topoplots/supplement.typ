@@ -123,7 +123,7 @@
       [Wainer & Francolini @wainer1980colormaps],
       [Census two-variable maps],
       [R],
-      [Univariate and bivariate colour maps],
+      [Univariate and bivariate color maps],
       [PT],
       [*E1:* 16; *E2:* 8],
       [Elementary map-reading error rate; response time],
@@ -131,7 +131,7 @@
       [Sanyal et al. @sanyal2009user],
       [Abstract 1D and 2D datasets],
       [S],
-      [Error bars, glyph size, glyph colour, surface colour],
+      [Error bars, glyph size, glyph color, surface color],
       [PT],
       [N: 27],
       [Search and counting accuracy; response time],
@@ -158,7 +158,7 @@
       [Scholz & Lu @scholz2014uncertainty],
       [Texas precipitation and crop siting],
       [R],
-      [Boundary fuzziness, colour lightness, symbol shape, and symbol transparency],
+      [Boundary fuzziness, color lightness, symbol shape, and symbol transparency],
       [SR],
       [N: 37],
       [Subjective ranking],
@@ -185,7 +185,7 @@
       [Abstract uncertain time intervals],
       [S],
       [Gradient plots, violin plots, accumulated probability plots, error bars,
-       centred error bars, ambiguation],
+       centered error bars, ambiguation],
       [PT, PJ, SR],
       [N: 72],
       [Start/end-time, duration, and probability-estimation error; completion time;
@@ -232,7 +232,7 @@
       [Sterzik et al. @sterzik2025],
       [Protein positional uncertainty],
       [M],
-      [Colour, clouds, ensembles, hulls, sausages, contours, texture, waves, noise],
+      [Color, clouds, ensembles, hulls, sausages, contours, texture, waves, noise],
       [PT, SR, QF],
       [*E1:* 540; *E2:* varies by metaphor (793 total); *E3:* 423; experts: 6],
       [Free-text associations; mapping-direction judgments; uncertainty-estimation error and
@@ -467,10 +467,10 @@
     [Neuroscience],
     [Allen et al. (2012) @allen2012data],
     [Publication audit: 288 articles; 1,451 figures],
-    [Only about 20% of visualisations with three features represented
+    [Only about 20% of visualizations with three features represented
     uncertainty.#footnote[In Allen et al.'s terminology, three-dimensional graphics
     represent three data variables, which can be shown in a flat figure using two axes and
-    colour; the term does not necessarily imply a 3D spatial rendering
+    color; the term does not necessarily imply a 3D spatial rendering
     @allen2012data.]],
     [Ecosystem science],
     [Yanai et al. (2021) @yanai2021current],
@@ -705,7 +705,7 @@ patterns. For ratings, estimates are expected ratings for a typical participant.
     [Completion time (log seconds)], [Linear (lme4)], [Visualization, trial position],
     [Participant],
     [Ratings (four items)], [Cumulative link (ordinal)], [Visualization], [Participant],
-    [Centre bias (exploratory)], [Quasi-Poisson on clicks per region], [Region score (cubic),
+    [Center bias (exploratory)], [Quasi-Poisson on clicks per region], [Region score (cubic),
       border region], [Fixed intercept per stimulus × visualization],
   )),
   caption: [Model specifications. Software: R @rcoreteam2026r with lme4 @bates2015lme4,
@@ -804,7 +804,7 @@ reproduce exact peaks, which is why the two-part model is reported.]
 
 @tab:hit-rates gives the observed rates per visualization. A runner-up region can also
 border the peak (#nh.runner_neighbour_share of runner-up regions do), so the neighbor and
-runner-up columns overlap. The last column is the centre bias per visualization: clicks on
+runner-up columns overlap. The last column is the center bias per visualization: clicks on
 a border region relative to an interior region with the same score.
 
 #let centre-of(vis) = nh.centre_by_vistype.find(r => r.vistype == vis)
@@ -824,7 +824,7 @@ a border region relative to an interior region with the same score.
     [Random click], nh.chance.hit, nh.chance.neighbour, nh.chance.runner, [--],
   )),
   caption: [Observed share of responses per visualization (#nh.rates.at(0).n responses each)
-    and the centre bias per visualization (quasi-Poisson choice model; intervals not
+    and the center bias per visualization (quasi-Poisson choice model; intervals not
     adjusted for comparisons).],
 ) <tab:hit-rates>
 
