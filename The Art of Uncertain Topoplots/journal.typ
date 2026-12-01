@@ -559,7 +559,7 @@ analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed =
 conclusion changed] else [#nr.quality_n_changed of #nr.quality_n_contrasts comparisons
 changed] (Section 1.1 and Table S5 of the supplementary material).
 
-// TODO: Report ethics approval or exemption and informed-consent procedures.
+// TODO: Report ethics approval or exemption (consent procedure: see Procedure).
 
 == Stimuli
 
@@ -650,10 +650,12 @@ for all participants, with the basic topoplot last.
 
 == Procedure
 
-The study was conducted online. Before beginning the study, participants were informed about
-data anonymisation, public data sharing, voluntary participation, and their right to
-withdraw, and provided informed consent. Participants then answered background questions
-concerning their experience with EEG/ERP analysis.
+The study was conducted online. The first page told participants that participation was
+voluntary and that they could withdraw at any time without giving reasons. Responses were
+anonymous and stored on servers in Germany, and the data would be shared publicly. Because
+responses could not be linked to a person, they could not be deleted after submission.
+Participants confirmed that they had read the privacy policy and agreed to participate. They
+then answered background questions concerning their experience with EEG/ERP analysis.
 
 Participants then received an explanation of the visualization techniques, completed Task 1
 (pattern comparison), and rated how helpful each visualization was for comparing spatial
