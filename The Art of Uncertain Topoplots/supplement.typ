@@ -27,7 +27,17 @@
       orcid: "0000-0002-6276-3332",
     ),
   ),
-  index-terms: ("Supplementary Material",),
+  // Same terms as journal.typ (keep both lists in step), after "Supplementary material".
+  // VGTC style: only the first word of the list capitalized.
+  index-terms: (
+    "Supplementary material",
+    "uncertainty visualization",
+    "event-related potentials",
+    "electroencephalography",
+    "topographic maps",
+    "user study",
+    "data visualization",
+  ),
   teaser: (
     image: box(),
     caption: none,

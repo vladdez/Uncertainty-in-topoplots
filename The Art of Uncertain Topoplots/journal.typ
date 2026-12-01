@@ -74,11 +74,15 @@
       orcid: "0000-0002-6276-3332",
     ),
   ),
+  // VGTC journal style: free keywords, only the first word of the list capitalized, no
+  // final period (the template joins them with commas as written).
   index-terms: (
-    "Data visualization",
-    "Electroencephalography",
-    "Human factors",
-    "Uncertainty",
+    "Uncertainty visualization",
+    "event-related potentials",
+    "electroencephalography",
+    "topographic maps",
+    "user study",
+    "data visualization",
   ),
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
