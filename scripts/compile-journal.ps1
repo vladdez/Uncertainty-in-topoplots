@@ -26,19 +26,20 @@ elseif (-not [System.IO.Path]::IsPathRooted($OutputPath)) {
 
 & $formatterPath -Width 92
 
-$quartoCommand = Get-Command quarto.exe -ErrorAction SilentlyContinue
-if ($null -ne $quartoCommand) {
-  $quartoPath = $quartoCommand.Source
+# Standalone Typst, not the one bundled with Quarto: Typst 0.14 drops leading zeros from
+# article numbers in the bibliography ("e0142444" becomes "e142444").
+$minimumTypst = [version]"0.15.0"
+$typstCommand = Get-Command typst.exe -ErrorAction SilentlyContinue
+if ($null -eq $typstCommand) {
+  throw "Typst was not found on PATH. Install it with: winget install Typst.Typst"
 }
-else {
-  $quartoPath = "C:\Program Files\RStudio\resources\app\bin\quarto\bin\quarto.exe"
+$typstPath = $typstCommand.Source
+$typstVersionText = (& $typstPath --version) -join " "
+if ($typstVersionText -notmatch "typst (\d+\.\d+\.\d+)" -or [version]$Matches[1] -lt $minimumTypst) {
+  throw "Typst $minimumTypst or newer is needed, found: $typstVersionText. Update it with: winget upgrade Typst.Typst"
 }
 
-if (-not (Test-Path -LiteralPath $quartoPath -PathType Leaf)) {
-  throw "Quarto was not found. Install Quarto or update its path in this script."
-}
-
-& $quartoPath typst compile $journalPath $OutputPath --root $journalDirectory
+& $typstPath compile $journalPath $OutputPath --root $journalDirectory
 if ($LASTEXITCODE -ne 0) {
   exit $LASTEXITCODE
 }
