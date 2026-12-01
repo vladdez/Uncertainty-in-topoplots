@@ -257,13 +257,13 @@ window.Quarto = {
 
 <p>Two checks flag participants who may not have answered carefully. Flagged participants are <strong>kept</strong> in all main analyses; the <a href="../pages/subjective.html">Subjective evaluation</a> page repeats the rating contrasts without them as a sensitivity analysis.</p>
 <ul>
-<li><strong>Too fast:</strong> 5 participants have a speed index above
+<li><strong>Too fast:</strong> 6 participants have a speed index above
 <ol start="2" type="1">
 <li></li>
 </ol></li>
 <li><strong>Same rating everywhere:</strong> 2 participants gave the same rating to all 28 rating items.</li>
 </ul>
-<p>7 participants are flagged in total.</p>
+<p>8 participants are flagged in total.</p>
 <section id="too-fast-the-speed-index-time_rsi" class="level2">
 <h2 class="anchored" data-anchor-id="too-fast-the-speed-index-time_rsi">Too fast: the speed index (TIME_RSI)</h2>
 <p>SoSci Survey compares each participant’s speed with the typical participant’s (Leiner, 2019):</p>
@@ -276,12 +276,12 @@ window.Quarto = {
 <p><span class="math display">\[
 \text{TIME\_RSI}_i = \frac{1}{P} \sum_{p=1}^{P} \min\left(3,\ \frac{M_p}{t_{ip}}\right)
 \]</span></p>
-<p>where <span class="math inline">\(t_{ip}\)</span> is participant <span class="math inline">\(i\)</span>’s time on page <span class="math inline">\(p\)</span>, <span class="math inline">\(M_p\)</span> is the median time of all participants on page <span class="math inline">\(p\)</span>, and <span class="math inline">\(P\)</span> is the number of pages. Recomputing it this way from the page times of all 340 downloaded records reproduces SoSci’s values (correlation 1.000, mean absolute difference 0.002, i.e.&nbsp;rounding).</p>
+<p>where <span class="math inline">\(t_{ip}\)</span> is participant <span class="math inline">\(i\)</span>’s time on page <span class="math inline">\(p\)</span>, <span class="math inline">\(M_p\)</span> is the median time of all participants on page <span class="math inline">\(p\)</span>, and <span class="math inline">\(P\)</span> is the number of pages. Recomputing it this way from the page times of all 345 downloaded records reproduces SoSci’s values (correlation 1.000, mean absolute difference 0.003, i.e.&nbsp;rounding).</p>
 <p>So 1 = typical speed, 2 = twice as fast. Leiner suggests treating values above 2.0 as suspicious, because such participants may not have read the questions. He also warns that speed is <em>not</em> a valid indicator when a questionnaire tests knowledge or skill, because experts are simply faster. Our tasks test experts’ perception, so the flag is only a hint. In this sample the median index is 1.12.</p>
-<p>We flag values strictly above 2, as Leiner words it. One participant is exactly at 2 and is therefore not flagged (the dot on the dashed line in the figure).</p>
+<p>We flag values strictly above 2, as Leiner words it.</p>
 <p><strong>Were the fast participants careless?</strong> The figure plots each participant’s speed index against their performance in both tasks.</p>
 <ul>
-<li><strong>Task 1</strong> (two options, so guessing gives 50%): the 5 fast participants answered 67%–90% correctly (median of all participants: 76%).</li>
+<li><strong>Task 1</strong> (two options, so guessing gives 50%): the 6 fast participants answered 67%–90% correctly (median of all participants: 76%).</li>
 <li><strong>Task 2</strong> (score from 0 to 1; clicking a random region gives 0.39 on average): they scored 0.57–0.78 (median of all participants: 0.73).</li>
 </ul>
 <p>All fast participants are above chance in both tasks, so they were fast but not guessing. Some of them are among the weaker participants in one task, which is why the flag is kept as a sensitivity check rather than ignored.</p>
@@ -322,59 +322,69 @@ window.Quarto = {
 <tbody>
 <tr class="odd">
 <td style="text-align: right;">104</td>
-<td style="text-align: right;">2.49</td>
+<td style="text-align: right;">2.50</td>
 <td style="text-align: right;">76%</td>
-<td style="text-align: right;">70</td>
+<td style="text-align: right;">73</td>
 <td style="text-align: right;">0.57</td>
-<td style="text-align: right;">132</td>
+<td style="text-align: right;">135</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">“great study, looking forward for the results”</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">120</td>
-<td style="text-align: right;">2.33</td>
+<td style="text-align: right;">2.35</td>
 <td style="text-align: right;">90%</td>
-<td style="text-align: right;">11</td>
+<td style="text-align: right;">12</td>
 <td style="text-align: right;">0.78</td>
-<td style="text-align: right;">47</td>
+<td style="text-align: right;">48</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">—</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">12</td>
-<td style="text-align: right;">2.19</td>
+<td style="text-align: right;">2.20</td>
 <td style="text-align: right;">67%</td>
-<td style="text-align: right;">113</td>
-<td style="text-align: right;">0.67</td>
 <td style="text-align: right;">116</td>
+<td style="text-align: right;">0.67</td>
+<td style="text-align: right;">119</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">—</td>
 </tr>
 <tr class="even">
 <td style="text-align: right;">139</td>
-<td style="text-align: right;">2.09</td>
+<td style="text-align: right;">2.10</td>
 <td style="text-align: right;">67%</td>
-<td style="text-align: right;">113</td>
+<td style="text-align: right;">116</td>
 <td style="text-align: right;">0.75</td>
-<td style="text-align: right;">61</td>
+<td style="text-align: right;">63</td>
 <td style="text-align: left;">“my favorite wold e the bivariate color plot”</td>
 <td style="text-align: left;">“thanks for putting this together! as a participant i feel like i've actually learned something”</td>
 </tr>
 <tr class="odd">
 <td style="text-align: right;">25</td>
-<td style="text-align: right;">2.06</td>
+<td style="text-align: right;">2.07</td>
 <td style="text-align: right;">76%</td>
-<td style="text-align: right;">70</td>
+<td style="text-align: right;">73</td>
 <td style="text-align: right;">0.77</td>
-<td style="text-align: right;">53</td>
+<td style="text-align: right;">54</td>
 <td style="text-align: left;">“I find the bivariate plots difficult to read and understand”</td>
+<td style="text-align: left;">—</td>
+</tr>
+<tr class="even">
+<td style="text-align: right;">89</td>
+<td style="text-align: right;">2.01</td>
+<td style="text-align: right;">67%</td>
+<td style="text-align: right;">116</td>
+<td style="text-align: right;">0.70</td>
+<td style="text-align: right;">101</td>
+<td style="text-align: left;">—</td>
 <td style="text-align: left;">—</td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<p>Ranks are among all 150 participants (1 = best).</p>
+<p>Ranks are among all 153 participants (1 = best).</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -477,9 +487,9 @@ window.Quarto = {
 <td style="text-align: right;">91</td>
 <td style="text-align: right;">3</td>
 <td style="text-align: right;">67%</td>
-<td style="text-align: right;">113</td>
+<td style="text-align: right;">116</td>
 <td style="text-align: right;">0.56</td>
-<td style="text-align: right;">136</td>
+<td style="text-align: right;">139</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -487,9 +497,9 @@ window.Quarto = {
 <td style="text-align: right;">133</td>
 <td style="text-align: right;">5</td>
 <td style="text-align: right;">48%</td>
-<td style="text-align: right;">147</td>
+<td style="text-align: right;">150</td>
 <td style="text-align: right;">0.71</td>
-<td style="text-align: right;">85</td>
+<td style="text-align: right;">87</td>
 <td style="text-align: left;">—</td>
 <td style="text-align: left;">—</td>
 </tr>
@@ -497,7 +507,7 @@ window.Quarto = {
 </table>
 </div>
 </div>
-<p>Ranks are among all 150 participants (1 = best); chance is 50% in Task 1 and 0.39 in Task 2. A constant middle rating (3) can also mean “no preference”; a near-chance task score and no written feedback make carelessness more plausible.</p>
+<p>Ranks are among all 153 participants (1 = best); chance is 50% in Task 1 and 0.39 in Task 2. A constant middle rating (3) can also mean “no preference”; a near-chance task score and no written feedback make carelessness more plausible.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -531,7 +541,7 @@ window.Quarto = {
 <section id="summary-of-the-quality-control-results" class="level2">
 <h2 class="anchored" data-anchor-id="summary-of-the-quality-control-results">Summary of the quality-control results</h2>
 <ul>
-<li><strong>Flagged participants.</strong> 7 of 150 participants: 5 with a speed index above 2 and 2 who gave the same rating to all 28 rating items (no participant is flagged by both checks).</li>
+<li><strong>Flagged participants.</strong> 8 of 153 participants: 6 with a speed index above 2 and 2 who gave the same rating to all 28 rating items (no participant is flagged by both checks).</li>
 <li><strong>Too fast.</strong> The fast participants answered 67%–90% of the Task 1 trials correctly (chance 50%) and had Task 2 mean scores of 0.57–0.78 (random click 0.39). All of them are above chance in both tasks: fast, but not guessing.</li>
 <li><strong>Same rating everywhere.</strong> The constant ratings were 3 and 5. These participants answered 48%–67% of the Task 1 trials correctly and had Task 2 mean scores of 0.56–0.71. Not all of them are above chance in both tasks (see the table).</li>
 <li><strong>What was done.</strong> No participant was excluded: all flagged participants are kept in every main analysis. The <a href="../pages/subjective.html">Subjective evaluation</a> page repeats the rating contrasts without them as a sensitivity analysis.</li>

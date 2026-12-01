@@ -54,13 +54,13 @@
         "Explanation": "Usefulness for a particular analytical or comparison task."
       }
     ],
-    "n_units": 277,
+    "n_units": 283,
     "n_recoded": 13,
-    "n_rows": 291,
+    "n_rows": 297,
     "n_themes": 13,
-    "n_participants_total": 150,
-    "n_participants_coded": 70,
-    "n_participants_with_entries": 60,
+    "n_participants_total": 153,
+    "n_participants_coded": 71,
+    "n_participants_with_entries": 61,
     "direction": [
       {
         "vistype": "Adjacent plots",
@@ -82,7 +82,7 @@
       },
       {
         "vistype": "Bivariate range",
-        "positive": 16,
+        "positive": 19,
         "negative": 10,
         "direction": "mixed"
       },
@@ -94,14 +94,14 @@
       },
       {
         "vistype": "Uncertainty markers",
-        "positive": 20,
+        "positive": 21,
         "negative": 30,
         "direction": "mixed"
       },
       {
         "vistype": "Bivariate corner",
         "positive": 10,
-        "negative": 28,
+        "negative": 30,
         "direction": "mostly negative"
       }
     ],
@@ -163,9 +163,9 @@
         "at_plus2": 0
       },
       "Interpretability | Bivariate range": {
-        "n": 7,
+        "n": 8,
         "negative": 4,
-        "positive": 3,
+        "positive": 4,
         "at_minus2": 3,
         "at_plus2": 1
       },
@@ -191,8 +191,8 @@
         "at_plus2": 4
       },
       "Legend/color mapping | Bivariate corner": {
-        "n": 5,
-        "negative": 5,
+        "n": 6,
+        "negative": 6,
         "positive": 0,
         "at_minus2": 4,
         "at_plus2": 0
@@ -228,36 +228,36 @@
     }
   },
   "hit_miss": {
-    "n_participants": 150,
+    "n_participants": 153,
     "image_term": {
       "Hit": {
-        "aic_without": "2569",
-        "aic_with": "2514",
-        "image_sd": "0.84",
+        "aic_without": "2629",
+        "aic_with": "2574",
+        "image_sd": "0.83",
         "overall_without": {
-          "chi": "14.3",
+          "chi": "12.2",
           "df": 6,
-          "p": ".026"
+          "p": ".058"
         },
         "overall_with": {
-          "chi": "8.4",
+          "chi": "6.9",
           "df": 6,
-          "p": ".212"
+          "p": ".328"
         }
       },
       "Hit or neighbour hit": {
-        "aic_without": "3434",
-        "aic_with": "3240",
-        "image_sd": "1.11",
+        "aic_without": "3509",
+        "aic_with": "3314",
+        "image_sd": "1.09",
         "overall_without": {
-          "chi": "20.6",
+          "chi": "21.8",
           "df": 6,
-          "p": ".002"
+          "p": ".001"
         },
         "overall_with": {
-          "chi": "9.3",
+          "chi": "9.4",
           "df": 6,
-          "p": ".155"
+          "p": ".151"
         }
       }
     },
@@ -265,51 +265,51 @@
       {
         "vistype": "Basic topoplot",
         "hit": "15%",
-        "neighbour": "23%",
+        "neighbour": "24%",
         "runner": "33%",
-        "n": 450
+        "n": 459
       },
       {
         "vistype": "Adjacent plots",
         "hit": "21%",
-        "neighbour": "23%",
-        "runner": "35%",
-        "n": 450
+        "neighbour": "24%",
+        "runner": "36%",
+        "n": 459
       },
       {
         "vistype": "Bivariate corner",
         "hit": "19%",
         "neighbour": "21%",
         "runner": "27%",
-        "n": 450
+        "n": 459
       },
       {
         "vistype": "Bivariate range",
-        "hit": "18%",
+        "hit": "19%",
         "neighbour": "27%",
         "runner": "34%",
-        "n": 450
+        "n": 459
       },
       {
         "vistype": "Uncertainty markers",
         "hit": "18%",
         "neighbour": "31%",
-        "runner": "36%",
-        "n": 450
+        "runner": "37%",
+        "n": 459
       },
       {
         "vistype": "Confidence intervals",
         "hit": "20%",
         "neighbour": "23%",
-        "runner": "37%",
-        "n": 450
+        "runner": "38%",
+        "n": 459
       },
       {
         "vistype": "Animation",
-        "hit": "18%",
+        "hit": "17%",
         "neighbour": "23%",
         "runner": "36%",
-        "n": 450
+        "n": 459
       }
     ],
     "chance": {
@@ -321,27 +321,27 @@
     "centre_by_vistype": [
       {
         "vistype": "Basic topoplot",
-        "ratio": "0.14",
+        "ratio": "0.13",
         "lower": "0.08",
-        "upper": "0.24"
+        "upper": "0.23"
       },
       {
         "vistype": "Adjacent plots",
         "ratio": "0.22",
-        "lower": "0.15",
-        "upper": "0.34"
+        "lower": "0.14",
+        "upper": "0.33"
       },
       {
         "vistype": "Bivariate corner",
-        "ratio": "0.49",
-        "lower": "0.35",
-        "upper": "0.69"
+        "ratio": "0.51",
+        "lower": "0.36",
+        "upper": "0.70"
       },
       {
         "vistype": "Bivariate range",
         "ratio": "0.32",
         "lower": "0.21",
-        "upper": "0.49"
+        "upper": "0.48"
       },
       {
         "vistype": "Uncertainty markers",
@@ -357,44 +357,34 @@
       },
       {
         "vistype": "Animation",
-        "ratio": "0.24",
-        "lower": "0.15",
-        "upper": "0.38"
+        "ratio": "0.23",
+        "lower": "0.14",
+        "upper": "0.37"
       }
     ],
     "overall_hit": {
-      "chi": "8.4",
+      "chi": "6.9",
       "df": 6,
-      "p": ".212",
+      "p": ".328",
       "significant": false
     },
     "overall_neighbour": {
-      "chi": "9.3",
+      "chi": "9.4",
       "df": 6,
-      "p": ".155",
+      "p": ".151",
       "significant": false
     },
     "overall_runner": {
-      "chi": "7.4",
+      "chi": "7.2",
       "df": 6,
-      "p": ".289",
+      "p": ".301",
       "significant": false
     },
-    "clear_contrasts": [
-      {
-        "outcome": "Hit",
-        "vistype": "Adjacent plots",
-        "odds_ratio": "2.48",
-        "lower": "1.06",
-        "upper": "5.83",
-        "p": ".032",
-        "higher": true
-      }
-    ],
+    "clear_contrasts": [],
     "hit_min": "15%",
     "hit_max": "21%",
     "hit_chance": "1.6%",
-    "stimulus_hit_min": "0%",
+    "stimulus_hit_min": "1%",
     "stimulus_hit_max": "70%",
     "centre": {
       "n_stimuli": 30,
@@ -402,23 +392,23 @@
       "border_region_share": "34%",
       "border_click_share": "36%",
       "ratio": "0.23",
-      "lower": "0.20",
+      "lower": "0.19",
       "upper": "0.28",
       "ratio_below_one": true,
       "all_vistypes_below_one": true,
       "vistype_min": "0.12",
       "vistype_min_name": "Uncertainty markers",
-      "vistype_max": "0.49",
+      "vistype_max": "0.51",
       "vistype_max_name": "Bivariate corner"
     }
   },
   "quality": {
-    "n_participants": 150,
+    "n_participants": 153,
     "speed_cutoff": 2,
-    "n_speeders": 5,
-    "n_speeders_word": "five",
-    "speed_index_min": "2.06",
-    "speed_index_max": "2.49",
+    "n_speeders": 6,
+    "n_speeders_word": "six",
+    "speed_index_min": "2.01",
+    "speed_index_max": "2.50",
     "speed_index_median_all": "1.12",
     "speeders_task1_min": "67%",
     "speeders_task1_min_number": "67",
@@ -430,13 +420,13 @@
     "n_straight_liners": 2,
     "n_straight_liners_word": "two",
     "straight_liner_values": "3 and 5",
-    "n_flagged": 7,
-    "n_flagged_word": "seven",
+    "n_flagged": 8,
+    "n_flagged_word": "eight",
     "n_rating_items": 28
   },
   "sample": {
-    "n_participants": 150,
-    "n_country_valid": 146,
+    "n_participants": 153,
+    "n_country_valid": 149,
     "n_country_refused": 2,
     "n_country_refused_word": "two",
     "n_country_occupation": 2,
@@ -459,12 +449,12 @@
           {
             "vistype": "Bivariate range",
             "higher": false,
-            "difference": "−1.42"
+            "difference": "−1.40"
           },
           {
             "vistype": "Bivariate corner",
             "higher": false,
-            "difference": "−1.62"
+            "difference": "−1.60"
           }
         ]
       },
@@ -477,27 +467,27 @@
           {
             "vistype": "Adjacent plots",
             "higher": true,
-            "difference": "+1.77"
+            "difference": "+1.78"
           },
           {
             "vistype": "Uncertainty markers",
             "higher": true,
-            "difference": "+1.39"
+            "difference": "+1.40"
           },
           {
             "vistype": "Confidence intervals",
             "higher": true,
-            "difference": "+1.23"
+            "difference": "+1.25"
           },
           {
             "vistype": "Bivariate range",
             "higher": true,
-            "difference": "+1.19"
+            "difference": "+1.22"
           },
           {
             "vistype": "Bivariate corner",
             "higher": true,
-            "difference": "+1.18"
+            "difference": "+1.21"
           },
           {
             "vistype": "Animation",
@@ -515,12 +505,12 @@
           {
             "vistype": "Adjacent plots",
             "higher": true,
-            "difference": "+1.48"
+            "difference": "+1.49"
           },
           {
             "vistype": "Confidence intervals",
             "higher": true,
-            "difference": "+0.79"
+            "difference": "+0.81"
           }
         ]
       },
@@ -533,27 +523,27 @@
           {
             "vistype": "Adjacent plots",
             "higher": true,
-            "difference": "+0.66"
+            "difference": "+0.67"
           },
           {
             "vistype": "Animation",
             "higher": true,
-            "difference": "+0.55"
+            "difference": "+0.54"
           },
           {
             "vistype": "Bivariate range",
             "higher": false,
-            "difference": "−0.68"
+            "difference": "−0.67"
           },
           {
             "vistype": "Bivariate corner",
             "higher": false,
-            "difference": "−0.94"
+            "difference": "−0.93"
           },
           {
             "vistype": "Uncertainty markers",
             "higher": false,
-            "difference": "−1.01"
+            "difference": "−1.00"
           }
         ]
       }
@@ -561,142 +551,136 @@
     "po_rejected": 4,
     "po_n": 4,
     "po_p_min": "< .001",
-    "po_p_max": ".014",
-    "max_raw_model_difference": "0.08",
+    "po_p_max": ".005",
+    "max_raw_model_difference": "0.09",
     "lmm_agree": 24,
     "lmm_n": 24,
-    "n_participants": 150,
-    "quality_max_shift": "0.07",
+    "n_participants": 153,
+    "quality_max_shift": "0.08",
     "quality_n_changed": 0,
     "quality_n_changed_word": "zero",
     "quality_n_contrasts": 24
   },
   "task1": {
     "image_term": {
-      "aic_without": "2839.3",
-      "aic_with": "2841.1",
-      "image_sd": "0.15",
-      "stimulus_sd": "1.01",
-      "term_chi": "0.16",
+      "aic_without": "2880.6",
+      "aic_with": "2882.4",
+      "image_sd": "0.17",
+      "stimulus_sd": "1.02",
+      "term_chi": "0.26",
       "term_df": 1,
-      "term_p": ".690",
-      "overall_chi_with": "12.19",
+      "term_p": ".607",
+      "overall_chi_with": "11.77",
       "overall_df_with": 6,
-      "overall_p_with": ".058",
+      "overall_p_with": ".067",
       "supported": false
     },
-    "n_participants": 150,
-    "n_trials": "3,150",
+    "n_participants": 153,
+    "n_trials": "3,213",
     "n_key_failures": 0,
     "hard_targets": [
       {
         "stimulus": "MMN_19",
-        "accuracy": "41.7%",
-        "n": 115,
-        "vs_n170": "15.3%",
+        "accuracy": "42.2%",
+        "n": 116,
+        "vs_n170": "16.7%",
         "vs_p3": "69.6%"
       },
       {
         "stimulus": "MMN_29",
-        "accuracy": "45.6%",
-        "n": 103,
+        "accuracy": "46.2%",
+        "n": 104,
         "vs_n170": "20.0%",
-        "vs_p3": "65.5%"
+        "vs_p3": "66.1%"
       }
     ],
-    "mmn_vs_n170": "56.7%",
-    "mmn_vs_p3": "85.9%",
+    "mmn_vs_n170": "57.5%",
+    "mmn_vs_p3": "86.0%",
     "hard_trials_per_vis_min": 27,
     "hard_trials_per_vis_max": 36,
-    "n_hard_trials": "218",
-    "overall_chi": "12.61",
+    "n_hard_trials": "220",
+    "overall_chi": "12.24",
     "overall_df": 6,
-    "overall_p_all": ".0497",
-    "overall_p_without": ".024",
+    "overall_p_all": ".057",
+    "overall_p_without": ".029",
     "without_hard_any_excludes_zero": false,
     "comparison": [
       {
         "vistype": "animation",
-        "all": "+1.0 [−4.8, +6.8]",
-        "p_all": ".994",
-        "without": "+0.3 [−5.5, +6.1]",
+        "all": "+0.6 [−5.1, +6.4]",
+        "p_all": "1.000",
+        "without": "−0.1 [−5.8, +5.7]",
         "p_without": "1.000"
       },
       {
         "vistype": "triple_CI",
-        "all": "+0.1 [−5.8, +6.0]",
+        "all": "+0.2 [−5.6, +6.0]",
         "p_all": "1.000",
-        "without": "−0.8 [−6.7, +5.1]",
-        "p_without": ".999"
+        "without": "−0.9 [−6.7, +5.0]",
+        "p_without": ".998"
       },
       {
         "vistype": "adjacent",
-        "all": "−2.6 [−8.5, +3.3]",
-        "p_all": ".721",
-        "without": "−3.8 [−9.8, +2.1]",
-        "p_without": ".354"
+        "all": "−2.5 [−8.4, +3.3]",
+        "p_all": ".733",
+        "without": "−3.7 [−9.6, +2.2]",
+        "p_without": ".358"
       },
       {
         "vistype": "uncert_markers",
-        "all": "−3.4 [−9.5, +2.7]",
-        "p_all": ".486",
-        "without": "−4.0 [−10.2, +2.1]",
-        "p_without": ".327"
+        "all": "−3.5 [−9.5, +2.5]",
+        "p_all": ".453",
+        "without": "−4.2 [−10.3, +1.9]",
+        "p_without": ".287"
       },
       {
         "vistype": "bivariate_corner",
-        "all": "−4.3 [−10.5, +1.8]",
-        "p_all": ".265",
-        "without": "−5.5 [−11.8, +0.7]",
-        "p_without": ".105"
+        "all": "−4.4 [−10.5, +1.7]",
+        "p_all": ".238",
+        "without": "−5.6 [−11.7, +0.6]",
+        "p_without": ".093"
       },
       {
         "vistype": "bivariate_range",
-        "all": "−5.3 [−11.5, +0.8]",
-        "p_all": ".116",
-        "without": "−6.1 [−12.4, +0.1]",
+        "all": "−5.2 [−11.3, +0.8]",
+        "p_all": ".118",
+        "without": "−6.0 [−12.2, +0.2]",
         "p_without": ".059"
       }
     ]
   },
   "task2": {
     "image_term": {
-      "aic_without": "1201",
-      "aic_with": "1127",
+      "aic_without": "1203",
+      "aic_with": "1126",
       "image_sd": "0.27",
       "overall_without": {
-        "chi": "24.5",
+        "chi": "24.2",
         "df": 6,
         "p": "< .001"
       },
       "overall_with": {
-        "chi": "8.7",
+        "chi": "8.6",
         "df": 6,
-        "p": ".192"
+        "p": ".200"
       }
     },
     "two_part": {
       "overall": [
         {
           "part": "Exact peak",
-          "chi": "8.4",
+          "chi": "6.9",
           "df": 6,
-          "p": ".212"
+          "p": ".328"
         },
         {
           "part": "Misses",
-          "chi": "8.7",
+          "chi": "8.0",
           "df": 6,
-          "p": ".190"
+          "p": ".235"
         }
       ],
-      "clear": [
-        {
-          "model": "Exact peak (logistic)",
-          "vistype": "Adjacent plots",
-          "higher": true
-        }
-      ]
+      "clear": []
     },
     "scale_free_n_significant": 0,
     "ppc": {
@@ -709,21 +693,21 @@
         {
           "vistype": "Bivariate corner",
           "statistic": "difference from the basic topoplot",
-          "observed": "+4.2",
-          "lower": "-7.8",
+          "observed": "+3.7",
+          "lower": "-7.4",
           "upper": "+3.1"
         }
       ]
     },
-    "n_participants": 150,
-    "overall_chi": "8.7",
+    "n_participants": 153,
+    "overall_chi": "8.6",
     "overall_df": 6,
-    "overall_p": ".192",
+    "overall_p": ".200",
     "overall_significant": false,
     "score_lowest_vistype": "Bivariate corner",
-    "score_lowest": "67.8%",
+    "score_lowest": "68.0%",
     "score_highest_vistype": "Adjacent plots",
-    "score_highest": "72.7%",
+    "score_highest": "72.9%",
     "score_basic": "71.2%",
     "n_contrasts_significant": 0,
     "p3_low_modal_n": 4,
@@ -732,19 +716,19 @@
     "p3_rank_max": "14th"
   },
   "time": {
-    "n_participants": 150,
+    "n_participants": 153,
     "cap_sec": 180,
     "rule_task1": {
-      "trials": "3,150",
+      "trials": "3,213",
       "removed": 19,
       "participants": 11,
-      "iqr_removed": 260
+      "iqr_removed": 264
     },
     "rule_task2": {
-      "trials": "3,150",
+      "trials": "3,213",
       "removed": 21,
       "participants": 15,
-      "iqr_removed": 226
+      "iqr_removed": 231
     },
     "sensitivity_n_changed": 1,
     "sensitivity_changes": [
@@ -761,7 +745,7 @@
         "term": "log_time_within",
         "odds_ratio": "0.75",
         "lower": "0.66",
-        "upper": "0.85",
+        "upper": "0.84",
         "p": "< .001",
         "excludes_one": true
       },
@@ -783,9 +767,9 @@
       "slowest_ratio": "1.39"
     },
     "task2": {
-      "basic_time": "10.1",
+      "basic_time": "10.2",
       "all_slower": true,
-      "longer_min": "28%",
+      "longer_min": "27%",
       "longer_max": "59%",
       "slowest": "Bivariate corner",
       "slowest_ratio": "1.59"
