@@ -315,199 +315,260 @@
 ]
 
 #let part-lit-ranking = [
+// One row per experiment: the paper spans its rows, so E1, E2, ... line up across the
+// task and outcome columns. A darker rule separates papers. The table is too tall for one
+// page, so it is split into two floats with the same columns: Table S3 (Wainer to Greis,
+// with the key) and its unnumbered continuation (Hullman to Sterzik).
+#let dag = super[†]
+#let paper-rule = table.hline(stroke: 0.6pt + luma(150))
+#let ranking-table(..cells) = {
+  set text(size: 7.5pt, hyphenate: false)
+  set par(justify: false)
+  table(
+    // Fixed Exp. width (fits "E3a–b†"), so both halves get the same columns.
+    columns: (0.9fr, 30pt, 1.55fr, 1.55fr, 1.9fr),
+    inset: (x: 3pt, y: 2.5pt),
+    stroke: 0.4pt + luma(210),
+    align: left,
+    table.header(
+      [*Paper*],
+      [*Exp.*],
+      [*Task*],
+      [*Best-performing visualization*],
+      [*Other visualizations, in descending order*],
+    ),
+    ..cells,
+  )
+}
+// Notes under each half: the key, and lettered notes that keep commentary out of the
+// outcome cells (which give rankings only).
+#let ranking-note(body) = {
+  v(2pt)
+  block(width: 100%, align(left, text(size: 7pt, body)))
+}
 #figure(
   placement: top,
   scope: "parent",
   {
-    set text(size: 6.5pt)
-    set par(leading: 0.45em)
+    ranking-table(
+      table.cell(rowspan: 2)[Wainer & Francolini @wainer1980colormaps],
+      [*E1*#dag],
+      [Identify the level of both variables at a marked map location.],
+      [Paired univariate maps; time: bivariate map.],
+      [Bivariate map; time: paired univariate maps.],
+      [*E2*#dag],
+      [E1 repeated by eight participants, plus one trial per map type without legend.],
+      [Paired univariate maps.],
+      [Bivariate map.],
+      paper-rule,
 
-    table(
-      columns: (1.05fr, 1.35fr, 1.55fr, 2.15fr),
-      inset: (x: 3pt, y: 2.5pt),
-      align: left,
+      table.cell(rowspan: 2)[Sanyal et al. @sanyal2009user],
+      [*E1*#dag],
+      [Find the least or most uncertain value.],
+      [_1D_: glyph size for locating the least uncertain value; glyph color and surface
+       color for locating the most uncertain value. _2D_: surface color for locating the
+       least uncertain value; surface color (≈ glyph color) for locating the most
+       uncertain value.],
+      [_1D_ least: error bars > surface color (glyph color not different from either); _1D_ most: glyph size ≈
+       error bars; _2D_ least: glyph size ≈ glyph color ≈ error bars; _2D_ most: glyph
+       color ≈ glyph size > error bars; surface color > glyph size.],
+      [*E2*#dag],
+      [Count values matching a data or uncertainty feature.],
+      [_1D_: no clear winner. _2D_: surface color for counting uncertainty features; glyph
+       size for counting data features.],
+      [_1D_: all four performed similarly; _2D_ uncertainty features: glyph size ≈ glyph
+       color ≈ error bars; _2D_ data features: glyph color ≈ error bars > surface color.],
+      paper-rule,
 
-      table.header(
-        [*Paper*],
-        [*Experiment/task*],
-        [*Best-performing visualization*],
-        [*Other visualizations, in descending order*],
-      ),
+      table.cell(rowspan: 2)[MacEachren et al. @maceachren2012semiotics],
+      [*E1*#dag],
+      [Series 1: rate how intuitive 22 symbol sets (11 visual variables × 2 directions) are
+       for three uncertainty levels (1–7).],
+      [Series 1: fuzziness, location, and value; response time: no clear winner.],
+      [Series 1: arrangement, size, and transparency > saturation, hue, orientation, and
+       shape.#super[a]],
+      [*E2*#dag],
+      [Series 1: pick the map region (nine locations each) with more overall
+       uncertainty.],
+      [Series 1: no clear winner for accuracy or response time.],
+      [Series 1: fuzziness ≈ color value.],
+      paper-rule,
 
-      [Wainer & Francolini @wainer1980colormaps],
-      [*E1*#super[†]: Identify the level of both variables at a marked map location.#linebreak()
-       *E2*#super[†]: Eight E1 participants repeated the task, with an added fifth trial per
-       map type without the colour legend.],
-      [*E1:* paired univariate maps;#linebreak()
-      time: bivariate map.#linebreak()
-       *E2:* paired univariate maps.],
-      [*E1*: bivariate map;#linebreak()
-      time: paired univariate maps.#linebreak()
-       *E2:* bivariate map.],
-
-      [Sanyal et al. @sanyal2009user],
-      [*E1*#super[†]: Find the least or most uncertain value.#linebreak()
-       *E2*#super[†]: Count values matching a specified data or uncertainty feature.],
-      [*E1:* _1D_: glyph size for locating the least uncertain value; glyph colour and
-       surface colour for locating the most uncertain value. _2D_: surface colour for
-       locating the least uncertain value; surface colour (≈ glyph colour) for locating
-       the most uncertain value.#linebreak()
-       *E2:* _1D_: no clear winner. _2D_: surface colour for
-       counting uncertainty features; glyph size for counting data features.],
-      [*E1:* _1D_ least: error bars > surface colour; glyph colour ≈ both; _1D_ most: glyph
-       size ≈ error bars; _2D_ least: glyph size ≈ glyph colour ≈ error bars; _2D_ most:
-       glyph colour ≈ glyph size > error bars; surface colour > glyph size.#linebreak()
-       *E2:* _1D_: all four performed similarly; _2D_ uncertainty features:
-       glyph size ≈ glyph colour ≈
-       error bars; _2D_ data features: glyph colour ≈ error bars > surface colour.],
-
-
-
-      [MacEachren et al. @maceachren2012semiotics],
-      [*E1,* Series 1#super[†]: Rate the intuitiveness of 22 abstract symbol sets (11 visual variables × 2 encoding directions) for representing three ordered levels of uncertainty, using a 1–7 scale.#linebreak()
-       *E2,* Series 1#super[†]: Compare two map regions, each containing nine locations with three possible uncertainty levels, and select the region with greater overall uncertainty.],
-      [*E1,* Series 1: fuzziness, location, and value; response time: no clear
-       winner.#linebreak()
-       *E2,* Series 1: no clear winner for accuracy or response time.],
-      [*E1,* Series 1: arrangement, size, and transparency > saturation,
-       hue, orientation, and shape (grain, not classified in the text, also had a mean
-       below 4 in Fig. 4).#linebreak()
-       *E2,* Series 1: fuzziness ≈ colour value.],
-
-      [Correll & Gleicher @correll2014error],
-      [*E1*#super[†]: A chart showed an estimate and a marked possible outcome. Participants
-       predicted whether the actual outcome would be higher or lower, rated their
-       confidence, and judged how likely the marked outcome was.#linebreak()
-       *E2*#super[†]: Judge a proposed outcome when the outcome and/or margin of error was
-       presented as text.#linebreak()
-       *E3*#super[†]: Compare two uncertain groups, predict which will have the higher outcome,
-       rate confidence, and estimate how large the difference will be.],
-      [*E1:* gradient ≈ violin; box plots matched them on strategy adherence and absence
-       of within-bar bias but not on confidence (box = bar).#linebreak()
-       *E2:* no clear winner.#linebreak()
-       *E3:* gradient ≈ violin ≈ box plot.],
-      [*E1:* bar chart with error bars; values inside the bar were judged more
-       likely.#linebreak()
-       *E2:* moving both elements to text reduced within-bar bias but also reduced
-       accuracy and increased unjustified confidence.#linebreak()
-       *E3:* bar chart with error bars; participants predicted larger group differences
-       and reported greater confidence.],
+      table.cell(rowspan: 3)[Correll & Gleicher @correll2014error],
+      [*E1*#dag],
+      [Given an estimate and a marked outcome: predict higher or lower, judge its
+       likelihood, rate confidence.],
+      [Gradient ≈ violin.#super[b]],
+      [Bar chart with error bars (values inside the bar judged more likely).],
+      [*E2*#dag],
+      [Judge a proposed outcome, with outcome and/or margin of error given as text.],
+      [No clear winner.],
+      [Text: less within-bar bias, but lower accuracy and more unjustified confidence.],
+      [*E3*#dag],
+      [Compare two uncertain groups: predict which is higher, rate confidence, estimate the
+       difference.],
+      [Gradient ≈ violin ≈ box plot.],
+      [Bar chart with error bars (larger predicted differences, higher confidence).],
+      paper-rule,
 
       [Scholz & Lu @scholz2014uncertainty],
-      [*E1*#super[†]: Rank four uncertainty visualisations from most to least preferred.],
-      [*E1:* boundary fuzziness (mean preference score 3.35; 4 = most preferred).],
-      [*E1:* colour lightness (2.97) > symbol transparency (2.38) > symbol shape
-       (1.30).],
+      [*E1*#dag],
+      [Rank four uncertainty visualizations by preference.],
+      [Boundary fuzziness (mean preference score 3.35; 4 = most preferred).],
+      [Color lightness (2.97) > symbol transparency (2.38) > symbol shape (1.30).],
+      paper-rule,
 
-      [Greis et al. @greis2015investigating],
-      [*E1*#super[†]: Rate 12 weather-forecast displays on decision support, familiarity,
-       ease of understanding, and visual appeal (5-point scales; order uses the overall
-       mean).#linebreak()
-       *E2:* Use a weather forecast to choose a crop in a farming game, then select a
-       preferred display.],
-      [*E1:* line chart with confidence interval (4.00/5).#linebreak()
-       *E2:* probability-density function (69% optimal; preferred by 8/12).],
-      [*E1:* histogram bars (3.87) > PDF (3.71) > expected value (3.63) > stacked
-       histogram (3.41) > CDF (3.34) > shaded bars (3.31) > mean + SD (3.26) >
-       bar + error bars (3.16) > area histogram (3.04) > boxplot (2.74) > quantiles
-       (2.43).#linebreak()
-       *E2* decisions: histogram bars (64%) > expected value (60%) > line + CI (57%).],
+      table.cell(rowspan: 2)[Greis et al. @greis2015investigating],
+      [*E1*#dag],
+      [Rate 12 forecast displays on decision support, familiarity, understanding, and
+       appeal (1–5; order by overall mean).],
+      [Line chart with confidence interval (4.00/5).],
+      [Histogram bars (3.87) > PDF (3.71) > expected value (3.63) > stacked histogram
+       (3.41) > CDF (3.34) > shaded bars (3.31) > mean + SD (3.26) > bar + error bars
+       (3.16) > area histogram (3.04) > boxplot (2.74) > quantiles (2.43).],
+      [*E2*],
+      [Choose a crop from a forecast in a farming game; pick a preferred display.],
+      [Probability-density function (69% optimal; preferred by 8/12).],
+      [Decisions: histogram bars (64%) > expected value (60%) > line + CI (57%).],
+    )
+    ranking-note[
+      *E* labels distinguish task groups, experiments, or studies within a paper. Rankings
+      follow the authors' estimates and comparisons, not significance: “>” = better for
+      the stated task; “≈” = tie or no reliable difference; “no clear winner” = no
+      visualization performed better than the others.#linebreak()
+      #super[†] Significance test of visualization differences reported (not necessarily for
+      every ordering shown).#linebreak()
+      #super[a] Grain, not classified in the text, also had a mean below 4 (their
+      Fig. 4).#linebreak()
+      #super[b] Box plots matched them on strategy adherence and absence of within-bar bias,
+      but not on confidence (box = bar).
+    ]
+  },
+  caption: [Task-specific outcomes from the evaluations summarized in
+    @tab:uncertainty-evaluations.],
+) <tab:uncertainty-ranking>
 
-      [Hullman et al. @hullman2015hypothetical],
-      [*E1*#super[†]: Estimate properties of one uncertain quantity.#linebreak()
-       *E2*#super[†]: Estimate how often B > A for two uncertain quantities.#linebreak()
-       *E3*#super[†]: Estimate how often B is largest for three uncertain quantities.],
-      [*E1:* no clear winner.#linebreak()
-       *E2–E3:* HOPs.],
-      [*E2–E3:* violin ≈ error bars.],
+// Second half of Table S3 (same columns), placed on the next page; not numbered.
+#figure(
+  kind: table,
+  numbering: none,
+  outlined: false,
+  placement: top,
+  scope: "parent",
+  {
+    ranking-table(
+      table.cell(rowspan: 3)[Hullman et al. @hullman2015hypothetical],
+      [*E1*#dag],
+      [Estimate properties of one uncertain quantity.],
+      [No clear winner.],
+      [–],
+      [*E2*#dag],
+      [Estimate how often B > A for two uncertain quantities.],
+      table.cell(rowspan: 2)[HOPs (E2 and E3).],
+      table.cell(rowspan: 2)[Violin ≈ error bars (E2 and E3).],
+      [*E3*#dag],
+      [Estimate how often B is largest for three uncertain quantities.],
+      paper-rule,
 
-      [Gschwandtner et al. @gschwandtner2016visual],
-      [*E2*#super[†]: Effectiveness in representing start and end time.#linebreak()
-       *E3a–b*#super[†]: Effectiveness in representing maximum and minimum duration.#linebreak()
-       *E3c*#super[†]: Effectiveness in representing average duration.#linebreak()
-       *E4*#super[†]: Effectiveness in representing probability of start and end time.#linebreak()
-       *E5:* Preferences about visualization types.],
-      [*E2:* ambiguation ≈ error bars ≈ centred error bars.#linebreak()
-       *E3a–b:* ambiguation ≈ error bars ≈ centred error bars ≈ gradient.#linebreak()
-       *E3c:* centred error bars (significantly lower error than gradient, accumulated
-       probability, and violin); error bars ≈ ambiguation next.#linebreak()
-       *E4:* gradient.#linebreak()
-       *E5:* ambiguation.],
-      [*E2:* gradient > accumulated probability ≈ violin.#linebreak()
-       *E3a–b:* accumulated probability ≈ violin.#linebreak()
-       *E3c:* gradient, accumulated probability, and violin.#linebreak()
-       *E4:* accumulated probability ≈ violin.#linebreak()
-       *E5:* accumulated probability > centred error bars ≈ error bars > violin >
-       gradient.],
+      table.cell(rowspan: 5)[Gschwandtner et al. @gschwandtner2016visual],
+      [*E2*#dag],
+      [Estimate start and end time.],
+      [Ambiguation ≈ error bars ≈ centered error bars.],
+      [Gradient > accumulated probability ≈ violin.],
+      [*E3a–b*#dag],
+      [Estimate maximum and minimum duration.],
+      [Ambiguation ≈ error bars ≈ centered error bars ≈ gradient.],
+      [Accumulated probability ≈ violin.],
+      [*E3c*#dag],
+      [Estimate average duration.],
+      [Centered error bars (significantly lower error than gradient, accumulated
+       probability, and violin); error bars ≈ ambiguation next.],
+      [Gradient, accumulated probability, and violin.],
+      [*E4*#dag],
+      [Estimate probability of start and end time.],
+      [Gradient.],
+      [Accumulated probability ≈ violin.],
+      [*E5*],
+      [Rate preference for each visualization.],
+      [Ambiguation.],
+      [Accumulated probability > centered error bars ≈ error bars > violin > gradient.],
+      paper-rule,
 
-      [Correll et al. @correll2018task],
-      [*E1*#super[†]: Find the grid cell matching a specified value and uncertainty.#linebreak()
-       *E2*#super[†]: Place a ship where value was high while avoiding uncertain locations.],
-      [*E1:* VSUP + square legend ≈ VSUP + wedge legend ≈ Traditional bivariate + wedge
-       legend ≈ Traditional bivariate + square legend.#linebreak()
-       *E2:* no clear winner: VSUPs reduced very-high-uncertainty placements but produced
-       higher average danger than traditional bivariate maps; legend shape had no
-       effect.],
-      [*E1:* Juxtaposed univariate + discrete colorbar > Juxtaposed univariate +
-       continuous colorbar > Continuous bivariate + wedge legend > Continuous bivariate +
-       square legend.#linebreak()
-       *E2:* not ranked (trade-off between avoiding high uncertainty and expected
-       value).],
+      table.cell(rowspan: 2)[Correll et al. @correll2018task],
+      [*E1*#dag],
+      [Find the cell with a given value and uncertainty.],
+      [VSUP + square legend ≈ VSUP + wedge legend ≈ Traditional bivariate + wedge legend
+       ≈ Traditional bivariate + square legend.],
+      [Juxtaposed univariate + discrete colorbar > Juxtaposed univariate + continuous
+       colorbar > Continuous bivariate + wedge legend > Continuous bivariate + square
+       legend.],
+      [*E2*#dag],
+      [Place a ship on high value while avoiding uncertain cells.],
+      [No clear winner.#super[c]],
+      [Not ranked.],
+      paper-rule,
 
       [Fernandes et al. @fernandes2018uncertainty],
-      [*E1:* Choose when to leave to catch a bus while balancing waiting cost against the risk
-       of missing it.],
-      [*E1:* 50-dot quantile dotplot.],
-      [*E1:* CDF ≈ 20-dot quantile dotplot > most remaining displays; 99% and 60% text
-       intervals approached 20-dot mean performance (99% text with higher variability),
-       while 85% text resembled the no-uncertainty baseline; no complete lower-order
-       ranking was reported.],
+      [*E1*],
+      [Decide when to leave for a bus, trading waiting time against missing it.],
+      [50-dot quantile dotplot.],
+      [CDF ≈ 20-dot quantile dotplot > most remaining displays.#super[d]],
+      paper-rule,
 
-      [Kale et al. @kale2019hypothetical],
-      [*E1*#super[†]: Decide whether noisy employment reports showed growth or no growth.#linebreak()
-       *E2*#super[†]: Repeat the trend decision with different displays and report confidence.],
-      [*E1:* HOPs.#linebreak()
-       *E2:* regular HOPs; no clear winner for confidence calibration.],
-      [*E1:* error bars.#linebreak()
-       *E2:* fast HOPs ≈ line ensemble.],
+      table.cell(rowspan: 2)[Kale et al. @kale2019hypothetical],
+      [*E1*#dag],
+      [Judge growth or no growth in noisy jobs reports.],
+      [HOPs.],
+      [Error bars.],
+      [*E2*#dag],
+      [Same judgment with other displays; rate confidence.],
+      [Regular HOPs; no clear winner for confidence calibration.],
+      [Fast HOPs ≈ line ensemble.],
+      paper-rule,
 
-      [Kusumastuti et al. @kusumastuti2023practice],
-      [*E1* and *E2:* Combine two or three uncertain location estimates to select the
-       most likely hidden location, before and after practice.],
-      [*E1* (practised with scatter), post-practice two-source accuracy: ellipse ≈
-       interlace ≈ scatter; three-source: scatter ≈ ellipse.#linebreak()
-       *E2* (practised with ellipse), post-practice three-source accuracy: ellipse; time in
-       both experiments: interlace ≈ scatter.],
-      [*E1* three-source accuracy: interlace.#linebreak()
-       *E2* three-source accuracy: interlace ≈ scatter; time: ellipse.],
+      table.cell(rowspan: 2)[Kusumastuti et al. @kusumastuti2023practice],
+      [*E1*],
+      table.cell(rowspan: 2)[Combine two or three location estimates to find a hidden
+       location, before and after practice.],
+      [Practiced with scatter; post-practice two-source accuracy: ellipse ≈ interlace ≈
+       scatter; three-source: scatter ≈ ellipse.],
+      [Three-source accuracy: interlace.],
+      [*E2*],
+      [Practiced with ellipse; post-practice three-source accuracy: ellipse; time in both
+       experiments: interlace ≈ scatter.],
+      [Three-source accuracy: interlace ≈ scatter; time: ellipse.],
+      paper-rule,
 
-      [Sterzik et al. @sterzik2025],
-      [*E1:* State what each metaphor appeared to represent without instruction.#linebreak()
-       *E2:* Identify the region that appeared most uncertain.#linebreak()
-       *E3:* Estimate the uncertainty value at a highlighted position.],
-      [*E1:* no clear winner.#linebreak()
-       *E2:* noise (approximately 90%).#linebreak()
-       *E3:* texture on tube (MAE 14) and tied with colour on SES (MAE 13); colour best
-       on sticks; authors judge texture most well-rounded overall.],
-      [*E2* (filtered): texture ≈ colour ≈ waves ≈ contours ≈ hulls (≈ 70%) > ensemble ≈
-       clouds ≈ sausages (≈ 50%; sausages lowest).#linebreak()
-       *E3:* order below the best changed by representation (tube: waves ≈ sausages ≈
-       noise ≈ contours ≈ colour > hulls > ensembles > clouds).],
+      table.cell(rowspan: 3)[Sterzik et al. @sterzik2025],
+      [*E1*],
+      [Say what each metaphor seems to show (no instruction).],
+      [No clear winner.],
+      [–],
+      [*E2*],
+      [Find the most uncertain region.],
+      [Noise (approximately 90%).],
+      [Filtered: texture ≈ color ≈ waves ≈ contours ≈ hulls (≈ 70%) > ensemble ≈ clouds ≈
+       sausages (≈ 50%; sausages lowest).],
+      [*E3*],
+      [Estimate uncertainty at a marked position.],
+      [Texture on tube (MAE 14) and tied with color on SES (MAE 13); color on
+       sticks.#super[e]],
+      [Order below the best changed by representation (tube: waves ≈ sausages ≈ noise ≈
+       contours ≈ color > hulls > ensembles > clouds).],
     )
+    ranking-note[
+      #super[c] VSUPs reduced very-high-uncertainty placements but produced higher average
+      danger than traditional bivariate maps; legend shape had no effect. The others are not
+      ranked because of this trade-off between avoiding high uncertainty and expected
+      value.#linebreak()
+      #super[d] 99% and 60% text intervals approached the 20-dot mean performance (99% with
+      higher variability); 85% text resembled the no-uncertainty baseline. No complete
+      lower-order ranking was reported.#linebreak()
+      #super[e] The authors judge texture the most well-rounded overall.
+    ]
   },
-  caption: [
-    Task-specific outcomes from the evaluations summarized in
-    @tab:uncertainty-evaluations. *E* labels distinguish task groups, experiments, or studies
-    within a paper. Rankings follow reported point estimates and authors' stated
-    comparisons; they do not imply statistically significant differences. “>” means
-    better performance for the stated task, “≈” denotes a reported tie, an
-    inconclusive contrast, or no reliable difference, and “not reported” indicates that
-    the source did not support a complete ranking.#linebreak()
-    #super[†] An inferential significance test of visualization differences was reported.
-    The symbol does not imply that every displayed ordering was significant; unmarked
-    evaluations may still report estimates and confidence or credible intervals.
-  ],
-) <tab:uncertainty-ranking>
+  caption: [@tab:uncertainty-ranking, continued.],
+)
 
 #place.flush()
 ]
