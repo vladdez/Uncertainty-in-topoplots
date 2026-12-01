@@ -563,9 +563,9 @@ Country-of-work percentages were calculated from #ns.n_country_valid valid respo
 // Print version from pages/sample.qmd (export_artifacts: true), full journal width.
 #figure(
   image("figures/participant_characteristics_icons_compact.pdf", width: 100%),
-  caption: [Participants (N = #ns.n_participants). (A) Self-assessed visualization experience
-    and research field. (B) Country of work, as a share of the #ns.n_country_valid valid
-    answers; flags show the country of work, not nationality. (C) Software used; several
+  caption: [Participants (N = #ns.n_participants). (a) Self-assessed visualization experience
+    and research field. (b) Country of work, as a share of the #ns.n_country_valid valid
+    answers; flags show the country of work, not nationality. (c) Software used; several
     answers were allowed, and an asterisk marks the answer "My own code in ...".],
   placement: top,
   scope: "parent",

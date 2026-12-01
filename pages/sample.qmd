@@ -1491,9 +1491,13 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
     (p_country + p_software) +
     plot_layout(heights = c(0.42, 1.58)) +
     plot_annotation(
-      tag_levels = "A",
+      # Print: IEEE-style part labels (a)-(c), plain like the paper's Typst panel titles
+      # (1 Dec 2026); the site keeps bold A-C, which its captions use.
+      tag_levels = if (print) "a" else "A",
+      tag_prefix = if (print) "(" else "",
+      tag_suffix = if (print) ")" else "",
       theme = theme(
-        plot.tag = element_text(face = "bold", size = s$tag),
+        plot.tag = element_text(face = if (print) "plain" else "bold", size = s$tag),
         # Print: no outer margin, the paper puts its own gap before the caption.
         plot.margin = if (print) margin(0, 0, 0, 0) else theme_get()$plot.margin
       )
