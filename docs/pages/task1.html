@@ -169,6 +169,10 @@ window.Quarto = {
 <span class="menu-text">Sample</span></a>
   </li>  
   <li class="nav-item">
+    <a class="nav-link" href="../pages/stimuli.html"> 
+<span class="menu-text">Stimuli preparation</span></a>
+  </li>  
+  <li class="nav-item">
     <a class="nav-link" href="../pages/quality.html"> 
 <span class="menu-text">Quality control</span></a>
   </li>  
@@ -195,6 +199,10 @@ window.Quarto = {
   <li class="nav-item">
     <a class="nav-link" href="../pages/feedback.html"> 
 <span class="menu-text">Open-ended feedback</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../pages/interviews.html"> 
+<span class="menu-text">Formative interviews</span></a>
   </li>  
 </ul>
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
@@ -271,7 +279,7 @@ window.Quarto = {
 <div id="fig-task1-explainer" class="quarto-float quarto-figure quarto-figure-center anchored" alt="A target EEG topoplot above two alternative topoplots. A selection marker indicates that the participant chooses the alternative whose spatial pattern best matches the target.">
 <figure class="quarto-float quarto-float-fig figure">
 <div aria-describedby="fig-task1-explainer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
-<img src="../The Art of Uncertain Topoplots/figures/task1_explainer.png" class="img-fluid figure-img" style="width:100.0%" alt="A target EEG topoplot above two alternative topoplots. A selection marker indicates that the participant chooses the alternative whose spatial pattern best matches the target.">
+<img src="../figures/site/task1_explainer.png" class="img-fluid figure-img" style="width:100.0%" alt="A target EEG topoplot above two alternative topoplots. A selection marker indicates that the participant chooses the alternative whose spatial pattern best matches the target.">
 </div>
 <figcaption class="quarto-float-caption-bottom quarto-float-caption quarto-float-fig" id="fig-task1-explainer-caption-0ceaefa1-69ba-4598-a22c-09a6ac19f8ca">
 Figure&nbsp;1: Example comparison trial. Participants selected the alternative whose spatial pattern most closely matched the target.
@@ -964,13 +972,13 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_st</span>(</span>
-<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_ambiguation_figure.png"</span>),</span>
+<span id="cb12-2"><a href="#cb12-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"site"</span>, <span class="st">"comparison_accuracy_ambiguation_figure.png"</span>),</span>
 <span id="cb12-3"><a href="#cb12-3" aria-hidden="true" tabindex="-1"></a>  comparison_accuracy_ambiguation,</span>
 <span id="cb12-4"><a href="#cb12-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">9</span>, <span class="at">height =</span> <span class="dv">5</span>, <span class="at">units =</span> <span class="st">"in"</span>, <span class="at">dpi =</span> <span class="dv">180</span>,</span>
 <span id="cb12-5"><a href="#cb12-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">device =</span> ragg<span class="sc">::</span>agg_png, <span class="at">bg =</span> <span class="st">"white"</span></span>
 <span id="cb12-6"><a href="#cb12-6" aria-hidden="true" tabindex="-1"></a>)</span>
 <span id="cb12-7"><a href="#cb12-7" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_print</span>(</span>
-<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_ambiguation_figure.pdf"</span>),</span>
+<span id="cb12-8"><a href="#cb12-8" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"print"</span>, <span class="st">"comparison_accuracy_ambiguation_figure.pdf"</span>),</span>
 <span id="cb12-9"><a href="#cb12-9" aria-hidden="true" tabindex="-1"></a>  <span class="fu">make_estimate_ambiguation_figure</span>(</span>
 <span id="cb12-10"><a href="#cb12-10" aria-hidden="true" tabindex="-1"></a>    accuracy_estimates, accuracy, <span class="st">"Model-estimated comparison-task accuracy"</span>, <span class="at">print =</span> <span class="cn">TRUE</span></span>
 <span id="cb12-11"><a href="#cb12-11" aria-hidden="true" tabindex="-1"></a>  ),</span>
@@ -1068,7 +1076,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb14"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb14-1"><a href="#cb14-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_st</span>(</span>
-<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_figure.png"</span>),</span>
+<span id="cb14-2"><a href="#cb14-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"site"</span>, <span class="st">"comparison_accuracy_figure.png"</span>),</span>
 <span id="cb14-3"><a href="#cb14-3" aria-hidden="true" tabindex="-1"></a>  comparison_accuracy_figure,</span>
 <span id="cb14-4"><a href="#cb14-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">9</span>,</span>
 <span id="cb14-5"><a href="#cb14-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="dv">5</span>,</span>
@@ -1080,7 +1088,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb14-11"><a href="#cb14-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb14-12"><a href="#cb14-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Print version: one journal column wide.</span></span>
 <span id="cb14-13"><a href="#cb14-13" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_print</span>(</span>
-<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_figure.pdf"</span>),</span>
+<span id="cb14-14"><a href="#cb14-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"print"</span>, <span class="st">"comparison_accuracy_figure.pdf"</span>),</span>
 <span id="cb14-15"><a href="#cb14-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">make_comparison_accuracy_figure</span>(<span class="at">print =</span> <span class="cn">TRUE</span>),</span>
 <span id="cb14-16"><a href="#cb14-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> print_width[[<span class="st">"column"</span>]],</span>
 <span id="cb14-17"><a href="#cb14-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="fl">2.5</span></span>
@@ -1303,7 +1311,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <details class="code-fold">
 <summary>Code</summary>
 <div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb16"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_st</span>(</span>
-<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_contrast_figure.png"</span>),</span>
+<span id="cb16-2"><a href="#cb16-2" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"site"</span>, <span class="st">"comparison_accuracy_contrast_figure.png"</span>),</span>
 <span id="cb16-3"><a href="#cb16-3" aria-hidden="true" tabindex="-1"></a>  comparison_accuracy_contrast_figure,</span>
 <span id="cb16-4"><a href="#cb16-4" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> <span class="dv">9</span>,</span>
 <span id="cb16-5"><a href="#cb16-5" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="fl">5.25</span>,</span>
@@ -1315,7 +1323,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb16-11"><a href="#cb16-11" aria-hidden="true" tabindex="-1"></a></span>
 <span id="cb16-12"><a href="#cb16-12" aria-hidden="true" tabindex="-1"></a><span class="co"># Print version: one journal column wide.</span></span>
 <span id="cb16-13"><a href="#cb16-13" aria-hidden="true" tabindex="-1"></a><span class="fu">ggsave_print</span>(</span>
-<span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"comparison_accuracy_contrast_figure.pdf"</span>),</span>
+<span id="cb16-14"><a href="#cb16-14" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"print"</span>, <span class="st">"comparison_accuracy_contrast_figure.pdf"</span>),</span>
 <span id="cb16-15"><a href="#cb16-15" aria-hidden="true" tabindex="-1"></a>  <span class="fu">make_comparison_accuracy_contrast_figure</span>(<span class="at">print =</span> <span class="cn">TRUE</span>),</span>
 <span id="cb16-16"><a href="#cb16-16" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> print_width[[<span class="st">"column"</span>]],</span>
 <span id="cb16-17"><a href="#cb16-17" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="fl">2.5</span></span>
