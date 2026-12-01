@@ -367,6 +367,8 @@ and publication.
 The interviews were analyzed using a structured qualitative content-analysis approach.
 Responses were first organized according to the interview questions and then compared across
 participants to identify recurring practices, concerns, and requirements.
+#sref("fig:interview-codes") of the supplementary material shows the codes that at least
+three of the nine participants mentioned.
 
 Participants saw value in communicating uncertainty, but rarely visualized spread-related
 uncertainty directly on topoplots. They reported ambiguity about how to represent it,

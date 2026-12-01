@@ -156,6 +156,22 @@
 #place.flush()
 ]
 
+#let part-interview-codes = [
+#figure(
+  // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
+  image("figures/interview_code_matrix_figure.pdf", width: 100%),
+  caption: [Interview codes mentioned by at least three of the nine participants. Each row
+    is a code, and each column is a participant. A filled dot means the participant
+    raised the idea without a prompt. An open dot means they raised it only after the
+    interviewer named it. A cross marks a reason the participant rejected; crosses are not
+    counted. The number after each code shows how many participants mentioned it.],
+  placement: top,
+  scope: "parent",
+) <fig:interview-codes>
+
+#place.flush()
+]
+
 #let part-lit-evaluations = [
 #figure(
   placement: top,
@@ -1074,6 +1090,7 @@ the region labels used in the data. Participants saw the grid without labels.
 
 #let parts = (
   (labels: ("tab:interview-guide",), body: part-interview-guide),
+  (labels: ("fig:interview-codes",), body: part-interview-codes),
   (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
   (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),

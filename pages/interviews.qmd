@@ -204,43 +204,70 @@ interview_matrix_subset <- function(min_n = 0) {
 }
 
 # Figure height (inches) from the number of code rows and sections.
-interview_matrix_height <- function(min_n = 0) {
+interview_matrix_height <- function(min_n = 0, print = FALSE) {
   d <- interview_matrix_subset(min_n)
-  0.27 * nlevels(d$label) + 0.5 * nlevels(d$Category) + 2
+  if (print) {
+    0.15 * nlevels(d$label) + 0.12 * nlevels(d$Category) + 0.55
+  } else {
+    0.27 * nlevels(d$label) + 0.5 * nlevels(d$Category) + 2
+  }
 }
 
-make_interview_code_matrix <- function(min_n = 0) {
+# Site sizes are nominal (drawn at 96/180 by showtext in the 14-in PNG); print sizes
+# are true pt for the journal's full width (8 pt text, 7 pt labels; 1 Dec 2026).
+interview_matrix_sizes <- function(print = FALSE) {
+  if (print) {
+    list(base = print_text$text, x = print_text$text, y = print_text$small,
+         strip_x = print_text$text, strip_y = print_text$small, legend = print_text$small,
+         point = 1.6, stroke = 0.4, grid = 0.25, space_y = 0.5, space_x = 0.5,
+         lineheight = 0.9, wrap = 26)
+  } else {
+    list(base = 24, x = 24, y = 22, strip_x = 24, strip_y = 22, legend = 22,
+         point = 5, stroke = 1.2, grid = 0.4, space_y = 1.6, space_x = 1.2,
+         lineheight = 0.5, wrap = 14)
+  }
+}
+
+make_interview_code_matrix <- function(min_n = 0, print = FALSE) {
   d <- interview_matrix_subset(min_n)
+  s <- interview_matrix_sizes(print)
   ggplot(d, aes(Respondent, label)) +
   section_bands("Category", levels(d$Category)) +
   geom_point(
     aes(shape = mark, fill = mark),
-    size = 5, stroke = 1.2, colour = "#222222"
+    size = s$point, stroke = s$stroke, colour = "#222222"
   ) +
   scale_shape_manual(values = c(21, 21, 4), drop = FALSE, name = NULL) +
   scale_fill_manual(values = c("#222222", "white", NA), drop = FALSE, name = NULL) +
   scale_x_discrete(position = "top") +
   facet_grid(
     Category ~ Group, scales = "free", space = "free",
-    labeller = labeller(Category = label_wrap_gen(14))
+    labeller = labeller(Category = label_wrap_gen(s$wrap))
   ) +
   labs(x = NULL, y = NULL) +
-  plot_theme(base_size = 24) +
+  plot_theme(base_size = s$base) +
   theme(
     axis.line = element_blank(),
     axis.ticks = element_blank(),
-    axis.text.x = element_text(size = 24),
-    axis.text.y = element_text(size = 22),
-    panel.grid.major = element_line(colour = "#DADADA", linewidth = 0.4),
-    panel.spacing.y = grid::unit(1.6, "lines"),
-    panel.spacing.x = grid::unit(1.2, "lines"),
+    axis.text.x = element_text(size = s$x),
+    axis.text.y = element_text(size = s$y),
+    panel.grid.major = element_line(colour = "#DADADA", linewidth = s$grid),
+    panel.spacing.y = grid::unit(s$space_y, "lines"),
+    panel.spacing.x = grid::unit(s$space_x, "lines"),
     strip.background = element_blank(),
     strip.placement = "outside",
-    strip.text.x = element_text(size = 24, face = "bold"),
-    strip.text.y = element_text(size = 22, angle = 0, hjust = 0, face = "bold", lineheight = 0.5),
+    strip.text.x = element_text(size = s$strip_x, face = "bold"),
+    strip.text.y = element_text(
+      size = s$strip_y, angle = 0, hjust = 0, face = "bold", lineheight = s$lineheight
+    ),
     legend.position = "top",
     legend.justification = "left",
-    legend.text = element_text(size = 22)
+    legend.text = element_text(size = s$legend),
+    # Category names may be taller than a two-row section; let them overhang.
+    strip.clip = "off",
+    # Print: no outer margin except a little on the left, where the longest code label
+    # otherwise touches the edge; the supplement sets its own gap before the caption.
+    plot.margin = if (print) margin(0, 0, 0, 6) else theme_get()$plot.margin
   )
 }
 ```
@@ -267,6 +294,18 @@ Only the `r nlevels(interview_matrix_subset(3)$label)` codes that at least 3 of 
 #| out-width: 100%
 #| fig-alt: "Dot matrix of the interview codes mentioned by at least three participants (rows, grouped by category) by nine participants (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of participants who mentioned it."
 make_interview_code_matrix(3)
+```
+
+```{r interview-code-matrix-3-print}
+#| include: false
+# Supplement figure (cited from Section 3 of the paper): the codes mentioned by at least
+# 3 of the 9 participants, at the journal's full width (1 Dec 2026).
+ggsave_print(
+  project_path("figures", "print", "interview_code_matrix_figure.pdf"),
+  make_interview_code_matrix(3, print = TRUE),
+  width = print_width[["full"]],
+  height = interview_matrix_height(3, print = TRUE)
+)
 ```
 
 ### Bar chart (3 or more)
