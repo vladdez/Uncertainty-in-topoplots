@@ -880,9 +880,12 @@ basic topoplot for #n2.ppc.diff_inside of #n2.ppc.diff_n (@fig:ppc).
 reproduce exact peaks, which is why the two-part model is reported.]
 
 #figure(
-  image("figures/task2_peak_ppc_figure.png", width: 100%),
+  image("figures/task2_peak_ppc_figure.pdf", width: 100%),
   caption: [Posterior predictive check of exact-peak responses in Task~2. Blue: median and
     95% interval of the simulated data sets; dots: observed values.],
+  // Print PDF at the full page width (pages/task2.qmd, ggsave_print).
+  placement: top,
+  scope: "parent",
 ) <fig:ppc>
 ]
 
@@ -993,6 +996,10 @@ proportional odds, reached the same conclusion (interval excluding zero or not) 
   image("figures/likert_estimate_figure.pdf", width: 100%),
   caption: [Expected rating of a typical participant for each item, with pointwise 95%
     confidence intervals.],
+  // The print PDF is made for the full page width (pages/subjective.qmd); in one column
+  // its text would shrink to half size.
+  placement: top,
+  scope: "parent",
 ) <fig:rating-estimates>
 ]
 

@@ -1826,7 +1826,22 @@ task2_peak_ppc_plot_data <- task2_peak_ppc |>
   )
 task2_peak_ppc_rows <- rev(levels(task2_peak_ppc$vistype))
 
-task2_peak_ppc_panel <- function(stat, title, x_labels) {
+# Sizes: the site PNG is balanced at the ~1100 px display width of this 11-in figure
+# (audit V2: tick labels close to the panel titles); the print PDF is laid out at the
+# supplement's full width with 8 pt text, 7 pt tick labels (see print_width).
+task2_peak_ppc_sizes <- function(print = FALSE) {
+  if (print) {
+    list(base = print_text$text, axis = print_text$small, axis_y = print_text$text,
+         strip = print_text$text, legend_title = print_text$text, legend = print_text$small,
+         line = 0.4, median = 2.5, point = 1.6, end_mark = 0.55, caption = print_text$small)
+  } else {
+    list(base = 18, axis = 18, axis_y = 18, strip = 19, legend_title = 18, legend = 17,
+         line = 0.8, median = 5, point = 3.5, end_mark = 1, caption = 17)
+  }
+}
+
+task2_peak_ppc_panel <- function(stat, title, x_labels, print = FALSE) {
+  s <- task2_peak_ppc_sizes(print)
   task2_peak_ppc_plot_data |>
     filter(statistic == stat) |>
     mutate(panel = title) |>
@@ -1835,13 +1850,16 @@ task2_peak_ppc_panel <- function(stat, title, x_labels) {
       aes(xmin = lower, xmax = upper),
       orientation = "y",
       width = 0.25,
-      linewidth = 0.8,
+      linewidth = s$line,
       colour = "#9ECAE1"
     ) +
-    geom_point(aes(x = median), shape = 124, size = 5, colour = "#3182BD") +
+    geom_point(aes(x = median), shape = 124, size = s$median, colour = "#3182BD") +
     # show.legend = TRUE draws both keys even in a panel without a point outside
     # its interval, so the two legends are identical and collected into one.
-    geom_point(aes(x = observed, fill = inside), shape = 21, size = 3.5, show.legend = TRUE) +
+    geom_point(
+      aes(x = observed, fill = inside),
+      shape = 21, size = s$point, stroke = if (print) 0.3 else 0.5, show.legend = TRUE
+    ) +
     scale_fill_manual(
       values = c(`TRUE` = "#333333", `FALSE` = "#B2182B"),
       labels = c(`TRUE` = "Inside 95% interval", `FALSE` = "Outside 95% interval"),
@@ -1852,62 +1870,79 @@ task2_peak_ppc_panel <- function(stat, title, x_labels) {
     scale_y_discrete(labels = figure_vistype, limits = task2_peak_ppc_rows, drop = FALSE) +
     facet_wrap(~panel) +
     labs(x = NULL, y = NULL) +
-    # Text sizes for the ~1100 px display width of this 11-in figure (audit V2):
-    # tick labels close to the panel titles, so neither looks tiny or oversized.
-    plot_theme(base_size = 18) +
+    plot_theme(base_size = s$base) +
     theme(
-      axis.text = element_text(size = 18),
+      axis.text = element_text(size = s$axis),
       axis.text.y = element_text(
+        size = s$axis_y,
         colour = vistype_label_colours(task2_peak_ppc_rows, other = "black")
       ),
       axis.ticks.y = element_blank(),
       strip.background = element_blank(),
-      strip.text = element_text(face = "bold", size = 19),
+      strip.text = element_text(face = "bold", size = s$strip),
       legend.position = "bottom",
-      legend.title = element_text(size = 18),
-      legend.text = element_text(size = 17)
+      legend.title = element_text(size = s$legend_title),
+      legend.text = element_text(size = s$legend)
     )
 }
 
-task2_peak_ppc_share_panel <- task2_peak_ppc_panel(
-  "share_one",
-  "Share of exact-peak responses",
-  scales::label_percent(accuracy = 1)
-) +
-  # The share axis covers only part of the 0-100% scale: double slashes at both
-  # ends. The difference panel has no natural range, so it gets none.
-  x_axis_end_mark(base_size = 18, side = "left") +
-  x_axis_end_mark(base_size = 18) +
-  coord_cartesian(clip = "off") +
-  theme(plot.margin = margin(r = 2.5 * 18))
+# caption = FALSE leaves out the line under the figure (the supplement's figure
+# caption says the same).
+make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
+  s <- task2_peak_ppc_sizes(print)
+  share_panel <- task2_peak_ppc_panel(
+    "share_one",
+    "Share of exact-peak responses",
+    scales::label_percent(accuracy = 1),
+    print = print
+  ) +
+    # The share axis covers only part of the 0-100% scale: double slashes at both
+    # ends. The difference panel has no natural range, so it gets none.
+    x_axis_end_mark(base_size = s$base, size = s$end_mark, side = "left") +
+    x_axis_end_mark(base_size = s$base, size = s$end_mark) +
+    coord_cartesian(clip = "off") +
+    theme(plot.margin = margin(r = 2.5 * s$base))
 
-# y axis shared with the share panel: no tick labels here.
-task2_peak_ppc_difference_panel <- task2_peak_ppc_panel(
-  "share_one_vs_basic",
-  "Difference from Basic topoplot",
-  function(x) ifelse(abs(x) < 0.0005, "0 pp", sprintf("%+.0f pp", 100 * x))
-) +
-  theme(axis.text.y = element_blank(), axis.line.y = element_blank())
+  # y axis shared with the share panel: no tick labels here.
+  difference_panel <- task2_peak_ppc_panel(
+    "share_one_vs_basic",
+    "Difference from Basic topoplot",
+    function(x) ifelse(abs(x) < 0.0005, "0 pp", sprintf("%+.0f pp", 100 * x)),
+    print = print
+  ) +
+    theme(axis.text.y = element_blank(), axis.line.y = element_blank())
 
-task2_peak_ppc_figure <- task2_peak_ppc_share_panel + task2_peak_ppc_difference_panel +
-  plot_layout(guides = "collect") +
-  plot_annotation(
-    caption = "Blue: median and 95% interval of simulated data sets. Dots: observed values.",
-    theme = theme(
-      plot.caption = element_text(
-        hjust = 0, colour = "grey30", family = "Lato", size = 17
+  figure <- share_panel + difference_panel + plot_layout(guides = "collect")
+  if (caption) {
+    figure <- figure +
+      plot_annotation(
+        caption = "Blue: median and 95% interval of simulated data sets. Dots: observed values.",
+        theme = theme(
+          plot.caption = element_text(
+            hjust = 0, colour = "grey30", family = "Lato", size = s$caption
+          )
+        )
       )
-    )
-  ) &
-  theme(legend.position = "bottom")
+  }
+  figure & theme(legend.position = "bottom")
+}
+
+task2_peak_ppc_figure <- make_task2_peak_ppc_figure()
 task2_peak_ppc_figure
 
-# Copy for the supplement (site figure; text drawn as on this page).
 ggsave_st(
-  project_path("figures", "task2_peak_ppc_figure.png"),
-  task2_peak_ppc_figure,
+  project_path("figures", "site", "task2_peak_ppc_figure.png"),
+  make_task2_peak_ppc_figure(caption = FALSE),
   width = 11, height = 5.5, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
+)
+
+# Print version for the supplement: full width, without the caption line.
+ggsave_print(
+  project_path("figures", "print", "task2_peak_ppc_figure.pdf"),
+  make_task2_peak_ppc_figure(print = TRUE),
+  width = print_width[["full"]],
+  height = 2.9
 )
 ```
 
