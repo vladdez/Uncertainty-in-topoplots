@@ -780,11 +780,15 @@ recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
     or nh.overall_runner.significant),
   message: "A hit-or-miss overall test is now significant; update Task Performance",
 )
-#let nh-adj = nh.clear_contrasts.at(0, default: none)
+// Since N = 153 (1 Dec 2026) no adjusted hit-or-miss contrast with the basic topoplot is
+// clear (adjacent plots, exact hit: p = .06, was .032 with N = 150).
 #assert(
-  nh.clear_contrasts.len() == 1 and nh-adj.outcome == "Hit"
-    and nh-adj.vistype == "Adjacent plots" and nh-adj.higher,
-  message: "The clear hit-or-miss contrasts changed; update Task Performance",
+  nh.clear_contrasts.len() == 0,
+  message: "A hit-or-miss contrast with the basic topoplot is now clear; update Task Performance",
+)
+#assert(
+  not nt.overall_p_all.starts-with("<") and float("0" + nt.overall_p_all) >= 0.05,
+  message: "The Task 1 overall test is now significant; update Task Performance",
 )
 #assert(
   n2.two_part.overall.all(r => not r.p.starts-with("<") and float("0" + r.p) >= 0.05)
@@ -840,7 +844,8 @@ recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
 
 The seven visualizations performed similarly in both tasks (@fig:performance).
 
-In Task~1, the overall test of visualization type was borderline ($chi^2 (#nt.overall_df) =
+In Task~1, the overall test of visualization type was not significant ($chi^2
+(#nt.overall_df) =
 #nt.overall_chi$, _p_~=~#nt.overall_p_all). No comparison with the basic topoplot was
 significant.
 
@@ -854,11 +859,9 @@ Exact hits were rare for every visualization (#nh.hit_min to #nh.hit_max), altho
 above chance (#nh.hit_chance). The overall test was not significant ($chi^2
 (#nh.overall_hit.df) =
 #nh.overall_hit.chi$, _p_~=~#nh.overall_hit.p). Counting neighbor hits or runner-up hits did
-not change this (_p_~=~#nh.overall_neighbour.p and _p_~=~#nh.overall_runner.p). One
-comparison remained below .05 after adjustment: adjacent plots yielded more exact hits than
-the basic topoplot (odds ratio #nh-adj.odds_ratio, 95% CI #(nh-adj.lower)--#(nh-adj.upper),
-_p_~=~#nh-adj.p). Because the overall test was not significant, we treat it as exploratory.
-The stimulus mattered more than the visualization: hit rates ranged from
+not change this (_p_~=~#nh.overall_neighbour.p and _p_~=~#nh.overall_runner.p). No
+comparison with the basic topoplot was significant. The stimulus mattered more than the
+visualization: hit rates ranged from
 #nh.stimulus_hit_min to #nh.stimulus_hit_max across stimuli. #sref("tab:hit-rates") of the supplementary
 material gives the rates per visualization.
 

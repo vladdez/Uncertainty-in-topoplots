@@ -156,12 +156,11 @@ Print PDF, full width: [task2_hits_misses_pattern_by_vistype.pdf](../figures/pri
 :::
 
 - **Tested:** no overall test of visualization type was significant: exact hit
-  χ²(6) = 8.4, *p* = .21; hit or neighbour hit χ²(6) = 9.3, *p* = .16; hit or runner-up
-  hit χ²(6) = 7.4, *p* = .29. <!-- hit_miss: Summary -->
-- **Tested, exploratory:** one adjusted contrast excluded no difference: Adjacent plots
-  gave more exact hits than Basic topoplot (odds ratio 2.48, 95% CI 1.06–5.83,
-  *p* = .032). Because the overall test was not significant, it needs confirmation in
-  a new study. <!-- hit_miss: Summary -->
+  χ²(6) = 6.9, *p* = .33; hit or neighbour hit χ²(6) = 9.4, *p* = .15; hit or runner-up
+  hit χ²(6) = 7.2, *p* = .30. <!-- hit_miss: Summary -->
+- **Tested:** no Dunnett-adjusted contrast with Basic topoplot was significant. The
+  largest, Adjacent plots for exact hits, had an odds ratio of 2.26 (95% CI 0.98–5.22,
+  *p* = .06). <!-- hit_miss: Summary -->
 - **Descriptive:** exact hits were rare for every visualization (15%–21%), though far
   above chance (1.6%). Counting neighbour hits, Uncertainty markers landed on or next to
   the peak most often (49% of responses) and Basic topoplot least often (39%).
@@ -296,7 +295,7 @@ therefore **interpretations**.
 | Visualization | Strengths | Limitations | Suitable use |
 |---|---|---|---|
 | Basic topoplot | Fastest to read; familiar; pattern comparison as good as any alternative | Shows no uncertainty; rated least helpful for detection | Quick overviews and pattern comparison when uncertainty is reported elsewhere |
-| Adjacent plots | Highest ratings for detection, publication and appeal; mostly positive comments; most exact hits (exploratory) | About 40% slower; two maps to compare region by region | Default choice for papers and reports that show uncertainty |
+| Adjacent plots | Highest ratings for detection, publication and appeal; mostly positive comments | About 40% slower; two maps to compare region by region | Default choice for papers and reports that show uncertainty |
 | Bivariate corner | Single compact map | Lowest rating for comparison, low appeal; slowest; mostly negative comments, on interpretability and the colour legend | Not recommended for EEG/ERP topoplots |
 | Bivariate range | Single compact map that keeps the cool–warm polarity | Rated less helpful for comparison and less appealing; lowest Task 1 estimate† | Only when space allows one map; prefer it to the corner version |
 | Uncertainty markers | Keeps the voltage colours; most hits or neighbour hits†; rated helpful for detection | Rated least appealing; markers cover the map; less helpful for comparison | Exploratory analysis of where an effect is reliable |
