@@ -103,11 +103,13 @@
   placement: top,
   scope: "parent",
   {
-    set text(size: 7.5pt)
+    set text(size: 7.5pt, hyphenate: false)
+    set par(justify: false)
 
     table(
-      columns: (1.25fr, 0.9fr, 0.4fr, 2.1fr, 0.6fr, 1.1fr, 2fr),
+      columns: (1.2fr, 1.1fr, auto, 2.1fr, auto, 0.9fr, 1.9fr),
       inset: 3.5pt,
+      stroke: 0.4pt + luma(210),
       align: (left, left, center, left, center, left, left),
 
       table.header(
@@ -116,7 +118,7 @@
         [*Data*],
         [*Visualizations compared*],
         [*Type*],
-        [*Sample size (valid)*],
+        [*N (valid)*],
         [*How it was measured*],
       ),
 
@@ -133,15 +135,15 @@
       [S],
       [Error bars, glyph size, glyph color, surface color],
       [PT],
-      [N: 27],
+      [27],
       [Search and counting accuracy; response time],
 
       [MacEachren et al. @maceachren2012semiotics],
       [Regional uncertainty maps],
       [S],
-      [*E1,* Series 1: location, size, colour hue, colour value, colour saturation,
+      [*E1* (Series 1): location, size, color hue, color value, color saturation,
        orientation, grain, arrangement, shape, fuzziness, and transparency.#linebreak()
-       *E2,* Series 1: fuzziness and colour value.],
+       *E2* (Series 1): fuzziness and color value.],
       [PT, SR],
       [*E1:* 72; *E2:* 30],
       [Intuitiveness ranking (from 1 to 7); comparison accuracy; response time],
@@ -160,7 +162,7 @@
       [R],
       [Boundary fuzziness, color lightness, symbol shape, and symbol transparency],
       [SR],
-      [N: 37],
+      [37],
       [Subjective ranking],
 
       [Greis et al. @greis2015investigating],
@@ -178,7 +180,7 @@
       [S],
       [HOPs, error bars, violin plots],
       [PJ],
-      [N: 288],
+      [288],
       [Absolute error of mean and probability estimates; completion time],
 
       [Gschwandtner et al. @gschwandtner2016visual],
@@ -187,20 +189,17 @@
       [Gradient plots, violin plots, accumulated probability plots, error bars,
        centered error bars, ambiguation],
       [PT, PJ, SR],
-      [N: 72],
+      [72],
       [Start/end-time, duration, and probability-estimation error; completion time;
        five-point preference ratings],
 
       [Correll et al. @correll2018task],
       [Abstract heatmaps and Battleship game],
       [S],
-      [*E1:* VSUP + wedge legend; VSUP + square legend;
-       Traditional bivariate + wedge legend; Traditional bivariate + square legend;
-       Continuous bivariate + wedge legend; Continuous bivariate + square legend;
-       Juxtaposed univariate + discrete colorbar; Juxtaposed univariate + continuous
+      [*E1:* VSUP, traditional bivariate, and continuous bivariate maps, each with a
+       wedge or square legend; juxtaposed univariate maps with a discrete or continuous
        colorbar.#linebreak()
-       *E2:* VSUP + wedge legend; VSUP + square legend; Traditional bivariate + wedge
-       legend; Traditional bivariate + square legend.],
+       *E2:* VSUP and traditional bivariate maps, each with a wedge or square legend.],
       [PT, DM],
       [*E1:* 24; *E2:* 21],
       [Identification accuracy; response time; decision choices],
@@ -210,7 +209,7 @@
       [S],
       [Dotplots, CDFs, PDFs, intervals, text, baseline],
       [DM],
-      [N: 408],
+      [408],
       [Expected reward relative to optimal; variability across trials],
 
       [Kale et al. @kale2019hypothetical],
@@ -218,7 +217,7 @@
       [S],
       [HOPs, error bars, line ensembles],
       [PT],
-      [*E1:* 50; *E2:* 150#super[‡]],
+      [*E1:* 50; *E2:* 150 (from released data)],
       [Trend-identification accuracy; perceptual sensitivity (JND); judgment confidence],
 
       [Kusumastuti et al. @kusumastuti2023practice],
@@ -238,28 +237,30 @@
       [Free-text associations; mapping-direction judgments; uncertainty-estimation error and
        response time; confusion/appeal ratings; qualitative expert feedback],
     )
+
+    // Key to the table, left-aligned below it (kept out of the centred caption).
+    v(2pt)
+    block(width: 100%, align(left, text(size: 7pt)[
+      This table and @tab:uncertainty-ranking summarize only the parts of each study that
+      directly compare uncertainty visualizations; they do not describe the studies in
+      full.#linebreak()
+      Data: S = synthetic or simulated data;
+      R = real observational data;
+      M = mixed real and simulated data;
+      n.r. = data origin not reported in the archived source.#linebreak()
+      Task type: PT = perceptual tasks;
+      PJ = probability judgments;
+      DM = decision-making tasks;
+      SR = subjective ratings;
+      QF = qualitative feedback.#linebreak()
+      N = number of participants analyzed, not recruited; given per experiment where it
+      differs.#linebreak()
+      *E1–E3* = separate experiments.#linebreak()
+      Wainer & Francolini evaluate two-variable (bivariate) color maps rather than an
+      uncertainty encoding; they are included as a bivariate-map precedent.
+    ]))
   },
-  caption: [
-    Empirical evaluations of uncertainty visualization techniques. This table and
-    @tab:uncertainty-ranking summarize only the parts of each study that directly
-    compare uncertainty visualisations; they do not describe the studies in full.#linebreak()
-    Data: S = synthetic or simulated data;
-    R = real observational data;
-    M = mixed real and simulated data;
-    n.r. = data origin not reported in the archived source.#linebreak()
-    Task type: PT = perceptual tasks;
-    PJ = probability judgments;
-    DM = decision-making tasks;
-    SR = subjective ratings;
-    QF = qualitative feedback.#linebreak()
-    N = number of participants. Sample size (valid) reports participants included in
-    the relevant analysis rather than all participants recruited; separate values are
-    shown when the analytic sample differed across experiments or conditions.#linebreak()
-    *E1–E3* = separate experiments.#linebreak()
-    #super[‡] From the authors' released data; not stated in the paper.#linebreak()
-    Wainer & Francolini evaluate two-variable (bivariate) colour maps rather than an
-    uncertainty encoding; they are included as a bivariate-map precedent.
-  ],
+  caption: [Empirical evaluations of uncertainty visualization techniques.],
 ) <tab:uncertainty-evaluations>
 
 #place.flush()
