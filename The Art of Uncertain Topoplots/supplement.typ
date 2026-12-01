@@ -935,6 +935,47 @@ Between participants, twice the typical completion time gave an odds ratio of
 to #ntm.time_accuracy.log_time_between_c.upper). These are associations, not effects of time.
 ]
 
+#let part-rating-items = [
+== Rating items <sec:rating-items>
+
+@tab:rating-items gives the four rating items as participants saw them. Each item listed the
+seven visualizations in the same order, with the basic topoplot last.
+
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (1.1fr, 3.6fr, 1.3fr, 0.7fr),
+    align: left,
+    inset: (x: 4pt, y: 3pt),
+    stroke: 0.4pt + luma(210),
+    table.header([*Item*], [*Question, word for word*], [*Response scale*], [*When asked*]),
+    [Helpful for Task~1],
+    [“Please rate how helpful or unhelpful each plot type was for completing previous tasks
+      correctly. The task was: ‘Which of these two plots shows the same underlying dominant
+      neural generator as on target example?’”],
+    [1 = very unhelpful … 5 = very helpful],
+    [After Task~1],
+    [Helpful for Task~2],
+    [“Please rate how helpful or unhelpful each plot type was for completing previous task
+      correctly. The task was: ‘Click on the regions with highest signal-to-noise ratio.’”],
+    [1 = very unhelpful … 5 = very helpful],
+    [After Task~2],
+    [Would use in publication or talk],
+    [“I would prefer to use this visualization for representing signal mean and standard
+      error in a publication or presentation?”],
+    [1 = very unlikely … 5 = very likely],
+    [After Task~2],
+    [Aesthetically appealing],
+    [“Which of these plots seems to you aesthetically appealing?”],
+    [1 = very unappealing … 5 = very appealing],
+    [After Task~2],
+  )),
+  caption: [Rating items. The item names are those used in #jref("fig:ratings") of the main text.],
+  placement: top,
+  scope: "parent",
+) <tab:rating-items>
+]
+
 #let part-ratings = [
 == Subjective ratings <sec:ratings-checks>
 
@@ -1020,6 +1061,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("sec:task2-robustness", "fig:ppc"), body: part-task2-robustness),
   (labels: ("sec:hit-miss", "tab:hit-rates"), body: part-hit-miss),
   (labels: ("sec:time-checks",), body: part-time),
+  (labels: ("sec:rating-items", "tab:rating-items"), body: part-rating-items),
   (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
   (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
   (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),

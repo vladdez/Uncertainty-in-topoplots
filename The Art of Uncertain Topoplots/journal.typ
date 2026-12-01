@@ -657,15 +657,14 @@ participant. The interfaces for both tasks are shown in @fig:task-examples.
 
 === Task 3: Subjective evaluation
 
-Participants rated each of the seven visualization techniques on four 5-point items. Two
-items asked how helpful the visualization was, from "very unhelpful" to "very helpful": for
-comparing spatial patterns and for detecting relevant spatial regions. One item asked how
-likely participants were to use it, from "very unlikely" to "very likely": "I would prefer
-to use this visualization for representing signal mean and standard error in a publication
-or presentation." The last item asked how visually appealing it was, from "very unappealing"
-to "very appealing." The comparison item was asked directly after Task 1; the other three
-were asked after Task 2. Within each item the visualizations were listed in the same order
-for all participants, with the basic topoplot last.
+Participants rated each of the seven visualization techniques on four 5-point items:
+_helpful for Task~1_, _helpful for Task~2_, _would use in publication or talk_, and
+_aesthetically appealing_. The two helpfulness items asked how helpful each visualization
+had been for completing that task correctly. The Task~1 item was asked directly after
+Task~1; the other three were asked after Task~2. Within each item the visualizations were
+listed in the same order for all participants, with the basic topoplot last.
+#sref("tab:rating-items") of the supplementary material gives each question word for word,
+with its response scale.
 
 == Procedure
 
@@ -677,10 +676,9 @@ Participants confirmed that they had read the privacy policy and agreed to parti
 then answered background questions concerning their experience with EEG/ERP analysis.
 
 Participants then received an explanation of the visualization techniques, completed Task 1
-(pattern comparison), and rated how helpful each visualization was for comparing spatial
-patterns. They next received instructions for Task 2 (uncertainty integration), completed
-its randomized trials, and gave the remaining three ratings of Task 3 (detection, likelihood
-of use, and visual appeal).
+(pattern comparison), and rated how helpful each visualization had been for it. They next
+received instructions for Task 2 (uncertainty integration), completed its randomized trials,
+and gave the remaining three ratings of Task 3.
 
 At the end, participants were asked to leave feedback about each plot type. The task was:
 "Do you have any comments about the visualisations shown below? For example, please explain
@@ -919,14 +917,14 @@ hits were rare.
 == Subjective Evaluation
 
 Ratings differed much more than performance (@fig:ratings). All six uncertainty
-visualizations were rated more helpful for detection than the basic topoplot (from
+visualizations were rated more helpful for Task~2 than the basic topoplot (from
 #nr.items.A302.clear.last().difference to #nr.items.A302.clear.first().difference points on
-the 1--5 scale). For comparison, however, the two bivariate maps and uncertainty markers
-were rated less helpful (corner #rating("A301", "Bivariate corner"), range
+the 1--5 scale). For Task~1, however, the two bivariate maps and uncertainty markers were
+rated less helpful (corner #rating("A301", "Bivariate corner"), range
 #rating("A301", "Bivariate range"), markers #rating("A301", "Uncertainty markers")).
 
 Only adjacent plots (#rating("A303", "Adjacent plots")) and confidence intervals
-(#rating("A303", "Confidence intervals")) were more likely to be used in a publication.
+(#rating("A303", "Confidence intervals")) were more likely to be used in a publication or presentation.
 Adjacent plots (#rating("A304", "Adjacent plots")) and animation
 (#rating("A304", "Animation")) were rated more appealing. Uncertainty markers
 (#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
@@ -1066,8 +1064,8 @@ limits the hit rates.
 
 _Ratings._ The visualizations were listed in the same order in every rating item, with the
 basic topoplot last. Position effects therefore cannot be separated from differences between
-designs, and this affects the basic topoplot, the reference for all comparisons. The
-comparison item was also asked after Task~1, the other three after Task~2.
+designs, and this affects the basic topoplot, the reference for all comparisons. The Task~1
+item was asked right after Task~1, the other three after Task~2.
 
 _Corner palette._ Bernard et al. rated the palette for black backgrounds, whereas our
 stimuli used a white one. We expect little effect, because the background touches only the
