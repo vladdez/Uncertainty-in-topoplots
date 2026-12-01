@@ -1052,7 +1052,8 @@ the region labels used in the data. Participants saw the grid without labels.
 ) <fig:grid-candidates>
 
 #figure(
-  image("figures/preview_labels.png", width: 75%),
+  // Print PDF, one column (pages/hit_miss.qmd, same grid drawing as the center-bias map).
+  image("figures/task2_region_grid_labels.pdf", width: 100%),
   caption: [Final Task~2 grid with the region labels R01 (front) to R64 (back).],
 ) <fig:grid-labels>
 ]

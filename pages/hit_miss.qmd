@@ -713,6 +713,49 @@ ggsave_print(
 )
 ```
 
+```{r region-grid-labels-print}
+#| include: false
+# Supplement figure: the survey's grid with the region labels used in the data, drawn
+# like the centre-bias map (same polygons, head outline and nose). Print only (one
+# journal column); the Stimuli page shows the grid as it was built.
+polygon_centroid <- function(m) {
+  x <- m[, 1]
+  y <- m[, 2]
+  x1 <- c(x[-1], x[1])
+  y1 <- c(y[-1], y[1])
+  cross <- x * y1 - x1 * y
+  area <- sum(cross) / 2
+  c(sum((x + x1) * cross) / (6 * area), sum((y + y1) * cross) / (6 * area))
+}
+region_label_xy <- purrr::imap_dfr(vertex_xy, \(m, region) {
+  centre <- polygon_centroid(m)
+  tibble(region = region, x = centre[1], y = -centre[2])
+})
+region_label_polygons <- purrr::imap_dfr(vertex_xy, \(m, region) {
+  tibble(region = region, x = m[, 1], y = -m[, 2])
+})
+stopifnot(nrow(region_label_xy) == 64L)
+
+region_grid_labels <- ggplot(region_label_polygons, aes(x, y)) +
+  geom_polygon(aes(group = region), fill = "#F2F2F2", colour = "#9A9A9A", linewidth = 0.3) +
+  geom_path(data = head_outline, colour = "#222222", linewidth = 0.5) +
+  geom_path(data = nose, colour = "#222222", linewidth = 0.5) +
+  geom_text(
+    data = region_label_xy, aes(label = region),
+    family = "Lato", size = print_text$small / ggplot2::.pt, colour = "#222222"
+  ) +
+  coord_equal(clip = "off") +
+  theme_void(base_family = "Lato") +
+  theme(plot.margin = margin(2, 0, 2, 0))  # outline and nose stay inside the PDF
+
+ggsave_print(
+  project_path("figures", "print", "task2_region_grid_labels.pdf"),
+  region_grid_labels,
+  width = print_width[["column"]],
+  height = 2.6
+)
+```
+
 - **Where the peaks were** (descriptive): `r sum(centre_peaks$border)` of the `r nrow(centre_peaks)` peak regions lie on the border, in `r n_distinct(centre_peaks$stimulus[centre_peaks$border])` of the 30 stimuli. Border regions held `r centre_pct(centre_ring_table$peaks[centre_ring_table$ring == "Outer (border)"])` of the peaks but received only `r centre_pct(sum(centre_counts$n[centre_counts$border]) / sum(centre_counts$n))` of the clicks, about their share of the grid (`r centre_pct(mean(region_geometry$border))`); the centre ring, which holds no peak, received `r centre_pct(centre_ring_table$clicks[centre_ring_table$ring == "Centre"])`.
 - **Border regions are chosen less than their score predicts** (choice model, exploratory): for regions with the same score, a border region received `r sprintf("%.2f", centre_all$ratio)` times as many clicks as an interior one (95% CI `r sprintf("%.2f", centre_all$lower)`–`r sprintf("%.2f", centre_all$upper)`; the interval allows for the overdispersion of the clicks, a factor of `r sprintf("%.1f", centre_all$dispersion)`).
 - **Every visualization shows it** (table below), most strongly `r table_vistype(centre_by_vistype$vistype[which.min(centre_by_vistype$ratio)])` and least `r table_vistype(centre_by_vistype$vistype[which.max(centre_by_vistype$ratio)])`.
