@@ -12,6 +12,13 @@
 #let ntm = num.time
 #let nf = num.feedback
 
+// References into the supplement: write #sref("tab:rating-items"), never "Table S7".
+// scripts/compile-journal.ps1 orders the supplement by the first citation here and writes
+// the resulting numbers to supp-numbers.json ("Table S7", "Section 1.3", ...). Each call
+// also leaves a <supp-cite> marker that the script reads to get the citation order.
+#let supp-numbers = json("supp-numbers.json")
+#let sref(key) = [#metadata(key)<supp-cite>#supp-numbers.at(key, default: "S??")]
+
 // TVCG regular-paper target: no more than 12 double-column pages,
 // including references.
 #show: journal.with(
@@ -156,9 +163,10 @@ Boukhelifa and Duke describe a persistent divide between the recognized importan
 uncertainty in visualization research and its limited adoption in practice
 @boukhelifa2009uncertainty. Similarly, Hullman's survey of visualization authors found that,
 although authors generally acknowledged the value of communicating uncertainty, direct
-uncertainty depiction was routinely omitted @hullman2020why. Table S4 of the supplementary
-material summarizes this observation with evidence from neuroscience, ecosystem science,
-geospatial mapping, and visualization software.
+uncertainty depiction was routinely omitted @hullman2020why.
+#sref("tab:uncertainty-reporting") of the supplementary material summarizes this observation
+with evidence from neuroscience, ecosystem science, geospatial mapping, and visualization
+software.
 
 Limited software support is one practical reason why uncertainty visualizations may remain
 uncommon. Although many uncertainty visualization techniques have been proposed, they are
@@ -240,9 +248,9 @@ therefore should not be assumed to transfer directly to spatial fields such as t
 
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
-probability judgments, decision-making tasks, and subjective assessments. Table S2 of the
-supplementary material summarizes representative empirical studies, distinguishing what
-researchers assessed from how they measured it.
+probability judgments, decision-making tasks, and subjective assessments.
+#sref("tab:uncertainty-evaluations") of the supplementary material summarizes representative
+empirical studies, distinguishing what researchers assessed from how they measured it.
 
 _Perceptual studies_ assess how accurately and quickly participants identify areas with high
 uncertainty or compare its magnitude across different areas, typically measuring accuracy
@@ -337,10 +345,10 @@ and did not suggest that uncertainty should or should not be visualized.
 == Procedure and Transcription
 
 The interviews lasted approximately 15--30 minutes and were audio-recorded. The full
-interview guide is provided in Table S1 of the supplementary material. At the beginning of
-each interview, participants explicitly consented to the recording, to public sharing of an
-anonymized transcript for research purposes, and to the use of anonymized quotations in
-publications.
+interview guide is provided in #sref("tab:interview-guide") of the supplementary material.
+At the beginning of each interview, participants explicitly consented to the recording, to
+public sharing of an anonymized transcript for research purposes, and to the use of
+anonymized quotations in publications.
 
 Audio recordings were transcribed using Voice AI, the speech-to-text service provided
 through the Academic Cloud/GWDG @gwdgVoiceAI. Transcripts were anonymized before analysis
@@ -557,7 +565,8 @@ fast completion (relative speed index above #nq.speed_cutoff @leiner2019too;
 (#nq.n_straight_liners_word participants). We kept all participants and repeated the rating
 analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed == 0 [no
 conclusion changed] else [#nr.quality_n_changed of #nr.quality_n_contrasts comparisons
-changed] (Section 1.1 and Table S5 of the supplementary material).
+changed] (#sref("sec:quality-checks") and #sref("tab:quality-summary") of the supplementary
+material).
 
 // TODO: Report ethics approval or exemption (consent procedure: see Procedure).
 
@@ -566,8 +575,8 @@ changed] (Section 1.1 and Table S5 of the supplementary material).
 We used three characteristic ERP topographic patterns: mismatch negativity (MMN), P3, and
 N170 @kappenman2021erp. For each pattern, we prepared a pool of ten pattern variations, from
 which individual stimuli were selected during the experiment. Some single-participant MMN
-and N170 variations look alike, which made a few Task 1 items hard (Section 1.1.2 and Table
-S6 of the supplementary material).
+and N170 variations look alike, which made a few Task 1 items hard (#sref("sec:item-checks")
+and #sref("tab:task1-hard-items") of the supplementary material).
 
 The patterns were displayed using seven visualization conditions: a basic topoplot and six
 uncertainty visualizations selected from the design pool described above. Each visualization
@@ -608,9 +617,9 @@ Responses were collected using a separate 64-region selectable scalp layout disp
 to the stimulus. We constructed this layout as a fixed SVG representation of the scalp
 divided into 64 individually selectable polygonal regions, labeled internally from R01 to
 R64. The regions have nearly equal area, are mirrored left to right, and are aligned with
-the electrode montage; the same layout was used for every trial. Section 1.8 and Figure S3
-of the supplementary material show how the layout was chosen. Participants selected one
-region by clicking directly on the corresponding polygon.
+the electrode montage; the same layout was used for every trial. #sref("sec:region-grid")
+and #sref("fig:grid-candidates") of the supplementary material show how the layout was
+chosen. Participants selected one region by clicking directly on the corresponding polygon.
 
 As in Task 1, the complete design contained each combination of the seven visualization
 techniques and three ERP patterns, giving 21 trials, each presented on a separate page. For
@@ -680,7 +689,7 @@ a border with the peak region. A _runner-up hit_ selects one of the four next-st
 regions; a runner-up can also be a neighbor.
 
 _Completion time._ We recorded the time spent on each trial page. Pages that took longer
-than 3 minutes were excluded (Section 1.5 of the supplementary material).
+than 3 minutes were excluded (#sref("sec:time-checks") of the supplementary material).
 
 _Ratings (Task 3)._ The four 5-point items described above.
 
@@ -713,7 +722,7 @@ The center-bias analysis was exploratory. A quasi-Poisson model of the clicks pe
 with one intercept per stimulus and visualization, asked whether regions on the edge of the
 head were chosen less often than their score predicts.
 
-Section 1.2 and Table S7 of the supplementary material list the models. Table S8 shows why
+#sref("sec:models") and #sref("tab:model-specs") of the supplementary material list the models. #sref("tab:image-term") shows why
 the Task~2 models need the intercept per image and the Task~1 model does not. All analyses
 were run in R @rcoreteam2026r with lme4 @bates2015lme4, glmmTMB @brooks2017glmmtmb, ordinal
 @christensen2026ordinal and emmeans @lenth2026emmeans.
@@ -731,8 +740,8 @@ For example, the meaning unit "couldn't distinguish colors mapping from legend t
 assigned to "Bivariate corner", coded under "Legend/color mapping", and given an evaluation
 intensity of -2. Missing, blank, and non-substantive responses were excluded. All codes were
 then checked for compliance with the coding rules, and units that violated a rule were
-recoded (#nf.n_recoded of #nf.n_units). The codebook is given in Section 1.7 and Table S10
-of the supplementary material.
+recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
+#sref("sec:feedback-codebook") and #sref("tab:codebook") of the supplementary material.
 
 = Results
 
@@ -819,7 +828,7 @@ In Task~2, the overall test on the detection score was not significant ($chi^2
 (#n2.overall_df) = #n2.overall_chi$, _p_~=~#n2.overall_p), and no comparison with the basic
 topoplot was. Expected scores ranged from #n2.score_lowest for
 #lower(n2.score_lowest_vistype) to
-#n2.score_highest for #lower(n2.score_highest_vistype)\; the basic topoplot reached #n2.score_basic. A two-part model of exact peaks and misses and the rank of the chosen region led to the same conclusion (Section 1.3 of the supplementary material).
+#n2.score_highest for #lower(n2.score_highest_vistype)\; the basic topoplot reached #n2.score_basic. A two-part model of exact peaks and misses and the rank of the chosen region led to the same conclusion (#sref("sec:task2-robustness") of the supplementary material).
 
 Exact hits were rare for every visualization (#nh.hit_min to #nh.hit_max), although far
 above chance (#nh.hit_chance). The overall test was not significant ($chi^2
@@ -830,7 +839,7 @@ comparison remained below .05 after adjustment: adjacent plots yielded more exac
 the basic topoplot (odds ratio #nh-adj.odds_ratio, 95% CI #(nh-adj.lower)--#(nh-adj.upper),
 _p_~=~#nh-adj.p). Because the overall test was not significant, we treat it as exploratory.
 The stimulus mattered more than the visualization: hit rates ranged from
-#nh.stimulus_hit_min to #nh.stimulus_hit_max across stimuli. Table S9 of the supplementary
+#nh.stimulus_hit_min to #nh.stimulus_hit_max across stimuli. #sref("tab:hit-rates") of the supplementary
 material gives the rates per visualization.
 
 #figure(
@@ -875,7 +884,7 @@ Task~2 . The other visualizations took #ntm.task1.longer_min to #ntm.task1.longe
 in Task~1
  and #ntm.task2.longer_min to #ntm.task2.longer_max longer in Task~2. Bivariate corner was
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
-#sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (Section 1.5 of the supplementary material).
+#sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (#sref("sec:time-checks") of the supplementary material).
 
 #figure(
   image("figures/time_ratio_figure.pdf", width: 100%),
@@ -900,7 +909,7 @@ Only adjacent plots (#rating("A303", "Adjacent plots")) and confidence intervals
 Adjacent plots (#rating("A304", "Adjacent plots")) and animation
 (#rating("A304", "Animation")) were rated more appealing. Uncertainty markers
 (#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
-#rating("A304", "Bivariate corner"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in Section 1.6 and Figure S2 of the supplementary material.
+#rating("A304", "Bivariate corner"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
 
 #figure(
   image("figures/likert_contrast_figure.pdf", width: 100%),
@@ -1065,3 +1074,16 @@ No competing interests.
 // TODO: Add data and code availability statement.
 // TODO: Add an AI-use disclosure if required by IEEE or the venue.
 // TODO: Describe and cite the separate supplementary material where relevant.
+
+// For scripts/compile-journal.ps1: the order in which this paper first cites each
+// supplement label (supp-order.json), and the numbers of this paper's labeled figures and
+// tables (journal-numbers.json, used by #jref in the supplement).
+#context {
+  [#metadata(query(<supp-cite>).map(m => m.value).dedup())<supp-order>]
+  let index = (:)
+  for f in query(figure).filter(f => f.has("label")) {
+    let kind = if f.kind == table { "Table" } else { "Figure" }
+    index.insert(str(f.label), kind + " " + str(f.counter.at(f.location()).first()))
+  }
+  [#metadata(index)<journal-index>]
+}

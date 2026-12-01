@@ -22,6 +22,7 @@ if ([string]::IsNullOrWhiteSpace($OutputPath)) {
 elseif (-not [System.IO.Path]::IsPathRooted($OutputPath)) {
   $OutputPath = Join-Path $journalDirectory $OutputPath
 }
+$supplementOutputPath = Join-Path $journalDirectory "supplement.pdf"
 
 & $formatterPath -Width 92
 
@@ -75,7 +76,82 @@ if ($unused.Count -gt 0) {
   Write-Warning "Files in the journal's figures folder that the paper does not use: $($unused -join ', ')"
 }
 
+# --- Cross-references between the paper and the supplement --------------------------------
+# 1. The paper cites the supplement with #sref("label"). Query the paper for the order of
+#    first citation (supp-order.json) and for the numbers of its own figures
+#    (journal-numbers.json, used by the supplement's #jref).
+# 2. The supplement places its parts in that order. Query it for the resulting numbers of
+#    every labeled table, figure and section (supp-numbers.json, used by #sref).
+# 3. Check the citations, then compile both PDFs.
+
+$utf8WithoutBom = [System.Text.UTF8Encoding]::new($false)
+
+function Invoke-TypstQuery {
+  param([string]$Document, [string]$Selector)
+
+  # The result goes to stdout; warnings go to stderr and are dropped here (the compile
+  # below shows them).
+  $previousPreference = $ErrorActionPreference
+  $ErrorActionPreference = "Continue"
+  $output = & $typstPath query $Document $Selector --field value --one --root $journalDirectory 2>$null
+  $exitCode = $LASTEXITCODE
+  $ErrorActionPreference = $previousPreference
+  if ($exitCode -ne 0) {
+    throw "typst query $Selector on $Document failed (exit $exitCode). Compile it to see the error."
+  }
+  return ($output -join "`n")
+}
+
+function Write-JsonIfChanged {
+  param([string]$Path, [string]$Json)
+
+  # Write only on change, so Nextcloud and git do not see a new file on every build.
+  $current = if (Test-Path -LiteralPath $Path) { [System.IO.File]::ReadAllText($Path) } else { "" }
+  if ($current.Trim() -ne $Json.Trim()) {
+    [System.IO.File]::WriteAllText($Path, $Json.Trim() + "`n", $utf8WithoutBom)
+    Write-Output "Updated $(Split-Path -Leaf $Path)."
+  }
+}
+
+$orderJson = Invoke-TypstQuery $journalPath "<supp-order>"
+$journalIndexJson = Invoke-TypstQuery $journalPath "<journal-index>"
+Write-JsonIfChanged (Join-Path $journalDirectory "supp-order.json") $orderJson
+Write-JsonIfChanged (Join-Path $journalDirectory "journal-numbers.json") $journalIndexJson
+
+$suppIndexJson = Invoke-TypstQuery $supplementPath "<supp-index>"
+Write-JsonIfChanged (Join-Path $journalDirectory "supp-numbers.json") $suppIndexJson
+
+# Windows PowerShell passes a JSON array on as one object; the inner pipe unrolls it.
+$order = @(($orderJson | ConvertFrom-Json) | ForEach-Object { $_ })
+$suppIndex = $suppIndexJson | ConvertFrom-Json
+$known = @($suppIndex.PSObject.Properties.Name)
+
+$missing = @($order | Where-Object { $known -notcontains $_ })
+if ($missing.Count -gt 0) {
+  throw "The paper cites labels that the supplement does not have: $($missing -join ', ')"
+}
+
+# IEEE: tables and figures are numbered separately, each in the order of first citation.
+foreach ($kind in @("Table", "Figure")) {
+  $numbers = @($order | ForEach-Object { $suppIndex.$_ } |
+    Where-Object { $_ -match "^$kind S(\d+)$" } | ForEach-Object { [int]$Matches[1] })
+  for ($i = 1; $i -lt $numbers.Count; $i++) {
+    if ($numbers[$i] -lt $numbers[$i - 1]) {
+      Write-Warning ("The paper cites supplement $($kind.ToLower())s out of order: " +
+        (($numbers | ForEach-Object { "$kind S$_" }) -join ", ") +
+        ". Move the citation or the item within its part of supplement.typ.")
+      break
+    }
+  }
+}
+
 # --- Compile ------------------------------------------------------------------------------
+& $typstPath compile $supplementPath $supplementOutputPath --root $journalDirectory
+if ($LASTEXITCODE -ne 0) {
+  exit $LASTEXITCODE
+}
+Write-Output "Compiled supplement: $supplementOutputPath"
+
 & $typstPath compile $journalPath $OutputPath --root $journalDirectory
 if ($LASTEXITCODE -ne 0) {
   exit $LASTEXITCODE

@@ -35,14 +35,58 @@
   bibliography: none,
 )
 
-= Supplementary Material
+// Numbers come from numbers.json, written by the analysis pages when they render
+// (write_manuscript_numbers() in scripts/analysis_setup.R). Re-render the pages
+// and recompile after a data refresh; do not type numbers here.
+#let num = json("numbers.json")
+#let nq = num.quality
+#let nr = num.subjective
+#let nt = num.task1
+#assert(
+  nq.n_participants == nt.n_participants and nq.n_participants == nr.n_participants,
+  message: "numbers.json sections come from different samples; re-render the pages",
+)
+#let cap(word) = upper(word.first()) + word.slice(1)
+#let p-eq(p) = if p.starts-with("<") [$p #p$] else [$p = #p$]
+#let vis-name = (
+  animation: "Hypothetical outcome animation",
+  triple_CI: "Interval-based representation",
+  adjacent: "Adjacent plots",
+  uncert_markers: "Uncertainty markers",
+  bivariate_corner: "Bivariate color: corners",
+  bivariate_range: "Bivariate color: range",
+)
+#let h1 = nt.hard_targets.at(0)
+#let h2 = nt.hard_targets.at(1)
+#let refit-effect = if nt.without_hard_any_excludes_zero [at least one interval
+  excludes zero] else [no conclusion changes]
+#let n2 = num.task2
+#let nh = num.hit_miss
+#let ntm = num.time
+#let nf = num.feedback
+#let tbl(body) = {
+  set text(size: 7.5pt, hyphenate: false)
+  set par(justify: false)
+  body
+}
 
-#set figure(numbering: n => [S#n])
-// The template's empty teaser counts as an image figure; restart at S1.
-#counter(figure.where(kind: image)).update(0)
+// Numbers of this paper's own figures in the main text ("Figure 6"), written by
+// scripts/compile-journal.ps1 from journal.typ.
+#let journal-numbers = json("journal-numbers.json")
+#let jref(key) = journal-numbers.at(key, default: "Figure ??")
 
+// The supplement is built from the parts below. scripts/compile-journal.ps1 writes the
+// order in which the paper first cites each label (supp-order.json); with follow-paper,
+// each part is placed by the first citation of any of its labels, so tables, figures and
+// sections are numbered in the order the paper cites them. A part the paper does not cite
+// stays right after the part before it. Every label the paper may cite must be listed in
+// its part's labels (checked below).
+
+#let part-interview-guide = [
 #figure(
   kind: table,
+  placement: top,
+  scope: "parent",
   caption: [Semi-structured interview guide used in nine qualitative interviews.],
   table(
     columns: (auto, 1fr),
@@ -99,6 +143,10 @@
   ),
 ) <tab:interview-guide>
 
+#place.flush()
+]
+
+#let part-lit-evaluations = [
 #figure(
   placement: top,
   scope: "parent",
@@ -264,7 +312,9 @@
 ) <tab:uncertainty-evaluations>
 
 #place.flush()
+]
 
+#let part-lit-ranking = [
 #figure(
   placement: top,
   scope: "parent",
@@ -459,6 +509,10 @@
   ],
 ) <tab:uncertainty-ranking>
 
+#place.flush()
+]
+
+#let part-lit-reporting = [
 #figure(
   table(
     columns: (1.1fr, 1.4fr, 1.8fr, 3fr),
@@ -510,34 +564,10 @@
 ) <tab:uncertainty-reporting>
 
 #place.flush()
+]
 
+#let part-quality = [
 == Data quality checks <sec:quality-checks>
-
-// Numbers come from numbers.json, written by the analysis pages when they render
-// (write_manuscript_numbers() in scripts/analysis_setup.R). Re-render the pages
-// and recompile after a data refresh; do not type numbers here.
-#let num = json("numbers.json")
-#let nq = num.quality
-#let nr = num.subjective
-#let nt = num.task1
-#assert(
-  nq.n_participants == nt.n_participants and nq.n_participants == nr.n_participants,
-  message: "numbers.json sections come from different samples; re-render the pages",
-)
-#let cap(word) = upper(word.first()) + word.slice(1)
-#let p-eq(p) = if p.starts-with("<") [$p #p$] else [$p = #p$]
-#let vis-name = (
-  animation: "Hypothetical outcome animation",
-  triple_CI: "Interval-based representation",
-  adjacent: "Adjacent plots",
-  uncert_markers: "Uncertainty markers",
-  bivariate_corner: "Bivariate color: corners",
-  bivariate_range: "Bivariate color: range",
-)
-#let h1 = nt.hard_targets.at(0)
-#let h2 = nt.hard_targets.at(1)
-#let refit-effect = if nt.without_hard_any_excludes_zero [at least one interval
-  excludes zero] else [no conclusion changes]
 
 The checks below were not preregistered. The participant thresholds follow Leiner
 @leiner2019too; the item-level check was added after inspecting the data. We excluded no
@@ -668,18 +698,9 @@ the data, this refit does not replace the primary analysis.
     six comparisons; $p$ values are adjusted in the same way.
   ],
 ) <tab:task1-hard-items>
+]
 
-
-#let n2 = num.task2
-#let nh = num.hit_miss
-#let ntm = num.time
-#let nf = num.feedback
-#let tbl(body) = {
-  set text(size: 7.5pt, hyphenate: false)
-  set par(justify: false)
-  body
-}
-
+#let part-models = [
 == Statistical models <sec:models>
 
 @tab:model-specs lists the models. Every comparison with the basic topoplot used
@@ -768,7 +789,9 @@ participant, target and distractor only.
   not nt.image_term.supported,
   message: "The Task 1 image term is now supported; update Statistical models",
 )
+]
 
+#let part-task2-robustness = [
 == Task 2 robustness <sec:task2-robustness>
 
 *Two-part model.* The detection score mixes exact hits with the closeness of misses. A
@@ -800,7 +823,9 @@ reproduce exact peaks, which is why the two-part model is reported.]
   caption: [Posterior predictive check of exact-peak responses in Task~2. Blue: median and
     95% interval of the simulated data sets; dots: observed values.],
 ) <fig:ppc>
+]
 
+#let part-hit-miss = [
 == Hits, neighbor hits and runner-up hits <sec:hit-miss>
 
 @tab:hit-rates gives the observed rates per visualization. A runner-up region can also
@@ -828,7 +853,9 @@ a border region relative to an interior region with the same score.
     and the center bias per visualization (quasi-Poisson choice model; intervals not
     adjusted for comparisons).],
 ) <tab:hit-rates>
+]
 
+#let part-time = [
 == Completion time <sec:time-checks>
 
 *Outlier rule.* Trial pages longer than #ntm.cap_sec s were excluded:
@@ -845,7 +872,9 @@ had an odds ratio of #ntm.time_accuracy.log_time_within.odds_ratio for a correct
 Between participants, twice the typical completion time gave an odds ratio of
 #ntm.time_accuracy.log_time_between_c.odds_ratio (#ntm.time_accuracy.log_time_between_c.lower
 to #ntm.time_accuracy.log_time_between_c.upper). These are associations, not effects of time.
+]
 
+#let part-ratings = [
 == Subjective ratings <sec:ratings-checks>
 
 *Proportional odds.* A likelihood-ratio test rejected proportional odds for #nr.po_rejected
@@ -863,7 +892,9 @@ proportional odds, reached the same conclusion (interval excluding zero or not) 
   caption: [Expected rating of a typical participant for each item, with pointwise 95%
     confidence intervals.],
 ) <fig:rating-estimates>
+]
 
+#let part-feedback = [
 == Open-ended feedback <sec:feedback-codebook>
 
 The coding produced #nf.n_units meaning units from #nf.n_participants_coded participants. A
@@ -882,7 +913,9 @@ unit that evaluates several visualizations counts once for each, giving #nf.n_ro
   )),
   caption: [Codebook of the open-ended feedback.],
 ) <tab:codebook>
+]
 
+#let part-grid = [
 == Task~2 response grid <sec:region-grid>
 
 In Task~2, participants clicked one of 64 regions on a grid next to the stimulus. The
@@ -913,6 +946,73 @@ the region labels used in the data. Participants saw the grid without labels.
   image("figures/preview_labels.png", width: 75%),
   caption: [Final Task~2 grid with the region labels R01 (front) to R64 (back).],
 ) <fig:grid-labels>
+]
+
+#let parts = (
+  (labels: ("tab:interview-guide",), body: part-interview-guide),
+  (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
+  (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
+  (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
+  (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks", "sec:sensitivity",
+    "tab:task1-hard-items"), body: part-quality),
+  (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
+  (labels: ("sec:task2-robustness", "fig:ppc"), body: part-task2-robustness),
+  (labels: ("sec:hit-miss", "tab:hit-rates"), body: part-hit-miss),
+  (labels: ("sec:time-checks",), body: part-time),
+  (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
+  (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
+  (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
+)
+
+#let follow-paper = true
+#let supp-order = json("supp-order.json")
+#let all-labels = parts.map(p => p.labels).flatten()
+#for key in supp-order {
+  assert(key in all-labels, message: "The paper cites " + key + ", which no part of the "
+    + "supplement lists; add it to that part's labels in supplement.typ")
+}
+#let first-citation(p) = {
+  let found = p.labels.map(l => supp-order.position(x => x == l)).filter(i => i != none)
+  if found.len() == 0 { none } else { calc.min(..found) }
+}
+#let ordered-parts = if follow-paper {
+  let key = -1
+  let keyed = ()
+  for (i, p) in parts.enumerate() {
+    let c = first-citation(p)
+    if c != none { key = c }
+    keyed.push((sort: key * 1000 + i, part: p))
+  }
+  keyed.sorted(key: k => k.sort).map(k => k.part)
+} else {
+  parts
+}
+
+= Supplementary Material
+
+#set figure(numbering: n => [S#n])
+// The template's empty teaser counts as an image figure; restart at S1.
+#counter(figure.where(kind: image)).update(0)
+
+#for p in ordered-parts { p.body }
+
+// Numbers of every labeled table, figure and section, for the paper (supp-numbers.json).
+#context {
+  for l in all-labels {
+    assert(query(label(l)).len() == 1, message: "Label " + l + " is listed in parts but "
+      + "missing from (or repeated in) the supplement")
+  }
+  let index = (:)
+  for f in query(figure).filter(f => f.has("label")) {
+    let kind = if f.kind == table { "Table" } else { "Figure" }
+    index.insert(str(f.label), kind + " S" + str(f.counter.at(f.location()).first()))
+  }
+  for h in query(heading).filter(h => h.has("label")) {
+    let pattern = if type(h.numbering) == str { h.numbering } else { "1.1.1" }
+    index.insert(str(h.label), "Section " + numbering(pattern, ..counter(heading).at(h.location())))
+  }
+  [#metadata(index)<supp-index>]
+}
 
 #set text(size: 8pt)
 #bibliography(
