@@ -455,10 +455,12 @@ likert_display_labels <- setNames(
   vistype_order
 )
 
+# Short names of the four questions, the same as the panel titles of the paper's Figure 6
+# (30 Nov 2026; full wording under "Rating items").
 likert_panel_titles <- c(
-  "Helpful for comparison" = "Helpful for comparison",
-  "Helpful for detection and integration" = "Helpful for detection & integration",
-  "Would use in publication or presentation" = "Would use in publication",
+  "Helpful for comparison" = "Helpful for Task 1",
+  "Helpful for detection and integration" = "Helpful for Task 2",
+  "Would use in publication or presentation" = "Would use in publication or talk",
   "Aesthetically appealing" = "Aesthetically appealing"
 )
 
