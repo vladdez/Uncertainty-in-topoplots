@@ -21,7 +21,7 @@ using each of the seven visualization types. This produced 21 trials per partici
 each on a separate page. Trial order was randomized separately for every participant.
 
 ![Example uncertainty-integration trial. Participants selected one of 64 regions after
-identifying the region with the highest SNR.](<../The Art of Uncertain Topoplots/figures/task2_explainer_64_regions.png>){#fig-task2-explainer width=100% fig-alt="An example signal-to-noise-ratio topoplot beside a scalp selection grid divided into 64 regions. A pointer illustrates selecting one region on the grid."}
+identifying the region with the highest SNR.](<../figures/site/task2_explainer_64_regions.png>){#fig-task2-explainer width=100% fig-alt="An example signal-to-noise-ratio topoplot beside a scalp selection grid divided into 64 regions. A pointer illustrates selecting one region on the grid."}
 
 ```{r shared-setup}
 #| include: false
@@ -378,7 +378,7 @@ task2_score_distribution_figure <- ggplot(
 task2_score_distribution_figure
 
 ggsave_st(
-  project_path("figures", "task2_score_distribution_figure.png"),
+  project_path("figures", "site", "task2_score_distribution_figure.png"),
   task2_score_distribution_figure,
   width = 9,
   height = 5.5,
@@ -539,7 +539,7 @@ task2_ambiguation_figure
 
 # Copy in figures/: the Ambiguation version is the one for publication.
 ggsave_st(
-  project_path("figures", "task2_ambiguation_figure.png"),
+  project_path("figures", "site", "task2_ambiguation_figure.png"),
   task2_ambiguation_figure,
   width = 9,
   height = 5.5,
@@ -1445,13 +1445,13 @@ detection_score_ambiguation <- make_estimate_ambiguation_figure(
 detection_score_ambiguation
 
 ggsave_st(
-  project_path("figures", "detection_score_ambiguation_figure.png"),
+  project_path("figures", "site", "detection_score_ambiguation_figure.png"),
   detection_score_ambiguation,
   width = 9, height = 5, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 ggsave_print(
-  project_path("figures", "detection_score_ambiguation_figure.pdf"),
+  project_path("figures", "print", "detection_score_ambiguation_figure.pdf"),
   make_estimate_ambiguation_figure(
     task2_estimates, predicted_score,
     "Expected detection score\n(averaged over participants and stimuli)", print = TRUE
@@ -1545,7 +1545,7 @@ detection_score_figure <- make_detection_score_figure()
 detection_score_figure
 
 ggsave_st(
-  project_path("figures", "detection_score_figure.png"),
+  project_path("figures", "site", "detection_score_figure.png"),
   detection_score_figure,
   width = 9,
   height = 5,
@@ -1557,7 +1557,7 @@ ggsave_st(
 
 # Print version: one journal column wide.
 ggsave_print(
-  project_path("figures", "detection_score_figure.pdf"),
+  project_path("figures", "print", "detection_score_figure.pdf"),
   make_detection_score_figure(print = TRUE),
   width = print_width[["column"]],
   height = 2.6
@@ -1659,7 +1659,7 @@ detection_score_contrast_figure <- make_detection_score_contrast_figure()
 detection_score_contrast_figure
 
 ggsave_st(
-  project_path("figures", "detection_score_contrast_figure.png"),
+  project_path("figures", "site", "detection_score_contrast_figure.png"),
   detection_score_contrast_figure,
   width = 9,
   height = 4.8,
@@ -1671,7 +1671,7 @@ ggsave_st(
 
 # Print version: one journal column wide.
 ggsave_print(
-  project_path("figures", "detection_score_contrast_figure.pdf"),
+  project_path("figures", "print", "detection_score_contrast_figure.pdf"),
   make_detection_score_contrast_figure(print = TRUE),
   width = print_width[["column"]],
   height = 2.5

@@ -21,7 +21,7 @@ participant, each on separate page. Trial order was randomized separately for ev
 participant.
 
 ![Example comparison trial. Participants selected the alternative whose spatial pattern
-most closely matched the target.](<../The Art of Uncertain Topoplots/figures/task1_explainer.png>){#fig-task1-explainer width=100% fig-alt="A target EEG topoplot above two alternative topoplots. A selection marker indicates that the participant chooses the alternative whose spatial pattern best matches the target."}
+most closely matched the target.](<../figures/site/task1_explainer.png>){#fig-task1-explainer width=100% fig-alt="A target EEG topoplot above two alternative topoplots. A selection marker indicates that the participant chooses the alternative whose spatial pattern best matches the target."}
 
 
 ```{r shared-setup}
@@ -790,13 +790,13 @@ comparison_accuracy_ambiguation <- make_estimate_ambiguation_figure(
 comparison_accuracy_ambiguation
 
 ggsave_st(
-  project_path("figures", "comparison_accuracy_ambiguation_figure.png"),
+  project_path("figures", "site", "comparison_accuracy_ambiguation_figure.png"),
   comparison_accuracy_ambiguation,
   width = 9, height = 5, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 ggsave_print(
-  project_path("figures", "comparison_accuracy_ambiguation_figure.pdf"),
+  project_path("figures", "print", "comparison_accuracy_ambiguation_figure.pdf"),
   make_estimate_ambiguation_figure(
     accuracy_estimates, accuracy, "Model-estimated comparison-task accuracy", print = TRUE
   ),
@@ -884,7 +884,7 @@ comparison_accuracy_figure <- make_comparison_accuracy_figure()
 comparison_accuracy_figure
 
 ggsave_st(
-  project_path("figures", "comparison_accuracy_figure.png"),
+  project_path("figures", "site", "comparison_accuracy_figure.png"),
   comparison_accuracy_figure,
   width = 9,
   height = 5,
@@ -896,7 +896,7 @@ ggsave_st(
 
 # Print version: one journal column wide.
 ggsave_print(
-  project_path("figures", "comparison_accuracy_figure.pdf"),
+  project_path("figures", "print", "comparison_accuracy_figure.pdf"),
   make_comparison_accuracy_figure(print = TRUE),
   width = print_width[["column"]],
   height = 2.5
@@ -1078,7 +1078,7 @@ comparison_accuracy_contrast_figure <- make_comparison_accuracy_contrast_figure(
 comparison_accuracy_contrast_figure
 
 ggsave_st(
-  project_path("figures", "comparison_accuracy_contrast_figure.png"),
+  project_path("figures", "site", "comparison_accuracy_contrast_figure.png"),
   comparison_accuracy_contrast_figure,
   width = 9,
   height = 5.25,
@@ -1090,7 +1090,7 @@ ggsave_st(
 
 # Print version: one journal column wide.
 ggsave_print(
-  project_path("figures", "comparison_accuracy_contrast_figure.pdf"),
+  project_path("figures", "print", "comparison_accuracy_contrast_figure.pdf"),
   make_comparison_accuracy_contrast_figure(print = TRUE),
   width = print_width[["column"]],
   height = 2.5

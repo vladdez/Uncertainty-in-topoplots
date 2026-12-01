@@ -601,7 +601,7 @@ a305_intensity_distribution
 # Copies for the Summary page: PNG, and a vector PDF at the same layout size
 # (text scales with the figure when it is placed at full width).
 ggsave_st(
-  project_path("figures", "a305_intensity_distribution_figure.png"),
+  project_path("figures", "site", "a305_intensity_distribution_figure.png"),
   a305_intensity_distribution,
   width = 15, height = 12, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
@@ -817,7 +817,7 @@ a305_intensity_by_theme_figure <- make_a305_intensity_figure(
 a305_intensity_by_theme_figure
 
 ggsave_st(
-  project_path("figures", "a305_intensity_by_theme_figure.png"),
+  project_path("figures", "site", "a305_intensity_by_theme_figure.png"),
   a305_intensity_by_theme_figure,
   width = 15,
   height = 19,
@@ -853,7 +853,7 @@ a305_intensity_by_theme_with_general_bivariates_figure
 
 ggsave_st(
   project_path(
-    "figures",
+    "figures", "site",
     "a305_intensity_by_theme_with_general_bivariates.png"
   ),
   a305_intensity_by_theme_with_general_bivariates_figure,

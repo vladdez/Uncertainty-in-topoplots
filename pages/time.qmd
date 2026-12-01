@@ -1258,7 +1258,7 @@ make_time_ratio_figure <- function(print = FALSE) {
 }
 
 ggsave_st(
-  project_path("figures", "time_ratio_figure.png"),
+  project_path("figures", "site", "time_ratio_figure.png"),
   make_time_ratio_figure(),
   width = 14,
   height = 5.5,
@@ -1269,7 +1269,7 @@ ggsave_st(
 )
 
 ggsave_print(
-  project_path("figures", "time_ratio_figure.pdf"),
+  project_path("figures", "print", "time_ratio_figure.pdf"),
   make_time_ratio_figure(print = TRUE),
   width = print_width[["full"]],
   height = 2.6

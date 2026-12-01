@@ -171,7 +171,7 @@ outcome_shares |>
   )
 ```
 
-![Hits and neighbour hits per visualization type, for all patterns and each ERP pattern. Misses are the remainder (see the table above). Whiskers are Wilson 95% intervals for each share; they treat responses as independent, so they are somewhat too narrow (the models below account for participants and stimuli).](../figures/task2_hit_near_miss_by_vistype.png){#fig-hit-near-miss-bars width="100%" fig-alt="Side-by-side horizontal bars with 95% interval whiskers showing the share of hits and neighbour hits for each of the seven visualization types, in four panels: all patterns, MMN, N170 and P3."}
+![Hits and neighbour hits per visualization type, for all patterns and each ERP pattern. Misses are the remainder (see the table above). Whiskers are Wilson 95% intervals for each share; they treat responses as independent, so they are somewhat too narrow (the models below account for participants and stimuli).](../figures/site/task2_hit_near_miss_by_vistype.png){#fig-hit-near-miss-bars width="100%" fig-alt="Side-by-side horizontal bars with 95% interval whiskers showing the share of hits and neighbour hits for each of the seven visualization types, in four panels: all patterns, MMN, N170 and P3."}
 
 ## Where participants clicked
 
@@ -180,15 +180,15 @@ Each topoplot uses the survey's clickable grid. Region fill shows the ground tru
 ::: panel-tabset
 ### By stimulus
 
-![Every stimulus, all visualizations pooled. The peak region has an orange outline and its neighbours a light-orange one; dots are hits, neighbour hits or misses. Within each pattern, stimuli are sorted by hit rate.](../figures/task2_hit_near_miss_by_stimulus.png){#fig-hit-near-miss-stimulus width="100%" fig-alt="Thirty topoplots in three blocks (MMN, N170, P3) of two rows of five, each showing where participants clicked relative to the peak region and its neighbours."}
+![Every stimulus, all visualizations pooled. The peak region has an orange outline and its neighbours a light-orange one; dots are hits, neighbour hits or misses. Within each pattern, stimuli are sorted by hit rate.](../figures/site/task2_hit_near_miss_by_stimulus.png){#fig-hit-near-miss-stimulus width="100%" fig-alt="Thirty topoplots in three blocks (MMN, N170, P3) of two rows of five, each showing where participants clicked relative to the peak region and its neighbours."}
 
 ### Same stimulus, each visualization
 
-![The easiest and hardest stimulus of each pattern, pooled and under each of the seven visualizations (about 15 responses per panel).](../figures/task2_hits_misses_stimulus_by_vistype.png){#fig-hit-miss-stimulus-vistype width="100%" fig-alt="Six rows of topoplots, one per stimulus, with columns for all visualizations pooled and each visualization type."}
+![The easiest and hardest stimulus of each pattern, pooled and under each of the seven visualizations (about 15 responses per panel).](../figures/site/task2_hits_misses_stimulus_by_vistype.png){#fig-hit-miss-stimulus-vistype width="100%" fig-alt="Six rows of topoplots, one per stimulus, with columns for all visualizations pooled and each visualization type."}
 
 ### Pattern × visualization
 
-![Stimuli pooled within each ERP pattern. Region fill is the share of trials in which the region was the peak.](../figures/task2_hits_misses_pattern_by_vistype.png){#fig-hit-miss-pattern-vistype width="100%" fig-alt="A three-by-seven grid of topoplots, ERP patterns by visualization type, showing hits and misses."}
+![Stimuli pooled within each ERP pattern. Region fill is the share of trials in which the region was the peak.](../figures/site/task2_hits_misses_pattern_by_vistype.png){#fig-hit-miss-pattern-vistype width="100%" fig-alt="A three-by-seven grid of topoplots, ERP patterns by visualization type, showing hits and misses."}
 :::
 
 ::: {.callout-note title="About these figures" collapse="true"}
@@ -396,13 +396,13 @@ hit_miss_ambiguation_figure
 # Copies for the Summary page: PNG, and a vector PDF at the same layout size
 # (scale to full width).
 ggsave_st(
-  project_path("figures", "hit_miss_ambiguation_figure.png"),
+  project_path("figures", "site", "hit_miss_ambiguation_figure.png"),
   hit_miss_ambiguation_figure,
   width = 14, height = 5.5, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 ggsave_print(
-  project_path("figures", "hit_miss_ambiguation_figure.pdf"),
+  project_path("figures", "print", "hit_miss_ambiguation_figure.pdf"),
   print_like_png(hit_miss_ambiguation_figure),
   width = 14, height = 5.5
 )
@@ -690,13 +690,13 @@ centre_head_map
 
 # Copies for the Summary page (vector PDF at the same layout size).
 ggsave_st(
-  project_path("figures", "centre_bias_head_map.png"),
+  project_path("figures", "site", "centre_bias_head_map.png"),
   centre_head_map,
   width = 7.5, height = 6.5, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 ggsave_print(
-  project_path("figures", "centre_bias_head_map.pdf"),
+  project_path("figures", "print", "centre_bias_head_map.pdf"),
   # One journal column (246 pt) with the print text sizes (8 pt title, 7 pt labels).
   centre_head_map +
     theme(

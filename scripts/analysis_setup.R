@@ -114,7 +114,9 @@ interval_figure_sizes <- function(print = FALSE) {
   }
 }
 
-dir.create(project_path("figures"), showWarnings = FALSE)
+# figures/site: PNGs for the site pages; figures/print: vector PDFs (paper and downloads).
+dir.create(project_path("figures", "site"), recursive = TRUE, showWarnings = FALSE)
+dir.create(project_path("figures", "print"), recursive = TRUE, showWarnings = FALSE)
 
 vistypes <- c(
   "adjacent", "animation", "bivariate_corner", "bivariate_range",

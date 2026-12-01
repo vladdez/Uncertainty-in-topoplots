@@ -692,7 +692,7 @@ likert_estimate_figure <- make_likert_estimate_figure()
 likert_estimate_figure
 
 ggsave_st(
-  project_path("figures", "likert_estimate_figure.png"),
+  project_path("figures", "site", "likert_estimate_figure.png"),
   likert_estimate_figure,
   width = 16,
   height = 11,
@@ -704,7 +704,7 @@ ggsave_st(
 
 # Print version: full journal width (four panels).
 ggsave_print(
-  project_path("figures", "likert_estimate_figure.pdf"),
+  project_path("figures", "print", "likert_estimate_figure.pdf"),
   make_likert_estimate_figure(print = TRUE),
   width = print_width[["full"]],
   # Taller than the contrast figure: every panel has its own axis and anchors.
@@ -947,7 +947,7 @@ make_likert_contrast_figure <- function(print = FALSE) {
 likert_contrast_figure <- make_likert_contrast_figure()
 
 ggsave_st(
-  project_path("figures", "likert_contrast_figure.png"),
+  project_path("figures", "site", "likert_contrast_figure.png"),
   likert_contrast_figure,
   width = 16,
   height = 11,
@@ -959,7 +959,7 @@ ggsave_st(
 
 # Print version: full journal width (four panels).
 ggsave_print(
-  project_path("figures", "likert_contrast_figure.pdf"),
+  project_path("figures", "print", "likert_contrast_figure.pdf"),
   make_likert_contrast_figure(print = TRUE),
   width = print_width[["full"]],
   height = 4.4

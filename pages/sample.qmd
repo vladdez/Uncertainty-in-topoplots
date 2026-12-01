@@ -260,12 +260,12 @@ country |>
 #| fig-width: 8
 #| fig-height: 4.8
 # Country name followed by its flag (flags line up in a column at the axis).
-# Flags: figures/flags/<iso2>.png from flagcdn.com, see figures/flags/SOURCES.md.
+# Flags: figures/icons/flags/<iso2>.png from flagcdn.com, see figures/icons/flags/SOURCES.md.
 flag_tag <- function(iso, height = 11, width = 18) {
   flag_width <- if_else(!is.na(iso) & iso == "ch", height, width)
   sprintf(
     "<img src='%s' width='%d' height='%d'/>",
-    project_path("figures", "flags", paste0(iso, ".png")),
+    project_path("figures", "icons", "flags", paste0(iso, ".png")),
     flag_width,
     height
   )
@@ -498,7 +498,7 @@ country_count_map <- ggplot(world_map, aes(x, y, group = group)) +
 country_count_map
 
 ggsave_st(
-  project_path("figures", "country_work_participant_map.png"),
+  project_path("figures", "site", "country_work_participant_map.png"),
   country_count_map,
   width = 12,
   height = 6.2,
@@ -714,7 +714,7 @@ country_symbol_map <- country_symbol_world + country_symbol_europe +
 country_symbol_map
 
 ggsave_st(
-  project_path("figures", "country_work_participant_symbol_map.png"),
+  project_path("figures", "site", "country_work_participant_symbol_map.png"),
   country_symbol_map,
   width = symbol_map_width,
   height = symbol_map_fig_height,
@@ -948,7 +948,7 @@ software_reduced_plot <- function(plot_data, label_column = "software") {
 #| fig-height: 7
 # Experiment: tool branding in the axis labels. Where a tool has its own
 # lettering, only the lettering is used (no icon); otherwise logo + name. Tools
-# without a usable logo stay text. Logo sources: figures/software_logos/SOURCES.md
+# without a usable logo stay text. Logo sources: figures/icons/software_logos/SOURCES.md
 # gridtext places images on the text baseline and cannot lower them, so text
 # next to a logo is raised instead: <sup> lifts it by half the font ascent and
 # the style attribute restores the full 20 pt size. Logos beside text use
@@ -957,7 +957,7 @@ logo_text_height <- 32
 logo <- function(file, height = logo_text_height) {
   sprintf(
     "<img src='%s' height='%d'/>",
-    project_path("figures", "software_logos", file),
+    project_path("figures", "icons", "software_logos", file),
     height
   )
 }
@@ -1166,7 +1166,7 @@ participant_characteristics_figure
 
 if (isTRUE(params$export_artifacts)) {
   ggsave_st(
-    project_path("figures", "participant_characteristics_figure.png"),
+    project_path("figures", "site", "participant_characteristics_figure.png"),
     participant_characteristics_figure,
     width = 15,
     height = 13,
@@ -1503,7 +1503,7 @@ participant_characteristics_icons_compact
 
 if (isTRUE(params$export_artifacts)) {
   ggsave_st(
-    project_path("figures", "participant_characteristics_icons_compact.png"),
+    project_path("figures", "site", "participant_characteristics_icons_compact.png"),
     participant_characteristics_icons_compact,
     width = 15,
     height = 9.2,
@@ -1515,7 +1515,7 @@ if (isTRUE(params$export_artifacts)) {
 
   # Print version: full journal width.
   ggsave_print(
-    project_path("figures", "participant_characteristics_icons_compact.pdf"),
+    project_path("figures", "print", "participant_characteristics_icons_compact.pdf"),
     make_participant_characteristics_icons_compact(print = TRUE),
     width = print_width[["full"]],
     height = 5.6
@@ -1571,7 +1571,7 @@ participant_characteristics_icons_figure
 
 if (isTRUE(params$export_artifacts)) {
   ggsave_st(
-    project_path("figures", "participant_characteristics_icons_figure.png"),
+    project_path("figures", "site", "participant_characteristics_icons_figure.png"),
     participant_characteristics_icons_figure,
     width = 15,
     height = 10,
