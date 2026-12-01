@@ -627,17 +627,27 @@ each ERP pattern, seven distinct variations were randomly selected from its pool
 assigned across the seven visualization techniques. Trial order was randomized for each
 participant. The interfaces for both tasks are shown in @fig:task-examples.
 
+// The *_panel.pdf files (figures/print) are figures/screenshots/example_task*_cropped.pdf
+// without the instruction text (cut with pdfcrop --bbox, 30 Nov 2026); the instructions
+// are in the panel titles.
 #figure(
   grid(
     columns: (1fr, 1fr),
     gutter: 10pt,
     [
-      #align(center)[*Task 1: Pattern comparison*]
-      #align(center)[#image("figures/example_task1_cropped.pdf", height: 5cm)]
+      #align(center)[#set par(justify: false)
+        (a) Task~1: Pattern comparison \
+        "Which of these two plots shows the same dominant neural generator as the target
+        example?"]
+      #image("figures/example_task1_panel.pdf", width: 100%)
     ],
     [
-      #align(center)[*Task 2: Uncertainty integration*]
-      #align(center)[#image("figures/example_task2_cropped.pdf", height: 5cm)]
+      #align(center)[#set par(justify: false)
+        (b) Task~2: Uncertainty integration \
+        "Click on the region with highest signal-to-noise ratio. SNR = abs(Voltage /
+        Standard Error). You can select 1 region. Multiple regions with highest score are
+        possible."]
+      #image("figures/example_task2_panel.pdf", width: 100%)
     ],
   ),
   caption: [Examples of the two objective tasks: (a) selecting the topoplot that shows the same dominant neural generator as the target, and (b) integrating voltage and standard error information while selecting a region on the 64-region grid.],
