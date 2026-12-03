@@ -104,7 +104,28 @@ coding.
 
 ## 4. Re-render
 
-Run from the project root, in this order:
+First the Task 2 hit/miss figures. They are made with UnfoldMakie in the worktree
+`C:\Users\Vlad\UnfoldMakie-uncert` (branch `uncert_bus`, PR #427), not by the
+Quarto render, so a render alone leaves them stale:
+
+```sh
+Rscript scripts/export_task2_hits_misses.R
+cd C:/Users/Vlad/UnfoldMakie-uncert
+julia --project=uncertainty_project uncertainty_project/working/task2_results/plot_task2_hits_misses.jl
+```
+
+- The R script writes the trial, region and stimulus CSVs to `data/` and copies
+  the aggregated region and stimulus CSVs to the worktree's
+  `uncertainty_project/data/task2_results/`.
+- The Julia script writes PNGs (web) and PDFs (print) to the worktree's
+  `uncertainty_project/figures/study_results/`. Copy the four that the site
+  uses, each PNG to `figures/site/` and each PDF to `figures/print/`:
+  `task2_hit_near_miss_by_vistype`, `task2_hit_near_miss_by_stimulus`,
+  `task2_hits_misses_stimulus_by_vistype`, `task2_hits_misses_pattern_by_vistype`
+  (the last is also on the summary page).
+- Never commit the figures or the CSVs in the worktree; it holds code only.
+
+Then render, from the project root, in this order:
 
 ```sh
 quarto render pages/sample.qmd -P export_artifacts:true
@@ -123,9 +144,9 @@ quarto render
 - Mixed models can change convergence behaviour with new data. Search the
   render output for `convergence`, `singular`, `Warning`, `Error`.
 
-Exit: render succeeds; every PNG in `figures/` used by `pages/summary.qmd` has
-a fresh modification time (except `example_topoplots.gif` and the task example
-PDFs, which are stimuli).
+Exit: render succeeds; every PNG in `figures/site/` used by `pages/summary.qmd`
+and `pages/hit_miss.qmd` has a fresh modification time (except
+`example_topoplots.gif` and the task example PDFs, which are stimuli).
 
 ## 5. Verify outputs
 
@@ -149,16 +170,17 @@ old N. Prefer replacing numbers in `.qmd` files with inline `` `r ...` `` code.
   `supplement.typ` read `The Art of Uncertain Topoplots/numbers.json`, which the
   Sample, Quality control, Subjective and Task 1 pages rewrite when they render
   (`write_manuscript_numbers()` in `scripts/analysis_setup.R`). After the
-  re-render, check that `numbers.json` changed as expected and recompile:
-  `supplement.typ` with `typst compile`, `journal.typ` only with
-  `scripts/compile-journal.ps1`. Both stop with an error if the sections come
+  re-render, check that `numbers.json` changed as expected and recompile both
+  documents with `scripts/compile-journal.ps1` only (it builds `journal.typ`
+  and `supplement.typ`; never run `typst compile` or `quarto typst compile` on
+  either, see `AGENTS.md`). Both stop with an error if the sections come
   from different samples, and the Task 1 page stops if the below-chance
   targets are no longer MMN_19 and MMN_29 (the supplement's description of
   those images would then need rewriting). New manuscript numbers go into
   `numbers.json` the same way, not into the `.typ` text.
-- The supplement cross-references in `journal.typ` ("Section 1.1" to "Section 1.8",
-  "Table S1" to "Table S10", "Figure S2", "Figure S3") are typed: check them against
-  the compiled supplement if the supplement changes.
+- Cross-references between the paper and the supplement (`#sref`, `#jref`) are
+  filled in by the wrapper; nothing to check by hand. If it stops with "The
+  paper cites labels that the supplement does not have", report it.
 - `README.md` if it mentions N.
 - `reports/` are dated audit records: do not rewrite them; mention in the
   summary that their N is historical.
