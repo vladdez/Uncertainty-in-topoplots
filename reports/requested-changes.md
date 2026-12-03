@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames](#r7) | Paper Figure 1 | 2 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R6. Compact participant figure: own axis range per panel](#r6) | Sample, Figures page | 25 Nov 2026 |
 | [Done]{.badge .status-resolved} | [R1. Figure 1 (paper teaser): Lato, print width, labels, map size](#r1) | Paper Figure 1 | 25 Nov 2026 |
 | [Done]{.badge .status-resolved} | [R2. Hit/miss key legends cut off](#r2) | Hit or miss (Makie) | 24 Nov 2026 |
@@ -18,6 +19,27 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames {#r7}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, UnfoldMakie; `figures/compose/figure1.typ`) · **Changed:** 2 Dec 2026
+:::
+
+**Request.** The Makie layout left an empty strip at the bottom and empty space right of
+(c); (f) showed a single frame of the hypothetical outcome plot labeled "Std Error"; the
+panel titles did not match the design names in the text. **Change.** Julia now draws the
+six panels without labels and writes each panel's box; `scripts/compose-figure1.ps1`
+assembles them in Typst on the 504 pt page with the labels (panels centered in their
+columns, no empty strip). Panel titles use the paper's names (Adjacent plots,
+Uncertainty markers, Confidence interval plot, Hypothetical outcome plot). (f) shows a
+stack of three numbered frames with player controls, labeled "Selected frames".
+
+::: {layout-ncol=2}
+![Before](img/figure1-02dec-start.png){fig-alt="Figure 1 at the start of 2 Dec 2026, before"}
+
+![After](img/figure1-02dec-after.png){fig-alt="Figure 1 assembled in Typst with the new design names and HOP frames, after"}
+:::
 
 ## R6. Compact participant figure: own axis range per panel {#r6}
 

@@ -15,7 +15,7 @@
     "href": "progress-2026-12-02.html#manuscript-journal.typ",
     "title": "Week of 25 Nov – 2 Dec 2026",
     "section": "Manuscript (journal.typ)",
-    "text": "Manuscript (journal.typ)\n\nSections written: Measures, Statistical Analysis, Results, Discussion, Limitations, Abstract (about 190 words) and Conclusion (about 90 words). A week ago these were still TODO.\nStatements: funding (DFG TRR 161), competing interests, and the consent procedure (taken from the survey’s privacy statement).\nDesign Space (§4) rewritten with one name per design, used the same way in every figure and table: Basic topoplot · Adjacent plots · Bivariate corners · Bivariate range · Uncertainty markers · Confidence interval plot · Hypothetical outcome plot (HOP).\nFigures made for print: vector PDFs at their final size (full width or one column). Figure 1 (stimuli) has (a)–(f) labels and equal map sizes, and is now assembled outside Julia (no empty strip, HOP shown as a stack of selected frames). The participant figure has (a)–(c) labels; the ratings figure became four one-column panels; the time figure became two panels; task screenshots no longer show the instruction text.\nSmaller changes: American spelling, index terms, ggdist and tidybayes in Related Work, data numbers read from numbers.json (never typed by hand).",
+    "text": "Manuscript (journal.typ)\n\nSections written: Measures, Statistical Analysis, Results, Discussion, Limitations, Abstract (about 190 words) and Conclusion (about 90 words). A week ago these were still TODO.\nStatements: funding (DFG TRR 161), competing interests, and the consent procedure (taken from the survey’s privacy statement).\nDesign Space (§4) rewritten with one name per design, used the same way in every figure and table: Basic topoplot · Adjacent plots · Bivariate corners · Bivariate range · Uncertainty markers · Confidence interval plot · Hypothetical outcome plot (HOP).\nFigures made for print: vector PDFs at their final size (full width or one column). Figure 1 (stimuli) has (a)–(f) labels and equal map sizes, and is now assembled outside Julia (no empty strip, HOP shown as a stack of selected frames; before and after on Requested changes, R7). The participant figure has (a)–(c) labels; the ratings figure became four one-column panels; the time figure became two panels; task screenshots no longer show the instruction text.\nSmaller changes: American spelling, index terms, ggdist and tidybayes in Related Work, data numbers read from numbers.json (never typed by hand).",
     "crumbs": [
       "Weekly progress",
       "25 Nov – 2 Dec 2026"
@@ -1360,7 +1360,18 @@
     "text": "Changes you asked for while the figures were reviewed. They have no V number because the Wilke review did not list them; review findings that were fixed are on Fixed figures. Newest first; each entry shows the figure before and after.",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r7",
+    "href": "requested-changes.html#r7",
+    "title": "Requested changes",
+    "section": "R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames",
+    "text": "R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie; figures/compose/figure1.typ) · Changed: 2 Dec 2026\n\nRequest. The Makie layout left an empty strip at the bottom and empty space right of (c); (f) showed a single frame of the hypothetical outcome plot labeled “Std Error”; the panel titles did not match the design names in the text. Change. Julia now draws the six panels without labels and writes each panel’s box; scripts/compose-figure1.ps1 assembles them in Typst on the 504 pt page with the labels (panels centered in their columns, no empty strip). Panel titles use the paper’s names (Adjacent plots, Uncertainty markers, Confidence interval plot, Hypothetical outcome plot). (f) shows a stack of three numbered frames with player controls, labeled “Selected frames”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (7)"
     ]
   },
   {
@@ -1371,7 +1382,7 @@
     "text": "R6. Compact participant figure: own axis range per panel\n\nFigure: compact participant figure (Sample, Figures page, print PDF) · Changed: 25 Nov 2026\n\nRequest. The country panel wasted most of its width on a 0–100% axis (largest bar 24%). Change. Country (B) now ends at 40% and software (C) at 75% (largest bar 63%); panel A keeps 0–100%. The panels answer different questions (country sums to 100%, software allows several answers), so a shared axis gave no comparison worth the space. The caption states the two ranges. Also applies to the text-label tab.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   },
   {
@@ -1382,7 +1393,7 @@
     "text": "R1. Figure 1 (paper teaser): Lato, print width, labels, map size\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 24–25 Nov 2026 · Three passes, newest first\n\nThird pass (25 Nov 2026): the second pass made room for the lifted labels by adding vertical space, which shrank the maps in row 2 (D and F) and pushed the three heads in E into each other. The original spacing is back, so the maps have their original size and E its original spacing. The labels now take no layout space: row 1’s labels sit in the top margin, row 2’s in the empty band below row 1’s colour bars, still on one line per row and clear of the noses and electrode markers.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nSecond pass (25 Nov 2026): panel labels on one line per row (anchored to the top of each panel’s slot) and lifted clear of the topoplots (“A. Adjacent” no longer touches the nose, “D. Marker size change” clears the electrode markers); more space between the marker legend and the head and between each value and the next marker; standard-error values with one decimal (2.0 … 4.4) in the legend and on the colour bar, whose 4.4 end tick was missing.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nFirst pass (24 Nov 2026): regenerated in Lato at the print width (504 pt, 7–9 pt text) by a separate driver, make_figure1.jl, from the same data (P3, subject 8, 129 ms, condition 1; checked against all four colour bars of the old figure).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   },
   {
@@ -1393,7 +1404,7 @@
     "text": "R2. Hit/miss key legends cut off\n\nFigure: hit/miss print PDFs (Makie) · Changed: 24 Nov 2026\n\nHit/miss key legends (Makie print PDFs): the “Share of responses” labels were cut off at the bottom; now complete.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   },
   {
@@ -1404,7 +1415,7 @@
     "text": "R3. Compact participant figure as the main figure\n\nFigure: compact participant figure (Sample, Figures page) · Changed: 24 Nov 2026\n\nCompact participant figure: print PDF at full width; now the main participant figure on the Figures page.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   },
   {
@@ -1415,7 +1426,7 @@
     "text": "R4. Feedback figures: line spacing in axis labels\n\nFigure: feedback intensity figures · Changed: 24 Nov 2026\n\nFeedback figures: two-line axis labels with normal line spacing (showtext drew the gap about 1.9 times too wide).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   },
   {
@@ -1426,7 +1437,7 @@
     "text": "R5. Proportional-odds figure: text sizes and Lato\n\nFigure: proportional-odds figure (Subjective) · Changed: 24 Nov 2026\n\nProportional-odds figure (Subjective page): text rebalanced for the display size, Lato via plot_theme().\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (6)"
+      "Requested changes (7)"
     ]
   }
 ]
