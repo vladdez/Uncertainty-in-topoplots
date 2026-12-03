@@ -18,6 +18,7 @@ project:
     - figures-wilke.md
     - fixed-figures.md
     - requested-changes.md
+    - weekly-progress.md
 
 website:
   title: "Audit"
@@ -31,6 +32,8 @@ website:
       # local reports/_site and the public docs/audit copy).
       - href: https://vladdez.github.io/Uncertainty-in-topoplots/
         text: "← Analysis site"
+      - href: weekly-progress.md
+        text: "Weekly progress"
       - section: "Statistical analysis"
         contents:
           - href: index.md
