@@ -405,9 +405,9 @@ by Strode et al. and by Correll et al.'s Value-Suppressing Uncertainty Palettes
 @strode2019operationalizing @correll2018task. The resulting bivariate topoplots are our
 original designs: we used these color-model concepts as starting points and adapted them to
 spatially continuous EEG/ERP topoplots that jointly encode signed voltage and standard
-error. Adjacent plots, uncertainty markers, and hypothetical outcome animation were also
-informed by existing visualization approaches and adapted for our study. The interval-based
-representation was suggested by participant R1 and has precedent in the three-map display
+error. Adjacent plots, uncertainty markers, and hypothetical outcome plots (HOPs) were also
+informed by existing visualization approaches and adapted for our study. The confidence
+interval plot was suggested by participant R1 and has precedent in the three-map display
 provided by `diegr` @gerslova2026diegr. We included a conventional topoplot without
 uncertainty information as a baseline.
 
@@ -428,100 +428,99 @@ combinations.
 
 == Basic topoplot
 
-The basic topoplot served as the baseline condition. It displays only the estimated EEG/ERP
-voltage amplitude using a diverging color scale, such that color encodes both the sign and
-magnitude of the signal. No information about standard error (SE) is shown.
+The basic topoplot shows only the estimated EEG/ERP voltage. A diverging color scale shows
+both the sign and the size of the signal. The map shows no standard error (SE).
+
+In our study, the basic topoplot was the baseline.
 
 == Adjacent plots
 
-The adjacent-plots design was inspired by the EEGVIS toolbox @ehinger2018eegvis. It presents
-the estimated signal and its SE in two separate topoplots. The signal map uses a diverging
-color scale to represent negative and positive voltage amplitudes, whereas the SE map uses a
-sequential color scale because SE is non-negative. This design preserves a familiar
-univariate encoding for each quantity, but requires viewers to compare corresponding spatial
-regions across the two maps.
+Adjacent plots show the signal and its SE as two topoplots side by side. The signal map uses
+a diverging color scale, because voltage can be negative or positive. The SE map uses a
+sequential color scale, because SE is never negative. Each map is easy to read on its own.
+But viewers must match the same regions across the two maps.
 
-== Bivariate color: corners
+In our study, the design was inspired by the EEGVIS toolbox @ehinger2018eegvis. The voltage
+map was on the left. The SE map was on the right, in the _viridis_ color scale. Each map had
+its own color bar (Figure~1a).
 
-The corner encoding adapts the corners model described by Strode et al.
-@strode2019operationalizing, using the TeulingFig3 four-corner, two-dimensional color legend
-@teuling2011bivariate to jointly represent signal and SE.
+== Bivariate corners
 
-The corners model is intended for analyses that emphasize extreme combinations of two
-variables while de-emphasizing intermediate values @strode2019operationalizing. This makes
-it suitable for our study tasks, in which viewers must locate and compare regions combining
-strongly positive or negative voltage with low or high uncertainty. Strode et al. add two
-cautions @strode2019operationalizing. First, readers of a corners map may need to look at
-the legend more often. Second, the authors could not build a $4 times 4$ palette with
-clearly distinct colors, so they used a $3 times 3$ grid. Our $5 times 5$ grid therefore
-makes the colors harder to tell apart.
+The corners model of Strode et al. shows two variables in one color
+@strode2019operationalizing. Each corner of the two-dimensional legend has its own hue. So
+the four extreme combinations of the two variables stand out, and middle values fade. The
+model suits analyses that focus on such extremes. Strode et al. give two warnings
+@strode2019operationalizing. First, readers may need to check the legend more often. Second,
+the authors could not build a $4 times 4$ palette with clearly distinct colors. They used a
+$3 times 3$ grid instead.
 
-We selected this palette because Bernard et al. rated it in the top category for elementary
+In our study, the two variables were voltage and SE. Our tasks asked viewers to find and
+compare regions with strong positive or negative voltage and low or high SE. The corners
+model fits such tasks. We used the TeulingFig3 four-corner palette @teuling2011bivariate.
+Our $5 times 5$ grid makes its colors harder to tell apart than a $3 times 3$ grid. We chose
+this palette because Bernard et al. rated it in the top category for three tasks: elementary
 localization and identification (ER1), equal visual importance (ER2), and elementary
-comparison (ER3) in their task-based evaluation @bernard2015colormaps. This rating holds for
-black backgrounds. On white backgrounds, they did not rate it as suitable for ER1 and ER3.
-Our stimuli used a white background, as most EEG publications do. We expect the background
-to matter little here: inside a filled topoplot, most colors border other colors, and the
-background touches only the outer rim of the head. Its corners use distinct hues so that the
-four joint extrema can be identified and compared. We further adjusted the palette to
-improve separation between neighboring combinations, following the broader warning that
-blue--violet mixtures in bivariate maps can be difficult to distinguish
-@strode2019operationalizing. Hatched legend cells mark combinations absent from the
-displayed topoplot.
+comparison (ER3) @bernard2015colormaps. This rating holds on black backgrounds. On white
+backgrounds, they did not rate it as suitable for ER1 and ER3. Our stimuli used a white
+background, as most EEG publications do. We expect the background to matter little. Inside a
+filled topoplot, most colors border other colors. The background touches only the rim of the
+head. We also adjusted the palette so that neighboring colors differ more. Strode et al.
+warn that blue--violet mixtures are hard to tell apart @strode2019operationalizing. Hatched
+legend cells mark combinations that do not occur in the map (Figure~1b).
 
-== Bivariate color: range
+== Bivariate range
 
-The range encoding adapts the range model described by Strode et al.
-@strode2019operationalizing while retaining the familiar cool-to-warm diverging organization
-of conventional EEG/ERP topoplots.
+The range model of Strode et al. shows how one variable varies within the levels of another
+@strode2019operationalizing.
 
-The range model is intended for analyses in which viewers examine the range of one variable
-within levels or categories of another @strode2019operationalizing. In our application, it
-supports assessing how SE varies within regions of positive or negative voltage while
-preserving the spatial signal pattern needed for comparison.
-
-Voltage is represented along a diverging color dimension, with cool and warm hues indicating
-opposite polarities. SE is encoded along the second dimension by progressively increasing
-lightness and decreasing chroma while approximately preserving the hue associated with each
-voltage level. Consequently, regions with greater uncertainty appear lighter and less
-saturated, while the underlying color identity of the voltage remains recognizable. As in
-the corners design, hatched legend cells indicate color combinations absent from the
-displayed topoplot.
-
-== Interval-based representation
-
-The interval-based condition uses three adjacent maps showing the estimated mean, the mean
-minus one SE, and the mean plus one SE. In our implementation, the bounds indicate
-$plus.minus$ one SE rather than a 95% confidence interval. Viewers compare the spatial
-voltage distribution across the three maps: larger differences indicate greater SE, while
-smaller differences indicate more precise estimates.
-
-This visualization has precedents in both EEG and fMRI. For EEG, the R package `diegr`
-provides a `plot_topo_mean()` function that uses adjacent topographic maps of the mean and
-its lower and upper confidence bounds @gerslova2026diegr. For fMRI, Engel and Burton
-proposed an analogous three-map representation showing an estimated activation map together
-with its lower and upper confidence bounds @engel2013confidence.
-
+In our study, voltage set the hue, from cool (negative) to warm (positive), as in a usual
+EEG/ERP topoplot. SE set the lightness and chroma. The higher the SE, the lighter and paler
+the color. The hue stayed about the same, so the voltage stayed recognizable. Viewers can
+thus see how SE varies within positive and negative regions, and the spatial pattern stays
+readable. As in the corners design, hatched legend cells mark combinations that do not occur
+in the map (Figure~1c).
 
 == Uncertainty markers
 
-The uncertainty-marker design overlays spatial markers on the voltage topoplot and maps SE
-to marker size. Larger markers indicate higher SE and smaller markers indicate lower SE.
-This separates the visual channels used for the two quantities: color represents the
-estimated signal, while size represents uncertainty.
+Uncertainty markers are drawn on top of the voltage topoplot. Marker size shows SE: larger
+markers mean higher SE. So each quantity has its own visual channel: color shows the signal,
+and size shows the uncertainty. Size is an established channel for uncertainty
+@maceachren1992visualizing @brodlie2012review.
 
-Marker size is an established visual channel for quantitative uncertainty
-@maceachren1992visualizing @brodlie2012review. We included this condition to examine how an
-added size encoding affects reading of the underlying voltage pattern and its uncertainty.
+In our study, each electrode had an open black ring. The ring diameter grew linearly from
+the smallest to the largest SE of each map. A legend gave the SE for five ring sizes
+(Figure~1d). We included this design to test how an added size channel affects reading the
+voltage pattern and its uncertainty.
 
-== Hypothetical outcome animation
+== Confidence interval plot
 
-This condition adapts the hypothetical-outcome approach of Hullman et al. to spatial EEG/ERP
-data @hullman2015hypothetical. We generated a finite sequence of plausible topoplots from
-the estimated signal and its SE and displayed them as an animation with a stable visual
-mapping across frames. Each frame depicts one hypothetical outcome, not a successive point
-in time. Regions that remain visually similar across frames are comparatively stable,
-whereas regions that vary strongly indicate greater uncertainty.
+A confidence interval plot shows the estimate and the lower and upper bounds of an interval
+around it. Each is a separate map. The interval can have any width. For a 95% confidence
+interval, the bounds lie about 1.96 SE below and above the estimate. Viewers compare the
+maps. Large differences mean high SE. Small differences mean a precise estimate.
+
+This design has precedents in EEG and fMRI. For EEG, the R package `diegr` has a
+`plot_topo_mean()` function. It shows maps of the mean and of its lower and upper confidence
+bounds side by side @gerslova2026diegr. For fMRI, Engel and Burton proposed a similar
+display with three maps: the estimated activation and its lower and upper confidence bounds
+@engel2013confidence.
+
+In our study, the bounds were the mean minus one SE and the mean plus one SE. This is a 68%
+confidence interval. The three maps formed a triangle: the mean on top, the two bounds below
+(Figure~1e). All three maps shared one color scale.
+
+== Hypothetical outcome plot (HOP)
+
+Hypothetical outcome plots (HOPs) show uncertainty as a sequence of frames
+@hullman2015hypothetical. Each frame shows one plausible outcome, given the estimate and its
+uncertainty. The frames are not points in time. The color scale stays the same across
+frames. Regions that look alike in every frame are stable. Regions that change a lot are
+uncertain.
+
+In our study, we adapted HOPs to topoplots. We generated 20 outcomes. In each, the voltage
+at every electrode was drawn independently from a normal distribution with the estimated
+mean and SE. The animation blended smoothly from one outcome to the next. All frames shared
+one color scale. Figure~1f shows a single frame.
 
 = Quantitative User Study
 
