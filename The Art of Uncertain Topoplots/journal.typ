@@ -389,7 +389,7 @@ the tasks in the quantitative study.
 
 Participants also proposed possible uncertainty representations. For example, R1 suggested
 showing three topoplots representing an uncertainty interval together with the estimate.
-This suggestion helped motivate the inclusion of an interval-based representation with
+This suggestion helped motivate the inclusion of the confidence interval plot, a design with
 precedent in EEG visualization. We combined these interview-derived requirements with
 existing visualization approaches to construct the design pool evaluated in the subsequent
 study.
