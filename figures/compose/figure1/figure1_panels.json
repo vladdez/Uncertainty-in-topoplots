@@ -2,11 +2,11 @@
   "width": 644.00,
   "height": 280.00,
   "panels": [
-    {"label": "(a) Adjacent plots", "x": 20.49, "y": 35.70, "w": 153.72, "h": 71.03},
-    {"label": "(b) Bivariate corners", "x": 257.09, "y": 36.82, "w": 130.11, "h": 71.31},
-    {"label": "(c) Bivariate range", "x": 466.81, "y": 36.82, "w": 129.83, "h": 71.31},
-    {"label": "(d) Uncertainty markers", "x": 37.85, "y": 177.57, "w": 143.83, "h": 73.17},
-    {"label": "(e) Confidence interval plot", "x": 256.81, "y": 177.47, "w": 153.35, "h": 78.59},
-    {"label": "(f) Hypothetical outcome plot", "x": 472.41, "y": 175.14, "w": 151.20, "h": 81.67}
+    {"label": "(a) Adjacent plots", "x": 15.91, "y": 35.14, "w": 154.37, "h": 70.75},
+    {"label": "(b) Bivariate corners", "x": 255.13, "y": 36.26, "w": 134.68, "h": 72.52},
+    {"label": "(c) Bivariate range", "x": 467.65, "y": 36.26, "w": 134.40, "h": 72.52},
+    {"label": "(d) Uncertainty markers", "x": 34.21, "y": 177.01, "w": 145.41, "h": 79.71},
+    {"label": "(e) Confidence interval plot", "x": 254.01, "y": 178.03, "w": 156.89, "h": 78.59},
+    {"label": "(f) Hypothetical outcome plot", "x": 474.09, "y": 175.70, "w": 153.16, "h": 81.67}
   ]
 }
