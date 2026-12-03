@@ -230,7 +230,7 @@ quantity can use its own color scale, allowing viewers to compare the two maps.
 _Interval-based representations_ display an estimate together with its lower and upper
 bounds. For spatial data, these bounds can be shown as separate maps alongside the estimate
 @gerslova2026diegr. Depending on the statistical method, the bounds may represent confidence
-intervals or 1 +- standard error.
+intervals or ±1 standard error.
 
 _Hypothetical outcome plots_ use animation to display samples from a modeled distribution
 @hullman2015hypothetical. For spatial data, each frame shows a possible spatial pattern,
