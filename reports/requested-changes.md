@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R8. Figure 1 (paper teaser): hatching key, minus signs, legend text](#r8) | Paper Figure 1 | 3 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames](#r7) | Paper Figure 1 | 2 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R6. Compact participant figure: own axis range per panel](#r6) | Sample, Figures page | 25 Nov 2026 |
 | [Done]{.badge .status-resolved} | [R1. Figure 1 (paper teaser): Lato, print width, labels, map size](#r1) | Paper Figure 1 | 25 Nov 2026 |
@@ -19,6 +20,28 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R8. Figure 1 (paper teaser): hatching key, minus signs, legend text {#r8}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, `individual_uncert.jl`, UnfoldMakie) · **Changed:** 3 Dec 2026
+:::
+
+**Request.** In (b) and (c), some legend cells were hatched, but nothing said what the
+hatching means. Negative numbers used a hyphen (-7.6) instead of a minus sign; the
+"Std Error" and "Voltage [µV]" titles of the (b)/(c) legends were 7 pt, the other titles
+8 pt; in the (d) size legend, "4.4" touched its ring. **Change.** A key above the (b) and
+(c) legends: one hatched cell labeled "not in map" (the hatched color combinations do not
+occur anywhere on the map). Real minus signs (−) in all tick labels and in
+"Mean − Std Error". The (b)/(c) legend titles are 8 pt. Each row of the (d) size legend is
+now as wide as the largest ring, so every value sits clear of its own ring. These are
+options for Figure 1 only; the study stimuli are unchanged.
+
+::: {layout-ncol=2}
+![Before](img/figure1-03dec-before.png){fig-alt="Figure 1 before 3 Dec 2026: hatched legend cells without a key, hyphens as minus signs"}
+
+![After](img/figure1-03dec-after.png){fig-alt="Figure 1 after: hatching key 'not in map', minus signs, 8 pt legend titles"}
+:::
 
 ## R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames {#r7}
 
@@ -44,12 +67,12 @@ stack of three numbered frames with player controls, labeled "Selected frames".
 **Original vs now.** The first version in git (22 Oct 2026, `d906640`, the same image as
 R1's first "before") next to the current figure. Between them: Lato at the print width,
 labels and map sizes (R1, 24–25 Nov), (a)–(f) part labels and matching SE labels
-(1 Dec), and this entry.
+(1 Dec), this entry, and the hatching key and typography (R8, 3 Dec).
 
 ::: {layout-ncol=2}
 ![Original (22 Oct 2026)](img/figure1-teaser-before.png){fig-alt="Figure 1 as first committed on 22 Oct 2026"}
 
-![Now (3 Dec 2026)](img/figure1-02dec-after.png){fig-alt="Figure 1 now, assembled in Typst"}
+![Now (3 Dec 2026)](img/figure1-03dec-after.png){fig-alt="Figure 1 now, with the hatching key (R8)"}
 :::
 
 ## R6. Compact participant figure: own axis range per panel {#r6}
