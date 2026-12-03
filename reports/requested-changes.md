@@ -41,6 +41,17 @@ stack of three numbered frames with player controls, labeled "Selected frames".
 ![After](img/figure1-02dec-after.png){fig-alt="Figure 1 assembled in Typst with the new design names and HOP frames, after"}
 :::
 
+**Original vs now.** The first version in git (22 Oct 2026, `d906640`, the same image as
+R1's first "before") next to the current figure. Between them: Lato at the print width,
+labels and map sizes (R1, 24–25 Nov), (a)–(f) part labels and matching SE labels
+(1 Dec), and this entry.
+
+::: {layout-ncol=2}
+![Original (22 Oct 2026)](img/figure1-teaser-before.png){fig-alt="Figure 1 as first committed on 22 Oct 2026"}
+
+![Now (3 Dec 2026)](img/figure1-02dec-after.png){fig-alt="Figure 1 now, assembled in Typst"}
+:::
+
 ## R6. Compact participant figure: own axis range per panel {#r6}
 
 ::: {.finding-meta .sev-low .status-resolved}
