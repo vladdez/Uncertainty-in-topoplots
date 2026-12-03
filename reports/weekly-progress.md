@@ -3,14 +3,12 @@ title: "Weekly progress"
 subtitle: "What was done each week and what needs a decision"
 ---
 
-Newest week first. Each week lists the main results, then the open questions for the
-supervisor meeting.
-
 ## 25 Nov – 2 Dec 2026 {#w-2026-12-02}
 
 **In short.** The manuscript is now a complete draft (all sections written), the
 supplement is filled and numbered automatically, and the data were refreshed to
-N = 153. With the new data no comparison with the basic topoplot is significant.
+N = 153. With the new data, no visualization was more accurate than the basic topoplot
+(Task 1, Task 2 score, hits).
 
 ### Manuscript (journal.typ)
 
@@ -64,7 +62,7 @@ N = 153. With the new data no comparison with the basic topoplot is significant.
   (audit V1 closed), a key for the fullest cell in the feedback-matrix legend.
 - Citation audit: bibliography metadata fixed, web sources archived.
 
-### Questions for the supervisor
+### Questions
 
 1. **Abstract and Conclusion:** please read the drafts.
 2. **Missing statements:** ethics (approval or exemption; committee and number), data and
