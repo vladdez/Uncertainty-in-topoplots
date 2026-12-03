@@ -150,7 +150,7 @@
 
 **Typst:** `@correll2018task`  **DOI:** https://doi.org/10.1145/3173574.3174216
 
-**Project evidence:** [record](../evidence/correll2018task.md) · [index](../index/correll2018task.md) · [study purpose](../raw/correll2018task.md#p001-b013) · [identification experiment](../raw/correll2018task.md#p006-b006) · [prediction experiment and exclusions](../raw/correll2018task.md#p007-b008) · [limitations](../raw/correll2018task.md#p009-b002).
+**Project evidence:** [record](../evidence/correll2018task.md) · [index](../index/correll2018task.md) · [study purpose](../raw/correll2018task.md#p001-b005) · [identification experiment](../raw/correll2018task.md#p005-b003) · [Figure 6 conditions](../raw/correll2018task.md#p006-b005) · [prediction experiment and exclusions](../raw/correll2018task.md#p007-b002) · [limitations](../raw/correll2018task.md#p009-b002).
 
 - **Field:** Abstract spatial grids / Battleship-like decision game. **Evidence:** Experiments use small heatmaps and fictional ship-placement hazards rather than empirical geographic observations. **Exact locator:** P1, Identification and Prediction Experiment sections. **Status:** Direct.
 - **Data:** S — generated map values. **Evidence:** Figure 1 states a random 10×10 grid; experimental heatmaps and ship-game values are constructed task stimuli. Note that separate demonstration figures use real datasets. **Exact locator:** P1, Fig. 1; Experiment sections; Examples section. **Status:** Direct.

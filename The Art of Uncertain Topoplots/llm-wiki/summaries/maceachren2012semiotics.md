@@ -13,13 +13,15 @@ topics: ["uncertainty visualization", "geospatial visualization", "empirical eva
 
 ## Why this paper matters
 
-Develops a semiotic framework for uncertainty symbols, then tests symbol intuitiveness with 72 geographically knowledgeable participants and aggregate-uncertainty judgments with 30 participants.
+Develops a semiotic framework for uncertainty symbols (space, time and attribute crossed with accuracy, precision and trustworthiness), then tests the intuitiveness of 76 abstract and iconic point-symbol sets with 72 GIS-knowledgeable participants and their effectiveness for comparing aggregate uncertainty between two abstract map regions with 30 participants. Fuzziness, location and value were rated most intuitive while saturation was rated low; iconic symbols were slower and not consistently more accurate than abstract ones.
 
 ## Key findings
 
-- Fuzziness, location, and value were among the most intuitive ordinal uncertainty variables.
+- Among single visual variables, fuzziness, location and value were rated most intuitive for ordinal uncertainty (means above 5 of 7); arrangement, size and transparency were acceptable (means 4-5); saturation, hue, orientation and shape were rated below 4.
+- Only one direction of each good or marginal symbol set was intuitive (e.g., more fuzzy, lighter, or smaller = less certain).
+- In the aggregate-uncertainty map task, accuracy and response time differed significantly across the nine uncertainty conditions; pooled accuracy did not differ between abstract and iconic symbol sets, but iconic sets were slower overall (mean 3800 vs 3148 ms).
 - Intuitiveness and effectiveness were evaluated separately and did not reduce to a universal symbol ranking.
 
 ## Scope and cautions
 
-- Purposeful GIS-aware samples, abstract maps, and selected symbol sets limit generalization to novices and continuous scientific fields.
+- Purposeful GIS-aware samples, abstract non-interactive point-symbol displays, and simple tasks limit generalization to novices, field (continuous) data, and real analysis tasks; the authors list extension to linear or area (field) data as an open question.

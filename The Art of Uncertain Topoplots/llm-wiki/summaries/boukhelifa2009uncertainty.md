@@ -17,9 +17,9 @@ Explains the gap between enthusiasm for uncertainty visualization and its limite
 
 ## Key findings
 
-- Uncertainty displays are limited when uncertainty metadata are incomplete, inconsistent, or themselves distrusted.
-- Perceptual issues interact with social and organizational constraints, so technical encodings alone cannot ensure adoption.
+- The authors conclude that the value of uncertainty visualization is severely limited by the quality and scope of uncertainty data, by limited confidence in the data itself, and by the perceptual and cognitive confusion that depicting it can cause.
+- In the VISTA utility-mapping case, each organisation used its own confidence classification, uncertainty metadata were patchy, and blur and traffic-light depictions raised perceptual and 'uncertainty about uncertainty' problems; the authors call for attention to social and organizational factors, not only technical ones.
 
 ## Scope and cautions
 
-- A short work-in-progress paper grounded mainly in one industrial case.
+- A short CHI 2009 work-in-progress paper grounded in one industrial case (VISTA); no user evaluation or controlled study is reported.

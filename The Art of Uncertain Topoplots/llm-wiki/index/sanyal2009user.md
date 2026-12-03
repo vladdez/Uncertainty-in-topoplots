@@ -29,13 +29,21 @@ topics: ["uncertainty visualization", "empirical evaluation"]
 
 ## Evidence-linked findings
 
-- The garbled extracted abstract still identifies four methods, 27 users, and search and counting tasks. ([source passage](../raw/sanyal2009user.md#p001-b003))
-- The extracted closing discussion reports strong task dependence and comparatively consistent error-bar performance. ([source passage](../raw/sanyal2009user.md#p009-b002))
+- The (font-garbled) abstract reports four methods, 27 users, two search and two counting tasks, a significant technique x task interaction, and consistently underperforming error bars. ([source passage](../raw/sanyal2009user.md#p001-b003))
+- 36 participants in total: 3 in a trial run, 6 in a pilot, 27 in the main study (27 male, 9 female across all 36). ([source passage](../raw/sanyal2009user.md#p005-b004))
+- Each main-study participant answered 96 questions (48 on 1D, 48 on 2D), each set of 16 forming a full 4x4 technique-by-task design. ([source passage](../raw/sanyal2009user.md#p006-b002))
+- 4x4 ANOVAs showed significant technique x task interactions (1D F(9,416)=9.968; 2D F(9,416)=7.818; p<.0001); pairwise results in Tables 1-2 with Bonferroni alpha=.0083. ([source passage](../raw/sanyal2009user.md#p007-b002))
+- Conclusion: no consistent order among techniques; error bars consistently performed poorly; surface coloring worked well except for counting 2D data features. ([source passage](../raw/sanyal2009user.md#p009-b002))
 
 ## Passage map
 
 - **Abstract (font-garbled)** — Study design and result outline; use the PDF image for authoritative reading. ([raw](../raw/sanyal2009user.md#p001-b003))
-- **Closing discussion (font-garbled)** — Comparative findings; verify visually. ([raw](../raw/sanyal2009user.md#p009-b002))
+- **Study design and data generation (font-garbled)** — Synthetic 1D/2D data with random and systematic uncertainty. ([raw](../raw/sanyal2009user.md#p003-b005))
+- **Visualization techniques (font-garbled)** — The four tested encodings and display details. ([raw](../raw/sanyal2009user.md#p004-b004))
+- **Participants and tasks (font-garbled)** — Participant pool, search and counting tasks. ([raw](../raw/sanyal2009user.md#p005-b004))
+- **Pilot and main study (font-garbled)** — Free parameters and 96-question main study. ([raw](../raw/sanyal2009user.md#p006-b002))
+- **Method of analysis and results (font-garbled)** — ANOVAs and Tables 1-2; verify in the PDF. ([raw](../raw/sanyal2009user.md#p007-b002))
+- **Conclusion (font-garbled)** — Summary of findings; verify visually. ([raw](../raw/sanyal2009user.md#p009-b002))
 
 ## Related papers
 

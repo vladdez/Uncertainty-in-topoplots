@@ -6,6 +6,13 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Voice AI](../summaries/gwdgVoiceAI.md) (2024) — Service overview for privacy-oriented transcription and live captioning at GWDG.
 
+## AI assistance
+
+- [Claude Opus 5.5 Model](../summaries/anthropic2026opus55.md) (2026) — Archived Anthropic model overview page for Claude Opus 5.5.
+- [Code generation (OpenAI API guide)](../summaries/openai2026codex_api_guide.md) (2026) — Archived OpenAI code-generation guide, the earlier target of the Codex citation.
+- [Codex](../summaries/openai2026codex.md) (2026) — Archived OpenAI Codex documentation landing page.
+- [GPT-5.6 Sol Model](../summaries/openai2026gpt56sol.md) (2026) — Archived OpenAI API documentation page for GPT-5.6 Sol.
+
 ## biomolecular visualization
 
 - [Uncertainty Visualization for Biomolecular Structures: An Empirical Evaluation](../summaries/sterzik2025.md) (2025) — Expert and large-scale perceptual evaluation of uncertainty metaphors for proteins.
@@ -50,7 +57,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## empirical evaluation
 
-- [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study showing that uncertainty-encoding performance is task-dependent.
+- [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study: uncertainty-encoding performance is task-dependent; error bars underperformed.
 - [An Empirical Inquiry Concerning Human Understanding of Two-Variable Color Maps](../summaries/wainer1980colormaps.md) (1980) — Early experimental study of how readers understand two-variable color maps.
 - [Design Study Methodology: Reflections from the Trenches and the Stacks](../summaries/sedlmair2012design.md) (2012) — Nine-stage methodology and pitfalls for problem-driven visualization design studies.
 - [Empirical Studies in Information Visualization: Seven Scenarios](../summaries/lam2012seven.md) (2012) — Seven goal-centered scenarios for choosing visualization evaluation methods.
@@ -99,6 +106,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review](../summaries/tennant2025human.md) (2025) — Recent scoping review of human evidence for geospatial uncertainty displays.
 - [In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation](../summaries/hullman2019pursuit.md) (2019) — Evaluation taxonomy derived from 86 uncertainty-visualization papers.
+- [Visual comparison for information visualization](../summaries/gleicher2011visual.md) (2011) — Juxtaposition / superposition / explicit-encoding taxonomy of comparison designs, illustrated by a survey of 111 InfoVis systems.
 
 ## medical visualization
 
@@ -113,10 +121,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
 - [Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality](../summaries/allen2012data.md) (2012) — Survey and practical checklist for clearer, more honest neuroscience figures.
+- [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
 - [Spherical Splines for Scalp Potential and Current Density Mapping](../summaries/perrin1989spherical.md) (1989) — Foundational spherical-spline interpolation for EEG scalp maps and current density.
 - [The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices](../summaries/mikheev2024art.md) (2024) — Large practitioner survey of ERP visualization tools, conventions, and problems.
+- [behinger/eegvis: Initial Release (Version 0.1)](../summaries/ehinger2018eegvis_zenodo.md) (2018) — Zenodo record of EEGVIS release 0.1 (16 Jul 2018); same work as the EEGVIS GitHub README.
 - [diegr: Dynamic and Interactive EEG Graphics](../summaries/gerslova2026diegr.md) (2026) — Reference manual for interactive and animated EEG graphics in R.
 
 ## non-expert communication
@@ -141,13 +151,24 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 ## software tools
 
 - [A General Approach to Visualizing Uncertainty in Statistical Graphics](../summaries/petek2026general.md) (2026) — General uncertainty graphics via resampling and pixel-level image aggregation.
+- [Claude Opus 5.5 Model](../summaries/anthropic2026opus55.md) (2026) — Archived Anthropic model overview page for Claude Opus 5.5.
+- [Code generation (OpenAI API guide)](../summaries/openai2026codex_api_guide.md) (2026) — Archived OpenAI code-generation guide, the earlier target of the Codex citation.
+- [Codex](../summaries/openai2026codex.md) (2026) — Archived OpenAI Codex documentation landing page.
+- [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
+- [Fitting Linear Mixed-Effects Models Using lme4](../summaries/bates2015lme4.md) (2015) — Software paper for the lme4 mixed-model package in R.
+- [GPT-5.6 Sol Model](../summaries/openai2026gpt56sol.md) (2026) — Archived OpenAI API documentation page for GPT-5.6 Sol.
 - [Geovisualizing Attribute Uncertainty of Interval and Ratio Variables: A Framework and an Implementation for Vector Data](../summaries/koo2018geovisualizing.md) (2018) — Bivariate GIS framework and ArcGIS tools for vector attribute uncertainty.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
 - [Makie.jl: Flexible High-Performance Data Visualization for Julia](../summaries/danisch2021makie.md) (2021) — Architecture and capabilities of the Makie.jl visualization ecosystem.
+- [R: A Language and Environment for Statistical Computing](../summaries/rcoreteam2026r.md) (2026) — Archived R Project homepage for the R Core Team software citation.
 - [Voice AI](../summaries/gwdgVoiceAI.md) (2024) — Service overview for privacy-oriented transcription and live captioning at GWDG.
+- [behinger/eegvis: Initial Release (Version 0.1)](../summaries/ehinger2018eegvis_zenodo.md) (2018) — Zenodo record of EEGVIS release 0.1 (16 Jul 2018); same work as the EEGVIS GitHub README.
 - [diegr: Dynamic and Interactive EEG Graphics](../summaries/gerslova2026diegr.md) (2026) — Reference manual for interactive and animated EEG graphics in R.
+- [emmeans: Estimated Marginal Means, aka Least-Squares Means](../summaries/lenth2026emmeans.md) (2026) — CRAN reference manual for emmeans (archived version 2.0.5).
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
+- [glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling](../summaries/brooks2017glmmtmb.md) (2017) — Software paper for the glmmTMB mixed-model package in R.
+- [ordinal: Regression Models for Ordinal Data](../summaries/christensen2026ordinal.md) (2026) — CRAN reference manual for the ordinal package (version 2026.7-26).
 
 ## statistical graphics
 
@@ -163,6 +184,14 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Regression and Other Stories](../summaries/gelman2020regression.md) (2021) — Applied regression handbook emphasizing uncertainty, simulation, graphical model checking, and careful interpretation.
 
+## statistical methods
+
+- [Fitting Linear Mixed-Effects Models Using lme4](../summaries/bates2015lme4.md) (2015) — Software paper for the lme4 mixed-model package in R.
+- [R: A Language and Environment for Statistical Computing](../summaries/rcoreteam2026r.md) (2026) — Archived R Project homepage for the R Core Team software citation.
+- [emmeans: Estimated Marginal Means, aka Least-Squares Means](../summaries/lenth2026emmeans.md) (2026) — CRAN reference manual for emmeans (archived version 2.0.5).
+- [glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling](../summaries/brooks2017glmmtmb.md) (2017) — Software paper for the glmmTMB mixed-model package in R.
+- [ordinal: Regression Models for Ordinal Data](../summaries/christensen2026ordinal.md) (2026) — CRAN reference manual for the ordinal package (version 2026.7-26).
+
 ## temporal visualization
 
 - [Visual Encodings of Temporal Uncertainty: A Comparative User Study](../summaries/gschwandtner2016visual.md) (2016) — Task-dependent comparison of six temporal-uncertainty encodings.
@@ -175,7 +204,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [A General Approach to Visualizing Uncertainty in Statistical Graphics](../summaries/petek2026general.md) (2026) — General uncertainty graphics via resampling and pixel-level image aggregation.
 - [A Review of Uncertainty in Data Visualization](../summaries/brodlie2012review.md) (2012) — Pipeline-based review of uncertainty sources and visualization methods.
-- [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study showing that uncertainty-encoding performance is task-dependent.
+- [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study: uncertainty-encoding performance is task-dependent; error bars underperformed.
 - [Communicating Uncertainty to Policy Makers in Maps: A Systematic Scoping Review of Meaningful to Misleading Current Practice](../summaries/jain2026communicating.md) (2026) — Systematic review showing widespread omission of uncertainty from policy-facing disease maps.
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
 - [Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error](../summaries/correll2014error.md) (2014) — Experimental evidence on error-bar biases and alternative uncertainty encodings.
@@ -208,12 +237,14 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [A Survey and Task-Based Quality Assessment of Static 2D Colormaps](../summaries/bernard2015colormaps.md) (2015) — Task-based assessment of static 2D colormaps for multivariate data, excluding bivariate metric maps.
 - [Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality](../summaries/allen2012data.md) (2012) — Survey and practical checklist for clearer, more honest neuroscience figures.
+- [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [Evaluating the Impact of Binning 2D Scalar Fields](../summaries/padilla2017binning.md) (2017) — Task-dependent speed and accuracy tradeoffs for binned versus continuous scalar fields.
 - [Figures in Clinical Trial Reports: Current Practice & Scope for Improvement](../summaries/pocock2007figures.md) (2007) — Audit and concrete guidance for figures in randomized clinical-trial reports.
 - [Fundamentals of Data Visualization](../summaries/wilke2019fundamentals.md) (2019) — Practical handbook with detailed chapter indexes and evidence-linked figure-design principles.
 - [Makie.jl: Flexible High-Performance Data Visualization for Julia](../summaries/danisch2021makie.md) (2021) — Architecture and capabilities of the Makie.jl visualization ecosystem.
 - [Operationalizing Trumbo's Principles of Bivariate Choropleth Map Design](../summaries/strode2019operationalizing.md) (2020) — Purpose-driven focal models and palettes for bivariate choropleth maps.
 - [The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices](../summaries/mikheev2024art.md) (2024) — Large practitioner survey of ERP visualization tools, conventions, and problems.
+- [Visual comparison for information visualization](../summaries/gleicher2011visual.md) (2011) — Juxtaposition / superposition / explicit-encoding taxonomy of comparison designs, illustrated by a survey of 111 InfoVis systems.
 
 ## visualization history
 
@@ -225,5 +256,6 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Design Study Methodology: Reflections from the Trenches and the Stacks](../summaries/sedlmair2012design.md) (2012) — Nine-stage methodology and pitfalls for problem-driven visualization design studies.
 - [Empirical Studies in Information Visualization: Seven Scenarios](../summaries/lam2012seven.md) (2012) — Seven goal-centered scenarios for choosing visualization evaluation methods.
 - [Uncertainty Visualization: Why Might It Fail?](../summaries/boukhelifa2009uncertainty.md) (2009) — Why uncertainty visualizations fail to transfer from research into practice.
+- [Visual comparison for information visualization](../summaries/gleicher2011visual.md) (2011) — Juxtaposition / superposition / explicit-encoding taxonomy of comparison designs, illustrated by a survey of 111 InfoVis systems.
 - [Visualizing Uncertain Information](../summaries/maceachren1992visualizing.md) (1992) — Foundational framework for representing and interacting with uncertainty in GIS.
 - [Why Authors Don't Visualize Uncertainty](../summaries/hullman2020why.md) (2020) — Practitioner evidence on the social and practical causes of uncertainty omission.

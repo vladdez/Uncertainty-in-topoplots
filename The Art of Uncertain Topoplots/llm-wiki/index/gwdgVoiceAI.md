@@ -14,10 +14,10 @@ topics: ["accessibility and transcription", "software tools"]
 
 | Field | Value |
 | --- | --- |
-| Authors | Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen (GWDG) |
+| Authors | Lux, Narges |
 | Year | 2024 |
 | Type | newsletter article |
-| Venue | Academic Cloud |
+| Venue | GWDG-Nachrichten |
 | DOI | Not available |
 | Source key | gwdgVoiceAI |
 | Source file | [archived PDF](../../papers/gwdgVoiceAI.pdf) |

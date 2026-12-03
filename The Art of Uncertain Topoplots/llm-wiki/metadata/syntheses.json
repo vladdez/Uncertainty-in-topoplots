@@ -104,7 +104,7 @@
         {"paper": "wilke2019fundamentals", "claim": "wilke-audience-uncertainty", "relation": "context", "note": "Handbook synthesis distinguishes compact expert encodings from more intuitive lay formats."},
         {"paper": "bernard2015colormaps", "claim": "bernard-task-mapping", "relation": "supports", "note": "Computational assessment operationalizes task-specific palette selection."},
         {"paper": "gschwandtner2016visual", "claim": "gschwandtner-task-dependent", "relation": "supports", "note": "Six temporal encodings traded performance across boundary, duration, and probability tasks."},
-        {"paper": "greis2015investigating", "claim": "greis-preference-performance", "relation": "supports", "note": "Non-expert preference and behavioral performance diverged."},
+        {"paper": "greis2015investigating", "claim": "greis-preference-performance", "relation": "supports", "note": "Survey ratings and game performance diverged for the line chart; the most preferred representation in the game was also most often optimal."},
         {"paper": "blenkinsop200alternative", "claim": "blenkinsop-animation-task", "relation": "supports", "note": "Animation accuracy differed sharply between relative, absolute, whole-scene, and isolated-pixel judgments, with additional experience-group differences."},
         {"paper": "scholz2014uncertainty", "claim": "scholz-preference", "relation": "qualifies", "note": "Preference rankings alone do not establish decision effectiveness."},
         {"paper": "tennant2025human", "claim": "tennant-preference-divergence", "relation": "supports", "note": "Recent scoping review warns against treating preference as performance."}

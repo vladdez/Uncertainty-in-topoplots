@@ -29,13 +29,18 @@ topics: ["uncertainty visualization", "statistical graphics", "empirical evaluat
 
 ## Evidence-linked findings
 
-- The abstract reports higher accuracy with HOPs for two- and three-quantity judgments. ([source passage](../raw/hullman2015hypothetical.md#p001-b004))
+- The abstract reports higher accuracy with HOPs for two- and three-quantity judgments and similar accuracy for most single-quantity questions. ([source passage](../raw/hullman2015hypothetical.md#p001-b004))
 - All tested two-variable plots showed much lower mean absolute error with HOPs. ([source passage](../raw/hullman2015hypothetical.md#p013-b005))
+- With error bars and violin plots, mean absolute error on ordering tasks was never below 36 percentage points. ([source passage](../raw/hullman2015hypothetical.md#p017-b003))
 
 ## Passage map
 
 - **Abstract** — Technique and headline results. ([raw](../raw/hullman2015hypothetical.md#p001-b004))
+- **Methods** — Task design and conditions. ([raw](../raw/hullman2015hypothetical.md#p005-b003))
+- **Subjects** — Power analysis, recruitment, quality control, and exclusions. ([raw](../raw/hullman2015hypothetical.md#p010-b003))
 - **Study results** — Timing, interaction, and accuracy analyses. ([raw](../raw/hullman2015hypothetical.md#p012-b002))
+- **Discussion and limitations** — Interpretation and authors' limitations. ([raw](../raw/hullman2015hypothetical.md#p018-b003))
+- **Conclusion** — Summary and future work. ([raw](../raw/hullman2015hypothetical.md#p023-b003))
 
 ## Related papers
 

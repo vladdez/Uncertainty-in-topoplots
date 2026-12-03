@@ -7,7 +7,7 @@ topics: ["accessibility and transcription", "software tools"]
 
 # Voice AI
 
-**Citation:** Gesellschaft für wissenschaftliche Datenverarbeitung mbH Göttingen (GWDG) (2024)  
+**Citation:** Lux, Narges (2024)  
 **Topics:** `accessibility and transcription`, `software tools`  
 **Drill down:** [paper index](../index/gwdgVoiceAI.md) · [full extracted text](../raw/gwdgVoiceAI.md)
 

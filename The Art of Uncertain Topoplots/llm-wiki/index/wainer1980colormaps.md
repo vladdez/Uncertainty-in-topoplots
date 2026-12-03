@@ -32,6 +32,7 @@ topics: ["bivariate color maps", "empirical evaluation", "geospatial visualizati
 - Sixteen participants completed the first repeated-trials experiment. ([source passage](../raw/wainer1980colormaps.md#p009-b004))
 - Bivariate maps had a .24 mean error rate versus .08 for paired univariate maps but were answered a little faster. ([source passage](../raw/wainer1980colormaps.md#p011-b001))
 - Removing the legend sharply degraded bivariate-map performance but not univariate-map performance. ([source passage](../raw/wainer1980colormaps.md#p012-b003))
+- The authors propose alternative bivariate schemes (white instead of yellow for the lowest degree; monochrome figuration plus color saturation; two crossed monochrome figurations) whose merit must be tested empirically. ([source passage](../raw/wainer1980colormaps.md#p013-b001))
 
 ## Passage map
 

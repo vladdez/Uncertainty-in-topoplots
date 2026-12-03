@@ -13,13 +13,17 @@ topics: ["uncertainty visualization", "empirical evaluation"]
 
 ## Why this paper matters
 
-Compares error bars, uncertainty-scaled glyphs, color-mapped glyphs, and uncertainty color-mapped onto a data surface using search and counting tasks on 1D and 2D data. The central result is interaction: effectiveness depends strongly on both task and dimensionality.
+Compares four uncertainty encodings (error bars, uncertainty-scaled glyph size, glyph color, and uncertainty color-mapped onto the data surface) on synthetic 1D and 2D data with 27 participants performing two search tasks (least/most uncertain location) and two counting tasks (data/uncertainty features). Technique effects interacted significantly with task in both dimensionalities, so no consistent overall ranking emerged; error bars consistently underperformed, while surface coloring did well except for counting 2D data features.
 
 ## Key findings
 
-- Performance differences among the four methods depended on the assigned task and dataset dimensionality.
-- Error bars were comparatively consistent, whereas surface coloring performed poorly for several tested tasks.
+- Technique x task interactions were significant for both 1D and 2D data (F(9,416)=9.968 and 7.818, p<.0001), so the best encoding depended on the task; no consistent order emerged.
+- Error bars consistently underperformed (lowest mean accuracy scores) even though they took more time to answer.
+- Surface color-mapping performed well in 2D except for counting data features, where it was worse than the other three techniques; glyph size and glyph color were reasonable compromises.
+- In 1D, glyph size was best for finding least-uncertain locations, while glyph color and surface color beat glyph size for most-uncertain locations; 1D counting tasks showed no significant technique differences.
+- Accuracy was higher and responses faster for 1D than 2D data; searching for high versus low uncertainty differed significantly.
 
 ## Scope and cautions
 
 - The archived annotated PDF has a broken font encoding, making extracted text largely unreadable; verify all details in the rendered PDF.
+- Synthetic, normally distributed data only; small pilot (4 usable participants) fixed glyph and error-bar sizes; response times were not tested statistically.

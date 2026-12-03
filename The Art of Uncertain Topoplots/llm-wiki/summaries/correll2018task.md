@@ -17,9 +17,9 @@ Introduces value-suppressing uncertainty palettes (VSUPs), which allocate fewer 
 
 ## Key findings
 
-- VSUPs caused participants to weight uncertainty more strongly and avoid highly uncertain choices.
-- Superimposed maps outperformed juxtaposed maps in the identification task, and discrete bins outperformed continuous color for precise identification.
+- VSUPs made participants less likely to place tokens on very highly uncertain locations (one-sided KS test on the uncertainty distribution), but did not change average guess uncertainty and led to higher average danger than traditional bivariate maps.
+- In identification, superimposed maps outperformed juxtaposed maps (58% vs 51% accuracy) and discrete maps outperformed continuous maps (63% vs 47%); legend shape and VSUP vs standard quantization had no significant effect on identification accuracy.
 
 ## Scope and cautions
 
-- Results depend on the experimental tasks, risk framing, and chosen palette construction.
+- Results come from two 24-person crowdsourced experiments with color-only encodings, weakly correlated value and uncertainty, and a loss-framed game; the authors note VSUPs assume uncertain values should be down-weighted and are sensitive to the binning scheme.

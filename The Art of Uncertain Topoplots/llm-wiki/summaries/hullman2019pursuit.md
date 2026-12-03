@@ -13,7 +13,7 @@ topics: ["uncertainty visualization", "evaluation methodology", "literature revi
 
 ## Why this paper matters
 
-A systematic survey of 86 uncertainty-visualization evaluation papers develops a six-level taxonomy connecting uncertainty inputs, displays, judgments, decisions, and outcomes.
+A systematic survey of 86 uncertainty-visualization evaluation publications (1987–2018) develops a six-level taxonomy of evaluation decisions: behavioral targets, expected effects, evaluation goals, measures, elicitation, and analysis. Coding 372 evaluation paths, it finds a focus on comparing visualizations with Performance and Satisfaction measures and constrained inputs, and recommends decision frameworks, explanation, and validated elicitation.
 
 ## Key findings
 

@@ -18,7 +18,9 @@ Reports two experiments on Census two-variable color maps. Sixteen graduate stud
 ## Key findings
 
 - Experiment 1 produced mean error rates of .24 for bivariate maps and .08 for paired univariate maps, although bivariate responses were a little faster.
-- Without the legend, the bivariate mean error rate rose from .24 to .67 while the univariate mean remained .06.
+- Response-time differences in Experiment 1 were driven mainly by individual differences and learning across trials rather than by map type.
+- Without the legend, the bivariate mean error rate rose from .24 to .67 while the univariate mean remained .06; response time increased significantly only for bivariate maps.
+- The authors conclude that the Census Two-Variable Color Map cannot be read with acceptable accuracy at the elementary level and that its legend is very difficult to memorize, and propose alternative schemes to be tested empirically.
 
 ## Scope and cautions
 

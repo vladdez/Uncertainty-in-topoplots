@@ -29,12 +29,16 @@ topics: ["uncertainty visualization", "geospatial visualization", "visualization
 
 ## Evidence-linked findings
 
-- The abstract identifies data scope, confidence, and perceptual or cognitive confusion as limiting factors. ([source passage](../raw/boukhelifa2009uncertainty.md#p001-b003))
-- The utility case reports incompatible confidence schemes and patchy metadata across organizations. ([source passage](../raw/boukhelifa2009uncertainty.md#p005-b002))
+- The abstract concludes that uncertainty visualization is limited by the quality and scope of uncertainty data, limited confidence in the data itself, and perceptual and cognitive confusion. ([source passage](../raw/boukhelifa2009uncertainty.md#p001-b003))
+- Each utility organisation has its own confidence classification scheme, uncertainty metadata are patchy, and uncertainty information is expensive to capture and hard to validate. ([source passage](../raw/boukhelifa2009uncertainty.md#p005-b002))
+- Blur depiction raised perceptual issues (number of distinguishable levels, over-plotting, confusion with poor printing), and mapping different confidence categorizations to traffic-light colours introduces 'uncertainty about uncertainty'. ([source passage](../raw/boukhelifa2009uncertainty.md#p005-b002))
 
 ## Passage map
 
 - **Abstract** — Problem framing and conclusions. ([raw](../raw/boukhelifa2009uncertainty.md#p001-b003))
+- **Three-stage pipeline** — Provision, depiction, and usage framing of uncertainty visualization and key challenges. ([raw](../raw/boukhelifa2009uncertainty.md#p002-b002))
+- **VISTA case: provision** — Utility-record context and sources of uncertainty. ([raw](../raw/boukhelifa2009uncertainty.md#p004-b002))
+- **VISTA case: depiction and usage** — Blur and traffic-light depictions, their problems, and evaluation difficulties. ([raw](../raw/boukhelifa2009uncertainty.md#p005-b002))
 - **Reflections and outlook** — Industrial and organizational implications. ([raw](../raw/boukhelifa2009uncertainty.md#p006-b003))
 
 ## Related papers

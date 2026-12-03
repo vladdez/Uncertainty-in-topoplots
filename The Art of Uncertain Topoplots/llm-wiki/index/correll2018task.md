@@ -29,13 +29,18 @@ topics: ["uncertainty visualization", "bivariate color maps", "empirical evaluat
 
 ## Evidence-linked findings
 
-- VSUPs reduced value resolution at high uncertainty and encouraged more cautious decisions. ([source passage](../raw/correll2018task.md#p001-b013))
-- Superimposed displays achieved 58% versus 51% accuracy for juxtaposed displays in the reported task. ([source passage](../raw/correll2018task.md#p008-b002))
+- VSUPs allocate more of a visual channel to value when uncertainty is low and less when it is high; the abstract reports that VSUPs made people weight uncertainty more heavily in decision tasks. ([source passage](../raw/correll2018task.md#p001-b005))
+- Superimposed displays were more accurate than juxtaposed displays in the identification task (M=0.58 vs 0.51; F(1,166)=5.5, p=0.02). ([source passage](../raw/correll2018task.md#p005-b004))
+- VSUP users were less likely to make guesses with very high uncertainty (D=0.5, p=0.03) but chose higher average danger (M=0.32 vs 0.29); average uncertainty did not differ (F(1,61)=0.05, p=0.83). ([source passage](../raw/correll2018task.md#p007-b002))
 
 ## Passage map
 
-- **Design concept** — Motivation and palette construction. ([raw](../raw/correll2018task.md#p001-b013))
-- **Experimental results** — Decision and identification findings. ([raw](../raw/correll2018task.md#p008-b002))
+- **Abstract and design concept** — VSUP motivation, Figure 1 comparison with a standard bivariate map, and contributions. ([raw](../raw/correll2018task.md#p001-b005))
+- **Evaluation and identification experiment** — Tasks, recruitment and screening, identification design, hypotheses and results. ([raw](../raw/correll2018task.md#p005-b004))
+- **Identification conditions** — Figure 6 caption listing the 8 identification conditions. ([raw](../raw/correll2018task.md#p006-b005))
+- **Prediction experiment** — Battleship-like task, stimuli, sample, hypotheses, and uncertainty results (Figure 9). ([raw](../raw/correll2018task.md#p007-b002))
+- **Prediction results and discussion** — Danger results and discussion of juxtaposition, discretization, and risk. ([raw](../raw/correll2018task.md#p008-b002))
+- **Limitations and conclusion** — VSUP assumptions, significance-test caveat, and conclusion. ([raw](../raw/correll2018task.md#p009-b002))
 
 ## Related papers
 

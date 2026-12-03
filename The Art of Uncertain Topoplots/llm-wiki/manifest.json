@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-11-18T11:56:58+00:00",
+  "generated_at_utc": "2026-12-03T13:58:05+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -40,6 +40,28 @@
       "curated_sha256": "e545e35740ae9103c4395f08c38123a5c4f092dd9da6ddd7c2f546c6628d0bdd",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/anthropic2026opus55.pdf": {
+      "source_id": "anthropic2026opus55",
+      "sha256": "4af144fbfcb0b8e5e9a130f2663287283bf4b79e9f79f6a1ceeff147bdad38aa",
+      "bytes": 1020335,
+      "raw": "raw/anthropic2026opus55.md",
+      "pages": 13,
+      "passages": 162,
+      "format_version": 1,
+      "curated_sha256": "4af144fbfcb0b8e5e9a130f2663287283bf4b79e9f79f6a1ceeff147bdad38aa",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/bates2015lme4.pdf": {
+      "source_id": "bates2015lme4",
+      "sha256": "a9ae8934fbe46ac4c3a6d333a75c2c815f9d2ed7725d7613ddce1d5a5244bbff",
+      "bytes": 865814,
+      "raw": "raw/bates2015lme4.md",
+      "pages": 48,
+      "passages": 771,
+      "format_version": 1,
+      "curated_sha256": "a9ae8934fbe46ac4c3a6d333a75c2c815f9d2ed7725d7613ddce1d5a5244bbff",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/bernard2015colormaps.pdf": {
       "source_id": "bernard2015colormaps",
       "sha256": "e481497c01f56c8671888d901289eeb38dca9f87b8b09c6821d025193a8aa35b",
@@ -70,8 +92,8 @@
       "pages": 6,
       "passages": 23,
       "format_version": 1,
-      "curated_sha256": "f8cfae19555b629143439bc3dd8de19e71e5c32271b4720fc593fcf3cc9b2171",
-      "curation_status": "review_required"
+      "curated_sha256": "ac7c588f3f9814e48bf5f99b27fa9db8fa9f7b8bc6e95e3e08af9c855a8a1c30",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/brodlie2012review.pdf": {
       "source_id": "brodlie2012review",
@@ -84,6 +106,28 @@
       "curated_sha256": "2e8b0480888476c369d970263203d45f17db8fe1ba5c49deb93646544a52e210",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/brooks2017glmmtmb.pdf": {
+      "source_id": "brooks2017glmmtmb",
+      "sha256": "7708f39ef6548c89fa0012e2d2e527bd7e5a14dc331ec2a3584ef00697b5d681",
+      "bytes": 368740,
+      "raw": "raw/brooks2017glmmtmb.md",
+      "pages": 23,
+      "passages": 475,
+      "format_version": 1,
+      "curated_sha256": "7708f39ef6548c89fa0012e2d2e527bd7e5a14dc331ec2a3584ef00697b5d681",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/christensen2026ordinal.pdf": {
+      "source_id": "christensen2026ordinal",
+      "sha256": "afdf1605d62cfa57bac1715f66fa6ef52222a884c87a135b1ae4246ac4775b85",
+      "bytes": 253012,
+      "raw": "raw/christensen2026ordinal.md",
+      "pages": 53,
+      "passages": 680,
+      "format_version": 1,
+      "curated_sha256": "afdf1605d62cfa57bac1715f66fa6ef52222a884c87a135b1ae4246ac4775b85",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/correll2014error.pdf": {
       "source_id": "correll2014error",
       "sha256": "4496ad9c1342aeae07cb4ef4f28265c27cc680a3557fb5f5cd1f4ab6af76bf44",
@@ -92,18 +136,18 @@
       "pages": 10,
       "passages": 116,
       "format_version": 1,
-      "curated_sha256": "348e8a39f340384cfc571d8910fb7b464eaa226b736bafe1322ca4ecbb484e0d",
-      "curation_status": "review_required"
+      "curated_sha256": "4496ad9c1342aeae07cb4ef4f28265c27cc680a3557fb5f5cd1f4ab6af76bf44",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/correll2018task.pdf": {
       "source_id": "correll2018task",
-      "sha256": "068b990b59bd142a93d660019718a81493bf5d1e24ca1d1ecd88afff56ab3c65",
-      "bytes": 1312405,
+      "sha256": "cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817",
+      "bytes": 1317261,
       "raw": "raw/correll2018task.md",
       "pages": 11,
-      "passages": 105,
+      "passages": 83,
       "format_version": 1,
-      "curated_sha256": "068b990b59bd142a93d660019718a81493bf5d1e24ca1d1ecd88afff56ab3c65",
+      "curated_sha256": "cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/danisch2021makie.pdf": {
@@ -115,6 +159,28 @@
       "passages": 26,
       "format_version": 1,
       "curated_sha256": "1b57bd4b46e61388453bc43f6b1538285ae6aec22be2ff6d2c39dcfc12847f14",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/ehinger2018eegvis.pdf": {
+      "source_id": "ehinger2018eegvis",
+      "sha256": "21dc2a8519365ee42ac63ef0b8ea8558faea499775be14912275d3bf07d2cb75",
+      "bytes": 346065,
+      "raw": "raw/ehinger2018eegvis.md",
+      "pages": 3,
+      "passages": 29,
+      "format_version": 1,
+      "curated_sha256": "21dc2a8519365ee42ac63ef0b8ea8558faea499775be14912275d3bf07d2cb75",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/ehinger2018eegvis_zenodo.pdf": {
+      "source_id": "ehinger2018eegvis_zenodo",
+      "sha256": "429d858af5fd729999a7630d79cf12d781b45c610b033c36b2b0701366b4eea4",
+      "bytes": 288084,
+      "raw": "raw/ehinger2018eegvis_zenodo.md",
+      "pages": 4,
+      "passages": 69,
+      "format_version": 1,
+      "curated_sha256": "429d858af5fd729999a7630d79cf12d781b45c610b033c36b2b0701366b4eea4",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/engel2013confidence.pdf": {
@@ -161,6 +227,17 @@
       "curated_sha256": "bd5df223fa68b404c47702f8af7a1f6fe23428b22eebfc79c051606c82dd47b2",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/gleicher2011visual.pdf": {
+      "source_id": "gleicher2011visual",
+      "sha256": "f7b614bfd4386351a5013a90f60a09c772c393e82e13a2d30be0051ba04d16af",
+      "bytes": 1200450,
+      "raw": "raw/gleicher2011visual.md",
+      "pages": 21,
+      "passages": 85,
+      "format_version": 1,
+      "curated_sha256": "f7b614bfd4386351a5013a90f60a09c772c393e82e13a2d30be0051ba04d16af",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/greis2015investigating.pdf": {
       "source_id": "greis2015investigating",
       "sha256": "25abab9d9f5022fb528b6a9ada10c34bed2c1c966ae61617391e4b7a11cf8c83",
@@ -169,8 +246,8 @@
       "pages": 716,
       "passages": 3723,
       "format_version": 1,
-      "curated_sha256": "b115f2ef8fbc7c13db57fbe9a2770dec90dd14a632789b75e5b5cb25c5d9b394",
-      "curation_status": "review_required"
+      "curated_sha256": "25abab9d9f5022fb528b6a9ada10c34bed2c1c966ae61617391e4b7a11cf8c83",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/gschwandtner2016visual.pdf": {
       "source_id": "gschwandtner2016visual",
@@ -202,8 +279,8 @@
       "pages": 25,
       "passages": 125,
       "format_version": 1,
-      "curated_sha256": "48883d54a191bff3f95b5afb67d4f07b0fbb4ebfd266499b99feb4bacfd647fa",
-      "curation_status": "review_required"
+      "curated_sha256": "786fb1df2c6a6db33beedf278de4af3ae6ffdd189dd8c04041b16d3c4cafdd00",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/hullman2019pursuit.pdf": {
       "source_id": "hullman2019pursuit",
@@ -337,6 +414,17 @@
       "curated_sha256": "117c2915a5f8721830cef146fdfd8f4b3a7e1018a63495168df139fc5d511c0e",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/lenth2026emmeans.pdf": {
+      "source_id": "lenth2026emmeans",
+      "sha256": "f80101251de6207ec69f97c15d5938e2228ee9497a0e6fac32334bee6b1f57c5",
+      "bytes": 516499,
+      "raw": "raw/lenth2026emmeans.md",
+      "pages": 107,
+      "passages": 1543,
+      "format_version": 1,
+      "curated_sha256": "f80101251de6207ec69f97c15d5938e2228ee9497a0e6fac32334bee6b1f57c5",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/maceachren1992visualizing.pdf": {
       "source_id": "maceachren1992visualizing",
       "sha256": "b937baf4fdae639d45ca6d848d49c3cd61d2d90a52dda7645285a53d5c3d95b7",
@@ -345,8 +433,8 @@
       "pages": 10,
       "passages": 53,
       "format_version": 1,
-      "curated_sha256": "632e9259e9a4d3127611f320b1615333cf2cb113eef1478d543095bd66f1ea8d",
-      "curation_status": "review_required"
+      "curated_sha256": "b937baf4fdae639d45ca6d848d49c3cd61d2d90a52dda7645285a53d5c3d95b7",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/maceachren2012semiotics.pdf": {
       "source_id": "maceachren2012semiotics",
@@ -356,8 +444,8 @@
       "pages": 10,
       "passages": 39,
       "format_version": 1,
-      "curated_sha256": "b65b9223e74c54899c9487e6a90bbfa72f0dc7e85ed66ddb378523daf19b0bd9",
-      "curation_status": "review_required"
+      "curated_sha256": "91230d71dfe301ce86b24772b82aebc2ee18433e9d83413ad11590616e2629a5",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/meyer1975census.pdf": {
       "source_id": "meyer1975census",
@@ -390,6 +478,39 @@
       "passages": 65,
       "format_version": 1,
       "curated_sha256": "e378c696b49d8afc657d1343547c3e69e9cb8c29c108621b903c0c9423759ff2",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/openai2026codex.pdf": {
+      "source_id": "openai2026codex",
+      "sha256": "c058188264ac79fee5adb2eaf9c2e0064f1a1a93073e90c2683c85c5f3b3dbe2",
+      "bytes": 1010382,
+      "raw": "raw/openai2026codex.md",
+      "pages": 1,
+      "passages": 12,
+      "format_version": 1,
+      "curated_sha256": "c058188264ac79fee5adb2eaf9c2e0064f1a1a93073e90c2683c85c5f3b3dbe2",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/openai2026codex_api_guide.pdf": {
+      "source_id": "openai2026codex_api_guide",
+      "sha256": "64a8421c773f934101da891f059d3f342dd4d7f1d916bd14bb77218f4a1530a7",
+      "bytes": 188719,
+      "raw": "raw/openai2026codex_api_guide.md",
+      "pages": 1,
+      "passages": 9,
+      "format_version": 1,
+      "curated_sha256": "64a8421c773f934101da891f059d3f342dd4d7f1d916bd14bb77218f4a1530a7",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/openai2026gpt56sol.pdf": {
+      "source_id": "openai2026gpt56sol",
+      "sha256": "10c31a531ae32c6bab116164d531cf94b9d7d3a49fd0660202ef7fad615a1825",
+      "bytes": 119104,
+      "raw": "raw/openai2026gpt56sol.md",
+      "pages": 1,
+      "passages": 12,
+      "format_version": 1,
+      "curated_sha256": "10c31a531ae32c6bab116164d531cf94b9d7d3a49fd0660202ef7fad615a1825",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/padilla2017binning.pdf": {
@@ -447,13 +568,24 @@
       "curated_sha256": "9347bd95f4534823b12f1f4415286c59881ed2c1a2ca2f7491b765a1f1e376fc",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/rcoreteam2026r.pdf": {
+      "source_id": "rcoreteam2026r",
+      "sha256": "380dd24ddc01f04768c09cada98e4e095a1fd73baaa4c820d5148b5537ac6c60",
+      "bytes": 2728864,
+      "raw": "raw/rcoreteam2026r.md",
+      "pages": 3,
+      "passages": 30,
+      "format_version": 1,
+      "curated_sha256": "380dd24ddc01f04768c09cada98e4e095a1fd73baaa4c820d5148b5537ac6c60",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/README.md": {
       "source_id": "README",
-      "sha256": "ba65f5100b5d6b02117cfe3980c2dd68c8bafbf0979046bf7402d06d5b7d5b2c",
-      "bytes": 4874,
+      "sha256": "452e70d784d16d2e46bd7fd0477dfec7a39fd11397e204fe7058cbd0d1cf81ae",
+      "bytes": 7068,
       "raw": "raw/README.md",
       "pages": 1,
-      "passages": 69,
+      "passages": 95,
       "format_version": 1
     },
     "The Art of Uncertain Topoplots/papers/sanyal2009user.pdf": {
@@ -464,8 +596,8 @@
       "pages": 10,
       "passages": 39,
       "format_version": 1,
-      "curated_sha256": "3fc3c66d05d14d60451c2294c5389d9633894861d45a8273d8035a42da0e070e",
-      "curation_status": "review_required"
+      "curated_sha256": "8150ed9c832a7424c8d2003ffe0958020da18c9feb86716cfe248e479ed30096",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/scholz2014uncertainty.pdf": {
       "source_id": "scholz2014uncertainty",
@@ -475,8 +607,8 @@
       "pages": 19,
       "passages": 109,
       "format_version": 1,
-      "curated_sha256": "81129de96caf64b1eb28ff08abfe4b5d6c13dd683d33fd2ddab348c54b797548",
-      "curation_status": "review_required"
+      "curated_sha256": "79cfef3b3d46cbe88bd2a285a6b703f8e0c1085799d1988b0caeba3120145f22",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/sedlmair2012design.pdf": {
       "source_id": "sedlmair2012design",
@@ -541,8 +673,8 @@
       "pages": 14,
       "passages": 60,
       "format_version": 1,
-      "curated_sha256": "c20523dfadb1d12604b7f0432087ee8d7fcdac10f3953b196a2539caeb9adf30",
-      "curation_status": "review_required"
+      "curated_sha256": "3d2f9f89e6c995bebccaa14a11ecf78a18c56685357c2d082259e952ddb9be23",
+      "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/yanai2021current.pdf": {
       "source_id": "yanai2021current",

@@ -17,9 +17,10 @@ Introduces hypothetical outcome plots (HOPs), animations of sampled outcomes int
 
 ## Key findings
 
-- HOPs yielded much lower error for two-variable ordering-probability judgments.
-- For many single-variable questions, accuracy was similar across HOPs, error bars, and violin plots; HOPs were not uniformly superior.
+- HOPs yielded much lower error for two-variable Pr(B > A) judgments (MAE 0.09-0.13 vs 0.35-0.63 for violin plots and error bars) and for the three-variable judgment (0.14 vs 0.37 and 0.36).
+- For most single-variable questions accuracy was similar across HOPs, error bars, and violin plots; HOPs were clearly worse for estimating the mean of high-variance data and HOPs were not uniformly superior.
+- Total completion time did not differ significantly between conditions.
 
 ## Scope and cautions
 
-- Animated displays can require more viewing time and the study used specific distributional tasks with online participants.
+- Mechanical Turk sample of unknown sub-population composition; normal distributions and one fixed frame rate (400 ms); only error bars and violin plots as static comparisons; underlying-distribution rather than sampling-distribution framing.

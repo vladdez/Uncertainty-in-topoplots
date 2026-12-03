@@ -17,9 +17,10 @@ Crowdsourced experiments compare conventional error bars with distributional alt
 
 ## Key findings
 
-- Bar-based displays produced a within-the-bar bias that symmetric distributional encodings mitigated.
-- Display form affected confidence and inferential strategy, so equivalent statistics are not perceptually interchangeable.
+- In one-sample judgments, bar charts with error bars showed within-the-bar bias (outcomes inside the bar judged likelier); the bias was not significant for symmetric encodings (box, violin, gradient plots).
+- In two-sample judgments, bar-chart users predicted larger effect sizes and were more confident than users of other encodings, even for differences that were not statistically significant; moving error information to text removed the bias only at a large cost in accuracy.
+- The authors recommend gradient and violin plots over bar charts with error bars for inferential tasks, but their data did not distinguish between the two alternatives.
 
 ## Scope and cautions
 
-- The tasks use stylized statistical displays and online participants; the two alternatives were not consistently distinguishable in performance.
+- Stylized crowdsourced prediction tasks without real stakes, little qualitative/preference data, one set of design choices (color ramps, gradient opacity), and few differences between the two proposed encodings.

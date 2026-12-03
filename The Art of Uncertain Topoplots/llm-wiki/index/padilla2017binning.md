@@ -2,7 +2,7 @@
 id: "padilla2017binning"
 title: "Evaluating the Impact of Binning 2D Scalar Fields"
 year: "2017"
-keywords: ["binning", "2D scalar fields", "continuous colormap", "decision making", "accuracy", "response time"]
+keywords: ["binning", "2D scalar fields", "continuous colormap", "decision making", "accuracy", "response time", "greyscale", "CIELAB lightness", "Mechanical Turk", "topographic map", "static maps"]
 topics: ["visualization design", "empirical evaluation", "geospatial visualization"]
 ---
 
@@ -25,17 +25,21 @@ topics: ["visualization design", "empirical evaluation", "geospatial visualizati
 ## Search terms
 
 **Topics:** [`visualization design`](../catalog/topics.md#visualization-design), [`empirical evaluation`](../catalog/topics.md#empirical-evaluation), [`geospatial visualization`](../catalog/topics.md#geospatial-visualization)  
-**Keywords:** `binning`, `2D scalar fields`, `continuous colormap`, `decision making`, `accuracy`, `response time`
+**Keywords:** `binning`, `2D scalar fields`, `continuous colormap`, `decision making`, `accuracy`, `response time`, `greyscale`, `CIELAB lightness`, `Mechanical Turk`, `topographic map`, `static maps`
 
 ## Evidence-linked findings
 
 - The abstract reports faster continuous encodings without an accuracy advantage. ([source passage](../raw/padilla2017binning.md#p001-b004))
 - The implications recommend binning for accuracy and continuous encoding for speed. ([source passage](../raw/padilla2017binning.md#p009-b003))
+- Several tasks (Compare/Rank Heights, steepness tasks, Average Height) showed no accuracy effect of binning. ([source passage](../raw/padilla2017binning.md#p005-b010))
+- Continuous encoding was faster in 8 of 12 tasks; 40 m binning was least accurate in Average Height Comparison. ([source passage](../raw/padilla2017binning.md#p007-b005))
 
 ## Passage map
 
 - **Abstract** — Study question and result pattern. ([raw](../raw/padilla2017binning.md#p001-b004))
 - **Implications** — Speed–accuracy guidance and working-memory caveat. ([raw](../raw/padilla2017binning.md#p009-b003))
+- **Tasks** — Twelve tasks from lookup to multistep combination. ([raw](../raw/padilla2017binning.md#p004-b002))
+- **Per-task results** — Accuracy statistics per task, time and confidence tables. ([raw](../raw/padilla2017binning.md#p005-b010))
 
 ## Related papers
 

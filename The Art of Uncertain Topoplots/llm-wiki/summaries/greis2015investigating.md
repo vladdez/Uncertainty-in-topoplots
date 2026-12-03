@@ -17,9 +17,9 @@ Compares twelve weather-uncertainty representations in a 90-person survey and fo
 
 ## Key findings
 
-- More uncertainty information did not automatically improve subjective judgments or decisions.
-- Preference and decision performance did not align consistently.
+- Survey ratings (N=90) differed significantly among the 12 representations but did not correlate with the degree of uncertainty information shown (decision support rho=0.048).
+- In the game (N=12), the probability density function gave the most optimal decisions (69% of rounds) and was preferred by 8 of 12 players, while the survey's top-rated line chart with confidence interval gave the fewest (57%); expected values alone gave 60%. No inferential test is reported for the game.
 
 ## Scope and cautions
 
-- The experiment had only 12 participants and used one simplified farming-game scenario; the PDF contains full conference proceedings.
+- The experiment had only 12 participants and used one simplified farming-game scenario; game results are descriptive percentages; the PDF contains full conference proceedings.

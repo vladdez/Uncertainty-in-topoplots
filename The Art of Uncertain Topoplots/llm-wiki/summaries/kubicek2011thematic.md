@@ -13,7 +13,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "empirical eva
 
 ## Why this paper matters
 
-Compares basic methods for displaying uncertainty in thematic soil maps through user tasks involving value, uncertainty, and their combination. The results stress that relative performance changes with task and that learning or ordering effects can influence apparent intuitiveness.
+Compares basic methods for displaying uncertainty in thematic soil maps through user tasks involving value, uncertainty, and their combination. The results stress that relative performance changes with task and that learning or ordering effects (earlier exposure to whitening in the intuitiveness task) may have favoured whitening.
 
 ## Key findings
 
@@ -23,3 +23,4 @@ Compares basic methods for displaying uncertainty in thematic soil maps through 
 ## Scope and cautions
 
 - The archived PDF text begins with publisher front matter and has imperfect multi-column extraction; consult the rendered PDF for exact tables and stimuli.
+- Few items per task, fixed method order, and mostly unreported test statistics; the intuitiveness result was not statistically significant.

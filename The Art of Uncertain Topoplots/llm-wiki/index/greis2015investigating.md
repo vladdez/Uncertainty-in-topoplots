@@ -29,14 +29,18 @@ topics: ["uncertainty visualization", "non-expert communication", "decision maki
 
 ## Evidence-linked findings
 
-- The survey included 90 respondents and the game experiment 12 participants. ([source passage](../raw/greis2015investigating.md#p290-b003))
+- The online survey had 90 respondents (36 female, 54 male; age 18-82, mean 31). ([source passage](../raw/greis2015investigating.md#p290-b003))
+- The game experiment had 12 participants; optimal decisions in 69% (PDF), 64% (histogram bars), 60% (expected values), and 57% (line chart with CI) of 442 analysed rounds. ([source passage](../raw/greis2015investigating.md#p292-b002))
 - The authors explicitly qualify the small experiment. ([source passage](../raw/greis2015investigating.md#p293-b002))
 
 ## Passage map
 
 - **Article abstract** — Questions and studies. ([raw](../raw/greis2015investigating.md#p286-b004))
+- **Representations** — Twelve representations and their degree of uncertainty information (Fig. 1, Table 1). ([raw](../raw/greis2015investigating.md#p290-b002))
 - **Survey sample** — Participant details. ([raw](../raw/greis2015investigating.md#p290-b003))
-- **Experiment and conclusion** — Behavioral results and limits. ([raw](../raw/greis2015investigating.md#p292-b002))
+- **Survey results** — Ratings (Table 2) and correlations (Table 3). ([raw](../raw/greis2015investigating.md#p290-b004))
+- **Experiment** — Farming game, sample, and decision results. ([raw](../raw/greis2015investigating.md#p292-b002))
+- **Discussion and conclusion** — Interpretation and limits. ([raw](../raw/greis2015investigating.md#p292-b004))
 
 ## Related papers
 

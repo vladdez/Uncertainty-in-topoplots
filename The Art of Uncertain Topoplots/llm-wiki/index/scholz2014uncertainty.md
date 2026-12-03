@@ -29,12 +29,19 @@ topics: ["uncertainty visualization", "bivariate maps", "decision making"]
 
 ## Evidence-linked findings
 
-- Mean preference ranks were fuzziness 3.35, lightness 2.97, transparency 2.38, and shape 1.30. ([source passage](../raw/scholz2014uncertainty.md#p007-b004))
+- 72 undergraduates took the survey; 28 experienced GIS users and 32 GIS novices were analyzed, 12 with one or two GIS classes excluded. ([source passage](../raw/scholz2014uncertainty.md#p005-b002))
+- Fuzzier (92%), lighter (85%), more angular (66%) and more transparent (68%) symbols were associated with high uncertainty. ([source passage](../raw/scholz2014uncertainty.md#p006-b006))
+- Mean preference scores (4 = most preferred) were fuzziness 3.35, lightness 2.97, transparency 2.38, and shape 1.30. ([source passage](../raw/scholz2014uncertainty.md#p007-b004))
+- About 82% judged the places equal without uncertainty and about 70% chose the less uncertain place with uncertainty; GIS-group difference not significant. ([source passage](../raw/scholz2014uncertainty.md#p008-b005))
+- About 95% found uncertainty information helpful and 92% would use it. ([source passage](../raw/scholz2014uncertainty.md#p009-b004))
 
 ## Passage map
 
-- **Method** — Survey design and tasks. ([raw](../raw/scholz2014uncertainty.md#p004-b002))
+- **Method** — Maps, survey design and participants. ([raw](../raw/scholz2014uncertainty.md#p004-b002))
+- **Analysis methods** — Preference scoring, Kendall's W, chi-square tests. ([raw](../raw/scholz2014uncertainty.md#p005-b004))
+- **Visualization of uncertainty** — Direction agreement and preference results. ([raw](../raw/scholz2014uncertainty.md#p006-b006))
 - **Preference results** — Valid rankings and means. ([raw](../raw/scholz2014uncertainty.md#p007-b004))
+- **Uncertainty and decision making** — Decision task, Tables 2-4. ([raw](../raw/scholz2014uncertainty.md#p008-b005))
 - **Conclusions** — Interpretation and qualifications. ([raw](../raw/scholz2014uncertainty.md#p010-b003))
 
 ## Related papers
