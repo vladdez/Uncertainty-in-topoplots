@@ -420,9 +420,9 @@ possible, to maintain visual consistency across designs. We used discrete (binne
 colormaps, motivated by Padilla et al.'s study of grayscale 2D scalar fields
 @padilla2017binning, which found improved accuracy for value lookup and highest-point
 identification under some binning conditions, while continuous encodings were often faster.
-For univariate voltage maps, we quantized _RdBu_ into 10 colors. Both bivariate designs used
-a $5 times 5$ grid, with five bins each for voltage and standard error, yielding 25 color
-combinations.
+For univariate voltage maps, we quantized _RdBu_ into 10 colors; the basic topoplot used
+_RdYlBu_, also quantized into 10 colors. Both bivariate designs used a $5 times 5$ grid,
+with five bins each for voltage and standard error, yielding 25 color combinations.
 
 == Basic topoplot
 
