@@ -520,7 +520,7 @@ uncertain.
 In our study, we adapted HOPs to topoplots. We generated 20 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
 mean and SE. The animation blended smoothly from one outcome to the next. All frames shared
-one color scale. Figure~1f shows a single frame.
+one color scale. Figure~1f shows the first three frames, the initial frame in front.
 
 = Quantitative User Study
 
