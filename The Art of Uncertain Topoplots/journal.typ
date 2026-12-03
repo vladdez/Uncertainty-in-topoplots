@@ -360,8 +360,6 @@ Audio recordings were transcribed using Voice AI, the speech-to-text service pro
 through the Academic Cloud/GWDG @gwdgVoiceAI. Transcripts were anonymized before analysis
 and publication.
 
-// TODO: Report ethics approval or exemption, as applicable.
-
 == Analysis and Implications for the Visualization Design
 
 The interviews were analyzed using a structured qualitative content-analysis approach.
@@ -584,8 +582,6 @@ analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed =
 conclusion changed] else [#nr.quality_n_changed of #nr.quality_n_contrasts comparisons
 changed] (#sref("sec:quality-checks") and #sref("tab:quality-summary") of the supplementary
 material).
-
-// TODO: Report ethics approval or exemption (consent procedure: see Procedure).
 
 == Stimuli
 
@@ -1116,6 +1112,11 @@ displays in real analysis workflows.
 
 Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) --
 Project-ID 251654672 -- TRR 161.
+
+#heading(numbering: none)[Ethics Statement]
+
+The study was approved by the local ethics committee of the University of Stuttgart
+(approved on 27 November 2025). Participants gave written informed consent.
 
 #heading(numbering: none)[Declaration of Competing Interests]
 
