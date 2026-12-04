@@ -1360,7 +1360,40 @@
     "text": "Changes you asked for while the figures were reviewed. They have no V number because the Wilke review did not list them; review findings that were fixed are on Fixed figures. Newest first; each entry shows the figure before and after.",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r11",
+    "href": "requested-changes.html#r11",
+    "title": "Requested changes",
+    "section": "R11. Figure 1 (paper teaser): larger maps in (e)",
+    "text": "R11. Figure 1 (paper teaser): larger maps in (e)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The three maps of the confidence interval plot in (e) were small next to the other panels; make them slightly larger without the heads colliding or sitting too close. Change. The (e) maps have a fixed size, and the heads are 37.2 pt wide instead of 32.6 pt (14% larger). The heads do not touch: 10 pt between the top head and each lower head (was 13.8 pt), 39.5 pt between the two lower heads, so their labels keep their room. The figure is 3 pt taller (195 pt); the paper still has 11 pages. Figure 1 only; the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (11)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r10",
+    "href": "requested-changes.html#r10",
+    "title": "Requested changes",
+    "section": "R10. Figure 1 (paper teaser): thinner head outlines and contour lines",
+    "text": "R10. Figure 1 (paper teaser): thinner head outlines and contour lines\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The lines in Figure 1 were too thick (all of them except the marker rings). Change. Head outlines, ears and noses (all twelve heads) from 0.84 pt to 0.5 pt; contour lines in (b), (c), (e) and (f) from 0.28 pt to 0.2 pt. The marker rings in (d) keep their widths, which show the standard error, as do the hatching, the bivariate legend grid and the frames in (f). Figure 1 only (f1_thin_lines!); the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (11)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r9",
+    "href": "requested-changes.html#r9",
+    "title": "Requested changes",
+    "section": "R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines",
+    "text": "R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines\n\nFigure: paper Figure 3b (figures/print/example_task2_panel.pdf, journal.typ) · Changed: 4 Dec 2026\n\nRequest. Figure 3b showed the response grid with one region greyed out, but nothing showed that participants answer by clicking a region; (b) left a large white space under it; the grid stood far from the maps; and the grid looked low-resolution. Change.\n\nA mouse pointer (white arrow with a black outline, about 11 pt tall in the paper) is drawn on the panel, its tip on the selected grey region.\nThe two panels’ widths follow their shapes (columns 1.676 : 2.167 instead of 1 : 1), so both are equally tall and (b) has no white space under it; (b) is about 20% larger.\nThe grid was moved left: 4 pt from the colour bar label instead of 13 pt.\nThe grid was vector all along, but its lines were hairlines (borders 0.16 pt in the paper), which viewers draw jagged and print nearly invisible. Borders are now about 0.4 pt and the head outline about 0.6 pt.\n\nAll are edits of the cropped panel PDF (vector; the maps keep their resolution). The survey screenshot has none of them, so re-cutting the panel from the screenshot undoes them (noted in a comment above the figure in journal.typ).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (11)"
     ]
   },
   {
@@ -1371,7 +1404,7 @@
     "text": "R8. Figure 1 (paper teaser): hatching key, minus signs, legend text\n\nFigure: paper Figure 1 (make_figure1.jl, individual_uncert.jl, UnfoldMakie) · Changed: 3 Dec 2026\n\nRequest. In (b) and (c), some legend cells were hatched, but nothing said what the hatching means. Negative numbers used a hyphen (-7.6) instead of a minus sign; the “Std Error” and “Voltage [µV]” titles of the (b)/(c) legends were 7 pt, the other titles 8 pt; in the (d) size legend, “4.4” touched its ring. Change. A key above the (b) and (c) legends: one hatched cell labeled “not in map” (the hatched color combinations do not occur anywhere on the map). Real minus signs (−) in all tick labels and in “Mean − Std Error”. The (b)/(c) legend titles are 8 pt. Each row of the (d) size legend is now as wide as the largest ring, so every value sits clear of its own ring. These are options for Figure 1 only; the study stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1382,7 +1415,7 @@
     "text": "R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie; figures/compose/figure1.typ) · Changed: 2 Dec 2026\n\nRequest. The Makie layout left an empty strip at the bottom and empty space right of (c); (f) showed a single frame of the hypothetical outcome plot labeled “Std Error”; the panel titles did not match the design names in the text. Change. Julia now draws the six panels without labels and writes each panel’s box; scripts/compose-figure1.ps1 assembles them in Typst on the 504 pt page with the labels (panels centered in their columns, no empty strip). Panel titles use the paper’s names (Adjacent plots, Uncertainty markers, Confidence interval plot, Hypothetical outcome plot). (f) shows a stack of three numbered frames with player controls, labeled “Selected frames”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nOriginal vs now. The first version in git (22 Oct 2026, d906640, the same image as R1’s first “before”) next to the current figure. Between them: Lato at the print width, labels and map sizes (R1, 24–25 Nov), (a)–(f) part labels and matching SE labels (1 Dec), this entry, and the hatching key and typography (R8, 3 Dec).\n\n\n\n\n\n\nOriginal (22 Oct 2026)\n\n\n\n\n\n\n\nNow (3 Dec 2026)",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1393,7 +1426,7 @@
     "text": "R6. Compact participant figure: own axis range per panel\n\nFigure: compact participant figure (Sample, Figures page, print PDF) · Changed: 25 Nov 2026\n\nRequest. The country panel wasted most of its width on a 0–100% axis (largest bar 24%). Change. Country (B) now ends at 40% and software (C) at 75% (largest bar 63%); panel A keeps 0–100%. The panels answer different questions (country sums to 100%, software allows several answers), so a shared axis gave no comparison worth the space. The caption states the two ranges. Also applies to the text-label tab.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1404,7 +1437,7 @@
     "text": "R1. Figure 1 (paper teaser): Lato, print width, labels, map size\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 24–25 Nov 2026 · Three passes, newest first\n\nThird pass (25 Nov 2026): the second pass made room for the lifted labels by adding vertical space, which shrank the maps in row 2 (D and F) and pushed the three heads in E into each other. The original spacing is back, so the maps have their original size and E its original spacing. The labels now take no layout space: row 1’s labels sit in the top margin, row 2’s in the empty band below row 1’s colour bars, still on one line per row and clear of the noses and electrode markers.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nSecond pass (25 Nov 2026): panel labels on one line per row (anchored to the top of each panel’s slot) and lifted clear of the topoplots (“A. Adjacent” no longer touches the nose, “D. Marker size change” clears the electrode markers); more space between the marker legend and the head and between each value and the next marker; standard-error values with one decimal (2.0 … 4.4) in the legend and on the colour bar, whose 4.4 end tick was missing.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nFirst pass (24 Nov 2026): regenerated in Lato at the print width (504 pt, 7–9 pt text) by a separate driver, make_figure1.jl, from the same data (P3, subject 8, 129 ms, condition 1; checked against all four colour bars of the old figure).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1415,7 +1448,7 @@
     "text": "R2. Hit/miss key legends cut off\n\nFigure: hit/miss print PDFs (Makie) · Changed: 24 Nov 2026\n\nHit/miss key legends (Makie print PDFs): the “Share of responses” labels were cut off at the bottom; now complete.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1426,7 +1459,7 @@
     "text": "R3. Compact participant figure as the main figure\n\nFigure: compact participant figure (Sample, Figures page) · Changed: 24 Nov 2026\n\nCompact participant figure: print PDF at full width; now the main participant figure on the Figures page.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1437,7 +1470,7 @@
     "text": "R4. Feedback figures: line spacing in axis labels\n\nFigure: feedback intensity figures · Changed: 24 Nov 2026\n\nFeedback figures: two-line axis labels with normal line spacing (showtext drew the gap about 1.9 times too wide).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   },
   {
@@ -1448,7 +1481,7 @@
     "text": "R5. Proportional-odds figure: text sizes and Lato\n\nFigure: proportional-odds figure (Subjective) · Changed: 24 Nov 2026\n\nProportional-odds figure (Subjective page): text rebalanced for the display size, Lato via plot_theme().\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (8)"
+      "Requested changes (11)"
     ]
   }
 ]

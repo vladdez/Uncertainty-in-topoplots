@@ -10,6 +10,9 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R11. Figure 1 (paper teaser): larger maps in (e)](#r11) | Paper Figure 1 | 4 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R10. Figure 1 (paper teaser): thinner head outlines and contour lines](#r10) | Paper Figure 1 | 4 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines](#r9) | Paper Figure 3 | 4 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R8. Figure 1 (paper teaser): hatching key, minus signs, legend text](#r8) | Paper Figure 1 | 3 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames](#r7) | Paper Figure 1 | 2 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R6. Compact participant figure: own axis range per panel](#r6) | Sample, Figures page | 25 Nov 2026 |
@@ -20,6 +23,74 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R11. Figure 1 (paper teaser): larger maps in (e) {#r11}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, UnfoldMakie) · **Changed:** 4 Dec 2026
+:::
+
+**Request.** The three maps of the confidence interval plot in (e) were small next to
+the other panels; make them slightly larger without the heads colliding or sitting too
+close. **Change.** The (e) maps have a fixed size, and the heads are 37.2 pt wide instead
+of 32.6 pt (14% larger). The heads do not touch: 10 pt between the top head and each lower
+head (was 13.8 pt), 39.5 pt between the two lower heads, so their labels keep their room.
+The figure is 3 pt taller (195 pt); the paper still has 11 pages. Figure 1 only; the
+stimuli are unchanged.
+
+::: {layout-ncol=2}
+![Before](img/figure1-04dec-e-before.png){fig-alt="Figure 1 before: smaller maps in (e)"}
+
+![After](img/figure1-04dec-e-after.png){fig-alt="Figure 1 after: (e) maps 14% larger, heads not touching"}
+:::
+
+## R10. Figure 1 (paper teaser): thinner head outlines and contour lines {#r10}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, UnfoldMakie) · **Changed:** 4 Dec 2026
+:::
+
+**Request.** The lines in Figure 1 were too thick (all of them except the marker rings).
+**Change.** Head outlines, ears and noses (all twelve heads) from 0.84 pt to 0.5 pt;
+contour lines in (b), (c), (e) and (f) from 0.28 pt to 0.2 pt. The marker rings in (d)
+keep their widths, which show the standard error, as do the hatching, the bivariate
+legend grid and the frames in (f). Figure 1 only (`f1_thin_lines!`); the stimuli are
+unchanged.
+
+::: {layout-ncol=2}
+![Before](img/figure1-04dec-lines-before.png){fig-alt="Figure 1 before: head outlines 0.84 pt, contour lines 0.28 pt"}
+
+![After](img/figure1-04dec-lines-after.png){fig-alt="Figure 1 after: head outlines 0.5 pt, contour lines 0.2 pt"}
+:::
+
+## R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines {#r9}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 3b (`figures/print/example_task2_panel.pdf`, `journal.typ`) · **Changed:** 4 Dec 2026
+:::
+
+**Request.** Figure 3b showed the response grid with one region greyed out, but nothing
+showed that participants answer by clicking a region; (b) left a large white space under
+it; the grid stood far from the maps; and the grid looked low-resolution. **Change.**
+
+- A mouse pointer (white arrow with a black outline, about 11 pt tall in the paper) is
+  drawn on the panel, its tip on the selected grey region.
+- The two panels' widths follow their shapes (columns 1.676 : 2.167 instead of 1 : 1), so
+  both are equally tall and (b) has no white space under it; (b) is about 20% larger.
+- The grid was moved left: 4 pt from the colour bar label instead of 13 pt.
+- The grid was vector all along, but its lines were hairlines (borders 0.16 pt in the
+  paper), which viewers draw jagged and print nearly invisible. Borders are now about
+  0.4 pt and the head outline about 0.6 pt.
+
+All are edits of the cropped panel PDF (vector; the maps keep their resolution). The
+survey screenshot has none of them, so re-cutting the panel from the screenshot undoes
+them (noted in a comment above the figure in `journal.typ`).
+
+::: {layout-ncol=2}
+![Before](img/figure3b-cursor-before.png){fig-alt="Figure 3b before 4 Dec 2026: no pointer, wide gap before the grid, hairline grid"}
+
+![After](img/figure3b-cursor-after.png){fig-alt="Figure 3b after: pointer on the selected region, grid closer to the maps, thicker grid lines"}
+:::
 
 ## R8. Figure 1 (paper teaser): hatching key, minus signs, legend text {#r8}
 
