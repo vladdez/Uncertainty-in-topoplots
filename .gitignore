@@ -39,3 +39,6 @@ pages/*_cache/
 # knitr figure scratch space next to the pages (build by-product of
 # `cache: true`; the published copies live in docs/)
 pages/*_files/
+
+# Participant raffle (local only)
+/raffle/
