@@ -140,12 +140,15 @@ order_vistype <- function(x, top_first = FALSE) {
   factor(x, levels = if (top_first) rev(levels) else levels)
 }
 
+# One name per design, as in the paper (4 Dec 2026): "Bivariate corners" after Strode
+# et al.'s corners model; "CI map" and "HOP" are the short forms the paper defines for
+# the confidence interval map and the hypothetical outcome plot.
 vistype_labels <- c(
   adjacent = "Adjacent plots",
-  animation = "Animation",
-  bivariate_corner = "Bivariate corner",
+  animation = "HOP",
+  bivariate_corner = "Bivariate corners",
   bivariate_range = "Bivariate range",
-  triple_CI = "Confidence\nintervals",
+  triple_CI = "CI map",
   uncert_markers = "Uncertainty\nmarkers",
   basic = "Basic topoplot"
 )

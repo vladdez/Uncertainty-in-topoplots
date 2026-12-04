@@ -688,10 +688,10 @@ summary(model_task2_base)$coefficients$cond |>
       term,
       `(Intercept)` = "Basic topoplot (intercept)",
       vistypeadjacent = "Adjacent plots vs Basic topoplot",
-      vistypeanimation = "Animation vs Basic topoplot",
-      vistypebivariate_corner = "Bivariate corner vs Basic topoplot",
+      vistypeanimation = "HOP vs Basic topoplot",
+      vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
-      vistypetriple_CI = "Confidence intervals vs Basic topoplot",
+      vistypetriple_CI = "CI map vs Basic topoplot",
       vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
       .default = term
     ),
@@ -800,10 +800,10 @@ summary(model_task2)$coefficients$cond |>
       term,
       `(Intercept)` = "Basic topoplot (intercept)",
       vistypeadjacent = "Adjacent plots vs Basic topoplot",
-      vistypeanimation = "Animation vs Basic topoplot",
-      vistypebivariate_corner = "Bivariate corner vs Basic topoplot",
+      vistypeanimation = "HOP vs Basic topoplot",
+      vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
-      vistypetriple_CI = "Confidence intervals vs Basic topoplot",
+      vistypetriple_CI = "CI map vs Basic topoplot",
       vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
       .default = term
     ),
@@ -2412,7 +2412,7 @@ task2_corner_by_outcome <- task2_outcome_contrasts |>
 ```
 
 - **Result.** `r if (!any(task2_outcome_significant$outcome %in% c("Rank score", "Top 3"))) "For neither scale-free outcome did any visualization differ from Basic topoplot after Dunnett adjustment" else paste0("For the rank score, ", task2_outcome_sentence("Rank score"), "; for top 3, ", task2_outcome_sentence("Top 3"))`.
-  For Bivariate corner versus Basic topoplot, the
+  For Bivariate corners versus Basic topoplot, the
   logit-scale estimates were
   `r sprintf("%+.2f", task2_corner_by_outcome$estimate[task2_corner_by_outcome$outcome == "Score (primary)"])`
   for the score,

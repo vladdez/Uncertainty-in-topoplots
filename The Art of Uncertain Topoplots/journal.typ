@@ -36,14 +36,14 @@
     added to a topoplot without hiding the pattern that researchers know how to read.
     Interviews with nine EEG/ERP experts informed a design space, from which we selected six
     uncertainty visualizations: adjacent plots, two bivariate color maps, uncertainty
-    markers, confidence-interval maps and a hypothetical-outcome animation. In an online
+    markers, a confidence interval map and a hypothetical outcome plot. In an online
     study, #ns.n_participants participants with EEG/ERP experience compared ERP patterns and
     searched for the region with the highest signal-to-noise ratio, rated each design and
     commented on it. No design impaired pattern comparison, and none clearly helped
     participants find the strongest region. Participants avoided the edge of the head, where
     most peaks lay. Every uncertainty design took longer than the basic topoplot.
-    Preferences differed much more than performance: adjacent plots and confidence
-    intervals were preferred, whereas bivariate maps and uncertainty markers were rated less
+    Preferences differed much more than performance: adjacent plots and the confidence
+    interval map were preferred, whereas bivariate maps and uncertainty markers were rated less
     helpful for comparison and less appealing. We conclude with recommendations for
     uncertainty-aware topoplots.
   ],
@@ -390,7 +390,7 @@ the tasks in the quantitative study.
 
 Participants also proposed possible uncertainty representations. For example, R1 suggested
 showing three topoplots representing an uncertainty interval together with the estimate.
-This suggestion helped motivate the inclusion of the confidence interval plot, a design with
+This suggestion helped motivate the inclusion of the confidence interval map, a design with
 precedent in EEG visualization. We combined these interview-derived requirements with
 existing visualization approaches to construct the design pool evaluated in the subsequent
 study.
@@ -406,7 +406,7 @@ original designs: we used these color-model concepts as starting points and adap
 spatially continuous EEG/ERP topoplots that jointly encode signed voltage and standard
 error. Adjacent plots, uncertainty markers, and hypothetical outcome plots (HOPs) were also
 informed by existing visualization approaches and adapted for our study. The confidence
-interval plot was suggested by participant R1 and has precedent in the three-map display
+interval map was suggested by participant R1 and has precedent in the three-map display
 provided by `diegr` @gerslova2026diegr. We included a conventional topoplot without
 uncertainty information as a baseline.
 
@@ -491,9 +491,9 @@ the smallest to the largest SE of each map. A legend gave the SE for five ring s
 (Figure~1d). We included this design to test how an added size channel affects reading the
 voltage pattern and its uncertainty.
 
-== Confidence interval plot
+== Confidence interval map (CI map)
 
-A confidence interval plot shows the estimate and the lower and upper bounds of an interval
+A confidence interval map shows the estimate and the lower and upper bounds of an interval
 around it. Each is a separate map. The interval can have any width. For a 95% confidence
 interval, the bounds lie about 1.96 SE below and above the estimate. Viewers compare the
 maps. Large differences mean high SE. Small differences mean a precise estimate.
@@ -605,8 +605,8 @@ technique was combined with each of the three ERP patterns, forming a $7 times 3
 within-participant design.
 
 All visualization types were implemented in Julia using Makie @danisch2021makie. We used
-this implementation to render the static plots and hypothetical-outcome animations presented
-as stimuli in the online survey.
+this implementation to render the static plots and the HOP animations presented as stimuli
+in the online survey.
 
 == Tasks
 
@@ -772,7 +772,7 @@ participants' wording. Each unit was assigned to the visualization it evaluated 
 of several visualizations, if it evaluated them together), one primary theme from the
 codebook, and an evaluation intensity from -2 (strongly negative) to +2 (strongly positive).
 For example, the meaning unit "couldn't distinguish colors mapping from legend to scalp" was
-assigned to "Bivariate corner", coded under "Legend/color mapping", and given an evaluation
+assigned to "Bivariate corners", coded under "Legend/color mapping", and given an evaluation
 intensity of -2. Missing, blank, and non-substantive responses were excluded. All codes were
 then checked for compliance with the coding rules, and units that violated a rule were
 recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
@@ -824,34 +824,34 @@ recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
   message: "The center bias no longer holds for all visualizations; update Center Bias",
 )
 #assert(
-  ntm.task1.all_slower and ntm.task2.all_slower and ntm.task1.slowest == "Bivariate corner"
-    and ntm.task2.slowest == "Bivariate corner",
+  ntm.task1.all_slower and ntm.task2.all_slower and ntm.task1.slowest == "Bivariate corners"
+    and ntm.task2.slowest == "Bivariate corners",
   message: "Completion-time results changed; update Completion Time",
 )
 #let rating-set(item, higher) = nr.items.at(item).clear.filter(c => c.higher == higher).map(c => c.vistype).sorted()
 #let rating(item, vis) = nr.items.at(item).clear.find(c => c.vistype == vis).difference
 #assert(
   rating-set("A302", true).len() == 6 and nr.items.A302.n_lower == 0
-    and rating-set("A301", false) == ("Bivariate corner", "Bivariate range", "Uncertainty markers")
+    and rating-set("A301", false) == ("Bivariate corners", "Bivariate range", "Uncertainty markers")
     and nr.items.A301.n_higher == 0
-    and rating-set("A303", true) == ("Adjacent plots", "Confidence intervals")
+    and rating-set("A303", true) == ("Adjacent plots", "CI map")
     and nr.items.A303.n_lower == 0
-    and rating-set("A304", true) == ("Adjacent plots", "Animation")
-    and rating-set("A304", false) == ("Bivariate corner", "Bivariate range", "Uncertainty markers"),
+    and rating-set("A304", true) == ("Adjacent plots", "HOP")
+    and rating-set("A304", false) == ("Bivariate corners", "Bivariate range", "Uncertainty markers"),
   message: "Rating contrasts changed; update Subjective Evaluation",
 )
 #let fdir(vis) = nf.direction.find(r => r.vistype == vis)
 #let fcell(key) = nf.cells.at(key)
 #assert(
   fdir("Adjacent plots").direction == "mostly positive"
-    and fdir("Confidence intervals").direction == "mostly positive"
+    and fdir("CI map").direction == "mostly positive"
     and fdir("Uncertainty markers").direction == "mixed"
-    and fdir("Animation").direction == "mixed"
-    and fdir("Bivariate corner").direction == "mostly negative"
-    and fcell("Interpretability | Bivariate corner").positive == 0
+    and fdir("HOP").direction == "mixed"
+    and fdir("Bivariate corners").direction == "mostly negative"
+    and fcell("Interpretability | Bivariate corners").positive == 0
     and fcell("Interpretability | Adjacent plots").positive == fcell("Interpretability | Adjacent plots").n
-    and fcell("Interpretability | Animation").negative > 0
-    and fcell("Interpretability | Animation").at_plus2 > 0,
+    and fcell("Interpretability | HOP").negative > 0
+    and fcell("Interpretability | HOP").at_plus2 > 0,
   message: "Feedback directions or cells changed; update Qualitative Feedback",
 )
 
@@ -903,7 +903,7 @@ Every uncertainty visualization took longer than the basic topoplot (@fig:time).
 topoplot took #ntm.task1.basic_time s per trial in Task~1 and #ntm.task2.basic_time s in
 Task~2 . The other visualizations took #ntm.task1.longer_min to #ntm.task1.longer_max longer
 in Task~1
- and #ntm.task2.longer_min to #ntm.task2.longer_max longer in Task~2. Bivariate corner was
+ and #ntm.task2.longer_min to #ntm.task2.longer_max longer in Task~2. Bivariate corners was
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
 #sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (#sref("sec:time-checks") of the supplementary material).
 
@@ -955,15 +955,15 @@ Ratings differed much more than performance (@fig:ratings). All six uncertainty
 visualizations were rated more helpful for Task~2 than the basic topoplot (from
 #nr.items.A302.clear.last().difference to #nr.items.A302.clear.first().difference points on
 the 1--5 scale). For Task~1, however, the two bivariate maps and uncertainty markers were
-rated less helpful (corner #rating("A301", "Bivariate corner"), range
+rated less helpful (corner #rating("A301", "Bivariate corners"), range
 #rating("A301", "Bivariate range"), markers #rating("A301", "Uncertainty markers")).
 
-Only adjacent plots (#rating("A303", "Adjacent plots")) and confidence intervals
-(#rating("A303", "Confidence intervals")) were more likely to be used in a publication or presentation.
-Adjacent plots (#rating("A304", "Adjacent plots")) and animation
-(#rating("A304", "Animation")) were rated more appealing. Uncertainty markers
+Only adjacent plots (#rating("A303", "Adjacent plots")) and the CI map
+(#rating("A303", "CI map")) were more likely to be used in a publication or presentation.
+Adjacent plots (#rating("A304", "Adjacent plots")) and HOP
+(#rating("A304", "HOP")) were rated more appealing. Uncertainty markers
 (#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
-#rating("A304", "Bivariate corner"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
+#rating("A304", "Bivariate corners"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
 
 #figure(
   grid(
@@ -990,20 +990,21 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and animation
 #nf.n_participants_coded of #nf.n_participants_total participants commented on the
 visualizations (@fig:feedback). Comments were mostly positive for adjacent plots
 (#fdir("Adjacent plots").positive positive and #fdir("Adjacent plots").negative negative
-entries) and confidence intervals (#fdir("Confidence intervals").positive and
-#fdir("Confidence intervals").negative). They were mixed for uncertainty markers
+entries) and the CI map (#fdir("CI map").positive and
+#fdir("CI map").negative). They were mixed for uncertainty markers
 (#fdir("Uncertainty markers").positive and #fdir("Uncertainty markers").negative) and
-animation (#fdir("Animation").positive and #fdir("Animation").negative), and mostly negative
-for bivariate corner (#fdir("Bivariate corner").positive and
-#fdir("Bivariate corner").negative).
+HOP (#fdir("HOP").positive and #fdir("HOP").negative), and mostly negative for bivariate
+corners (#fdir("Bivariate corners").positive and
+#fdir("Bivariate corners").negative).
 
-Some judgments were nearly unanimous. Of the #fcell("Interpretability | Bivariate corner").n
-participants who discussed how interpretable bivariate corner is,
-#fcell("Interpretability | Bivariate corner").at_minus2 gave the strongest negative rating.
+Some judgments were nearly unanimous. Of the
+#fcell("Interpretability | Bivariate corners").n participants who discussed the
+interpretability of bivariate corners,
+#fcell("Interpretability | Bivariate corners").at_minus2 gave the strongest negative rating.
 All #fcell("Interpretability | Adjacent plots").n who discussed the interpretability of
-adjacent plots were positive. Animation split opinion: on interpretability,
-#fcell("Interpretability | Animation").negative participants were negative and
-#fcell("Interpretability | Animation").at_plus2 strongly positive.
+adjacent plots were positive. HOP split opinion: on interpretability,
+#fcell("Interpretability | HOP").negative participants were negative and
+#fcell("Interpretability | HOP").at_plus2 strongly positive.
 
 #figure(
   image("figures/a305_intensity_distribution_figure.pdf", width: 100%),
@@ -1035,12 +1036,12 @@ change a decision.
 == Preferences Diverged from Performance
 
 Ratings and comments differed much more than performance. Designs that keep the familiar
-voltage map intact, adjacent plots and confidence intervals, were preferred. Designs that
-change its colors or cover it, the bivariate maps and uncertainty markers, were rated less
-helpful for comparison and less appealing. Since accuracy hardly differed, these preferences
-likely reflect familiarity, reading effort and legend complexity. They still matter: a
-display that researchers find hard to read is unlikely to be used. Animation divided
-participants, and its value depends on the medium.
+voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
+colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
+comparison and less appealing. Since accuracy hardly differed, these preferences likely
+reflect familiarity, reading effort and legend complexity. They still matter: a display that
+researchers find hard to read is unlikely to be used. HOP divided participants, and its
+value depends on the medium.
 
 == Reading the Edge of a Topoplot
 
@@ -1070,11 +1071,11 @@ the voltage color scale.
     table.hline(stroke: 0.5pt),
     [Basic topoplot], [Uncertainty shown elsewhere; quick pattern comparison], [Shows no uncertainty],
     [Adjacent plots], [Default for papers and reports], [Slower; two maps to compare],
-    [Bivariate corner], [Not recommended], [Hardest to read; slowest],
+    [Bivariate corners], [Not recommended], [Hardest to read; slowest],
     [Bivariate range], [Only when a single map is required], [Less helpful for comparison],
     [Uncertainty markers], [Exploring where effects are reliable], [Least appealing; markers cover the map],
-    [Confidence intervals], [When the range of plausible maps matters], [Three maps; state that bounds are ±1 SE],
-    [Animation], [Talks, web pages and teaching], [Unsuited to print; divides opinion],
+    [CI map], [When the range of plausible maps matters], [Three maps; state that bounds are ±1 SE],
+    [HOP], [Talks, web pages and teaching], [Unsuited to print; divides opinion],
     table.hline(),
   )
   },
@@ -1118,11 +1119,11 @@ with stimuli whose peaks are balanced between the center and the rim.
 Uncertainty can be added to EEG/ERP topoplots without measurably impairing pattern
 comparison. However, none of the six designs helped participants find the region with the
 highest signal-to-noise ratio, and all of them cost time. Participants preferred designs
-that leave the familiar voltage map intact, adjacent plots and confidence intervals, over
-designs that recolor or cover it. We therefore recommend showing uncertainty next to the
-voltage map rather than inside it. Future studies should test the designs after practice,
-balance peak positions between the center and the rim of the head, and evaluate uncertainty
-displays in real analysis workflows.
+that leave the familiar voltage map intact, adjacent plots and the CI map, over designs that
+recolor or cover it. We therefore recommend showing uncertainty next to the voltage map
+rather than inside it. Future studies should test the designs after practice, balance peak
+positions between the center and the rim of the head, and evaluate uncertainty displays in
+real analysis workflows.
 
 // References are generated automatically from refs.bib by the journal template.
 // TODO: Add and cite all manuscript references.

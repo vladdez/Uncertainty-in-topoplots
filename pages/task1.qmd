@@ -1158,10 +1158,10 @@ task1_coefficient_results <- task1_model_coefficients |>
       .data$term,
       `(Intercept)` = "Basic topoplot (intercept)",
       vistypeadjacent = "Adjacent plots vs Basic topoplot",
-      vistypeanimation = "Animation vs Basic topoplot",
-      vistypebivariate_corner = "Bivariate corner vs Basic topoplot",
+      vistypeanimation = "HOP vs Basic topoplot",
+      vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
-      vistypetriple_CI = "Confidence intervals vs Basic topoplot",
+      vistypetriple_CI = "CI map vs Basic topoplot",
       vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
       patternN170 = "N170 vs MMN pattern",
       patternP3 = "P3 vs MMN pattern",
@@ -1740,10 +1740,10 @@ task1_bt_visual_terms <- c(
 )
 task1_bt_visual_labels <- c(
   "Adjacent plots vs Basic topoplot",
-  "Animation vs Basic topoplot",
-  "Bivariate corner vs Basic topoplot",
+  "HOP vs Basic topoplot",
+  "Bivariate corners vs Basic topoplot",
   "Bivariate range vs Basic topoplot",
-  "Confidence intervals vs Basic topoplot",
+  "CI map vs Basic topoplot",
   "Uncertainty markers vs Basic topoplot"
 )
 
@@ -1768,7 +1768,7 @@ task1_bt_results <- tibble::tibble(
   )
 
 task1_bt_corner_result <- task1_bt_results |>
-  filter(comparison == "Bivariate corner vs Basic topoplot")
+  filter(comparison == "Bivariate corners vs Basic topoplot")
 task1_bt_range_result <- task1_bt_results |>
   filter(comparison == "Bivariate range vs Basic topoplot")
 

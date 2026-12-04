@@ -376,7 +376,7 @@ the 1–5 scale: rated at least 2, at least 3, at least 4, and rated 5.
   among the top ratings.
 
 **What it means here.** Several lines are clearly not flat. For example, Bivariate
-corner and Bivariate range rise steeply for comparison and for appeal: many participants
+corners and Bivariate range rise steeply for comparison and for appeal: many participants
 rated them low, yet some still rated them 4 or 5. A single odds ratio would hide this,
 which is why this page reports mean ratings instead.
 

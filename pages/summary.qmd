@@ -82,7 +82,7 @@ roughly three of four trials with every visualization.
   (χ²(6) = 12.24, *p* = `r task1_overall_p`), and none of the six adjusted contrasts with
   Basic topoplot excluded zero. <!-- task1: Key findings -->
 - **Descriptive:** the two bivariate colour maps had the lowest estimates, Bivariate range
-  −5.2 pp (95% CI −11.3 to +0.8) and Bivariate corner −4.4 pp (−10.5 to +1.7).
+  −5.2 pp (95% CI −11.3 to +0.8) and Bivariate corners −4.4 pp (−10.5 to +1.7).
   <!-- task1: Key findings -->
 - **Interpretation:** the intervals are compatible both with no cost and with a moderate
   cost of about 5–10 pp for the bivariate maps. Encodings that mix voltage and uncertainty
@@ -119,7 +119,7 @@ detection easy or hard was mainly the stimulus, not the visualization.
 - **Tested:** once each image (stimulus × visualization) had its own random intercept,
   the overall test of visualization type on the detection score was not significant
   (χ²(6) = 8.6, *p* = .20). <!-- task2: Key findings -->
-- **Descriptive:** expected detection scores ranged only from 68.0% (Bivariate corner)
+- **Descriptive:** expected detection scores ranged only from 68.0% (Bivariate corners)
   to 72.9% (Adjacent plots), with Basic topoplot at 71.2%. Hit rates ranged from 1% to
   70% across the 30 stimuli. <!-- task2: Key findings; hit_miss: Summary -->
 - **Interpretation:** the uncertainty displays may help users get *close* to the
@@ -164,7 +164,7 @@ Print PDF, full width: [task2_hits_misses_pattern_by_vistype.pdf](../figures/pri
 - **Descriptive:** exact hits were rare for every visualization (15%–21%), though far
   above chance (1.6%). Counting neighbour hits, Uncertainty markers landed on or next to
   the peak most often (49% of responses) and Basic topoplot least often (39%).
-  Runner-up hits ranged from 27% (Bivariate corner) to 38% (Confidence intervals),
+  Runner-up hits ranged from 27% (Bivariate corners) to 38% (CI map),
   against 6.6% by chance. <!-- hit_miss: Overview and Summary -->
 
 ### Centre bias (exploratory)
@@ -182,7 +182,7 @@ Print PDF (vector, scale to column width): [centre_bias_head_map.pdf](../figures
   centre ring, which held no peak, received 16%. <!-- hit_miss: Centre bias -->
 - **Tested, exploratory:** for regions with the same score, a border region received
   0.23 times as many clicks as an interior one (95% CI 0.19–0.28). Every visualization
-  showed this, from 0.12 (Uncertainty markers) to 0.51 (Bivariate corner).
+  showed this, from 0.12 (Uncertainty markers) to 0.51 (Bivariate corners).
   <!-- hit_miss: Centre bias -->
 - **Interpretation:** participants either avoided the edge of the map or, as EEG
   researchers, distrusted maxima there, where the values are extrapolated beyond the
@@ -215,7 +215,7 @@ Print PDF, full width: [likert_estimate_figure.pdf](../figures/print/likert_esti
 
 **Conclusion.** Participants clearly wanted uncertainty for detection, but not at the
 price of a harder-to-read map. Designs that keep the familiar voltage map intact
-(Adjacent plots, Confidence intervals) were preferred. Designs that alter its colours
+(Adjacent plots, CI map) were preferred. Designs that alter its colours
 or cover it (the bivariate maps, Uncertainty markers) were penalised for comparison and
 appearance.
 
@@ -223,10 +223,10 @@ appearance.
   than Basic topoplot (+1.13 to +1.78 points on the 1–5 scale). For comparison, the
   bivariate maps (−1.60 corner, −1.40 range) and Uncertainty markers (−0.64) were rated
   less helpful. <!-- subjective: Summary -->
-- **Tested:** only Adjacent plots (+1.49) and Confidence intervals (+0.81) were more
+- **Tested:** only Adjacent plots (+1.49) and CI map (+0.81) were more
   likely to be used in a publication than Basic topoplot. Adjacent plots (+0.67) and
-  Animation (+0.54) were rated more appealing; Uncertainty markers (−1.00), Bivariate
-  corner (−0.93) and Bivariate range (−0.67) less appealing. <!-- subjective: Summary -->
+  HOP (+0.54) were rated more appealing; Uncertainty markers (−1.00), Bivariate
+  corners (−0.93) and Bivariate range (−0.67) less appealing. <!-- subjective: Summary -->
 - **Tested:** these conclusions held without the `r n_flagged` flagged participants and in
   a linear mixed model (24 of 24 contrasts unchanged). <!-- subjective: Summary -->
 - **Interpretation:** ratings and comments agree with each other but not with
@@ -239,7 +239,7 @@ Details: [Subjective evaluation](subjective.qmd).
 ### What participants wrote
 
 ::: {.publication-figures}
-![Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. Empty cells: no comments.](../figures/site/a305_intensity_distribution_figure.png){fig-alt="Matrix of 13 evaluation themes by seven visualizations. Each commented cell is coloured by the median intensity and holds one dot per participant in five rows from +2 to −2. Bivariate corner interpretability is a single row of dots at −2; Animation interpretability has dots both at −2 and at +2."}
+![Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. Empty cells: no comments.](../figures/site/a305_intensity_distribution_figure.png){fig-alt="Matrix of 13 evaluation themes by seven visualizations. Each commented cell is coloured by the median intensity and holds one dot per participant in five rows from +2 to −2. Bivariate corners interpretability is a single row of dots at −2; HOP interpretability has dots both at −2 and at +2."}
 
 ::: {.print-pdf}
 Print PDF (vector, scale to full width): [a305_intensity_distribution_figure.pdf](../figures/print/a305_intensity_distribution_figure.pdf)
@@ -247,21 +247,21 @@ Print PDF (vector, scale to full width): [a305_intensity_distribution_figure.pdf
 :::
 
 - **Descriptive:** 71 participants commented. Feedback was mostly positive for Adjacent
-  plots (29 positive, 4 negative) and Confidence intervals (22, 4), mixed for Uncertainty
-  markers (21, 30) and Animation (16, 20), and mostly negative for Bivariate corner (10,
+  plots (29 positive, 4 negative) and CI map (22, 4), mixed for Uncertainty
+  markers (21, 30) and HOP (16, 20), and mostly negative for Bivariate corners (10,
   30). By theme: <!-- feedback: Summary; counts: feedback page, distribution matrix -->
   - *Interpretability:* nearly unanimous for two designs. 10 of the 11 participants who
-    discussed Bivariate corner gave the strongest negative rating, and all 7 who discussed
-    Adjacent plots were positive. Animation split opinion: 9 negative, 4 strongly positive.
-  - *Preference:* Adjacent plots (6 of 7) and Confidence intervals (6 of 6) were
+    discussed Bivariate corners gave the strongest negative rating, and all 7 who discussed
+    Adjacent plots were positive. HOP split opinion: 9 negative, 4 strongly positive.
+  - *Preference:* Adjacent plots (6 of 7) and CI map (6 of 6) were
     preferred.
   - *Aesthetics:* 13 of the 14 participants who discussed the look of Uncertainty markers
     were negative.
   - *Medium compatibility* (suitability for print, papers and talks): 7 of the 11
-    participants who discussed Animation were negative, but its ratings spanned the whole
+    participants who discussed HOP were negative, but its ratings spanned the whole
     scale.
 - **Interpretation:** where the comments split, the median hides real disagreement.
-  Animation divides participants rather than leaving them lukewarm, so whether to use it
+  HOP divides participants rather than leaving them lukewarm, so whether to use it
   depends on the audience and the medium.
 
 Details: [Open-ended feedback](feedback.qmd).
@@ -269,7 +269,7 @@ Details: [Open-ended feedback](feedback.qmd).
 ## Completion time
 
 ::: {.publication-figures}
-![Ratio of each visualization's geometric mean completion time to Basic topoplot, in the comparison task (left) and the detection task (right), on a log axis. Bars: Dunnett-adjusted 95% confidence intervals for the six comparisons in each task. Dashed line: no difference (ratio 1).](../figures/site/time_ratio_figure.png){fig-alt="Two panels of time ratios to Basic topoplot. Comparison task: all six above 1, from 1.12 to 1.39. Detection task: all six above 1, from 1.27 to 1.59. Bivariate corner is slowest in both."}
+![Ratio of each visualization's geometric mean completion time to Basic topoplot, in the comparison task (left) and the detection task (right), on a log axis. Bars: Dunnett-adjusted 95% confidence intervals for the six comparisons in each task. Dashed line: no difference (ratio 1).](../figures/site/time_ratio_figure.png){fig-alt="Two panels of time ratios to Basic topoplot. Comparison task: all six above 1, from 1.12 to 1.39. Detection task: all six above 1, from 1.27 to 1.59. Bivariate corners is slowest in both."}
 
 ::: {.print-pdf}
 Print PDF, full width: [time_ratio_figure.pdf](../figures/print/time_ratio_figure.pdf)
@@ -278,7 +278,7 @@ Print PDF, full width: [time_ratio_figure.pdf](../figures/print/time_ratio_figur
 
 - **Tested:** every uncertainty visualization took longer than Basic topoplot (about 10 s
   per trial) in both tasks: 12%–39% longer in Task 1 and 27%–59% longer in Task 2.
-  Bivariate corner was the slowest in both tasks (×1.39 and ×1.59).
+  Bivariate corners was the slowest in both tasks (×1.39 and ×1.59).
   <!-- time: Summary -->
 - **Interpretation:** the extra time is the cost of reading a second quantity. It was
   not repaid by higher accuracy, so it is best spent where uncertainty changes a
@@ -296,11 +296,11 @@ therefore **interpretations**.
 |---|---|---|---|
 | Basic topoplot | Fastest to read; familiar; pattern comparison as good as any alternative | Shows no uncertainty; rated least helpful for detection | Quick overviews and pattern comparison when uncertainty is reported elsewhere |
 | Adjacent plots | Highest ratings for detection, publication and appeal; mostly positive comments | About 40% slower; two maps to compare region by region | Default choice for papers and reports that show uncertainty |
-| Bivariate corner | Single compact map | Lowest rating for comparison, low appeal; slowest; mostly negative comments, on interpretability and the colour legend | Not recommended for EEG/ERP topoplots |
+| Bivariate corners | Single compact map | Lowest rating for comparison, low appeal; slowest; mostly negative comments, on interpretability and the colour legend | Not recommended for EEG/ERP topoplots |
 | Bivariate range | Single compact map that keeps the cool–warm polarity | Rated less helpful for comparison and less appealing; lowest Task 1 estimate† | Only when space allows one map; prefer it to the corner version |
 | Uncertainty markers | Keeps the voltage colours; most hits or neighbour hits†; rated helpful for detection | Rated least appealing; markers cover the map; less helpful for comparison | Exploratory analysis of where an effect is reliable |
-| Confidence intervals | Highest rating for comparison†; rated more likely to be used in publications; mostly positive comments | Three maps; shows ±1 SE, which must be stated | Papers and teaching where the range of plausible maps matters |
-| Animation | Rated more appealing; helpful for detection | Does not suit print; comments found it hard to interpret and unsuited to papers | Talks, web pages and teaching, not print |
+| CI map | Highest rating for comparison†; rated more likely to be used in publications; mostly positive comments | Three maps; shows ±1 SE, which must be stated | Papers and teaching where the range of plausible maps matters |
+| HOP | Rated more appealing; helpful for detection | Does not suit print; comments found it hard to interpret and unsuited to papers | Talks, web pages and teaching, not print |
 
 † Not significantly different from Basic topoplot.
 

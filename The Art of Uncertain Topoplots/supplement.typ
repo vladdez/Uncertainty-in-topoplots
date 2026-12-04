@@ -60,7 +60,7 @@
 #let p-eq(p) = if p.starts-with("<") [$p #p$] else [$p = #p$]
 #let vis-name = (
   animation: "HOP",
-  triple_CI: "Confidence interval plot",
+  triple_CI: "CI map",
   adjacent: "Adjacent plots",
   uncert_markers: "Uncertainty markers",
   bivariate_corner: "Bivariate corners",
@@ -784,8 +784,8 @@ the data, this refit does not replace the primary analysis.
     Task 1 accuracy difference from the basic topoplot, in percentage points, on all trials
     and without the #nt.n_hard_trials trials whose target was #h1.stimulus or
     #h2.stimulus (exploratory). Intervals are Dunnett-adjusted simultaneous 95% CIs for the
-    six comparisons; $p$ values are adjusted in the same way. HOP: hypothetical outcome
-    plot.
+    six comparisons; $p$ values are adjusted in the same way. CI map: confidence interval
+    map; HOP: hypothetical outcome plot.
   ],
 ) <tab:task1-hard-items>
 ]
