@@ -642,10 +642,18 @@ participant. The interfaces for both tasks are shown in @fig:task-examples.
 
 // The *_panel.pdf files (figures/print) are figures/screenshots/example_task*_cropped.pdf
 // without the instruction text (cut with pdfcrop --bbox, 30 Nov 2026); the instructions
-// are in the panel titles.
+// are in the panel titles. example_task2_panel.pdf was changed by hand on 4 Dec 2026, and
+// re-cutting it from the survey screenshot undoes these changes: a mouse pointer is drawn
+// on the selected (grey) region (vector arrow, about 7 pt tall); the grid was moved left so
+// it is 4 pt from the colour bar label instead of 13 pt (now 140.50 x 64.85 pt); and the
+// grid lines are thicker (region borders 0.16 -> about 0.4 pt in the paper, head outline
+// about 0.6 pt), because hairlines looked jagged on screen and are too thin for print.
+// Column widths follow the panels' width/height ratios (153.7/91.7 = 1.676 and
+// 140.50/64.85 = 2.167), so both panels are equally tall and (b) leaves no white space
+// under it (4 Dec 2026). Update them if a panel's size changes.
 #figure(
   grid(
-    columns: (1fr, 1fr),
+    columns: (1.676fr, 2.167fr),
     gutter: 10pt,
     [
       #align(center)[#set par(justify: false)
