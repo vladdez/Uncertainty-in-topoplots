@@ -891,22 +891,6 @@ in Task~1
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
 #sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (#sref("sec:time-checks") of the supplementary material).
 
-#figure(
-  grid(
-    columns: (1fr, 1fr),
-    gutter: 10pt,
-    [(a) Task~1: Pattern comparison
-      #image("figures/time_ratio_task1_figure.pdf", width: 100%)],
-    [(b) Task~2: Uncertainty integration
-      #image("figures/time_ratio_task2_figure.pdf", width: 100%)],
-  ),
-  caption: [Ratio of each visualization's geometric mean completion time to the basic
-    topoplot in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
-    intervals. Dashed line: no difference.],
-  placement: top,
-  scope: "parent",
-) <fig:time>
-
 == Additional Finding: Center Bias <sec:center-bias>
 
 Participants avoided the edge of the head (@fig:center-bias). In #nc.peak_border_stimuli of
@@ -924,9 +908,30 @@ hits were rare.
     stimuli and visualizations. Green: chosen more often than the score predicts; brown:
     less often.],
   // In the text flow, not a float: as a float (auto or top) Typst kept it on a page whose
-  // column had too little room left under Figures 5 and 7, fitted the image into a shorter
-  // frame and cut off the top and bottom of the head. In the flow it moves on instead.
+  // column had too little room left under the completion-time and ratings figures, fitted
+  // the image into a shorter frame and cut off the top and bottom of the head. In the flow
+  // it moves on instead.
 ) <fig:center-bias>
+
+// The completion-time figure is defined after the center-bias figure, not after the
+// Completion Time text, so the numbers follow the pages: center bias (in the flow) lands
+// on the earlier page and is Figure 5; this float lands at the top of the next page and
+// is Figure 6 (4 Dec 2026).
+#figure(
+  grid(
+    columns: (1fr, 1fr),
+    gutter: 10pt,
+    [(a) Task~1: Pattern comparison
+      #image("figures/time_ratio_task1_figure.pdf", width: 100%)],
+    [(b) Task~2: Uncertainty integration
+      #image("figures/time_ratio_task2_figure.pdf", width: 100%)],
+  ),
+  caption: [Ratio of each visualization's geometric mean completion time to the basic
+    topoplot in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
+    intervals. Dashed line: no difference.],
+  placement: top,
+  scope: "parent",
+) <fig:time>
 
 == Subjective Evaluation
 
