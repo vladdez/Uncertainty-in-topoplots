@@ -69,7 +69,7 @@
         "direction": "mostly positive"
       },
       {
-        "vistype": "Confidence intervals",
+        "vistype": "CI map",
         "positive": 22,
         "negative": 4,
         "direction": "mostly positive"
@@ -87,7 +87,7 @@
         "direction": "mixed"
       },
       {
-        "vistype": "Animation",
+        "vistype": "HOP",
         "positive": 16,
         "negative": 20,
         "direction": "mixed"
@@ -99,14 +99,14 @@
         "direction": "mixed"
       },
       {
-        "vistype": "Bivariate corner",
+        "vistype": "Bivariate corners",
         "positive": 10,
         "negative": 30,
         "direction": "mostly negative"
       }
     ],
     "cells": {
-      "Aesthetics | Bivariate corner": {
+      "Aesthetics | Bivariate corners": {
         "n": 6,
         "negative": 2,
         "positive": 4,
@@ -155,7 +155,7 @@
         "at_minus2": 0,
         "at_plus2": 6
       },
-      "Interpretability | Bivariate corner": {
+      "Interpretability | Bivariate corners": {
         "n": 11,
         "negative": 11,
         "positive": 0,
@@ -176,28 +176,28 @@
         "at_minus2": 2,
         "at_plus2": 2
       },
-      "Interpretability | Confidence intervals": {
+      "Interpretability | CI map": {
         "n": 8,
         "negative": 1,
         "positive": 6,
         "at_minus2": 1,
         "at_plus2": 4
       },
-      "Interpretability | Animation": {
+      "Interpretability | HOP": {
         "n": 13,
         "negative": 9,
         "positive": 4,
         "at_minus2": 5,
         "at_plus2": 4
       },
-      "Legend/color mapping | Bivariate corner": {
+      "Legend/color mapping | Bivariate corners": {
         "n": 6,
         "negative": 6,
         "positive": 0,
         "at_minus2": 4,
         "at_plus2": 0
       },
-      "Medium compatibility | Animation": {
+      "Medium compatibility | HOP": {
         "n": 11,
         "negative": 7,
         "positive": 3,
@@ -211,14 +211,14 @@
         "at_minus2": 0,
         "at_plus2": 5
       },
-      "Preference | Confidence intervals": {
+      "Preference | CI map": {
         "n": 6,
         "negative": 0,
         "positive": 6,
         "at_minus2": 0,
         "at_plus2": 5
       },
-      "Preference | Animation": {
+      "Preference | HOP": {
         "n": 5,
         "negative": 1,
         "positive": 4,
@@ -277,7 +277,7 @@
         "n": 459
       },
       {
-        "vistype": "Bivariate corner",
+        "vistype": "Bivariate corners",
         "hit": "19%",
         "neighbour": "21%",
         "runner": "27%",
@@ -298,14 +298,14 @@
         "n": 459
       },
       {
-        "vistype": "Confidence intervals",
+        "vistype": "CI map",
         "hit": "20%",
         "neighbour": "23%",
         "runner": "38%",
         "n": 459
       },
       {
-        "vistype": "Animation",
+        "vistype": "HOP",
         "hit": "17%",
         "neighbour": "23%",
         "runner": "36%",
@@ -332,7 +332,7 @@
         "upper": "0.33"
       },
       {
-        "vistype": "Bivariate corner",
+        "vistype": "Bivariate corners",
         "ratio": "0.51",
         "lower": "0.36",
         "upper": "0.70"
@@ -350,13 +350,13 @@
         "upper": "0.22"
       },
       {
-        "vistype": "Confidence intervals",
+        "vistype": "CI map",
         "ratio": "0.22",
         "lower": "0.14",
         "upper": "0.34"
       },
       {
-        "vistype": "Animation",
+        "vistype": "HOP",
         "ratio": "0.23",
         "lower": "0.14",
         "upper": "0.37"
@@ -399,7 +399,7 @@
       "vistype_min": "0.12",
       "vistype_min_name": "Uncertainty markers",
       "vistype_max": "0.51",
-      "vistype_max_name": "Bivariate corner"
+      "vistype_max_name": "Bivariate corners"
     }
   },
   "quality": {
@@ -426,6 +426,10 @@
   },
   "sample": {
     "n_participants": 153,
+    "n_started_after_launch": 337,
+    "n_incomplete_after_launch": 184,
+    "launch_date": "24 July",
+    "close_date": "1 December 2026",
     "n_country_valid": 149,
     "n_country_refused": 2,
     "n_country_refused_word": "two",
@@ -452,7 +456,7 @@
             "difference": "−1.40"
           },
           {
-            "vistype": "Bivariate corner",
+            "vistype": "Bivariate corners",
             "higher": false,
             "difference": "−1.60"
           }
@@ -475,7 +479,7 @@
             "difference": "+1.40"
           },
           {
-            "vistype": "Confidence intervals",
+            "vistype": "CI map",
             "higher": true,
             "difference": "+1.25"
           },
@@ -485,12 +489,12 @@
             "difference": "+1.22"
           },
           {
-            "vistype": "Bivariate corner",
+            "vistype": "Bivariate corners",
             "higher": true,
             "difference": "+1.21"
           },
           {
-            "vistype": "Animation",
+            "vistype": "HOP",
             "higher": true,
             "difference": "+1.13"
           }
@@ -508,7 +512,7 @@
             "difference": "+1.49"
           },
           {
-            "vistype": "Confidence intervals",
+            "vistype": "CI map",
             "higher": true,
             "difference": "+0.81"
           }
@@ -526,7 +530,7 @@
             "difference": "+0.67"
           },
           {
-            "vistype": "Animation",
+            "vistype": "HOP",
             "higher": true,
             "difference": "+0.54"
           },
@@ -536,7 +540,7 @@
             "difference": "−0.67"
           },
           {
-            "vistype": "Bivariate corner",
+            "vistype": "Bivariate corners",
             "higher": false,
             "difference": "−0.93"
           },
@@ -691,7 +695,7 @@
       "diff_n": 6,
       "outside": [
         {
-          "vistype": "Bivariate corner",
+          "vistype": "Bivariate corners",
           "statistic": "difference from the basic topoplot",
           "observed": "+3.7",
           "lower": "-7.4",
@@ -704,7 +708,7 @@
     "overall_df": 6,
     "overall_p": ".200",
     "overall_significant": false,
-    "score_lowest_vistype": "Bivariate corner",
+    "score_lowest_vistype": "Bivariate corners",
     "score_lowest": "68.0%",
     "score_highest_vistype": "Adjacent plots",
     "score_highest": "72.9%",
@@ -763,7 +767,7 @@
       "all_slower": true,
       "longer_min": "12%",
       "longer_max": "39%",
-      "slowest": "Bivariate corner",
+      "slowest": "Bivariate corners",
       "slowest_ratio": "1.39"
     },
     "task2": {
@@ -771,7 +775,7 @@
       "all_slower": true,
       "longer_min": "27%",
       "longer_max": "59%",
-      "slowest": "Bivariate corner",
+      "slowest": "Bivariate corners",
       "slowest_ratio": "1.59"
     }
   }
