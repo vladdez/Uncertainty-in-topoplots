@@ -1663,6 +1663,12 @@ sample_largest_continent <- continent |> slice_max(Freq, n = 1, with_ties = FALS
 # Numbers quoted in journal.typ (Participants); see write_manuscript_numbers().
 write_manuscript_numbers("sample", list(
   n_participants = nrow(data),
+  n_started_after_launch = n_started_after_launch,
+  n_incomplete_after_launch = n_incomplete_after_launch,
+  launch_date = sprintf("%d %s", as.integer(format(study_launch_date, "%d")),
+    month.name[as.integer(format(study_launch_date, "%m"))]),
+  close_date = sprintf("%d %s %s", as.integer(format(study_close_date, "%d")),
+    month.name[as.integer(format(study_close_date, "%m"))], format(study_close_date, "%Y")),
   n_country_valid = nrow(country_responses),
   n_country_refused = country_n_refused,
   n_country_refused_word = number_word(country_n_refused),

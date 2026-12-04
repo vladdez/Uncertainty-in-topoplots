@@ -17,11 +17,14 @@
 #   - Straight-lining: the same rating for all 28 rating items (A301–A304).
 
 study_launch_date <- as.Date("2026-07-24")
+# The survey was closed on 1 Dec 2026 (you, 4 Dec 2026); no record may start later.
+study_close_date <- as.Date("2026-12-01")
 # Single definition of the speeding cutoff; pages/quality.qmd uses it for the
 # text, the dashed line and the label.
 speed_cutoff <- 2
 
 survey_records <- survey_raw %>% dplyr::slice(-1)
+stopifnot(all(as.Date(survey_records$STARTED) <= study_close_date, na.rm = TRUE))
 completed_records <- survey_records %>%
   filter(!is.na(readr::parse_number(TIME051)))
 

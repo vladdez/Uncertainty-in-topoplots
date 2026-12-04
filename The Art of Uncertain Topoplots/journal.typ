@@ -559,10 +559,17 @@ Participation was voluntary.
 )
 #assert(ns.n_country_missing == 0, message: "Some country answers are missing; update the Participants text")
 
-A total of #ns.n_participants participants were included in the quantitative analysis.
+#assert(
+  ns.n_started_after_launch == ns.n_participants + ns.n_incomplete_after_launch,
+  message: "Started, included and incomplete records do not add up; re-render pages/sample.qmd",
+)
+
+The survey was open from #ns.launch_date to #ns.close_date. Earlier records were test runs
+and were excluded. Of the #ns.n_started_after_launch records started in this period,
+#ns.n_participants reached the last questionnaire page and were included in the analysis.
 Country-of-work percentages were calculated from #ns.n_country_valid valid responses:
 #ns.n_country_refused_word participants selected "Prefer not to say," and
-#ns.n_country_occupation_word entered occupations rather than countries. @fig:sample shows the participants' experience, research fields, countries of work, and software. #emph[TODO: Add remaining demographics, EEG experience, and exclusion criteria.]
+#ns.n_country_occupation_word entered occupations rather than countries. @fig:sample shows the participants' experience, research fields, countries of work, and software.
 
 // Print version from pages/sample.qmd (export_artifacts: true), full journal width.
 #figure(
