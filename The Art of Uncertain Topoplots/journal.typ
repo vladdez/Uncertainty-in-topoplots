@@ -203,14 +203,14 @@ address this challenge by adding uncertainty information to the original map, di
 in separate maps, or showing possible outcomes through animation @maceachren1992visualizing
 @kinkeldey2014assess.
 
-We examine five approaches that can be adapted to EEG topoplots: markers and glyphs,
-bivariate color maps, adjacent maps, interval-based representations, and hypothetical
-outcome plots. These approaches differ in how uncertainty is encoded, whether it is shown
-alongside or within the original data, and whether the representation is static or animated.
+We examine five approaches that can be adapted to EEG topoplots: adjacent maps, bivariate
+color maps, markers and glyphs, confidence interval maps, and hypothetical outcome plots.
+These approaches differ in how uncertainty is encoded, whether it is shown alongside or
+within the original data, and whether the representation is static or animated.
 
-_Markers_ and _glyphs_ represent uncertainty through graphical elements added to a spatial
-display. Their visual properties, such as size, color, or opacity, can encode uncertainty
-independently of the underlying data @maceachren1992visualizing @brodlie2012review.
+_Adjacent_ or _juxtaposed maps_ or _map pairs_ display an estimate and its uncertainty in
+separate, spatially aligned views @brodlie2012review @maceachren1992visualizing. Each
+quantity can use its own color scale, allowing viewers to compare the two maps.
 
 _Bivariate color maps_ show two variables in a single spatial view using a two-dimensional
 color legend @strode2019operationalizing. An early example was the U.S. Census Bureau's
@@ -223,18 +223,18 @@ MacEachren @maceachren1992visualizing later proposed using bivariate color maps 
 values and their uncertainty together, with hue representing the data and color saturation
 indicating uncertainty.
 
-_Adjacent_ or _juxtaposed maps_ or _map pairs_ display an estimate and its uncertainty in
-separate, spatially aligned views @brodlie2012review @maceachren1992visualizing. Each
-quantity can use its own color scale, allowing viewers to compare the two maps.
+_Markers_ and _glyphs_ represent uncertainty through graphical elements added to a spatial
+display. Their visual properties, such as size, color, or opacity, can encode uncertainty
+independently of the underlying data @maceachren1992visualizing @brodlie2012review.
 
-_Interval-based representations_ display an estimate together with its lower and upper
-bounds. For spatial data, these bounds can be shown as separate maps alongside the estimate
-@gerslova2026diegr. Depending on the statistical method, the bounds may represent confidence
-intervals or ±1 standard error.
+_Confidence interval maps_ show an estimate together with its lower and upper bounds as
+separate maps @engel2013confidence @gerslova2026diegr. The bounds can mark an interval of
+any width: a 95% confidence interval lies about 1.96 standard errors around the estimate,
+and ±1 standard error is a 68% confidence interval.
 
-_Hypothetical outcome plots_ use animation to display samples from a modeled distribution
-@hullman2015hypothetical. For spatial data, each frame shows a possible spatial pattern,
-communicating uncertainty through variation across successive frames.
+_Hypothetical outcome plots_ (HOPs) use animation to display samples from a modeled
+distribution @hullman2015hypothetical. For spatial data, each frame shows a possible spatial
+pattern, communicating uncertainty through variation across successive frames.
 
 Hullman et al. found that the benefits of HOPs depended on the task: HOPs produced
 substantially more accurate ordering judgments involving two or three uncertain quantities,
