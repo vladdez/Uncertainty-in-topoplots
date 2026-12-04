@@ -86,7 +86,8 @@
   ),
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
-    caption: [Overview of the evaluated uncertainty-visualization designs.],
+    caption: [Overview of the evaluated uncertainty-visualization designs. The panels show
+      the designs as participants saw them, with minor changes to labels and layout.],
   ),
   bibliography: bibliography("refs.bib"),
 )
