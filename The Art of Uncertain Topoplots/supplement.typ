@@ -289,7 +289,9 @@
       [Kale et al. @kale2019hypothetical],
       [Simulated monthly jobs-report trends],
       [S],
-      [HOPs, error bars, line ensembles],
+      [*E1:* bar HOPs, bar chart with error bars.#linebreak()
+       *E2:* line HOPs at regular (400 ms/frame) and fast (100 ms/frame) speeds, static
+       line ensembles.],
       [PT],
       [*E1:* 50; *E2:* 150 (from released data)],
       [Trend-identification accuracy; perceptual sensitivity (JND); judgment confidence],
