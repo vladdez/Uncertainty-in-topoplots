@@ -42,10 +42,21 @@ function ConvertTo-WrappedLines {
   $wrapped = [System.Collections.Generic.List[string]]::new()
 
   while ($text.Length -gt $MaximumWidth) {
-    $breakAt = $text.LastIndexOf(' ', $MaximumWidth)
-    if ($breakAt -lt 1) {
-      $breakAt = $text.IndexOf(' ', $MaximumWidth)
+    # Break only at spaces outside double quotes: a break inside a string argument such
+    # as #fcell("Interpretability | Bivariate corners") puts a newline into the key.
+    $breaks = [System.Collections.Generic.List[int]]::new()
+    $inQuotes = $false
+    for ($i = 0; $i -lt $text.Length; $i++) {
+      $c = $text[$i]
+      if ($c -eq '"' -and ($i -eq 0 -or $text[$i - 1] -ne '\')) {
+        $inQuotes = -not $inQuotes
+      } elseif ($c -eq ' ' -and -not $inQuotes -and $i -ge 1) {
+        $breaks.Add($i)
+      }
     }
+    $before = @($breaks | Where-Object { $_ -le $MaximumWidth })
+    $after = @($breaks | Where-Object { $_ -gt $MaximumWidth })
+    $breakAt = if ($before.Count -gt 0) { $before[-1] } elseif ($after.Count -gt 0) { $after[0] } else { -1 }
     if ($breakAt -lt 1) {
       break
     }

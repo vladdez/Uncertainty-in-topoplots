@@ -694,9 +694,7 @@ received instructions for Task 2 (uncertainty integration), completed its random
 and gave the remaining three ratings of Task 3.
 
 At the end, participants were asked to leave feedback about each plot type. The task was:
-"Do you have any comments about the visualisations shown below? For example, please explain
-why you liked or disliked a particular visualisation, or why you found it helpful or
-unhelpful."
+"Do you have any comments about the visualisations shown below? For example, please explain why you liked or disliked a particular visualisation, or why you found it helpful or unhelpful."
 
 == Measures
 
