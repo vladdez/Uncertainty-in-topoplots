@@ -54,6 +54,11 @@ highlights and has imperfect text extraction, but the rendered article is readab
 - [koo2018geovisualizing](koo2018geovisualizing.pdf)
 - [kubicek2011thematic](kubicek2011thematic.pdf)
 
+## Candidate papers (not yet cited)
+
+`candidates/` holds full texts gathered for literature searches before they are cited.
+The wiki build skips it. See [candidates/juxtaposed-superimposed](candidates/juxtaposed-superimposed/README.md).
+
 ## Papers still missing
 
 No accessible standalone full-text PDF was found in the sources checked.
