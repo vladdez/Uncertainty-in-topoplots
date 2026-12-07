@@ -80,7 +80,7 @@ authors' wording.
 | 21 | Lundström et al. 2007, TVCG | Medical volume rendering | Probabilistic animation vs static rendering | Radiologists | Animation | Low |
 | 22 | Xiong et al. 2022, TVCG | Bar charts | Vertical/horizontal juxtaposed vs overlaid vs stacked | n/a in abstract | Arrangement shapes takeaways | Low |
 | 23 | Srinivasan et al. 2018, CHI | Bar charts | Grouped bars vs difference overlays vs difference chart | 74 | Explicit/overlay helps | Low |
-| 24 | Kraus et al. 2020, CHI | Heatmaps | Juxtaposed 2D vs 3D heatmaps | 48 | Not a layout test | Low |
+| 24 | Kraus et al. 2020, CHI | Heatmaps | Juxtaposed 2D vs superimposed 3D heatmaps | 48 | Task-dependent: 3D for lookup, 2D for overview | Low |
 
 ## Per-paper details
 
@@ -433,9 +433,20 @@ authors' wording.
 - **Reference:** Kraus, M., Angerbauer, K., Buchmüller, J., Schweitzer, D., Keim, D. A., Sedlmair, M.,
   & Fuchs, J. (2020). Assessing 2D and 3D heatmaps for comparative analysis: An empirical study.
   *Proc. CHI 2020*, 1–14. https://doi.org/10.1145/3313831.3376675
-- **Main result:** N = 48. 3D heatmaps had lower error for reading and comparing single items; 2D
-  heatmaps were better for overview tasks. Both conditions juxtaposed the heatmaps.
-- **Supports:** No layout verdict. **Relevance: Low** (one of few heatmap comparison studies).
+- **Design:** N = 48, between subjects, Screen/VR × 2D/3D. The 2D condition juxtaposes the two
+  heatmaps (side by side, plus a difference map and a sum map). The 3D condition superimposes them:
+  two single-color 3D meshes stacked on one cube, which users can shift up and down.
+- **Main result:** Lookup (compare the value offset between two marked locations): 3D had lower error
+  within each medium. Overview (is one heatmap a rotated and flipped copy of the other?): 2D was more
+  accurate and faster (screen 9.0 s vs 30.4 s; VR 6.2 s vs 15.8 s). Locate (find the shared peaks): no
+  difference among the four conditions. The authors credit the 2D overview advantage to the
+  juxtaposed layout; occlusion and perspective hamper the 3D view.
+- **Caveat:** Not a pure layout test. 2D added difference and sum maps; 3D moved value from color to
+  height and allowed vertical shifting. Synthetic data, no uncertainty. Checked in the full text
+  (wiki: `kraus2020assessing`).
+- **Supports:** Task dependence: superimposed for local value comparison, juxtaposed for whole-map
+  patterns. **Relevance: Low** (one of few heatmap juxtaposed-vs-superimposed tests, but confounded
+  and without uncertainty).
 
 ## Already in refs.bib and relevant (do not re-propose)
 
