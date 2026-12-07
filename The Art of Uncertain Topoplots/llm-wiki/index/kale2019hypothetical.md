@@ -29,13 +29,15 @@ topics: ["uncertainty visualization", "sample-based visualization", "empirical e
 
 ## Evidence-linked findings
 
-- Experiment 1 recruited 62 MTurk Masters for two 60-trial blocks. ([source passage](../raw/kale2019hypothetical.md#p005-b003))
+- Experiment 1 recruited 62 MTurk Masters for two 60-trial blocks; 50 were analyzed after exclusions. ([source passage](../raw/kale2019hypothetical.md#p005-b004))
+- Experiment 2 compared regular (400 ms) and fast (100 ms) line HOPs with 50-line ensembles between subjects; its sample size is not reported in the paper text. ([source passage](../raw/kale2019hypothetical.md#p007-b004))
 - The authors discuss order and learning effects. ([source passage](../raw/kale2019hypothetical.md#p006-b002))
 
 ## Passage map
 
-- **Study overview** — Two experiments and encodings. ([raw](../raw/kale2019hypothetical.md#p001-b004))
-- **Experiment 1** — Sample and procedure. ([raw](../raw/kale2019hypothetical.md#p005-b003))
+- **Study overview** — Two experiments and encodings. ([raw](../raw/kale2019hypothetical.md#p001-b005))
+- **Experiment 1** — Sample and procedure. ([raw](../raw/kale2019hypothetical.md#p005-b004))
+- **Experiment 2** — Displays, frame rates, and between-subjects design. ([raw](../raw/kale2019hypothetical.md#p007-b004))
 - **Limitations** — Scope and measurement qualifications. ([raw](../raw/kale2019hypothetical.md#p009-b002))
 
 ## Related papers

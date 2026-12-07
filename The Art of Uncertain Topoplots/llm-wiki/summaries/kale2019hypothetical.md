@@ -17,7 +17,7 @@ Two crowdsourced experiments compare HOPs, error bars, and line ensembles for de
 
 ## Key findings
 
-- HOPs supported correct trend judgments at lower evidence levels than static alternatives in the tested tasks.
+- HOPs supported correct trend judgments at lower evidence levels than error bars (E1) and, at 400 ms per sample, than static line ensembles (E2); the fast-HOPs (100 ms) difference was small and unreliable.
 - Learning, presentation order, frame rate, attention, and confidence measurement qualify the result.
 
 ## Scope and cautions

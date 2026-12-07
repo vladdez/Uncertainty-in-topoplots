@@ -14,6 +14,15 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/boukhelifa2009uncertainty.pdf` | **current** | `ac7c588f3f9814e48bf5f99b27fa9db8fa9f7b8bc6e95e3e08af9c855a8a1c30` |
 | `The Art of Uncertain Topoplots/papers/brodlie2012review.pdf` | **current** | `2e8b0480888476c369d970263203d45f17db8fe1ba5c49deb93646544a52e210` |
 | `The Art of Uncertain Topoplots/papers/brooks2017glmmtmb.pdf` | **current** | `7708f39ef6548c89fa0012e2d2e527bd7e5a14dc331ec2a3584ef00697b5d681` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/edwards2001visualizing.pdf` | **current** | `54e33c5e51abee8c2155ce7113633587eb59cd74da1a076b1c8bf65b79bb983a` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/javed2010graphical.pdf` | **current** | `238dab4434bc67944fdbf70ff865d39d468a5e6597e02e0022b2caec6a8799b7` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/kraus2020assessing.pdf` | **current** | `9af15d97577b69f199d69d746c7633273947ef48dbe5096e20e4d923b4b4663a` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/leonowicz2006two.pdf` | **current** | `c40685668b37f8ab82c4d694206e30fec700dc827bcb0f7a9960fe25b313a225` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/ondov2019face.pdf` | **current** | `7d62cb9dbc98cf08610dc0377e8705012a404c52b8b98f7067425ff421428fde` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/robertson2008effectiveness.pdf` | **current** | `5777b71c9581e5f9b4b28691f80a52feea1b9c0611315c8f1f97eb925303fe31` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/schneider2022effective.pdf` | **current** | `c3a7d2405ae12b0936fd1ddddb6fb93cdb5c5ffee850bef365c9a515de95c9da` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/senaratne2013usability.pdf` | **current** | `ca2477af7b0b688d8149e9cbc7fed468b5e8b2649ba1051351dc5d0f2933883b` |
+| `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/srinivasan2018whats.pdf` | **current** | `9c9bbdfa0c7529bc05551f76b6b247aca28b5ccc6d7bdba6e463f08cbfea0f2d` |
 | `The Art of Uncertain Topoplots/papers/christensen2026ordinal.pdf` | **current** | `afdf1605d62cfa57bac1715f66fa6ef52222a884c87a135b1ae4246ac4775b85` |
 | `The Art of Uncertain Topoplots/papers/correll2014error.pdf` | **current** | `4496ad9c1342aeae07cb4ef4f28265c27cc680a3557fb5f5cd1f4ab6af76bf44` |
 | `The Art of Uncertain Topoplots/papers/correll2018task.pdf` | **current** | `cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817` |
@@ -32,7 +41,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/hullman2019pursuit.pdf` | **current** | `3fc3dc8eafbe4739eaf064fce8d9fdf7a1aa8de84d5e31607d02e5efd6dd6001` |
 | `The Art of Uncertain Topoplots/papers/hullman2020why.pdf` | **current** | `4e44678c5a0c5c8b9f46186e170c5b7193e5bfd76faba40e8efccfcc6a9505a2` |
 | `The Art of Uncertain Topoplots/papers/jain2026communicating.pdf` | **current** | `d991530438e7c2f570d563239f8e0f51be160cea114c1c12c0a64b8b97b5efc0` |
-| `The Art of Uncertain Topoplots/papers/kale2019hypothetical.pdf` | **current** | `28898bab994b45d0715bc85ba65ef55946a8052c3d50c20ca43b439d32d09257` |
+| `The Art of Uncertain Topoplots/papers/kale2019hypothetical.pdf` | **current** | `f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7` |
 | `The Art of Uncertain Topoplots/papers/kangas2023understanding.pdf` | **current** | `02091e3a199e8bbfac9bca7cd0c139fb974a035f0069fac22c9d9e40f028da26` |
 | `The Art of Uncertain Topoplots/papers/kappenman2021erp.pdf` | **current** | `1bd34cc7718e94d205ce889f3f54dcf9850b0061200b0b25c9c82010717bc1ce` |
 | `The Art of Uncertain Topoplots/papers/kay2024ggdist.pdf` | **current** | `9120101bd416a4f7a6ece08bec8eb94e914e83c6e2c0e5b36932e3c6e1ae8ae2` |

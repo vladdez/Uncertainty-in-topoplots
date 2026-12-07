@@ -1,6 +1,6 @@
 # LLM literature wiki
 
-This knowledge base covers all 59 PDFs and the collection README under `The Art of Uncertain Topoplots/papers/`, plus the Wilke and Gelman books in `llm-wiki/handbooks/` (61 indexed PDF records total). The paper source directory is immutable input. Full PDF text is preserved as page- and passage-addressable Markdown, while compact catalogs, summaries, and indexes support progressive retrieval.
+This knowledge base covers all 59 PDFs and the collection README under `The Art of Uncertain Topoplots/papers/`, the 9 not-yet-cited candidate PDFs under `papers/candidates/` (their folder READMEs are not indexed), plus the Wilke and Gelman books in `llm-wiki/handbooks/` (70 indexed PDF records total). The paper source directory is immutable input. Full PDF text is preserved as page- and passage-addressable Markdown, while compact catalogs, summaries, and indexes support progressive retrieval.
 
 ## Retrieval path
 

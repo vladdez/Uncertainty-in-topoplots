@@ -34,6 +34,9 @@ WIKI = Path(__file__).resolve().parents[1]
 PROJECT = WIKI.parent
 ROOT = PROJECT.parent
 SOURCE = PROJECT / "papers"
+# Uncited papers gathered for literature searches. Their PDFs are indexed like any other
+# paper; their folder READMEs are not (they would collide with papers/README.md).
+CANDIDATES = SOURCE / "candidates"
 HANDBOOKS = WIKI / "handbooks"
 WILKE_SOURCE = HANDBOOKS / "wilke2019fundamentals.pdf"
 BIB = PROJECT / "refs.bib"
@@ -57,6 +60,9 @@ def source_path_for_id(key: str) -> Path:
     paper = SOURCE / f"{key}.pdf"
     if paper.exists():
         return paper
+    candidate = next(CANDIDATES.rglob(f"{key}.pdf"), None) if CANDIDATES.is_dir() else None
+    if candidate is not None:
+        return candidate
     for name, handbook_id in HANDBOOK_IDS.items():
         if handbook_id == key and (HANDBOOKS / name).exists():
             return HANDBOOKS / name
@@ -732,7 +738,11 @@ def build() -> None:
     old_manifest = load_json(MANIFEST, {})
     old_files = old_manifest.get("files", {}) if isinstance(old_manifest, dict) else {}
     files_manifest: dict[str, dict] = {}
-    source_files = sorted(path for path in SOURCE.rglob("*") if path.is_file())
+    source_files = sorted(
+        path
+        for path in SOURCE.rglob("*")
+        if path.is_file() and (CANDIDATES not in path.parents or path.suffix.lower() == ".pdf")
+    )
     source_files.extend(sorted(path for path in HANDBOOKS.glob("*.pdf") if path.name in HANDBOOK_IDS))
     source_files.sort()
     for source in source_files:

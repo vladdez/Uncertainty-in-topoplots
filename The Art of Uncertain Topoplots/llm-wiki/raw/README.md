@@ -2,7 +2,7 @@
 id: "README"
 title: "README.md"
 source_file: "The Art of Uncertain Topoplots/papers/README.md"
-source_sha256: "452e70d784d16d2e46bd7fd0477dfec7a39fd11397e204fe7058cbd0d1cf81ae"
+source_sha256: "c11c4e0e66854c3ac22b305240a2e54d6868f6c39aeb86c33a02606f5866f83c"
 extraction_format: 1
 ---
 
@@ -236,7 +236,7 @@ extraction_format: 1
 
 <a id="line-0057"></a>
 
-`L0057` ## Papers still missing
+`L0057` ## Candidate papers (not yet cited)
 
 <a id="line-0058"></a>
 
@@ -244,67 +244,67 @@ extraction_format: 1
 
 <a id="line-0059"></a>
 
-`L0059` No accessible standalone full-text PDF was found in the sources checked.
+`L0059` `candidates/` holds full texts gathered for literature searches before they are cited.
 
 <a id="line-0060"></a>
 
-`L0060` 
+`L0060` The wiki build skips it. See [candidates/juxtaposed-superimposed](candidates/juxtaposed-superimposed/README.md).
 
 <a id="line-0061"></a>
 
-`L0061` - `ristovski2014uncertainty`: [Uncertainty in Medical Visualization: Towards a Taxonomy](https://doi.org/10.1016/j.cag.2013.10.015). No downloadable full text was found at the publisher, institutional records, or author publication listings. The 2017 thesis in OneDrive is a different publication.
+`L0061` 
 
 <a id="line-0062"></a>
 
-`L0062` 
+`L0062` ## Papers still missing
 
 <a id="line-0063"></a>
 
-`L0063` ## Software and service references
+`L0063` 
 
 <a id="line-0064"></a>
 
-`L0064` 
+`L0064` No accessible standalone full-text PDF was found in the sources checked.
 
 <a id="line-0065"></a>
 
-`L0065` These bibliography entries cite software or documentation rather than standalone papers.
+`L0065` 
 
 <a id="line-0066"></a>
 
-`L0066` 
+`L0066` - `ristovski2014uncertainty`: [Uncertainty in Medical Visualization: Towards a Taxonomy](https://doi.org/10.1016/j.cag.2013.10.015). No downloadable full text was found at the publisher, institutional records, or author publication listings. The 2017 thesis in OneDrive is a different publication.
 
 <a id="line-0067"></a>
 
-`L0067` - `ehinger2018eegvis`: [EEGVIS repository](https://github.com/behinger/eegvis) and [archived release](https://doi.org/10.5281/zenodo.1312813). This citation identifies software; its repository provides no standalone paper.
+`L0067` 
 
 <a id="line-0068"></a>
 
-`L0068` - `gwdgVoiceAI`: the entry cites the GWDG-Nachrichten 7/2024 article archived above (author named under "Text and Contact"); the [Voice AI documentation](https://docs.hpc.gwdg.de/services/ai-services/voice-ai/) it pointed to before 26 November 2026 is not archived.
+`L0068` ## Software and service references
 
 <a id="line-0069"></a>
 
-`L0069` - `gerslova2026diegr`: [plot_topo_mean documentation](https://gerslovaz.github.io/diegr/reference/plot_topo_mean.html); the matching CRAN package manual is archived above.
+`L0069` 
 
 <a id="line-0070"></a>
 
-`L0070` 
+`L0070` These bibliography entries cite software or documentation rather than standalone papers.
 
 <a id="line-0071"></a>
 
-`L0071` ## Archived web pages (26 November 2026)
+`L0071` 
 
 <a id="line-0072"></a>
 
-`L0072` 
+`L0072` - `ehinger2018eegvis`: [EEGVIS repository](https://github.com/behinger/eegvis) and [archived release](https://doi.org/10.5281/zenodo.1312813). This citation identifies software; its repository provides no standalone paper.
 
 <a id="line-0073"></a>
 
-`L0073` Printed to PDF with headless Edge (temporary profile, no header or footer). Web pages
+`L0073` - `gwdgVoiceAI`: the entry cites the GWDG-Nachrichten 7/2024 article archived above (author named under "Text and Contact"); the [Voice AI documentation](https://docs.hpc.gwdg.de/services/ai-services/voice-ai/) it pointed to before 26 November 2026 is not archived.
 
 <a id="line-0074"></a>
 
-`L0074` change; these files record what the page showed on that day.
+`L0074` - `gerslova2026diegr`: [plot_topo_mean documentation](https://gerslovaz.github.io/diegr/reference/plot_topo_mean.html); the matching CRAN package manual is archived above.
 
 <a id="line-0075"></a>
 
@@ -312,80 +312,100 @@ extraction_format: 1
 
 <a id="line-0076"></a>
 
-`L0076` | File | Page |
+`L0076` ## Archived web pages (26 November 2026)
 
 <a id="line-0077"></a>
 
-`L0077` | --- | --- |
+`L0077` 
 
 <a id="line-0078"></a>
 
-`L0078` | [ehinger2018eegvis](ehinger2018eegvis.pdf) | <https://github.com/behinger/eegvis> (README figure: a butterfly plot above three adjacent rows of topoplot series, one row per quantity, each with its own colour scale) |
+`L0078` Printed to PDF with headless Edge (temporary profile, no header or footer). Web pages
 
 <a id="line-0079"></a>
 
-`L0079` | [ehinger2018eegvis_zenodo](ehinger2018eegvis_zenodo.pdf) | <https://zenodo.org/records/1312813> (release 0.1, 16 July 2018) |
+`L0079` change; these files record what the page showed on that day.
 
 <a id="line-0080"></a>
 
-`L0080` | [openai2026gpt56sol](openai2026gpt56sol.pdf) | <https://developers.openai.com/api/docs/models/gpt-5.6-sol> |
+`L0080` 
 
 <a id="line-0081"></a>
 
-`L0081` | [anthropic2026opus55](anthropic2026opus55.pdf) | <https://platform.claude.com/docs/en/models/overview> (the entry's old URL, docs.anthropic.com/en/docs/about-claude/models, redirects here) |
+`L0081` | File | Page |
 
 <a id="line-0082"></a>
 
-`L0082` | [openai2026codex](openai2026codex.pdf) | <https://developers.openai.com/codex> (the entry's URL since 26 November 2026) |
+`L0082` | --- | --- |
 
 <a id="line-0083"></a>
 
-`L0083` | [openai2026codex_api_guide](openai2026codex_api_guide.pdf) | <https://developers.openai.com/api/docs/guides/code-generation> (the entry's URL before 26 November 2026) |
+`L0083` | [ehinger2018eegvis](ehinger2018eegvis.pdf) | <https://github.com/behinger/eegvis> (README figure: a butterfly plot above three adjacent rows of topoplot series, one row per quantity, each with its own colour scale) |
 
 <a id="line-0084"></a>
 
-`L0084` 
+`L0084` | [ehinger2018eegvis_zenodo](ehinger2018eegvis_zenodo.pdf) | <https://zenodo.org/records/1312813> (release 0.1, 16 July 2018) |
 
 <a id="line-0085"></a>
 
-`L0085` ## Statistical software (26 November 2026)
+`L0085` | [openai2026gpt56sol](openai2026gpt56sol.pdf) | <https://developers.openai.com/api/docs/models/gpt-5.6-sol> |
 
 <a id="line-0086"></a>
 
-`L0086` 
+`L0086` | [anthropic2026opus55](anthropic2026opus55.pdf) | <https://platform.claude.com/docs/en/models/overview> (the entry's old URL, docs.anthropic.com/en/docs/about-claude/models, redirects here) |
 
 <a id="line-0087"></a>
 
-`L0087` Cited in Statistical Analysis. BibTeX from R's `citation()` for the installed versions.
+`L0087` | [openai2026codex](openai2026codex.pdf) | <https://developers.openai.com/codex> (the entry's URL since 26 November 2026) |
 
 <a id="line-0088"></a>
 
-`L0088` 
+`L0088` | [openai2026codex_api_guide](openai2026codex_api_guide.pdf) | <https://developers.openai.com/api/docs/guides/code-generation> (the entry's URL before 26 November 2026) |
 
 <a id="line-0089"></a>
 
-`L0089` | File | Source |
+`L0089` 
 
 <a id="line-0090"></a>
 
-`L0090` | --- | --- |
+`L0090` ## Statistical software (26 November 2026)
 
 <a id="line-0091"></a>
 
-`L0091` | [rcoreteam2026r](rcoreteam2026r.pdf) | <https://www.r-project.org/> (homepage printed with headless Edge; R 4.6.1 was used) |
+`L0091` 
 
 <a id="line-0092"></a>
 
-`L0092` | [bates2015lme4](bates2015lme4.pdf) | <https://www.jstatsoft.org/article/view/v067i01/v67i01.pdf> |
+`L0092` Cited in Statistical Analysis. BibTeX from R's `citation()` for the installed versions.
 
 <a id="line-0093"></a>
 
-`L0093` | [brooks2017glmmtmb](brooks2017glmmtmb.pdf) | <https://journal.r-project.org/archive/2017/RJ-2017-066/RJ-2017-066.pdf> |
+`L0093` 
 
 <a id="line-0094"></a>
 
-`L0094` | [christensen2026ordinal](christensen2026ordinal.pdf) | <https://cran.r-project.org/web/packages/ordinal/ordinal.pdf> (reference manual, version 2026.7-26, the installed version) |
+`L0094` | File | Source |
 
 <a id="line-0095"></a>
 
-`L0095` | [lenth2026emmeans](lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
+`L0095` | --- | --- |
+
+<a id="line-0096"></a>
+
+`L0096` | [rcoreteam2026r](rcoreteam2026r.pdf) | <https://www.r-project.org/> (homepage printed with headless Edge; R 4.6.1 was used) |
+
+<a id="line-0097"></a>
+
+`L0097` | [bates2015lme4](bates2015lme4.pdf) | <https://www.jstatsoft.org/article/view/v067i01/v67i01.pdf> |
+
+<a id="line-0098"></a>
+
+`L0098` | [brooks2017glmmtmb](brooks2017glmmtmb.pdf) | <https://journal.r-project.org/archive/2017/RJ-2017-066/RJ-2017-066.pdf> |
+
+<a id="line-0099"></a>
+
+`L0099` | [christensen2026ordinal](christensen2026ordinal.pdf) | <https://cran.r-project.org/web/packages/ordinal/ordinal.pdf> (reference manual, version 2026.7-26, the installed version) |
+
+<a id="line-0100"></a>
+
+`L0100` | [lenth2026emmeans](lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
