@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R13. Figure 1 (paper teaser): "Mean" label on the top map in (e)](#r13) | Paper Figure 1 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R12. Participant figure (paper Figure 2c): Brainstorm logo on white](#r12) | Sample, paper Figure 2 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R11. Figure 1 (paper teaser): larger maps in (e)](#r11) | Paper Figure 1 | 4 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R10. Figure 1 (paper teaser): thinner head outlines and contour lines](#r10) | Paper Figure 1 | 4 Dec 2026 |
@@ -24,6 +25,25 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R13. Figure 1 (paper teaser): "Mean" label on the top map in (e) {#r13}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, UnfoldMakie) · **Changed:** 8 Dec 2026
+:::
+
+**Request.** The top map in (e) had no label saying it is the mean, while the two lower
+maps are labelled "Mean − Std Error" and "Mean + Std Error" (from the Wilke check of
+Figure 1). **Change.** A "Mean" label under the top map, in the font, size and colour of
+the lower maps' labels and at the same distance from its head. It sits in the free space
+between the two lower heads, so no panel moves and the figure keeps its size (504 × 195
+pt). The small Design Space maps hide it. Figure 1 only; the stimuli are unchanged.
+
+::: {layout-ncol=2}
+![Before](img/figure1-08dec-mean-before.png){fig-alt="Figure 1 before: top map in (e) without a label"}
+
+![After](img/figure1-08dec-mean-after.png){fig-alt="Figure 1 after: top map in (e) labelled Mean"}
+:::
 
 ## R12. Participant figure (paper Figure 2c): Brainstorm logo on white {#r12}
 
