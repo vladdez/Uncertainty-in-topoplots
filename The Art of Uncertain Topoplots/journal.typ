@@ -957,21 +957,9 @@ visualization showed this bias, from #nc.vistype_min for #lower(nc.vistype_min_n
 #nc.vistype_max for #lower(nc.vistype_max_name) (#sref("tab:hit-rates") of the supplementary material). This center bias likely explains much of why exact
 hits were rare.
 
-#figure(
-  image("figures/centre_bias_head_map.pdf", width: 100%),
-  caption: [Clicks on each region relative to what its score predicts, pooled over all
-    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
-    less often.],
-  // In the text flow, not a float: as a float (auto or top) Typst kept it on a page whose
-  // column had too little room left under the completion-time and ratings figures, fitted
-  // the image into a shorter frame and cut off the top and bottom of the head. In the flow
-  // it moves on instead.
-) <fig:center-bias>
-
-// The completion-time figure is defined after the center-bias figure, not after the
-// Completion Time text, so the numbers follow the pages: center bias (in the flow) lands
-// on the earlier page and is Figure 5; this float lands at the top of the next page and
-// is Figure 6 (4 Dec 2026).
+// The completion-time figure is defined after the Center Bias text, not after the
+// Completion Time text (4 Dec 2026). Since 8 Dec 2026 the center-bias figure follows the
+// Subjective Evaluation text, so this float is Figure 5 and center bias Figure 6.
 #figure(
   grid(
     columns: (1fr, 1fr),
@@ -1003,6 +991,21 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and HOP
 (#rating("A304", "HOP")) were rated more appealing. Uncertainty markers
 (#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
 #rating("A304", "Bivariate corners"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
+
+#figure(
+  image("figures/centre_bias_head_map.pdf", width: 100%),
+  caption: [Clicks on each region relative to what its score predicts, pooled over all
+    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
+    less often.],
+  // In the text flow, not a float: as a float (auto or top) Typst kept it on a page whose
+  // column had too little room left under the completion-time and ratings figures, fitted
+  // the image into a shorter frame and cut off the top and bottom of the head. In the flow
+  // it moves on instead.
+  // Defined after the Subjective Evaluation text (8 Dec 2026): defined after the Center
+  // Bias text, it left half a column empty on p. 7 once the Design Space maps moved the
+  // text; here the ratings text fills that column first. It is now Figure 6, after the
+  // completion-time figure (Figure 5), in the order the text cites them.
+) <fig:center-bias>
 
 #figure(
   grid(
