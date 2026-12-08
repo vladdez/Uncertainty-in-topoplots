@@ -50,9 +50,7 @@ topics: ["empirical evaluation", "visualization design", "statistical graphics"]
 ## Related papers
 
 - [gleicher2011visual](../summaries/gleicher2011visual.md) — Taxonomy (juxtaposition, superposition, animation as serial display) whose intuitions these experiments test.
-- [javed2010graphical](../summaries/javed2010graphical.md) — Earlier shared-space vs split-space comparison for multiple time series, cited as related work.
 - [robertson2008effectiveness](../summaries/robertson2008effectiveness.md) — Animation vs small multiples for trends, cited for the lower utility of animation in other tasks.
-- [srinivasan2018whats](../summaries/srinivasan2018whats.md) — Bar-chart comparison study of juxtaposed, superposed and explicitly encoded differences.
 - [correll2018task](../summaries/correll2018task.md) — Superimposed vs juxtaposed comparison for value and uncertainty maps.
 - [hullman2015hypothetical](../summaries/hullman2015hypothetical.md) — Animated display evaluated for uncertainty judgments; animation here serves a different task.
 

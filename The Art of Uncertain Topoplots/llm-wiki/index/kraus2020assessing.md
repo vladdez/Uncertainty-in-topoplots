@@ -51,6 +51,4 @@ topics: ["empirical evaluation", "visualization design"]
 - [gleicher2011visual](../summaries/gleicher2011visual.md) — Comparison taxonomy (juxtaposition, superposition, explicit encoding) that Kraus et al. cite; their 2D condition combines juxtaposition with explicit difference and sum maps.
 - [correll2018task](../summaries/correll2018task.md) — Another empirical contrast of juxtaposed versus superimposed map displays, there for value and uncertainty.
 - [ondov2019face](../summaries/ondov2019face.md) — Empirical comparison of juxtaposed, superimposed and animated chart arrangements for comparison tasks.
-- [javed2010graphical](../summaries/javed2010graphical.md) — Shared-space versus split-space comparison of multiple time series.
-- [srinivasan2018whats](../summaries/srinivasan2018whats.md) — Evaluates explicit difference encodings against side-by-side comparison, analogous to the difference map in the 2D condition.
 

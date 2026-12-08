@@ -42,6 +42,9 @@ Use `rg -n -i "term1|term2" "The Art of Uncertain Topoplots/llm-wiki/catalog" "T
 - `wilke2019fundamentals`: a full book. Search `catalog/wilke-principles.md`, then open the relevant file under `index/wilke2019fundamentals/`; never load the entire raw extraction by default. Each principle separates the problem, recommendation, rationale, applicability, exceptions, example, and evidence. Preserve those qualifications. If an `inference` field appears, report it as an inference rather than Wilke's recommendation.
 - `gelman2020regression`: a full statistical-methods book. Begin with `index/gelman2020regression/README.md`; retrieve only chapters and passages relevant to the estimand, model, uncertainty, checking, or interpretation under audit.
 - `greis2015investigating`: a full INTERACT proceedings volume; the indexed article is localized to PDF pages 286–293.
+- `maceachren1998reliability`: a scan without a text layer; every raw page is empty. Its claims cite page anchors (`page-001` … `page-015` = journal pp. 1547–1561) and were checked against rendered page images. Verify on the PDF.
+- `evans1997dynamic`: a scan with OCR; figures print as black boxes and figure captions have irregular spacing. Check figure values on the PDF.
+- `viard2011adjacent`: the raw extraction has more pages than the 10-page PDF; journal p. 518 spreads over several raw pages. Check page numbers on the PDF.
 - Machine extraction may interleave columns or detach captions. A clean-looking passage is not proof that layout was preserved.
 
 ## Maintaining the wiki

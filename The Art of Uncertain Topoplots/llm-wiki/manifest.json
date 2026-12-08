@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-12-07T14:02:34+00:00",
+  "generated_at_utc": "2026-12-08T14:23:31+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -117,6 +117,17 @@
       "curated_sha256": "7708f39ef6548c89fa0012e2d2e527bd7e5a14dc331ec2a3584ef00697b5d681",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/aerts2003testing.pdf": {
+      "source_id": "aerts2003testing",
+      "sha256": "915f8e8f6ebb9b8126c50e870ec5e4a151602921ef9a2f83cda9c7d39698f73d",
+      "bytes": 913574,
+      "raw": "raw/aerts2003testing.md",
+      "pages": 14,
+      "passages": 58,
+      "format_version": 1,
+      "curated_sha256": "915f8e8f6ebb9b8126c50e870ec5e4a151602921ef9a2f83cda9c7d39698f73d",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/edwards2001visualizing.pdf": {
       "source_id": "edwards2001visualizing",
       "sha256": "54e33c5e51abee8c2155ce7113633587eb59cd74da1a076b1c8bf65b79bb983a",
@@ -128,15 +139,26 @@
       "curated_sha256": "54e33c5e51abee8c2155ce7113633587eb59cd74da1a076b1c8bf65b79bb983a",
       "curation_status": "current"
     },
-    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/javed2010graphical.pdf": {
-      "source_id": "javed2010graphical",
-      "sha256": "238dab4434bc67944fdbf70ff865d39d468a5e6597e02e0022b2caec6a8799b7",
-      "bytes": 549528,
-      "raw": "raw/javed2010graphical.md",
-      "pages": 8,
-      "passages": 62,
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/evans1997dynamic.pdf": {
+      "source_id": "evans1997dynamic",
+      "sha256": "194c887771f20f8d02c3a03768bbd0f71a0d5181ef01e8f1fc75aacc0b2e60e6",
+      "bytes": 1686186,
+      "raw": "raw/evans1997dynamic.md",
+      "pages": 14,
+      "passages": 230,
       "format_version": 1,
-      "curated_sha256": "238dab4434bc67944fdbf70ff865d39d468a5e6597e02e0022b2caec6a8799b7",
+      "curated_sha256": "194c887771f20f8d02c3a03768bbd0f71a0d5181ef01e8f1fc75aacc0b2e60e6",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/haghshenas2007weaving.pdf": {
+      "source_id": "haghshenas2007weaving",
+      "sha256": "ea439b56a11cce39f6465283aae131b4b51119a698863ada8e8a0ec36d02cf68",
+      "bytes": 1057375,
+      "raw": "raw/haghshenas2007weaving.md",
+      "pages": 8,
+      "passages": 218,
+      "format_version": 1,
+      "curated_sha256": "ea439b56a11cce39f6465283aae131b4b51119a698863ada8e8a0ec36d02cf68",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/kraus2020assessing.pdf": {
@@ -161,6 +183,39 @@
       "curated_sha256": "c40685668b37f8ab82c4d694206e30fec700dc827bcb0f7a9960fe25b313a225",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/lundstrom2007uncertainty.pdf": {
+      "source_id": "lundstrom2007uncertainty",
+      "sha256": "afaf8eea4f7c4a24f67b168c55d84bb9bf4dd3759ff09a0c30bea189b0501772",
+      "bytes": 872887,
+      "raw": "raw/lundstrom2007uncertainty.md",
+      "pages": 8,
+      "passages": 193,
+      "format_version": 1,
+      "curated_sha256": "afaf8eea4f7c4a24f67b168c55d84bb9bf4dd3759ff09a0c30bea189b0501772",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/maceachren1998reliability.pdf": {
+      "source_id": "maceachren1998reliability",
+      "sha256": "41b436a5ba62e2b8b7d5de8ff3e3d7e72be65a29f79ae80d1e46928fe775bfc8",
+      "bytes": 2625756,
+      "raw": "raw/maceachren1998reliability.md",
+      "pages": 15,
+      "passages": 0,
+      "format_version": 1,
+      "curated_sha256": "41b436a5ba62e2b8b7d5de8ff3e3d7e72be65a29f79ae80d1e46928fe775bfc8",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/nadavgreenberg2008uncertainty.pdf": {
+      "source_id": "nadavgreenberg2008uncertainty",
+      "sha256": "0db419b2a8c582871975260939f5f09c65100b4991f8a08b1257620e9e645452",
+      "bytes": 1007824,
+      "raw": "raw/nadavgreenberg2008uncertainty.md",
+      "pages": 24,
+      "passages": 232,
+      "format_version": 1,
+      "curated_sha256": "0db419b2a8c582871975260939f5f09c65100b4991f8a08b1257620e9e645452",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/ondov2019face.pdf": {
       "source_id": "ondov2019face",
       "sha256": "7d62cb9dbc98cf08610dc0377e8705012a404c52b8b98f7067425ff421428fde",
@@ -170,6 +225,17 @@
       "passages": 142,
       "format_version": 1,
       "curated_sha256": "7d62cb9dbc98cf08610dc0377e8705012a404c52b8b98f7067425ff421428fde",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/retchless2016guide.pdf": {
+      "source_id": "retchless2016guide",
+      "sha256": "7af706e31e92768f566ecd1e5874d2176d3bab11fc7976a20f343e41c3676937",
+      "bytes": 6082180,
+      "raw": "raw/retchless2016guide.md",
+      "pages": 17,
+      "passages": 156,
+      "format_version": 1,
+      "curated_sha256": "7af706e31e92768f566ecd1e5874d2176d3bab11fc7976a20f343e41c3676937",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/robertson2008effectiveness.pdf": {
@@ -194,6 +260,17 @@
       "curated_sha256": "c3a7d2405ae12b0936fd1ddddb6fb93cdb5c5ffee850bef365c9a515de95c9da",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/senaratne2012usability.pdf": {
+      "source_id": "senaratne2012usability",
+      "sha256": "62b68de2210e68cf6f32747c4dae9b42a7ed5f2150c7d2a8137dfd8e16d0f9d9",
+      "bytes": 14424575,
+      "raw": "raw/senaratne2012usability.md",
+      "pages": 21,
+      "passages": 170,
+      "format_version": 1,
+      "curated_sha256": "62b68de2210e68cf6f32747c4dae9b42a7ed5f2150c7d2a8137dfd8e16d0f9d9",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/senaratne2013usability.pdf": {
       "source_id": "senaratne2013usability",
       "sha256": "ca2477af7b0b688d8149e9cbc7fed468b5e8b2649ba1051351dc5d0f2933883b",
@@ -205,15 +282,26 @@
       "curated_sha256": "ca2477af7b0b688d8149e9cbc7fed468b5e8b2649ba1051351dc5d0f2933883b",
       "curation_status": "current"
     },
-    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/srinivasan2018whats.pdf": {
-      "source_id": "srinivasan2018whats",
-      "sha256": "9c9bbdfa0c7529bc05551f76b6b247aca28b5ccc6d7bdba6e463f08cbfea0f2d",
-      "bytes": 717766,
-      "raw": "raw/srinivasan2018whats.md",
-      "pages": 12,
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/viard2011adjacent.pdf": {
+      "source_id": "viard2011adjacent",
+      "sha256": "d09b02672c0ac5dee8067c95246f7329049326f0bc80d63c34e4e654e6e0db60",
+      "bytes": 1960557,
+      "raw": "raw/viard2011adjacent.md",
+      "pages": 16,
+      "passages": 63,
+      "format_version": 1,
+      "curated_sha256": "d09b02672c0ac5dee8067c95246f7329049326f0bc80d63c34e4e654e6e0db60",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/zhao2026evaluating.pdf": {
+      "source_id": "zhao2026evaluating",
+      "sha256": "df943fe39882f1d931e0a1defdd93d180589acb01949025d2ee52bcf740001c8",
+      "bytes": 1274964,
+      "raw": "raw/zhao2026evaluating.md",
+      "pages": 11,
       "passages": 66,
       "format_version": 1,
-      "curated_sha256": "9c9bbdfa0c7529bc05551f76b6b247aca28b5ccc6d7bdba6e463f08cbfea0f2d",
+      "curated_sha256": "df943fe39882f1d931e0a1defdd93d180589acb01949025d2ee52bcf740001c8",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/christensen2026ordinal.pdf": {
