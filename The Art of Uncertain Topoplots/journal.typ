@@ -1,4 +1,28 @@
 #import "@preview/ieee-vgtc:0.0.4": journal
+#import "@preview/wrap-it:0.1.1": wrap-content
+
+// Small map at the start of a Design Space subsection, text flowing around it on the
+// right (as in Fernandes et al. 2018). No number, caption or frame. The maps come from
+// scripts/compose-design-maps.ps1 (figures/print/design_map_<name>.pdf, 40 pt high).
+// Pass the image with its path written out in full, so compile-journal.ps1 copies it.
+// The body is the whole subsection. Only its first `n` paragraphs wrap around the map
+// (wrap-it cannot reliably split longer content with citations); the rest follows, with
+// the first-line indent a paragraph after a block would otherwise lose.
+#let design-map(img, body, n: 1) = {
+  let kids = if body.has("children") { body.children } else { (body,) }
+  let breaks = range(kids.len()).filter(i => kids.at(i).func() == parbreak)
+  let cut = if breaks.len() >= n { breaks.at(n - 1) } else { kids.len() }
+  wrap-content(box(img, inset: (top: 2pt, bottom: 2pt)), kids.slice(0, cut).join(),
+    align: top + left, column-gutter: 6pt)
+  if cut < kids.len() {
+    context {
+      let fli = par.first-line-indent
+      let amount = if type(fli) == dictionary { fli.amount } else { fli }
+      set par(first-line-indent: (amount: amount, all: true))
+      kids.slice(cut).join()
+    }
+  }
+}
 
 // Numbers come from numbers.json, written by the analysis pages when they render
 // (write_manuscript_numbers() in scripts/analysis_setup.R); do not type them here.
@@ -428,13 +452,16 @@ with five bins each for voltage and standard error, yielding 25 color combinatio
 
 == Basic topoplot
 
+#design-map(image("figures/design_map_basic.pdf"))[
 The basic topoplot shows only the estimated EEG/ERP voltage. A diverging color scale shows
 both the sign and the size of the signal. The map shows no standard error (SE).
 
 In our study, the basic topoplot was the baseline.
+]
 
 == Adjacent plots
 
+#design-map(image("figures/design_map_adjacent.pdf"))[
 Adjacent plots show the signal and its SE as two topoplots side by side. The signal map uses
 a diverging color scale, because voltage can be negative or positive. The SE map uses a
 sequential color scale, because SE is never negative. Each map is easy to read on its own.
@@ -443,9 +470,11 @@ But viewers must match the same regions across the two maps.
 In our study, the design was inspired by the EEGVIS toolbox @ehinger2018eegvis. The voltage
 map was on the left. The SE map was on the right, in the _viridis_ color scale. Each map had
 its own color bar (Figure~1a).
+]
 
 == Bivariate corners
 
+#design-map(image("figures/design_map_corners.pdf"))[
 The corners model of Strode et al. shows two variables in one color
 @strode2019operationalizing. Each corner of the two-dimensional legend has its own hue. So
 the four extreme combinations of the two variables stand out, and middle values fade. The
@@ -467,9 +496,11 @@ filled topoplot, most colors border other colors. The background touches only th
 head. We also adjusted the palette so that neighboring colors differ more. Strode et al.
 warn that blue--violet mixtures are hard to tell apart @strode2019operationalizing. Hatched
 legend cells mark combinations that do not occur in the map (Figure~1b).
+]
 
 == Bivariate range
 
+#design-map(image("figures/design_map_range.pdf"), n: 2)[
 The range model of Strode et al. shows how one variable varies within the levels of another
 @strode2019operationalizing.
 
@@ -479,9 +510,11 @@ the color. The hue stayed about the same, so the voltage stayed recognizable. Vi
 thus see how SE varies within positive and negative regions, and the spatial pattern stays
 readable. As in the corners design, hatched legend cells mark combinations that do not occur
 in the map (Figure~1c).
+]
 
 == Uncertainty markers
 
+#design-map(image("figures/design_map_markers.pdf"))[
 Uncertainty markers are drawn on top of the voltage topoplot. Marker size shows SE: larger
 markers mean higher SE. So each quantity has its own visual channel: color shows the signal,
 and size shows the uncertainty. Size is an established channel for uncertainty
@@ -491,9 +524,11 @@ In our study, each electrode had an open black ring. The ring diameter grew line
 the smallest to the largest SE of each map. A legend gave the SE for five ring sizes
 (Figure~1d). We included this design to test how an added size channel affects reading the
 voltage pattern and its uncertainty.
+]
 
 == Confidence interval map (CI map)
 
+#design-map(image("figures/design_map_ci.pdf"))[
 A confidence interval map shows the estimate and the lower and upper bounds of an interval
 around it. Each is a separate map. The interval can have any width. For a 95% confidence
 interval, the bounds lie about 1.96 SE below and above the estimate. Viewers compare the
@@ -508,9 +543,11 @@ display with three maps: the estimated activation and its lower and upper confid
 In our study, the bounds were the mean minus one SE and the mean plus one SE. This is a 68%
 confidence interval. The three maps formed a triangle: the mean on top, the two bounds below
 (Figure~1e). All three maps shared one color scale.
+]
 
 == Hypothetical outcome plot (HOP)
 
+#design-map(image("figures/design_map_hop.pdf"))[
 Hypothetical outcome plots (HOPs) show uncertainty as a sequence of frames
 @hullman2015hypothetical. Each frame shows one plausible outcome, given the estimate and its
 uncertainty. The frames are not points in time. The color scale stays the same across
@@ -521,6 +558,7 @@ In our study, we adapted HOPs to topoplots. We generated 20 outcomes. In each, t
 at every electrode was drawn independently from a normal distribution with the estimated
 mean and SE. The animation blended smoothly from one outcome to the next. All frames shared
 one color scale. Figure~1f shows the first three frames, the initial frame in front.
+]
 
 = Quantitative User Study
 

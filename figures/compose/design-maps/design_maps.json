@@ -1,0 +1,15 @@
+{
+  "pages": {
+    "design_map_basic.pdf": [112.00000000000001, 112.00000000000001],
+    "design_maps_canvas.pdf": [644.0000000000001, 280.0]
+  },
+  "maps": [
+    {"name": "basic", "file": "design_map_basic.pdf", "parts": [{"role": "map", "x": 4.48, "y": 6.16, "w": 103.04, "h": 99.12}]},
+    {"name": "adjacent", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 31.83, "y": 35.56, "w": 43.59, "h": 41.81}, {"role": "map", "x": 112.75, "y": 35.56, "w": 43.59, "h": 41.81}]},
+    {"name": "corners", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 255.36, "y": 36.68, "w": 70.00, "h": 66.92}, {"role": "key", "x": 348.32, "y": 50.68, "w": 36.96, "h": 36.96}]},
+    {"name": "range", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 467.88, "y": 36.68, "w": 70.00, "h": 66.92}, {"role": "key", "x": 560.56, "y": 50.68, "w": 36.96, "h": 36.96}]},
+    {"name": "markers", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 34.44, "y": 182.00, "w": 70.00, "h": 67.20}]},
+    {"name": "ci", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 256.85, "y": 182.75, "w": 118.53, "h": 67.76}]},
+    {"name": "hop", "file": "design_maps_canvas.pdf", "parts": [{"role": "map", "x": 476.56, "y": 175.84, "w": 104.44, "h": 72.80}]}
+  ]
+}
