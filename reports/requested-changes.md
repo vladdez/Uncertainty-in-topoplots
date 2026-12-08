@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R12. Participant figure (paper Figure 2c): Brainstorm logo on white](#r12) | Sample, paper Figure 2 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R11. Figure 1 (paper teaser): larger maps in (e)](#r11) | Paper Figure 1 | 4 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R10. Figure 1 (paper teaser): thinner head outlines and contour lines](#r10) | Paper Figure 1 | 4 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines](#r9) | Paper Figure 3 | 4 Dec 2026 |
@@ -23,6 +24,24 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R12. Participant figure (paper Figure 2c): Brainstorm logo on white {#r12}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** compact participant figure, paper Figure 2c (`pages/sample.qmd`) · **Changed:** 8 Dec 2026
+:::
+
+**Request.** Keep the yellow Brainstorm lettering but make its background white. **Change.**
+New logo file `figures/icons/software_logos/brainstorm_text_white.png`: the splash
+screen's dark blue replaced by white, the lettering unchanged (its anti-aliased edges
+un-mixed from the blue, so no blue fringe remains). The original `brainstorm_text.png`
+is kept. The lettering is paler on white than on blue.
+
+::: {layout-ncol=2}
+![Before](img/brainstorm-logo-before.png){fig-alt="Software panel before: Brainstorm lettering on a dark blue box"}
+
+![After](img/brainstorm-logo-after.png){fig-alt="Software panel after: Brainstorm lettering on white"}
+:::
 
 ## R11. Figure 1 (paper teaser): larger maps in (e) {#r11}
 

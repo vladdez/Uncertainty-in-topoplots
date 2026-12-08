@@ -979,7 +979,7 @@ software_logo_labels <- c(
   "ggplot" = logo("ggplot2_text.png", 21),
   "SPM" = logo("spm_text.png", 16),
   "Brain Vision Analyser" = logo("brainvision_analyzer_text.png", 32),
-  "Brainstorm" = logo("brainstorm_text.png", 18),
+  "Brainstorm" = logo("brainstorm_text_white.png", 18),  # white background (8 Dec 2026)
   "LIMO" = logo("limo_text.png", 17),
   "MNELAB" = logo("mnelab_text.png", 16),
   "My own code in MATLAB" = paste0(star, logo("matlab_text.png", 17)),
