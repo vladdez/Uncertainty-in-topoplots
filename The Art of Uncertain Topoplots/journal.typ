@@ -86,8 +86,9 @@
   ),
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
-    caption: [Overview of the evaluated uncertainty-visualization designs. The panels show
-      the designs as participants saw them, with minor changes to labels and layout.],
+    caption: [The six uncertainty designs for one example ERP (a single-participant P3).
+      Std Error: standard error of the voltage, in µV. The panels show the designs as
+      participants saw them, with minor changes to labels and layout.],
   ),
   bibliography: bibliography("refs.bib"),
 )
@@ -1106,6 +1107,11 @@ item was asked right after Task~1, the other three after Task~2.
 _Corner palette._ Bernard et al. rated the palette for black backgrounds, whereas our
 stimuli used a white one. We expect little effect, because the background touches only the
 rim of the head, but we cannot rule it out.
+
+_Marker scale._ Ring size was scaled per map, from its smallest to its largest SE. The same
+ring size could therefore stand for different SEs in different stimuli. The scaling also
+exaggerated differences: in Figure~1d, SE varies 2.1-fold, but the largest ring is four
+times as wide as the smallest.
 
 _Feedback coding._ The comments were coded with language-model assistance and checked
 against the coding rules, but not yet coded by a second human coder. We therefore report no
