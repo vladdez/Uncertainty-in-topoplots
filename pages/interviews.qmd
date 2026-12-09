@@ -228,17 +228,32 @@ interview_matrix_sizes <- function(print = FALSE) {
   }
 }
 
-make_interview_code_matrix <- function(min_n = 0, print = FALSE) {
+# simple = TRUE (Figure S1 and the first tab): one mark only (you, 9 Dec 2026). Every
+# counted mention is a black dot, spontaneous or prompted; rejected reasons (not counted)
+# and the legend are left out, so the dots in a row add up to the count. The count is a
+# bar column right of the dots, with the number at the end of each bar (you, 9 Dec 2026);
+# the code labels lose their number and the category names move right of the bars.
+make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print) {
   d <- interview_matrix_subset(min_n)
   s <- interview_matrix_sizes(print)
-  ggplot(d, aes(Respondent, label)) +
+  marks <- if (simple) {
+    geom_point(
+      data = dplyr::filter(d, mark != "Rejected reason"),
+      shape = 16, size = s$point + s$stroke, colour = "#222222"
+    )
+  } else {
+    list(
+      geom_point(
+        aes(shape = mark, fill = mark),
+        size = s$point, stroke = s$stroke, colour = "#222222"
+      ),
+      scale_shape_manual(values = c(21, 21, 4), drop = FALSE, name = NULL),
+      scale_fill_manual(values = c("#222222", "white", NA), drop = FALSE, name = NULL)
+    )
+  }
+  p <- ggplot(d, aes(Respondent, label)) +
   section_bands("Category", levels(d$Category)) +
-  geom_point(
-    aes(shape = mark, fill = mark),
-    size = s$point, stroke = s$stroke, colour = "#222222"
-  ) +
-  scale_shape_manual(values = c(21, 21, 4), drop = FALSE, name = NULL) +
-  scale_fill_manual(values = c("#222222", "white", NA), drop = FALSE, name = NULL) +
+  marks +
   scale_x_discrete(position = "top") +
   facet_grid(
     Category ~ Group, scales = "free", space = "free",
@@ -269,10 +284,67 @@ make_interview_code_matrix <- function(min_n = 0, print = FALSE) {
     # otherwise touches the edge; the supplement sets its own gap before the caption.
     plot.margin = if (print) margin(0, 0, 0, 6) else theme_get()$plot.margin
   )
+  if (!simple) return(p)
+
+  counts <- dplyr::distinct(d, Category, label, n) |>
+    dplyr::mutate(Header = "Participants")
+  bars <- ggplot(counts, aes(n, label)) +
+    section_bands("Category", levels(d$Category)) +
+    geom_col(width = 0.55, fill = "#555555") +
+    geom_text(aes(label = n), hjust = 0, nudge_x = 0.35, size = s$y / .pt,
+              colour = "#222222", fontface = "bold") +
+    scale_x_continuous(limits = c(0, interview_n + 2.2), expand = c(0, 0)) +
+    facet_grid(
+      Category ~ Header, scales = "free_y", space = "free_y",
+      labeller = labeller(Category = label_wrap_gen(s$wrap))
+    ) +
+    labs(x = NULL, y = NULL) +
+    plot_theme(base_size = s$base) +
+    theme(
+      axis.line = element_blank(),
+      axis.ticks = element_blank(),
+      axis.text = element_blank(),
+      panel.grid = element_blank(),
+      panel.spacing.y = grid::unit(s$space_y, "lines"),
+      strip.background = element_blank(),
+      strip.placement = "outside",
+      strip.text.x = element_text(size = s$strip_x, face = "bold"),
+      strip.text.y = element_blank(),
+      plot.margin = if (print) margin(0, 0, 0, 4) else theme_get()$plot.margin
+    )
+  # Reading order left to right (you, 9 Dec 2026): question (category), answers (codes),
+  # dots, bars. The category names move to the left of the code labels.
+  p <- p +
+    facet_grid(
+      Category ~ Group, scales = "free", space = "free", switch = "y",
+      labeller = labeller(Category = label_wrap_gen(s$wrap))
+    ) +
+    scale_y_discrete(labels = function(x) sub("[[:space:]]+[0-9]+$", "", x)) +
+    theme(
+      strip.text.y.left = element_text(
+        size = s$strip_y, angle = 0, hjust = 0, vjust = 0.5, face = "bold",
+        lineheight = s$lineheight
+      ),
+      strip.switch.pad.grid = grid::unit(if (print) 4 else 10, "pt"),
+      plot.margin = if (print) margin(0, 0, 0, 0) else theme_get()$plot.margin
+    )
+  p + bars + patchwork::plot_layout(widths = c(9, 2.2))
 }
 ```
 
 ::: {.panel-tabset}
+
+### As in the supplement
+
+The figure in the supplement: the `r nlevels(interview_matrix_subset(3)$label)` codes that at least 3 of the 9 participants mentioned. A dot means the participant mentioned the idea, with or without a prompt; rejected reasons are not shown. The bars on the right count the participants.
+
+```{r interview-code-matrix-3-simple}
+#| fig-width: 14
+#| fig-height: !expr interview_matrix_height(3)
+#| out-width: 100%
+#| fig-alt: "Dot matrix of the interview codes mentioned by at least three participants (rows, grouped by category) by nine participants (columns, seven researchers and two clinicians). A black dot marks that the participant mentioned the code, with or without a prompt. A bar column on the right shows the number of participants who mentioned each code."
+make_interview_code_matrix(3, simple = TRUE)
+```
 
 ### All codes
 

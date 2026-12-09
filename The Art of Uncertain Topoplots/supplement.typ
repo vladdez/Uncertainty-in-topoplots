@@ -191,10 +191,9 @@
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
   caption: [Interview codes mentioned by at least three of the nine participants. Each row
-    is a code, and each column is a participant. A filled dot means the participant
-    raised the idea without a prompt. An open dot means they raised it only after the
-    interviewer named it. A cross marks a reason the participant rejected; crosses are not
-    counted. The number after each code shows how many participants mentioned it.],
+    is a code, and each column is a participant. A dot means the participant mentioned the
+    idea, with or without a prompt. The bars on the right show how many participants
+    mentioned each code.],
   placement: top,
   scope: "parent",
 ) <fig:interview-codes>
