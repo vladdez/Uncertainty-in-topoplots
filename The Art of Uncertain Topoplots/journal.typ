@@ -111,8 +111,9 @@
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
     caption: [The six uncertainty designs for one example ERP (a single-participant P3).
-      Std Error: standard error of the voltage, in µV. The panels show the designs as
-      participants saw them, with minor changes to labels and layout.],
+      (f) represents an animation. Std Error: standard error of the voltage, in µV. The
+      panels show the designs as participants saw them, with minor changes to labels and
+      layout.],
   ),
   bibliography: bibliography("refs.bib"),
 )
