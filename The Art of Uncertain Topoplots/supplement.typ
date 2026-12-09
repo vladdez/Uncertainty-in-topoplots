@@ -92,6 +92,36 @@
 // stays right after the part before it. Every label the paper may cite must be listed in
 // its part's labels (checked below).
 
+#let part-interview-participants = [
+#figure(
+  // Coarse version of data/interviews/interview_participants.csv (you, 9 Dec 2026): broad
+  // field, years in bands, no continent, so that no participant can be identified.
+  kind: table,
+  placement: top,
+  scope: "parent",
+  caption: [Participants of the formative interviews. Field and years of EEG experience are
+    coarsened to protect anonymity.],
+  table(
+    columns: (auto, auto, 1fr, auto, 1fr),
+    align: (center, left, left, center, left),
+    inset: (x: 6pt, y: 5pt),
+    stroke: 0.4pt + luma(210),
+    table.header([*ID*], [*Group*], [*Field*], [*Years*], [*Main software*]),
+    [R1], [Researcher], [ERP research], [\>15], [EEGLAB, Unfold, R],
+    [R2], [Researcher], [ERP research], [5--15], [MNE-Python, in-house tools],
+    [R3], [Researcher], [MEG research], [\<5], [MNE-Python],
+    [R6], [Researcher], [ERP and time-frequency research], [5--15], [MNE-Python],
+    [R7], [Researcher], [EEG/MEG research], [\>15], [FieldTrip],
+    [R8], [Researcher], [EEG/MEG research], [5--15], [MNE-Python],
+    [R9], [Researcher], [ERP research], [\>15], [MATLAB],
+    [R4], [Clinician], [Clinical EEG], [5--15], [Neurosoft, MITSAR, Encephalan],
+    [R5], [Clinician], [Clinical EEG], [5--15], [Neurosoft],
+  ),
+) <tab:interview-participants>
+
+#place.flush()
+]
+
 #let part-interview-guide = [
 #figure(
   kind: table,
@@ -1235,6 +1265,7 @@ the region labels used in the data. Participants saw the grid without labels.
 #let parts = (
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
+  (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
   (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),

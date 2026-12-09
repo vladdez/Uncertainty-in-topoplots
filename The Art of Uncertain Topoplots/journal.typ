@@ -356,7 +356,8 @@ design and quantitative study.
 
 We conducted semi-structured interviews with nine participants with experience in EEG/ERP
 research or clinical EEG. The sample covered different application contexts, including
-fundamental neuroscience, brain-computer interface research, and clinical EEG practice.
+fundamental neuroscience, brain-computer interface research, and clinical EEG practice
+(#sref("tab:interview-participants") of the supplementary material).
 
 == Interview Guide
 
@@ -384,8 +385,7 @@ public sharing of an anonymized transcript for research purposes, and to the use
 anonymized quotations in publications.
 
 Audio recordings were transcribed using Voice AI, the speech-to-text service provided
-through the Academic Cloud/GWDG @gwdgVoiceAI. Transcripts were anonymized before analysis
-and publication.
+through the Academic Cloud/GWDG @gwdgVoiceAI. Transcripts were anonymized before analysis.
 
 == Analysis and Implications for the Visualization Design
 
