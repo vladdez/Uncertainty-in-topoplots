@@ -10,6 +10,8 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark](#r16) | Supplement Figure S4, Task 2 | 9 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R15. Figure S1 (interview codes): one mark, count bars, question first](#r15) | Supplement Figure S1, Interviews | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)](#r14) | Paper Figure 1 | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R13. Figure 1 (paper teaser): "Mean" label on the top map in (e)](#r13) | Paper Figure 1 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R12. Participant figure (paper Figure 2c): Brainstorm logo on white](#r12) | Sample, paper Figure 2 | 8 Dec 2026 |
@@ -26,6 +28,53 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark {#r16}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S4 (`pages/task2.qmd`, `make_task2_peak_ppc_figure`) ·
+**Changed:** 9 Dec 2026
+:::
+
+**Request.** "Exact-peak responses" was unclear; the gaps above and below the legend were
+too big; the "//" mark in the lower-left corner looked strange.
+
+**Change.** The panel title, the supplement text and the caption say "exact hits" (clicks on
+the region with the true peak), the term of the paper. The caption adds that a red dot lies
+outside the simulated interval, so the model does not reproduce that value; it is not a
+significant difference. The legend sits right under the axis labels, without a bottom
+margin, and the figure is 2.6 instead of 2.9 in high. The left "//" mark is gone; the one at
+the right end of the share axis stays.
+
+::: {layout-ncol=2}
+![Before](img/figure-s4-ppc-before.png){fig-alt="Figure S4 before: exact-peak responses, large gaps around the legend, slashes in the lower-left corner"}
+
+![After](img/figure-s4-ppc-after.png){fig-alt="Figure S4 after: exact hits, legend close to the axis, no slashes in the corner"}
+:::
+
+## R15. Figure S1 (interview codes): one mark, count bars, question first {#r15}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S1 (`pages/interviews.qmd`, `make_interview_code_matrix`) ·
+**Changed:** 9 Dec 2026
+:::
+
+**Request.** Remove the legend and the three kinds of mark (filled dot: mentioned
+spontaneously; open dot: after a prompt; cross: rejected reason). All dots black.
+
+**Change.** In the print figure every counted mention is a black dot, prompted or not. The
+crosses are left out: rejected reasons were never counted, so the dots in a row now add up
+to the number after the code. The caption was shortened to match. The count moved from the end of each code label to a bar column
+right of the dots, with the number at the end of each bar, and the figure reads from left to
+right: question (category), answers (codes), dots, bars. The interviews page shows
+the same figure as its first tab ("As in the supplement"); the other tabs keep the three
+marks.
+
+::: {layout-ncol=2}
+![Before](img/figure-s1-interview-codes-before.png){fig-alt="Figure S1 before: filled dots, open dots and crosses with a legend at the top"}
+
+![After](img/figure-s1-interview-codes-after.png){fig-alt="Figure S1 after: categories on the left, black dots only, count bars on the right, no legend"}
+:::
 
 ## R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c) {#r14}
 
