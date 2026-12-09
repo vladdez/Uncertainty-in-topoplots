@@ -6,7 +6,18 @@ subtitle: "Resolved issues and how they were resolved"
 | | Issue | Area | Fixed on |
 |--|------------------|----|----|
 | [Low]{.badge .sev-low} | [F33. Colour scale of the stimuli was not described](#f33) | Stimuli, manuscript | 9 Dec 2026 |
+| [Low]{.badge .sev-low} | [F44. Figures cited out of number order in Results](#f44) | Manuscript | 8 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [F43. Design names and interval wording were inconsistent](#f43) | Manuscript, supplement, site | 4 Dec 2026 |
+| [Low]{.badge .sev-low} | [F42. Data-refresh skill had a wrong and a missing step](#f42) | Refresh tools | 3 Dec 2026 |
+| [Low]{.badge .sev-low} | [F41. Text said Figure 1f shows a single frame](#f41) | Manuscript | 3 Dec 2026 |
+| [Low]{.badge .sev-low} | [F40. "±1 standard error" printed as "1 +- standard error"](#f40) | Manuscript | 3 Dec 2026 |
+| [Low]{.badge .sev-low} | [F39. The basic topoplot's colour map was misnamed](#f39) | Manuscript | 3 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [F38. A significant hit contrast was lost with the data refresh (N = 153)](#f38) | Hit or miss, Task 1, manuscript | 1 Dec 2026 |
+| [Low]{.badge .sev-low} | [F37. Hand-typed count of recoded feedback units](#f37) | Feedback, manuscript | 27 Nov 2026 |
+| [Low]{.badge .sev-low} | [F36. The interval-triad idea was credited to the wrong interviewee](#f36) | Manuscript | 27 Nov 2026 |
 | [High]{.badge .sev-high} | [F32. Task 2 random-effects structure](#f32) | Task 2, manuscript | 26 Nov 2026 |
+| [Low]{.badge .sev-low} | [F35. Supplement numbering and p-value format on the first build](#f35) | Supplement | 26 Nov 2026 |
+| [Low]{.badge .sev-low} | [F34. p = .0497 shown as "0.05"](#f34) | Task 1, site, supplement | 25 Nov 2026 |
 | [Moderate]{.badge .sev-moderate} | [F31. Feedback codes were linked by row position](#f31) | Feedback, data | 24 Nov 2026 |
 | [Low]{.badge .sev-low} | [F30. Cache and duplicate-filter hazards](#f30) | Ratings, Task 2 | 24 Nov 2026 |
 | [Low]{.badge .sev-low} | [F29. Rating models: test ignored clustering; estimates were conditional](#f29) | Ratings | 24 Nov 2026 |
@@ -68,6 +79,119 @@ with its reason:
 Wilke is cited for the advice, not for "common practice", which his text does not say.
 Commits 0e59fab, a4f754e.
 
+## F44. Figures cited out of number order in Results {#f44}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Manuscript
+:::
+
+**Problem.** After the figures were renumbered, the Completion Time section cited
+Figure 6 before the Center Bias section cited Figure 5.
+
+**Resolution (8 Dec 2026).** The center-bias figure moved after the Subjective Evaluation
+text, so completion time is Figure 5 and center bias Figure 6 (7f11558).
+
+## F43. Design names and interval wording were inconsistent {#f43}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Area:** Manuscript, supplement, site
+:::
+
+**Problem.** The survey, Figure 1, the Section 4 headings and the results used different
+names for the same designs. Section 2.2 said the interval maps "may represent confidence
+intervals or ±1 SE", which contradicts Section 4, where ±1 SE is a 68% confidence interval;
+and "interval-based representations" is a term no cited source uses. [V5](fixed-figures.md#v5)
+had fixed the names in the site figures only.
+
+**Resolution (3–4 Dec 2026).** One name per design everywhere: Bivariate corners, CI map,
+HOP. Section 2.2 lists the approaches in Figure 1's order, explains how SE and confidence
+intervals relate, and cites Engel & Burton 2013 (7a7b9cc, 887462e, 1d557b9, 19e3c46;
+UnfoldMakie a4380f7).
+
+## F42. Data-refresh skill had a wrong and a missing step {#f42}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Refresh tools
+:::
+
+**Problem.** The data-refresh skill compiled the supplement with `typst compile` directly,
+against AGENTS.md, and had no step for the Task 2 export and the Makie hit/miss figures,
+so a refresh could leave those figures stale.
+
+**Resolution (3 Dec 2026).** Both steps corrected (d6f5a4a).
+
+## F41. Text said Figure 1f shows a single frame {#f41}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Manuscript
+:::
+
+**Problem.** Since 2 Dec, Figure 1f shows a stack of three HOP frames, but Section 4 still
+said "a single frame".
+
+**Resolution (3 Dec 2026).** The text matches the figure (7d6e4e4).
+
+## F40. "±1 standard error" printed as "1 +- standard error" {#f40}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Manuscript
+:::
+
+**Problem.** Typst prints `+-` literally, so Section 2.2 read "1 +- standard error".
+
+**Resolution (3 Dec 2026).** It prints "±1 standard error" (44b46b4).
+
+## F39. The basic topoplot's colour map was misnamed {#f39}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Manuscript
+:::
+
+**Problem.** The paper said the basic topoplot used RdBu. The stimuli drew it with RdYlBu
+(10 bins); only the other voltage maps use RdBu.
+
+**Resolution (3 Dec 2026).** The Section 4 introduction names RdYlBu for the basic
+topoplot (8af2ec5).
+
+## F38. A significant hit contrast was lost with the data refresh (N = 153) {#f38}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Area:** Hit or miss, Task 1, manuscript
+:::
+
+**Problem.** The new survey export of 1 Dec 2026 (N = 153, 7767a33) changed two results
+the text relied on. The exact-hit contrast Adjacent plots vs Basic topoplot, the only one
+below .05 at N = 150 ([F32](#f32)), became p = .06 (odds ratio 2.26, 95% CI 0.98–5.22).
+The Task 1 overall test went from p = .0497 to .057.
+
+**Resolution (1 Dec 2026).** The paper says that no comparison with the basic topoplot was
+significant, and Task 1 reads "not significant" instead of "borderline"; asserts guard both.
+The site summary was rewritten and "most exact hits" dropped from the recommendations
+(97065fd).
+
+## F37. Hand-typed count of recoded feedback units {#f37}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Feedback, manuscript
+:::
+
+**Problem.** Section 5.8 said "recoded (13 of 274)". 274 was the number of units at
+N = 149, so the number was stale.
+
+**Resolution (27 Nov 2026).** The number comes from numbers.json (`feedback.n_recoded`,
+with a check) and reads "13 of 277" (359f7ae).
+
+## F36. The interval-triad idea was credited to the wrong interviewee {#f36}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Manuscript (formative study, design space)
+:::
+
+**Problem.** The Formative Study and Design Space sections said R2 suggested the triad of
+topoplots (lower bound, mean, upper bound). The transcripts show it was R1 (Q9).
+
+**Resolution (27 Nov 2026).** Both places credit R1 (057a0ab).
+
 ## F32. Task 2 random-effects structure {#f32}
 
 ::: lineage
@@ -102,6 +226,8 @@ correct model.
   (N = 150), only one contrast remains below .05: exact hit, Adjacent plots (p = .032),
   from an outcome whose overall test is not significant, so it is reported as
   exploratory.
+  *Update 1 Dec 2026: with N = 153 this contrast is no longer below .05 (p = .06), see
+  [F38](#f38).*
 - **Participant slopes.** Tested; their omission is explained on the Task 2 page (the
   full correlated structure does not converge; the position slope is computed, SD 0.013
   logit per trial).
@@ -125,6 +251,31 @@ correct model.
   drops below .05. *Limitations* says that the conclusions generalize to new stimuli
   only as far as the 30 sampled topographies represent those researchers encounter.
   Compiled through `scripts/compile-journal.ps1` on 26 Nov 2026.
+
+## F35. Supplement numbering and p-value format on the first build {#f35}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Supplement
+:::
+
+**Problem.** The template's empty teaser counted as Figure S1, so every supplement figure
+number was one too high. Tables printed "p = < .001" and nested brackets.
+
+**Resolution (26 Nov 2026).** Figure numbering starts at S1, and the p-value format is
+corrected (b409603, 313b19f).
+
+## F34. p = .0497 shown as "0.05" {#f34}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Task 1, site, supplement
+:::
+
+**Problem.** The Task 1 overall test, p = .0497, was printed as "0.05" or ".050", so a p
+value below .05 looked non-significant.
+
+**Resolution (25 Nov 2026).** Four decimals are shown when three would round up to .050
+(site, numbers.json, supplement), and the wording was softened (7c2a5ef). Since the
+N = 153 refresh the value is .057 ([F38](#f38)), but the rule stays.
 
 ## F31. Feedback codes were linked by row position {#f31}
 
@@ -510,7 +661,8 @@ interval includes no difference and names the visualizations with the lowest est
 This covers the coefficient and conditional-logit conclusions and a
 new section, "Summary of the Task 1 accuracy evidence".
 
-**Current numbers** (measured 24 Nov 2026, N = 150).
+**Numbers at the time** (measured 24 Nov 2026, N = 150; with N = 153 the omnibus test is
+χ²(6) = 12.24, p = .057, see [F38](#f38)).
 
 - Omnibus test: χ²(6) = 12.61, p = .0497.
 - Population-average contrasts with Basic (Dunnett-adjusted):

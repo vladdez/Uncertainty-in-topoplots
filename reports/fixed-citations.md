@@ -487,6 +487,9 @@ number e03535 (BB10).
   leading zero in every form tested (braces, zero-width characters, `eid`), short of
   printing "p. Art. e03535". The `pages` field is removed; the reference keeps volume,
   issue and the DOI 10.1002/ecs2.3535, which identifies the article.
+  *Update 1 Dec 2026: the zero was dropped by Typst 0.14, which Quarto bundles. The journal
+  wrapper now requires standalone Typst 0.15 or newer, which keeps leading zeros (Hullman
+  2015's article number e0142444 had printed as e142444; b36a280).*
 
 Journal compiled through `scripts/compile-journal.ps1`; supplement recompiled.
 

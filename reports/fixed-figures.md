@@ -1,6 +1,6 @@
 ---
 title: "Fixed figures"
-subtitle: "Figure findings from the Wilke review that have been fixed"
+subtitle: "Figure problems that have been fixed: the Wilke review (V1–V18) and later finds (V19–)"
 ---
 
 Findings move here from [Figures vs Wilke](figures-wilke.md) once the figure is
@@ -8,8 +8,16 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V26. Figure 1a cut off the nose; grey background](#v26) | Paper Figure 1 | 3 Dec 2026 |
+| [Low]{.badge .sev-low} | [V25. Figure 1: unequal map sizes; SE legends of (b) and (c) disagreed](#v25) | Paper Figure 1 | 1 Dec 2026 |
+| [Low]{.badge .sev-low} | [V24. Interview code matrix: clipped strip labels](#v24) | Interviews, supplement | 1 Dec 2026 |
+| [Low]{.badge .sev-low} | [V23. Paper and supplement figures were still site copies](#v23) | Paper, supplement | 1 Dec 2026 |
+| [Low]{.badge .sev-low} | [V22. Centre-bias head map was clipped in the paper](#v22) | Paper Figure 6 | 1 Dec 2026 |
+| [Low]{.badge .sev-low} | [V21. Print PDFs: text twice the intended size; 3 pt legend](#v21) | Paper | 26 Nov 2026 |
+| [Low]{.badge .sev-low} | [V20. Cut-off axes had no break marks](#v20) | Task 1, Task 2, Sample, Hit or miss | 26 Nov 2026 |
 | [High]{.badge .sev-high} | [V1. The seven visualizations appear in a different order in every figure](#v1) | All pages | 26 Nov 2026 |
 | [High]{.badge .sev-high} | [V3. Hit/miss "most correct / most missed" frames highlight noise and ties](#v3) | Hit or miss | 25 Nov 2026 |
+| [Low]{.badge .sev-low} | [V19. Task 2 PPC table: differences in %, malformed minus signs](#v19) | Task 2 | 25 Nov 2026 |
 | [Low]{.badge .sev-low} | [V17d. Task 2 peak contrasts: open circles, alphabetical order](#v17d) | Task 2 | 25 Nov 2026 |
 | [Low]{.badge .sev-low} | [V17e. Task 2 score histogram looks like a comb](#v17e) | Task 2 | 25 Nov 2026 |
 | [Low]{.badge .sev-low} | [V17h. Sample charts: the same "1%" for different bars](#v17h) | Sample | 25 Nov 2026 |
@@ -37,6 +45,109 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V26. Figure 1a cut off the nose; grey background {#v26}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** paper Figure 1 · **Fixed:** 3 Dec 2026
+:::
+
+**Problem.** In Figure 1a the voltage map was cropped, so the nose and the front
+electrodes were cut off, and the background was grey, unlike the stimuli.
+
+**Fix.** The whole head shows, on white as in the stimuli (option
+`adjacent_estimate_autolimitmargin`; the stimuli are unchanged). Commits dcf1fa4,
+UnfoldMakie f185230.
+
+## V25. Figure 1: unequal map sizes; SE legends of (b) and (c) disagreed {#v25}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** paper Figure 1 · **Fixed:** 1 Dec 2026
+:::
+
+**Problem.** The maps of (d) and (f) were smaller than those of (b) and (c). For the same
+data, the SE axis of (b) started at 2.0 and that of (c) at 2.1 (min–max vs quantile).
+
+**Fix.** (d) and (f) match the map size of (b) and (c); both SE legends read
+2.1 / 3.2 / 4.4. Commits ab78858, UnfoldMakie 8a8dab9, fb4bc2d.
+
+## V24. Interview code matrix: clipped strip labels {#v24}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Interviews page, supplement Figure S1 · **Fixed:** 1 Dec 2026
+:::
+
+**Problem.** The strip labels of the interview code matrix were cut off on the site.
+
+**Fix.** The labels are complete, on the site and in the new supplement figure (7df3628).
+
+## V23. Paper and supplement figures were still site copies {#v23}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** paper Figure 8, supplement figures · **Fixed:** 1 Dec 2026
+:::
+
+**Problem.** The feedback matrix (paper Figure 8) and several supplement figures were site
+PNGs or carried a site footer, against the rule that print figures are laid out for the
+page (as in [V7](#v7)).
+
+**Fix.** Print PDFs at their final size (451328e, b06a227, 6f7f2a6, 14d2424; UnfoldMakie
+cc708ab).
+
+## V22. Centre-bias head map was clipped in the paper {#v22}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** paper Figure 6 · **Fixed:** 1 Dec 2026
+:::
+
+**Problem.** The print PDF had no outer margin, so half of the head outline was cut off,
+and as a float Typst cropped it to fit the column.
+
+**Fix.** 2 pt margins (also for the region-grid figure in the supplement), and the figure
+sits in the text flow (9eb8417).
+
+## V21. Print PDFs: text twice the intended size; 3 pt legend {#v21}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** feedback matrix, centre-bias head map, hit-or-miss bands ·
+**Fixed:** 26 Nov 2026
+:::
+
+**Problem.** In the print PDFs of large layouts, text came out at about twice the intended
+size, while the head-map legend was about 3 pt in the paper.
+
+**Fix.** A helper `print_like_png()` keeps the print layout like the site PNG, and the
+head map is drawn at column width with 8/7 pt text (f5cf14d).
+
+## V20. Cut-off axes had no break marks {#v20}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Task 1 and Task 2 estimates, Task 2 PPC, Sample bars,
+hit/neighbour-hit bars · **Fixed:** 26 Nov 2026
+:::
+
+**Problem.** Percentage axes that did not start at zero looked like full axes.
+
+**Fix.** Break marks on every truncated axis (ec8614d, e74a3a6, 5cc81d4; UnfoldMakie
+9fb6bb6).
+
+::: {layout-ncol=2}
+![Before](img/axis-marks-comparison-accuracy-before.png){fig-alt="Task 1 accuracy comparison before: truncated axis without break marks"}
+
+![After](img/axis-marks-comparison-accuracy-after.png){fig-alt="Task 1 accuracy comparison after: break marks on the truncated axis"}
+:::
+
+## V19. Task 2 PPC table: differences in %, malformed minus signs {#v19}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Task 2 posterior predictive check table · **Fixed:** 25 Nov 2026
+:::
+
+**Problem.** The difference rows of the Task 2 PPC table were given in % instead of
+percentage points, and the minus signs were malformed. [V10](#v10) had fixed the figure
+only.
+
+**Fix.** Differences in pp with proper minus signs (33cadab).
 
 ## V1. The seven visualizations appear in a different order in every figure {#v1}
 

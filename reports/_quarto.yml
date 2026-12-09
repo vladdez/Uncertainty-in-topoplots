@@ -45,7 +45,7 @@ website:
           - href: addressed.md
             text: "Addressed (3)"
           - href: fixed.md
-            text: "Fixed (33)"
+            text: "Fixed (44)"
       - section: "Literature"
         contents:
           - href: manuscript-citations-audit.md
@@ -59,7 +59,7 @@ website:
           - href: figures-wilke.md
             text: "Figures vs Wilke (0 open)"
           - href: fixed-figures.md
-            text: "Fixed figures (27)"
+            text: "Fixed figures (35)"
           - href: requested-changes.md
             text: "Requested changes (14)"
       - section: "Paper"
