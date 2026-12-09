@@ -116,3 +116,9 @@ body.quarto-dark .finding-meta.status-resolved { background: rgba(111, 220, 140,
 
 .lineage .id-old { border: 1px dashed currentColor; }
 .lineage .id-new { border: 1px solid currentColor; }
+
+/* Long code spans and links in table cells (citation audit evidence) may wrap */
+table td code,
+table td a {
+  overflow-wrap: anywhere;
+}
