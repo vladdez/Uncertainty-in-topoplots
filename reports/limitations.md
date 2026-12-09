@@ -20,7 +20,7 @@ they can only be reported.
 | **Marker scale.** Ring size scaled per map: SE varies 2.1-fold, rings 4-fold. | Uncertainty markers | Moderate | [Below](#marker-scale) |
 | **Bivariate colour range.** Colours shifted against their legend labels. | Bivariate corners, Bivariate range | Moderate | [Below](#bivariate-colour-range) |
 | **Colour vision.** With deuteranopia, the corners palette loses the sign of the voltage. | Bivariate corners | Moderate | [Below](#colour-vision) |
-| **HOP transitions.** Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread. | HOP | Low–moderate | Paper, Table S13 |
+| **HOP transitions.** Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread. | HOP | Low–moderate | Paper, Table S14 |
 | **HOP outcomes.** Random deviations independent at each electrode, so outcomes look patchy. | HOP | Moderate | [Below](#hop-outcomes) |
 | **Exploratory analyses.** The centre-bias analysis was not planned. | All | General | Paper |
 
@@ -220,7 +220,7 @@ uncertainty pattern that participants judged came from the reference, not the da
 **What was done.**
 
 - Paper: Limitations, "Standard error of the stimuli" (short version).
-- Supplement: section 1.10 with Table S12, one row per stimulus (SE ratio, peak region with
+- Supplement: section 1.10 with Table S13, one row per stimulus (SE ratio, peak region with
   the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).
 - Script: `se_reference_check.jl` in the UnfoldMakie worktree (downloads the single trials
   from OSF; output `figures/limitations/se_reference_check.csv`).
