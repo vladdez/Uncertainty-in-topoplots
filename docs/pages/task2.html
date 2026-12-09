@@ -236,7 +236,7 @@ window.Quarto = {
   <li><a href="#primary-comparisons-each-visualization-versus-basic-topoplot" id="toc-primary-comparisons-each-visualization-versus-basic-topoplot" class="nav-link" data-scroll-target="#primary-comparisons-each-visualization-versus-basic-topoplot">Tests vs Basic topoplot</a></li>
   <li><a href="#detection-score-differences-relative-to-basic-topoplot" id="toc-detection-score-differences-relative-to-basic-topoplot" class="nav-link" data-scroll-target="#detection-score-differences-relative-to-basic-topoplot">Differences vs Basic topoplot</a></li>
   </ul></li>
-  <li><a href="#sensitivity-analysis-exact-peak-responses" id="toc-sensitivity-analysis-exact-peak-responses" class="nav-link" data-scroll-target="#sensitivity-analysis-exact-peak-responses">Exact-peak sensitivity analysis</a>
+  <li><a href="#sensitivity-analysis-exact-peak-responses" id="toc-sensitivity-analysis-exact-peak-responses" class="nav-link" data-scroll-target="#sensitivity-analysis-exact-peak-responses">Exact-hit sensitivity analysis</a>
   <ul class="collapse">
   <li><a href="#posterior-predictive-check" id="toc-posterior-predictive-check" class="nav-link" data-scroll-target="#posterior-predictive-check">Posterior predictive check</a></li>
   <li><a href="#two-part-model" id="toc-two-part-model" class="nav-link" data-scroll-target="#two-part-model">Two-part model for hits and misses</a></li>
@@ -3027,13 +3027,13 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 </section>
 </section>
 <section id="sensitivity-analysis-exact-peak-responses" class="level2">
-<h2 class="anchored" data-anchor-id="sensitivity-analysis-exact-peak-responses">Exact-peak sensitivity analysis</h2>
+<h2 class="anchored" data-anchor-id="sensitivity-analysis-exact-peak-responses">Exact-hit sensitivity analysis</h2>
 <ul>
 <li><p>About 18% of responses have a score of exactly 1. Scores are rescaled within each stimulus, so a score of 1 marks the strongest region (1 stimulus has two regions tied at 1.00 after rounding to two decimals): these responses are trials in which the participant selected the strongest region. The remaining scores describe how close a miss was.</p></li>
 <li><p>The ordered-beta model handles exact 0 and 1 values, but one linear predictor drives both the probability of a 1 and the location of intermediate scores. A visualization that helps participants find the exact peak without improving near misses (or the reverse) would therefore be averaged into a single effect.</p></li>
 <li><p>Two checks address this:</p>
 <ol type="1">
-<li><strong>Posterior predictive check.</strong> Data sets are simulated from the fitted ordered-beta model and compared with the observed share of exact-peak responses.</li>
+<li><strong>Posterior predictive check.</strong> Data sets are simulated from the fitted ordered-beta model and compared with the observed share of exact hits (clicks on the region with the true peak).</li>
 <li><strong>Two-part model.</strong> A logistic model for finding the exact peak and a beta model for the scores of the remaining trials, each with the same predictors and random effects as the primary model. Effects in the two parts that differ in direction or strength indicate that the single-predictor ordered-beta contrast summarizes two distinct effects.</li>
 </ol></li>
 </ul>
@@ -3103,7 +3103,7 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <span id="cb34-59"><a href="#cb34-59" aria-hidden="true" tabindex="-1"></a>  <span class="fu">transmute</span>(</span>
 <span id="cb34-60"><a href="#cb34-60" aria-hidden="true" tabindex="-1"></a>    <span class="at">statistic =</span> <span class="fu">if_else</span>(</span>
 <span id="cb34-61"><a href="#cb34-61" aria-hidden="true" tabindex="-1"></a>      is_share,</span>
-<span id="cb34-62"><a href="#cb34-62" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Share of exact-peak responses"</span>,</span>
+<span id="cb34-62"><a href="#cb34-62" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Share of exact hits"</span>,</span>
 <span id="cb34-63"><a href="#cb34-63" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Difference from Basic topoplot"</span></span>
 <span id="cb34-64"><a href="#cb34-64" aria-hidden="true" tabindex="-1"></a>    ),</span>
 <span id="cb34-65"><a href="#cb34-65" aria-hidden="true" tabindex="-1"></a>    <span class="at">vistype =</span> <span class="fu">table_vistype</span>(vistype),</span>
@@ -3137,7 +3137,7 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <span id="cb34-93"><a href="#cb34-93" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Observed inside interval"</span></span>
 <span id="cb34-94"><a href="#cb34-94" aria-hidden="true" tabindex="-1"></a>    ),</span>
 <span id="cb34-95"><a href="#cb34-95" aria-hidden="true" tabindex="-1"></a>    <span class="at">caption =</span> <span class="fu">paste0</span>(</span>
-<span id="cb34-96"><a href="#cb34-96" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Observed versus simulated exact-peak responses ("</span>,</span>
+<span id="cb34-96"><a href="#cb34-96" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Observed versus simulated exact hits ("</span>,</span>
 <span id="cb34-97"><a href="#cb34-97" aria-hidden="true" tabindex="-1"></a>      task2_peak_n_sim,</span>
 <span id="cb34-98"><a href="#cb34-98" aria-hidden="true" tabindex="-1"></a>      <span class="st">" data sets simulated from the primary ordered-beta model, "</span>,</span>
 <span id="cb34-99"><a href="#cb34-99" aria-hidden="true" tabindex="-1"></a>      <span class="st">"with new participant and stimulus effects in each simulation)."</span></span>
@@ -3147,7 +3147,7 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 </details>
 <div class="cell-output-display">
 <table class="table table-striped table-hover table-sm caption-top small">
-<caption>Observed versus simulated exact-peak responses (1000 data sets simulated from the primary ordered-beta model, with new participant and stimulus effects in each simulation).</caption>
+<caption>Observed versus simulated exact hits (1000 data sets simulated from the primary ordered-beta model, with new participant and stimulus effects in each simulation).</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;" data-quarto-table-cell-role="th">Statistic</th>
@@ -3159,49 +3159,49 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 </thead>
 <tbody>
 <tr class="odd">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">Basic topoplot</td>
 <td style="text-align: left;">15.3%</td>
 <td style="text-align: left;">18.5% [14.2%, 23.1%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">Adjacent plots</td>
 <td style="text-align: left;">20.7%</td>
 <td style="text-align: left;">19.6% [15.0%, 24.2%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">Bivariate corners</td>
 <td style="text-align: left;">19.0%</td>
 <td style="text-align: left;">16.3% [11.8%, 20.5%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">Bivariate range</td>
 <td style="text-align: left;">18.5%</td>
 <td style="text-align: left;">18.7% [14.6%, 24.0%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">Uncertainty markers</td>
 <td style="text-align: left;">18.1%</td>
 <td style="text-align: left;">18.1% [13.7%, 22.9%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="even">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">CI map</td>
 <td style="text-align: left;">20.5%</td>
 <td style="text-align: left;">19.4% [14.8%, 24.2%]</td>
 <td style="text-align: left;">Yes</td>
 </tr>
 <tr class="odd">
-<td style="text-align: left;">Share of exact-peak responses</td>
+<td style="text-align: left;">Share of exact hits</td>
 <td style="text-align: left;">HOP</td>
 <td style="text-align: left;">17.2%</td>
 <td style="text-align: left;">18.1% [13.7%, 23.1%]</td>
@@ -3336,13 +3336,13 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <span id="cb35-78"><a href="#cb35-78" aria-hidden="true" tabindex="-1"></a>  s <span class="ot">&lt;-</span> <span class="fu">task2_peak_ppc_sizes</span>(print)</span>
 <span id="cb35-79"><a href="#cb35-79" aria-hidden="true" tabindex="-1"></a>  share_panel <span class="ot">&lt;-</span> <span class="fu">task2_peak_ppc_panel</span>(</span>
 <span id="cb35-80"><a href="#cb35-80" aria-hidden="true" tabindex="-1"></a>    <span class="st">"share_one"</span>,</span>
-<span id="cb35-81"><a href="#cb35-81" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Share of exact-peak responses"</span>,</span>
+<span id="cb35-81"><a href="#cb35-81" aria-hidden="true" tabindex="-1"></a>    <span class="st">"Share of exact hits"</span>,</span>
 <span id="cb35-82"><a href="#cb35-82" aria-hidden="true" tabindex="-1"></a>    scales<span class="sc">::</span><span class="fu">label_percent</span>(<span class="at">accuracy =</span> <span class="dv">1</span>),</span>
 <span id="cb35-83"><a href="#cb35-83" aria-hidden="true" tabindex="-1"></a>    <span class="at">print =</span> print</span>
 <span id="cb35-84"><a href="#cb35-84" aria-hidden="true" tabindex="-1"></a>  ) <span class="sc">+</span></span>
-<span id="cb35-85"><a href="#cb35-85" aria-hidden="true" tabindex="-1"></a>    <span class="co"># The share axis covers only part of the 0-100% scale: double slashes at both</span></span>
-<span id="cb35-86"><a href="#cb35-86" aria-hidden="true" tabindex="-1"></a>    <span class="co"># ends. The difference panel has no natural range, so it gets none.</span></span>
-<span id="cb35-87"><a href="#cb35-87" aria-hidden="true" tabindex="-1"></a>    <span class="fu">x_axis_end_mark</span>(<span class="at">base_size =</span> s<span class="sc">$</span>base, <span class="at">size =</span> s<span class="sc">$</span>end_mark, <span class="at">side =</span> <span class="st">"left"</span>) <span class="sc">+</span></span>
+<span id="cb35-85"><a href="#cb35-85" aria-hidden="true" tabindex="-1"></a>    <span class="co"># The share axis covers only part of the 0-100% scale: double slashes at its right</span></span>
+<span id="cb35-86"><a href="#cb35-86" aria-hidden="true" tabindex="-1"></a>    <span class="co"># end. The left end has none: there it collided with the y axis in the corner (you,</span></span>
+<span id="cb35-87"><a href="#cb35-87" aria-hidden="true" tabindex="-1"></a>    <span class="co"># 9 Dec 2026). The difference panel has no natural range, so it gets none.</span></span>
 <span id="cb35-88"><a href="#cb35-88" aria-hidden="true" tabindex="-1"></a>    <span class="fu">x_axis_end_mark</span>(<span class="at">base_size =</span> s<span class="sc">$</span>base, <span class="at">size =</span> s<span class="sc">$</span>end_mark) <span class="sc">+</span></span>
 <span id="cb35-89"><a href="#cb35-89" aria-hidden="true" tabindex="-1"></a>    <span class="fu">coord_cartesian</span>(<span class="at">clip =</span> <span class="st">"off"</span>) <span class="sc">+</span></span>
 <span id="cb35-90"><a href="#cb35-90" aria-hidden="true" tabindex="-1"></a>    <span class="fu">theme</span>(<span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="at">r =</span> <span class="fl">2.5</span> <span class="sc">*</span> s<span class="sc">$</span>base))</span>
@@ -3368,16 +3368,26 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <span id="cb35-110"><a href="#cb35-110" aria-hidden="true" tabindex="-1"></a>        )</span>
 <span id="cb35-111"><a href="#cb35-111" aria-hidden="true" tabindex="-1"></a>      )</span>
 <span id="cb35-112"><a href="#cb35-112" aria-hidden="true" tabindex="-1"></a>  }</span>
-<span id="cb35-113"><a href="#cb35-113" aria-hidden="true" tabindex="-1"></a>  figure <span class="sc">&amp;</span> <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>)</span>
-<span id="cb35-114"><a href="#cb35-114" aria-hidden="true" tabindex="-1"></a>}</span>
-<span id="cb35-115"><a href="#cb35-115" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb35-116"><a href="#cb35-116" aria-hidden="true" tabindex="-1"></a>task2_peak_ppc_figure <span class="ot">&lt;-</span> <span class="fu">make_task2_peak_ppc_figure</span>()</span>
-<span id="cb35-117"><a href="#cb35-117" aria-hidden="true" tabindex="-1"></a>task2_peak_ppc_figure</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
+<span id="cb35-113"><a href="#cb35-113" aria-hidden="true" tabindex="-1"></a>  figure <span class="ot">&lt;-</span> figure <span class="sc">&amp;</span> <span class="fu">theme</span>(<span class="at">legend.position =</span> <span class="st">"bottom"</span>)</span>
+<span id="cb35-114"><a href="#cb35-114" aria-hidden="true" tabindex="-1"></a>  <span class="co"># Print (Figure S4): legend close to the axis labels, no margin below it, so there is</span></span>
+<span id="cb35-115"><a href="#cb35-115" aria-hidden="true" tabindex="-1"></a>  <span class="co"># no empty strip above and below the legend (you, 9 Dec 2026).</span></span>
+<span id="cb35-116"><a href="#cb35-116" aria-hidden="true" tabindex="-1"></a>  <span class="cf">if</span> (print) {</span>
+<span id="cb35-117"><a href="#cb35-117" aria-hidden="true" tabindex="-1"></a>    figure <span class="ot">&lt;-</span> figure <span class="sc">&amp;</span> <span class="fu">theme</span>(</span>
+<span id="cb35-118"><a href="#cb35-118" aria-hidden="true" tabindex="-1"></a>      <span class="at">legend.box.spacing =</span> grid<span class="sc">::</span><span class="fu">unit</span>(<span class="dv">1</span>, <span class="st">"pt"</span>),</span>
+<span id="cb35-119"><a href="#cb35-119" aria-hidden="true" tabindex="-1"></a>      <span class="at">legend.margin =</span> <span class="fu">margin</span>(<span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>, <span class="dv">0</span>),</span>
+<span id="cb35-120"><a href="#cb35-120" aria-hidden="true" tabindex="-1"></a>      <span class="at">plot.margin =</span> <span class="fu">margin</span>(<span class="dv">2</span>, <span class="dv">4</span>, <span class="dv">0</span>, <span class="dv">2</span>)</span>
+<span id="cb35-121"><a href="#cb35-121" aria-hidden="true" tabindex="-1"></a>    )</span>
+<span id="cb35-122"><a href="#cb35-122" aria-hidden="true" tabindex="-1"></a>  }</span>
+<span id="cb35-123"><a href="#cb35-123" aria-hidden="true" tabindex="-1"></a>  figure</span>
+<span id="cb35-124"><a href="#cb35-124" aria-hidden="true" tabindex="-1"></a>}</span>
+<span id="cb35-125"><a href="#cb35-125" aria-hidden="true" tabindex="-1"></a></span>
+<span id="cb35-126"><a href="#cb35-126" aria-hidden="true" tabindex="-1"></a>task2_peak_ppc_figure <span class="ot">&lt;-</span> <span class="fu">make_task2_peak_ppc_figure</span>()</span>
+<span id="cb35-127"><a href="#cb35-127" aria-hidden="true" tabindex="-1"></a>task2_peak_ppc_figure</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 <div class="cell-output-display">
 <div>
 <figure class="figure">
-<p><img src="task2_files/figure-html/task2-peak-ppc-figure-1.png" class="img-fluid figure-img" alt="Observed share of exact-peak responses for each visualization compared with 95% intervals simulated from the ordered-beta model, shown as levels and as differences from Basic topoplot." width="1980"></p>
+<p><img src="task2_files/figure-html/task2-peak-ppc-figure-1.png" class="img-fluid figure-img" alt="Observed share of exact hits for each visualization compared with 95% intervals simulated from the ordered-beta model, shown as levels and as differences from Basic topoplot." width="1980"></p>
 </figure>
 </div>
 </div>
@@ -3395,7 +3405,7 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <span id="cb36-10"><a href="#cb36-10" aria-hidden="true" tabindex="-1"></a>  <span class="fu">project_path</span>(<span class="st">"figures"</span>, <span class="st">"print"</span>, <span class="st">"task2_peak_ppc_figure.pdf"</span>),</span>
 <span id="cb36-11"><a href="#cb36-11" aria-hidden="true" tabindex="-1"></a>  <span class="fu">make_task2_peak_ppc_figure</span>(<span class="at">print =</span> <span class="cn">TRUE</span>),</span>
 <span id="cb36-12"><a href="#cb36-12" aria-hidden="true" tabindex="-1"></a>  <span class="at">width =</span> print_width[[<span class="st">"full"</span>]],</span>
-<span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="fl">2.9</span></span>
+<span id="cb36-13"><a href="#cb36-13" aria-hidden="true" tabindex="-1"></a>  <span class="at">height =</span> <span class="fl">2.6</span></span>
 <span id="cb36-14"><a href="#cb36-14" aria-hidden="true" tabindex="-1"></a>)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div>
 </details>
 </div>
@@ -4390,7 +4400,7 @@ S_k = \frac{R_k - \min_j R_j}{\max_j R_j - \min_j R_j}.
 <li><strong>Two-part model, overall tests.</strong> Visualization type did not clearly improve the exact-peak part (χ²(6) = 6.9, p = 0.33) and did not clearly improve the part for the closeness of misses (χ²(6) = 8.0, p = 0.23).</li>
 <li><strong>Two-part model, exact peak</strong> (logistic, Dunnett-adjusted). No visualization type differed clearly from Basic topoplot: all six intervals included 0. The largest of these was for Adjacent plots (+0.82 logit, Dunnett-adjusted 95% CI -0.02 to +1.65), but its interval also included 0.</li>
 <li><strong>Two-part model, closeness of misses</strong> (beta, Dunnett-adjusted). No visualization type differed clearly from Basic topoplot: all six intervals included 0. The largest of these was for Bivariate corners (-0.19 logit, Dunnett-adjusted 95% CI -0.42 to +0.04), but its interval also included 0.</li>
-<li><strong>Posterior predictive check.</strong> The observed share of exact-peak responses lay inside the 95% interval of 1,000 data sets simulated from the primary model for all seven visualization types, and the observed difference from Basic topoplot for five of six. Outside the interval: Bivariate corners difference from Basic (observed +3.7 pp, simulated 95% interval -7.4 to +3.1 pp). The single ordered-beta predictor does not fully reproduce this exact-peak difference, which is why the two-part model is reported.</li>
+<li><strong>Posterior predictive check.</strong> The observed share of exact hits lay inside the 95% interval of 1,000 data sets simulated from the primary model for all seven visualization types, and the observed difference from Basic topoplot for five of six. Outside the interval: Bivariate corners difference from Basic (observed +3.7 pp, simulated 95% interval -7.4 to +3.1 pp). The single ordered-beta predictor does not fully reproduce this exact-hit difference, which is why the two-part model is reported.</li>
 <li><strong>Rank and top-3 outcomes</strong> (Dunnett-adjusted). For neither scale-free outcome did any visualization differ from Basic topoplot.</li>
 <li><strong>Scoring caveat.</strong> For 4 of 10 P3 stimuli, the most frequently selected region (R25) ranked only 10th–14th by score. Participants may have targeted the voltage peak rather than the SNR peak; this is not resolved here.</li>
 <li><strong>Interpretation.</strong> Taken together, the data give no clear evidence that any uncertainty visualization changed detection scores compared with Basic topoplot: the overall test gave <em>p</em> = .200, and no Dunnett-adjusted contrast with Basic excluded zero. Bivariate corners had the lowest estimate for the score, the rank score and top 3, so it is a candidate for a small detection cost, but this study cannot distinguish that cost from no difference. Its exact-peak estimate in the two-part model pointed the other way (more exact hits than Basic, interval including 0), so a possible cost would lie in how close the misses were, not in how often the peak was found. The results should be reported as estimates with intervals.</li>

@@ -1070,7 +1070,8 @@ from the basic topoplot.] else [#n2.scale_free_n_significant comparisons differe
 basic topoplot.]
 
 *Posterior predictive check.* In #n2.ppc.n_sim data sets simulated from the primary model,
-the observed share of exact-peak responses lay inside the 95% interval for
+the observed share of exact hits (clicks on the region with the true peak) lay inside the
+95% interval for
 #n2.ppc.level_inside of #n2.ppc.level_n visualizations, and the observed difference from the
 basic topoplot for #n2.ppc.diff_inside of #n2.ppc.diff_n (@fig:ppc).
 #if n2.ppc.outside.len() > 0 [Outside the interval:
@@ -1080,8 +1081,10 @@ reproduce exact peaks, which is why the two-part model is reported.]
 
 #figure(
   image("figures/task2_peak_ppc_figure.pdf", width: 100%),
-  caption: [Posterior predictive check of exact-peak responses in Task~2. Blue: median and
-    95% interval of the simulated data sets; dots: observed values.],
+  caption: [Posterior predictive check of exact hits in Task~2 (clicks on the region with the
+    true peak). Blue: median and 95% interval of #n2.ppc.n_sim data sets simulated from the
+    primary model; dots: observed values. A red dot lies outside the interval: the model does
+    not reproduce that value; it is not a significant difference.],
   // Print PDF at the full page width (pages/task2.qmd, ggsave_print).
   placement: top,
   scope: "parent",
@@ -1262,9 +1265,9 @@ the region labels used in the data. Participants saw the grid without labels.
 ]
 
 #let parts = (
+  (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
-  (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
   (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),

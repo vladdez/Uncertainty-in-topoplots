@@ -1678,7 +1678,7 @@ ggsave_print(
 )
 ```
 
-## Exact-peak sensitivity analysis {#sensitivity-analysis-exact-peak-responses}
+## Exact-hit sensitivity analysis {#sensitivity-analysis-exact-peak-responses}
 
 - About `r round(100 * mean(task2_model$score == 1))`% of responses have a score of
   exactly 1. Scores are rescaled within each stimulus, so a score of 1 marks the strongest
@@ -1694,7 +1694,7 @@ ggsave_print(
 
 - Two checks address this:
   1. **Posterior predictive check.** Data sets are simulated from the fitted
-     ordered-beta model and compared with the observed share of exact-peak responses.
+     ordered-beta model and compared with the observed share of exact hits (clicks on the region with the true peak).
   2. **Two-part model.** A logistic model for finding the exact peak and a beta model for
      the scores of the remaining trials, each with the same predictors and random effects
      as the primary model. Effects in the two parts that differ in direction or strength
@@ -1765,7 +1765,7 @@ task2_peak_ppc |>
   transmute(
     statistic = if_else(
       is_share,
-      "Share of exact-peak responses",
+      "Share of exact hits",
       "Difference from Basic topoplot"
     ),
     vistype = table_vistype(vistype),
@@ -1799,7 +1799,7 @@ task2_peak_ppc |>
       "Observed inside interval"
     ),
     caption = paste0(
-      "Observed versus simulated exact-peak responses (",
+      "Observed versus simulated exact hits (",
       task2_peak_n_sim,
       " data sets simulated from the primary ordered-beta model, ",
       "with new participant and stimulus effects in each simulation)."
@@ -1811,7 +1811,7 @@ task2_peak_ppc |>
 ```{r task2-peak-ppc-figure}
 #| fig-width: 11
 #| fig-height: 5.5
-#| fig-alt: "Observed share of exact-peak responses for each visualization compared with 95% intervals simulated from the ordered-beta model, shown as levels and as differences from Basic topoplot."
+#| fig-alt: "Observed share of exact hits for each visualization compared with 95% intervals simulated from the ordered-beta model, shown as levels and as differences from Basic topoplot."
 # Two panels instead of one free-x facet, so each gets its own unit: the share
 # panel is in %, the difference panel in percentage points (audit V10). Same look
 # as a facet_wrap with a shared y axis.
@@ -1892,13 +1892,13 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
   s <- task2_peak_ppc_sizes(print)
   share_panel <- task2_peak_ppc_panel(
     "share_one",
-    "Share of exact-peak responses",
+    "Share of exact hits",
     scales::label_percent(accuracy = 1),
     print = print
   ) +
-    # The share axis covers only part of the 0-100% scale: double slashes at both
-    # ends. The difference panel has no natural range, so it gets none.
-    x_axis_end_mark(base_size = s$base, size = s$end_mark, side = "left") +
+    # The share axis covers only part of the 0-100% scale: double slashes at its right
+    # end. The left end has none: there it collided with the y axis in the corner (you,
+    # 9 Dec 2026). The difference panel has no natural range, so it gets none.
     x_axis_end_mark(base_size = s$base, size = s$end_mark) +
     coord_cartesian(clip = "off") +
     theme(plot.margin = margin(r = 2.5 * s$base))
@@ -1924,7 +1924,17 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
         )
       )
   }
-  figure & theme(legend.position = "bottom")
+  figure <- figure & theme(legend.position = "bottom")
+  # Print (Figure S4): legend close to the axis labels, no margin below it, so there is
+  # no empty strip above and below the legend (you, 9 Dec 2026).
+  if (print) {
+    figure <- figure & theme(
+      legend.box.spacing = grid::unit(1, "pt"),
+      legend.margin = margin(0, 0, 0, 0),
+      plot.margin = margin(2, 4, 0, 2)
+    )
+  }
+  figure
 }
 
 task2_peak_ppc_figure <- make_task2_peak_ppc_figure()
@@ -1942,7 +1952,7 @@ ggsave_print(
   project_path("figures", "print", "task2_peak_ppc_figure.pdf"),
   make_task2_peak_ppc_figure(print = TRUE),
   width = print_width[["full"]],
-  height = 2.9
+  height = 2.6
 )
 ```
 
@@ -2562,7 +2572,7 @@ task2_part_effects <- task2_peak_contrasts |>
   filter(model != "Ordered beta (primary)", excludes_zero)
 task2_part_overall_p <- setNames(task2_peak_overall$p, task2_peak_overall$part)
 
-# Posterior predictive check of exact-peak responses.
+# Posterior predictive check of exact hits.
 task2_ppc_level <- task2_peak_ppc |> filter(statistic == "share_one")
 task2_ppc_diff <- task2_peak_ppc |>
   filter(statistic == "share_one_vs_basic", vistype != "basic")
@@ -2575,7 +2585,7 @@ task2_ppc_count <- function(inside) {
   }
 }
 task2_ppc_sentence <- paste0(
-  "The observed share of exact-peak responses lay inside the 95% interval of ",
+  "The observed share of exact hits lay inside the 95% interval of ",
   scales::comma(task2_peak_n_sim), " data sets simulated from the primary model for ",
   task2_ppc_count(task2_ppc_level$inside),
   " visualization types, and the observed difference from Basic topoplot for ",
@@ -2594,11 +2604,11 @@ task2_ppc_sentence <- paste0(
         100 * task2_ppc_outside$lower,
         100 * task2_ppc_outside$upper
       )),
-      ". The single ordered-beta predictor does not fully reproduce this exact-peak ",
+      ". The single ordered-beta predictor does not fully reproduce this exact-hit ",
       "difference, which is why the two-part model is reported."
     )
   } else {
-    " The primary model reproduces the exact-peak responses."
+    " The primary model reproduces the exact hits."
   }
 )
 
@@ -2732,7 +2742,7 @@ task2_image_term <- list(
 )
 
 # Supplement (Task 2 robustness): two-part model, rank and top-3 outcomes, and the
-# posterior predictive check of exact-peak responses. The figure is copied to
+# posterior predictive check of exact hits. The figure is copied to
 # figures/ for the supplement.
 task2_two_part <- list(
   overall = purrr::transpose(as.list(task2_peak_overall |> transmute(
