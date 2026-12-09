@@ -433,6 +433,79 @@ ggplot(interview_bar_data, aes(n, Code)) +
 
 :::
 
+## Sensitivity
+
+```{r interview-sensitivity-setup}
+#| include: false
+# Three checks of the codes in Figure S1 (mentioned by at least 3 of the 9 participants;
+# you, 9 Dec 2026): researchers only (without the clinicians R4 and R5), spontaneous
+# mentions only, and meaning units instead of participants. Rejected reasons are not
+# counted in any of them.
+interview_sens <- interview_presence |>
+  dplyr::filter(!rejected) |>
+  dplyr::group_by(Category, Code) |>
+  dplyr::summarise(
+    all = dplyr::n_distinct(Respondent),
+    researchers = dplyr::n_distinct(Respondent[Group == "Researcher"]),
+    spontaneous_n = dplyr::n_distinct(Respondent[spontaneous]),
+    .groups = "drop"
+  ) |>
+  dplyr::left_join(
+    interview_units |>
+      dplyr::semi_join(
+        dplyr::filter(interview_presence, !rejected),
+        by = c("Respondent", "Category", "Code")
+      ) |>
+      dplyr::count(Category, Code, name = "units"),
+    by = c("Category", "Code")
+  )
+stopifnot(
+  identical(
+    interview_sens$all,
+    dplyr::left_join(interview_sens, interview_code_counts, by = c("Category", "Code"))$n
+  )
+)
+interview_sens_main <- dplyr::filter(interview_sens, all >= 3)
+interview_n_researchers <- interview_n - interview_n_clinicians
+interview_sens_kept_res <- sum(interview_sens_main$researchers >= 3)
+interview_sens_kept_spont <- sum(interview_sens_main$spontaneous_n >= 3)
+interview_sens_rho <- suppressWarnings(
+  cor(interview_sens$all, interview_sens$units, method = "spearman")
+)
+interview_sens_new_res <- dplyr::filter(interview_sens, all < 3, researchers >= 3)
+```
+
+Do the codes in Figure S1 depend on who was counted and how? The figure shows the `r nrow(interview_sens_main)` codes that at least 3 of the `r interview_n` participants mentioned.
+
+- **Researchers only** (without the clinicians R4 and R5): `r interview_sens_kept_res` of the `r nrow(interview_sens_main)` codes are still mentioned by at least 3 of the `r interview_n_researchers` researchers.
+- **Spontaneous mentions only** (prompted mentions not counted): `r interview_sens_kept_spont` of the `r nrow(interview_sens_main)` codes keep at least 3 participants.
+- **Units instead of participants:** across all codes, the number of meaning units and the number of participants rank the codes almost alike (Spearman ρ = `r sprintf("%.2f", interview_sens_rho)`).
+
+The table lists the codes of Figure S1; a grey number marks a code that falls below 3 participants in that check.
+
+```{r interview-sensitivity-table}
+interview_sens_main |>
+  dplyr::mutate(Category = factor(Category, levels = interview_category_levels)) |>
+  dplyr::arrange(Category, dplyr::desc(all), Code) |>
+  dplyr::mutate(
+    researchers = ifelse(
+      researchers >= 3, researchers,
+      sprintf('<span style="color:#9A9A9A">%d</span>', researchers)
+    ),
+    spontaneous_n = ifelse(
+      spontaneous_n >= 3, spontaneous_n,
+      sprintf('<span style="color:#9A9A9A">%d</span>', spontaneous_n)
+    )
+  ) |>
+  dplyr::select(
+    Category, Code, `All 9` = all, `Researchers (7)` = researchers,
+    `Spontaneous only` = spontaneous_n, Units = units
+  ) |>
+  knitr::kable(format = "html", escape = FALSE, table.attr = kable_table_attributes)
+```
+
+The second check, agreement with an independent human coder (kappa), is still open.
+
 ## Proposed encodings and the study designs
 
 The encodings that participants proposed when asked how they would show uncertainty on a topoplot (Q9), grouped by the design of the quantitative study that they resemble. The colour shows the stance where the participant also evaluated the encoding; a small dot marks an encoding proposed without an evaluation.
@@ -541,4 +614,4 @@ ggplot(interview_encodings, aes(Respondent, label)) +
 
 ## Next steps
 
-- **Sensitivity analysis:** whether the main findings hold for researchers only (without the two clinicians), for spontaneous mentions only, and when counting units instead of participants; and agreement with a second, independent coding.
+- **Second coder:** agreement with a second, independent human coding (kappa). The other sensitivity checks are [above](#sensitivity).
