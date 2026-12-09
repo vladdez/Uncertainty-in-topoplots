@@ -753,23 +753,35 @@ At the end, participants were asked to leave feedback about each plot type. The 
 
 == Measures
 
-_Accuracy (Task 1)._ A trial was correct when the selected alternative showed the same ERP
-pattern as the target.
+@tab:measures defines the outcome measures.
 
-_Detection score (Task 2)._ The score is the SNR of the selected region, rescaled within
-each stimulus from 0 (weakest region) to 1 (strongest region). We also classified each
-click. An _exact hit_ selects the peak region. A _neighbor hit_ selects a region that shares
-a border with the peak region. A _runner-up hit_ selects one of the four next-strongest
-regions; a runner-up can also be a neighbor.
-
-_Completion time._ We recorded the time spent on each trial page. Pages that took longer
-than 3 minutes were excluded (#sref("sec:time-checks") of the supplementary material).
-
-_Ratings (Task 3)._ The four 5-point items described above.
-
-_Open-ended feedback._ The coded meaning units (@sec:content-analysis). For each
-participant, visualization and theme, we took the median evaluation intensity; we call this
-an _entry_.
+#figure(
+  {
+  set text(size: 8pt)
+  set par(justify: false)
+  table(
+    columns: (auto, auto, 1fr),
+    align: left,
+    stroke: none,
+    inset: (x: 3pt, y: 2pt),
+    table.hline(),
+    table.header([*Measure*], [*Task*], [*Definition*]),
+    table.hline(stroke: 0.5pt),
+    [Accuracy], [1], [Correct when the selected alternative showed the same ERP pattern as the target],
+    [Detection score], [2], [SNR of the selected region, rescaled within each stimulus from 0 (weakest region) to 1 (strongest region)],
+    [Exact hit], [2], [The selected region is the peak region],
+    [Neighbor hit], [2], [The selected region shares a border with the peak region],
+    [Runner-up hit], [2], [The selected region is one of the four next-strongest; it can also be a neighbor],
+    [Completion time], [1, 2], [Time spent on each trial page; pages over 3 minutes excluded (#sref("sec:time-checks") of the supplementary material)],
+    [Rating], [3], [Answer to one of the four 5-point items],
+    [Feedback entry], [--], [Median evaluation intensity of the coded meaning units (@sec:content-analysis) for one participant, visualization and theme],
+    table.hline(),
+  )
+  },
+  kind: table,
+  caption: [Outcome measures.],
+  placement: auto,
+) <tab:measures>
 
 == Statistical Analysis
 
