@@ -653,8 +653,8 @@ in the online survey.
 Each stimulus had its own color scale, fitted to its data. This showed each pattern at full
 contrast. The voltage scale was symmetric around zero. A diverging color map shows the sign
 of a voltage by its hue: red for positive, blue for negative, and a neutral color for zero.
-This works only if zero lies at the center of the map @kovesi2015good. Symmetric scales are
-common practice for diverging data @wilke2019fundamentals and the default in EEGLAB's
+This works only if zero lies at the center of the map @kovesi2015good. A symmetric scale
+follows the advice for diverging data @wilke2019fundamentals and is the default in EEGLAB's
 topoplot @delorme2004eeglab. The limits of our voltage scale were ± the larger absolute
 value of the 1st and 99th percentiles of the electrode voltages. Percentiles instead of the
 maximum kept a single extreme electrode from compressing the scale. The SE scale ran from
