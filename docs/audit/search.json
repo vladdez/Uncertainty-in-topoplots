@@ -37,7 +37,7 @@
     "href": "progress-2026-12-10.html#supplement-supplement.typ",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Supplement (supplement.typ)",
-    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S13); standard error of the stimuli, recomputed from single trials (Table S12).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.",
+    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S14); standard error of the stimuli, recomputed from single trials (Table S13).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.\nNew Table S4: participants of the formative interviews (coarse: group, broad field, years in bands, software), cited in §3.\nFigure S1: one mark only, the count as bars, question → answers → dots → bars (R15). Figure S4: “exact hits”, smaller gaps, the caption says a red dot is not a significant difference (R16).",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -70,7 +70,7 @@
     "href": "progress-2026-12-10.html#questions",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Questions",
-    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nColor ranges in Figure 1: the panels do not share a range (±7.6, ±9.7, ±10.9 µV), and each stimulus had its own. Say so in Methods, or in the caption?\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nInterview transcripts: can they be published? R7 and R8 show figures from their own papers.\nCenter bias (§6.3): use the center-bias literature note?",
+    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nCenter bias (§6.3): use the center-bias literature note?\n\nDecided this week: the interview transcripts are not published; they are stored on the lab server only. The different color ranges of the Figure 1 panels stay out of the caption (Methods already says each stimulus had its own scale). Figure S1 shows one mark only: a dot for every mention.",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -103,7 +103,7 @@
     "href": "limitations.html#overview",
     "title": "Limitations",
     "section": "Overview",
-    "text": "Overview\n\n\n\nLimitation\nDesigns\nHow bad\nWhere\n\n\n\n\nSetting. Self-selected online sample, own screens, controlled tasks, no training.\nAll\nGeneral\nPaper\n\n\nStimuli. 30 sampled ERP topographies; most peaks lay on the rim of the head.\nAll\nGeneral\nPaper\n\n\nStandard error of the stimuli. SE in ERP CORE’s reference, not the maps’; for MMN the two SEs were subtracted.\nAll showing SE (P3, MMN)\nLow: realism only\nBelow\n\n\nRatings. Designs always listed in the same order, basic topoplot last.\nAll\nModerate\nPaper\n\n\nCorner palette. Rated for black backgrounds; our stimuli were on white.\nBivariate corners\nLow\nPaper\n\n\nMarker scale. Ring size scaled per map: SE varies 2.1-fold, rings 4-fold.\nUncertainty markers\nModerate\nBelow\n\n\nBivariate colour range. Colours shifted against their legend labels.\nBivariate corners, Bivariate range\nModerate\nBelow\n\n\nColour vision. With deuteranopia, the corners palette loses the sign of the voltage.\nBivariate corners\nModerate\nBelow\n\n\nHOP transitions. Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread.\nHOP\nLow–moderate\nPaper, Table S13\n\n\nHOP outcomes. Random deviations independent at each electrode, so outcomes look patchy.\nHOP\nModerate\nBelow\n\n\nExploratory analyses. The centre-bias analysis was not planned.\nAll\nGeneral\nPaper",
+    "text": "Overview\n\n\n\nLimitation\nDesigns\nHow bad\nWhere\n\n\n\n\nSetting. Self-selected online sample, own screens, controlled tasks, no training.\nAll\nGeneral\nPaper\n\n\nStimuli. 30 sampled ERP topographies; most peaks lay on the rim of the head.\nAll\nGeneral\nPaper\n\n\nStandard error of the stimuli. SE in ERP CORE’s reference, not the maps’; for MMN the two SEs were subtracted.\nAll showing SE (P3, MMN)\nLow: realism only\nBelow\n\n\nRatings. Designs always listed in the same order, basic topoplot last.\nAll\nModerate\nPaper\n\n\nCorner palette. Rated for black backgrounds; our stimuli were on white.\nBivariate corners\nLow\nPaper\n\n\nMarker scale. Ring size scaled per map: SE varies 2.1-fold, rings 4-fold.\nUncertainty markers\nModerate\nBelow\n\n\nBivariate colour range. Colours shifted against their legend labels.\nBivariate corners, Bivariate range\nModerate\nBelow\n\n\nColour vision. With deuteranopia, the corners palette loses the sign of the voltage.\nBivariate corners\nModerate\nBelow\n\n\nHOP transitions. Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread.\nHOP\nLow–moderate\nPaper, Table S14\n\n\nHOP outcomes. Random deviations independent at each electrode, so outcomes look patchy.\nHOP\nModerate\nBelow\n\n\nExploratory analyses. The centre-bias analysis was not planned.\nAll\nGeneral\nPaper",
     "crumbs": [
       "Paper",
       "Limitations"
@@ -158,7 +158,7 @@
     "href": "limitations.html#se-of-stimuli",
     "title": "Limitations",
     "section": "Standard error of the stimuli",
-    "text": "Standard error of the stimuli\nProblem. The maps show average-referenced voltages, but the SE beside them came from ERP CORE’s averaged ERPs (ERPLAB’s binerror), in ERP CORE’s own reference: the average of all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al. 2021, p. 4). Our code re-referenced only the mean (rereferencing.jl). Average referencing removes the noise that all electrodes share, so the SE of average-referenced voltages is smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as se1 − se2 instead of √(se1² + se2²). The plotting code was corrected on 30 Nov 2026 (UnfoldMakie 0c52b3e), but the survey stimuli were made before and keep both errors.\nEvery use of the SE is affected:\n\n\n\nWhere\nWhat it does with the SE\n\n\n\n\nAdjacent plots\nSE map\n\n\nBivariate corners, Bivariate range\nSE axis of the colours\n\n\nUncertainty markers\nring size\n\n\nCI map\nmean − SE and mean + SE maps\n\n\nHOP\nsize of each outcome’s deviation\n\n\nTask 2 answer key\nregion scores from |mean| / SE\n\n\n\nHow large, over all 30 stimuli. The SE was recomputed from ERP CORE’s single trials after average referencing each trial. In all 30 stimuli, the trials reproduce the stimulus mean and SE exactly, and the SE that participants saw reproduces the Task 2 answer key.\n\n\n\n\n\n\n\n\n\nPattern\nERP CORE reference\nCorrect SE / shown SE (median per stimulus)\nPeak region changed\n\n\n\n\nN170 (10)\naverage of all 33 sites\n0.97–1.00 (correct)\n0 of 10\n\n\nP3 (10)\nP9/P10\n0.47–0.74 (SE about 1.5× too large)\n5 of 10\n\n\nMMN (10)\nP9/P10, and se1 − se2\n1.55–2.21 (SE about 1.8× too small)\n3 of 10\n\n\n\nFor MMN, the average reference alone would make the SE smaller, but the se1 − se2 error outweighs it, so the MMN maps showed too little uncertainty. The peak changes in 8 of 30 stimuli; in MMN 15 and 16 the old peak is a near tie (score 0.98). P3 10 kept only 6 trials after artifact rejection, so its SE is itself very noisy.\nWhy the results stand. Task 2 asked for the region with the highest SNR of the map shown, and the answer key is exactly that, so detection scores and hit classes are right for the task as defined. Every design showed the same SE for a stimulus, so the error cannot favour one design. Task 1 uses the voltage pattern, which is correct, and the ratings compare designs on the same stimuli. What the error affects is realism: for P3 and MMN, part of the uncertainty pattern that participants judged came from the reference, not the data.\nWhat was done.\n\nPaper: Limitations, “Standard error of the stimuli” (short version).\nSupplement: section 1.10 with Table S12, one row per stimulus (SE ratio, peak region with the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).\nScript: se_reference_check.jl in the UnfoldMakie worktree (downloads the single trials from OSF; output figures/limitations/se_reference_check.csv).",
+    "text": "Standard error of the stimuli\nProblem. The maps show average-referenced voltages, but the SE beside them came from ERP CORE’s averaged ERPs (ERPLAB’s binerror), in ERP CORE’s own reference: the average of all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al. 2021, p. 4). Our code re-referenced only the mean (rereferencing.jl). Average referencing removes the noise that all electrodes share, so the SE of average-referenced voltages is smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as se1 − se2 instead of √(se1² + se2²). The plotting code was corrected on 30 Nov 2026 (UnfoldMakie 0c52b3e), but the survey stimuli were made before and keep both errors.\nEvery use of the SE is affected:\n\n\n\nWhere\nWhat it does with the SE\n\n\n\n\nAdjacent plots\nSE map\n\n\nBivariate corners, Bivariate range\nSE axis of the colours\n\n\nUncertainty markers\nring size\n\n\nCI map\nmean − SE and mean + SE maps\n\n\nHOP\nsize of each outcome’s deviation\n\n\nTask 2 answer key\nregion scores from |mean| / SE\n\n\n\nHow large, over all 30 stimuli. The SE was recomputed from ERP CORE’s single trials after average referencing each trial. In all 30 stimuli, the trials reproduce the stimulus mean and SE exactly, and the SE that participants saw reproduces the Task 2 answer key.\n\n\n\n\n\n\n\n\n\nPattern\nERP CORE reference\nCorrect SE / shown SE (median per stimulus)\nPeak region changed\n\n\n\n\nN170 (10)\naverage of all 33 sites\n0.97–1.00 (correct)\n0 of 10\n\n\nP3 (10)\nP9/P10\n0.47–0.74 (SE about 1.5× too large)\n5 of 10\n\n\nMMN (10)\nP9/P10, and se1 − se2\n1.55–2.21 (SE about 1.8× too small)\n3 of 10\n\n\n\nFor MMN, the average reference alone would make the SE smaller, but the se1 − se2 error outweighs it, so the MMN maps showed too little uncertainty. The peak changes in 8 of 30 stimuli; in MMN 15 and 16 the old peak is a near tie (score 0.98). P3 10 kept only 6 trials after artifact rejection, so its SE is itself very noisy.\nWhy the results stand. Task 2 asked for the region with the highest SNR of the map shown, and the answer key is exactly that, so detection scores and hit classes are right for the task as defined. Every design showed the same SE for a stimulus, so the error cannot favour one design. Task 1 uses the voltage pattern, which is correct, and the ratings compare designs on the same stimuli. What the error affects is realism: for P3 and MMN, part of the uncertainty pattern that participants judged came from the reference, not the data.\nWhat was done.\n\nPaper: Limitations, “Standard error of the stimuli” (short version).\nSupplement: section 1.10 with Table S13, one row per stimulus (SE ratio, peak region with the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).\nScript: se_reference_check.jl in the UnfoldMakie worktree (downloads the single trials from OSF; output figures/limitations/se_reference_check.csv).",
     "crumbs": [
       "Paper",
       "Limitations"
@@ -1624,7 +1624,29 @@
     "text": "Changes you asked for while the figures were reviewed. They have no V number because the Wilke review did not list them; review findings that were fixed are on Fixed figures. Newest first; each entry shows the figure before and after.",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r16",
+    "href": "requested-changes.html#r16",
+    "title": "Requested changes",
+    "section": "R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark",
+    "text": "R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark\n\nFigure: supplement Figure S4 (pages/task2.qmd, make_task2_peak_ppc_figure) · Changed: 9 Dec 2026\n\nRequest. “Exact-peak responses” was unclear; the gaps above and below the legend were too big; the “//” mark in the lower-left corner looked strange.\nChange. The panel title, the supplement text and the caption say “exact hits” (clicks on the region with the true peak), the term of the paper. The caption adds that a red dot lies outside the simulated interval, so the model does not reproduce that value; it is not a significant difference. The legend sits right under the axis labels, without a bottom margin, and the figure is 2.6 instead of 2.9 in high. The left “//” mark is gone; the one at the right end of the share axis stays.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (16)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r15",
+    "href": "requested-changes.html#r15",
+    "title": "Requested changes",
+    "section": "R15. Figure S1 (interview codes): one mark, count bars, question first",
+    "text": "R15. Figure S1 (interview codes): one mark, count bars, question first\n\nFigure: supplement Figure S1 (pages/interviews.qmd, make_interview_code_matrix) · Changed: 9 Dec 2026\n\nRequest. Remove the legend and the three kinds of mark (filled dot: mentioned spontaneously; open dot: after a prompt; cross: rejected reason). All dots black.\nChange. In the print figure every counted mention is a black dot, prompted or not. The crosses are left out: rejected reasons were never counted, so the dots in a row now add up to the number after the code. The caption was shortened to match. The count moved from the end of each code label to a bar column right of the dots, with the number at the end of each bar, and the figure reads from left to right: question (category), answers (codes), dots, bars. The interviews page shows the same figure as its first tab (“As in the supplement”); the other tabs keep the three marks.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (16)"
     ]
   },
   {
@@ -1635,7 +1657,7 @@
     "text": "R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 9 Dec 2026\n\nRequest. In (b) Bivariate corners and (c) Bivariate range, the legend labels and the map colours used two different voltage ranges. The labels (−7.6 / 0.0 / 7.6 µV) follow the symmetric rule of the scalar maps: ± the larger absolute value of the 1st and 99th percentiles of the electrode voltages. The colours used the 0.5–99.5% range of the voltages instead, which is not symmetric (about −5.9 to +7.7 µV in this example). Every colour column was therefore shifted towards positive values: the column labelled 0.0 held −0.5 to +2.3 µV, and the column labelled −7.6 held everything below −3.2 µV.\nChange. The bivariate colours now use the same symmetric range as their legend, so 0 µV is the centre of the middle column, as in (a) and (d). Code: normalize_bivariate (overrider_bivariate.jl) uses a fixed range when one is passed, and plot_bivariate_corner! / plot_bivariate_range! (individual_uncert.jl) pass their legend’s range. This is the default for every future bivariate plot. In Figure 1 only (b) and (c) change; (a) and (d)–(f) are pixel-identical. The strongest negatives now fall in the second column, as in (a), whose voltage map does not reach its darkest blue either; the hatched “not in map” cells move slightly.\nFor the paper. Participants saw the shifted colours, so Figure 1 now differs from the stimuli in (b) and (c) (decided on 9 Dec 2026). The offset in the stimuli belongs in Methods or Limitations.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1646,7 +1668,7 @@
     "text": "R13. Figure 1 (paper teaser): “Mean” label on the top map in (e)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 8 Dec 2026\n\nRequest. The top map in (e) had no label saying it is the mean, while the two lower maps are labelled “Mean − Std Error” and “Mean + Std Error” (from the Wilke check of Figure 1). Change. A “Mean” label under the top map, in the font, size and colour of the lower maps’ labels and at the same distance from its head. It sits in the free space between the two lower heads, so no panel moves and the figure keeps its size (504 × 195 pt). The small Design Space maps hide it. Figure 1 only; the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1657,7 +1679,7 @@
     "text": "R12. Participant figure (paper Figure 2c): Brainstorm logo on white\n\nFigure: compact participant figure, paper Figure 2c (pages/sample.qmd) · Changed: 8 Dec 2026\n\nRequest. Keep the yellow Brainstorm lettering but make its background white. Change. New logo file figures/icons/software_logos/brainstorm_text_white.png: the splash screen’s dark blue replaced by white, the lettering unchanged (its anti-aliased edges un-mixed from the blue, so no blue fringe remains). The original brainstorm_text.png is kept. The lettering is paler on white than on blue.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1668,7 +1690,7 @@
     "text": "R11. Figure 1 (paper teaser): larger maps in (e)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The three maps of the confidence interval plot in (e) were small next to the other panels; make them slightly larger without the heads colliding or sitting too close. Change. The (e) maps have a fixed size, and the heads are 37.2 pt wide instead of 32.6 pt (14% larger). The heads do not touch: 10 pt between the top head and each lower head (was 13.8 pt), 39.5 pt between the two lower heads, so their labels keep their room. The figure is 3 pt taller (195 pt); the paper still has 11 pages. Figure 1 only; the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1679,7 +1701,7 @@
     "text": "R10. Figure 1 (paper teaser): thinner head outlines and contour lines\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The lines in Figure 1 were too thick (all of them except the marker rings). Change. Head outlines, ears and noses (all twelve heads) from 0.84 pt to 0.5 pt; contour lines in (b), (c), (e) and (f) from 0.28 pt to 0.2 pt. The marker rings in (d) keep their widths, which show the standard error, as do the hatching, the bivariate legend grid and the frames in (f). Figure 1 only (f1_thin_lines!); the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1690,7 +1712,7 @@
     "text": "R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines\n\nFigure: paper Figure 3b (figures/print/example_task2_panel.pdf, journal.typ) · Changed: 4 Dec 2026\n\nRequest. Figure 3b showed the response grid with one region greyed out, but nothing showed that participants answer by clicking a region; (b) left a large white space under it; the grid stood far from the maps; and the grid looked low-resolution. Change.\n\nA mouse pointer (white arrow with a black outline, about 11 pt tall in the paper) is drawn on the panel, its tip on the selected grey region.\nThe two panels’ widths follow their shapes (columns 1.676 : 2.167 instead of 1 : 1), so both are equally tall and (b) has no white space under it; (b) is about 20% larger.\nThe grid was moved left: 4 pt from the colour bar label instead of 13 pt.\nThe grid was vector all along, but its lines were hairlines (borders 0.16 pt in the paper), which viewers draw jagged and print nearly invisible. Borders are now about 0.4 pt and the head outline about 0.6 pt.\n\nAll are edits of the cropped panel PDF (vector; the maps keep their resolution). The survey screenshot has none of them, so re-cutting the panel from the screenshot undoes them (noted in a comment above the figure in journal.typ).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1701,7 +1723,7 @@
     "text": "R8. Figure 1 (paper teaser): hatching key, minus signs, legend text\n\nFigure: paper Figure 1 (make_figure1.jl, individual_uncert.jl, UnfoldMakie) · Changed: 3 Dec 2026\n\nRequest. In (b) and (c), some legend cells were hatched, but nothing said what the hatching means. Negative numbers used a hyphen (-7.6) instead of a minus sign; the “Std Error” and “Voltage [µV]” titles of the (b)/(c) legends were 7 pt, the other titles 8 pt; in the (d) size legend, “4.4” touched its ring. Change. A key above the (b) and (c) legends: one hatched cell labeled “not in map” (the hatched color combinations do not occur anywhere on the map). Real minus signs (−) in all tick labels and in “Mean − Std Error”. The (b)/(c) legend titles are 8 pt. Each row of the (d) size legend is now as wide as the largest ring, so every value sits clear of its own ring. These are options for Figure 1 only; the study stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1712,7 +1734,7 @@
     "text": "R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie; figures/compose/figure1.typ) · Changed: 2 Dec 2026\n\nRequest. The Makie layout left an empty strip at the bottom and empty space right of (c); (f) showed a single frame of the hypothetical outcome plot labeled “Std Error”; the panel titles did not match the design names in the text. Change. Julia now draws the six panels without labels and writes each panel’s box; scripts/compose-figure1.ps1 assembles them in Typst on the 504 pt page with the labels (panels centered in their columns, no empty strip). Panel titles use the paper’s names (Adjacent plots, Uncertainty markers, Confidence interval plot, Hypothetical outcome plot). (f) shows a stack of three numbered frames with player controls, labeled “Selected frames”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nOriginal vs now. The first version in git (22 Oct 2026, d906640, the same image as R1’s first “before”) next to the current figure. Between them: Lato at the print width, labels and map sizes (R1, 24–25 Nov), (a)–(f) part labels and matching SE labels (1 Dec), this entry, and the hatching key and typography (R8, 3 Dec).\n\n\n\n\n\n\nOriginal (22 Oct 2026)\n\n\n\n\n\n\n\nNow (3 Dec 2026)",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1723,7 +1745,7 @@
     "text": "R6. Compact participant figure: own axis range per panel\n\nFigure: compact participant figure (Sample, Figures page, print PDF) · Changed: 25 Nov 2026\n\nRequest. The country panel wasted most of its width on a 0–100% axis (largest bar 24%). Change. Country (B) now ends at 40% and software (C) at 75% (largest bar 63%); panel A keeps 0–100%. The panels answer different questions (country sums to 100%, software allows several answers), so a shared axis gave no comparison worth the space. The caption states the two ranges. Also applies to the text-label tab.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1734,7 +1756,7 @@
     "text": "R1. Figure 1 (paper teaser): Lato, print width, labels, map size\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 24–25 Nov 2026 · Three passes, newest first\n\nThird pass (25 Nov 2026): the second pass made room for the lifted labels by adding vertical space, which shrank the maps in row 2 (D and F) and pushed the three heads in E into each other. The original spacing is back, so the maps have their original size and E its original spacing. The labels now take no layout space: row 1’s labels sit in the top margin, row 2’s in the empty band below row 1’s colour bars, still on one line per row and clear of the noses and electrode markers.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nSecond pass (25 Nov 2026): panel labels on one line per row (anchored to the top of each panel’s slot) and lifted clear of the topoplots (“A. Adjacent” no longer touches the nose, “D. Marker size change” clears the electrode markers); more space between the marker legend and the head and between each value and the next marker; standard-error values with one decimal (2.0 … 4.4) in the legend and on the colour bar, whose 4.4 end tick was missing.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nFirst pass (24 Nov 2026): regenerated in Lato at the print width (504 pt, 7–9 pt text) by a separate driver, make_figure1.jl, from the same data (P3, subject 8, 129 ms, condition 1; checked against all four colour bars of the old figure).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1745,7 +1767,7 @@
     "text": "R2. Hit/miss key legends cut off\n\nFigure: hit/miss print PDFs (Makie) · Changed: 24 Nov 2026\n\nHit/miss key legends (Makie print PDFs): the “Share of responses” labels were cut off at the bottom; now complete.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1756,7 +1778,7 @@
     "text": "R3. Compact participant figure as the main figure\n\nFigure: compact participant figure (Sample, Figures page) · Changed: 24 Nov 2026\n\nCompact participant figure: print PDF at full width; now the main participant figure on the Figures page.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1767,7 +1789,7 @@
     "text": "R4. Feedback figures: line spacing in axis labels\n\nFigure: feedback intensity figures · Changed: 24 Nov 2026\n\nFeedback figures: two-line axis labels with normal line spacing (showtext drew the gap about 1.9 times too wide).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {
@@ -1778,7 +1800,7 @@
     "text": "R5. Proportional-odds figure: text sizes and Lato\n\nFigure: proportional-odds figure (Subjective) · Changed: 24 Nov 2026\n\nProportional-odds figure (Subjective page): text rebalanced for the display size, Lato via plot_theme().\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (14)"
+      "Requested changes (16)"
     ]
   },
   {

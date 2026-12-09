@@ -251,7 +251,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (14)</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (16)</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -389,7 +389,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./requested-changes.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Requested changes (14)</span></a>
+ <span class="menu-text">Requested changes (16)</span></a>
   </div>
 </li>
       </ul>
@@ -421,7 +421,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#r14" id="toc-r14" class="nav-link active" data-scroll-target="#r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</a></li>
+  <li><a href="#r16" id="toc-r16" class="nav-link active" data-scroll-target="#r16">R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark</a></li>
+  <li><a href="#r15" id="toc-r15" class="nav-link" data-scroll-target="#r15">R15. Figure S1 (interview codes): one mark, count bars, question first</a></li>
+  <li><a href="#r14" id="toc-r14" class="nav-link" data-scroll-target="#r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</a></li>
   <li><a href="#r13" id="toc-r13" class="nav-link" data-scroll-target="#r13">R13. Figure 1 (paper teaser): “Mean” label on the top map in (e)</a></li>
   <li><a href="#r12" id="toc-r12" class="nav-link" data-scroll-target="#r12">R12. Participant figure (paper Figure 2c): Brainstorm logo on white</a></li>
   <li><a href="#r11" id="toc-r11" class="nav-link" data-scroll-target="#r11">R11. Figure 1 (paper teaser): larger maps in (e)</a></li>
@@ -442,7 +444,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (14)</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (16)</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Requested changes</h1>
 <p class="subtitle lead">Figure changes requested during the review that were not findings of the Wilke review</p>
@@ -473,6 +475,18 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td><span class="badge status-resolved">Done</span></td>
+<td><a href="#r16">R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark</a></td>
+<td>Supplement Figure S4, Task 2</td>
+<td>9 Dec 2026</td>
+</tr>
+<tr class="even">
+<td><span class="badge status-resolved">Done</span></td>
+<td><a href="#r15">R15. Figure S1 (interview codes): one mark, count bars, question first</a></td>
+<td>Supplement Figure S1, Interviews</td>
+<td>9 Dec 2026</td>
+</tr>
 <tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</a></td>
@@ -559,6 +573,62 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<section id="r16" class="level2">
+<h2 class="anchored" data-anchor-id="r16">R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> supplement Figure S4 (<code>pages/task2.qmd</code>, <code>make_task2_peak_ppc_figure</code>) · <strong>Changed:</strong> 9 Dec 2026</p>
+</div>
+<p><strong>Request.</strong> “Exact-peak responses” was unclear; the gaps above and below the legend were too big; the “//” mark in the lower-left corner looked strange.</p>
+<p><strong>Change.</strong> The panel title, the supplement text and the caption say “exact hits” (clicks on the region with the true peak), the term of the paper. The caption adds that a red dot lies outside the simulated interval, so the model does not reproduce that value; it is not a significant difference. The legend sits right under the axis labels, without a bottom margin, and the figure is 2.6 instead of 2.9 in high. The left “//” mark is gone; the one at the right end of the share axis stays.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s4-ppc-before.png" class="img-fluid figure-img" alt="Figure S4 before: exact-peak responses, large gaps around the legend, slashes in the lower-left corner"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s4-ppc-after.png" class="img-fluid figure-img" alt="Figure S4 after: exact hits, legend close to the axis, no slashes in the corner"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="r15" class="level2">
+<h2 class="anchored" data-anchor-id="r15">R15. Figure S1 (interview codes): one mark, count bars, question first</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> supplement Figure S1 (<code>pages/interviews.qmd</code>, <code>make_interview_code_matrix</code>) · <strong>Changed:</strong> 9 Dec 2026</p>
+</div>
+<p><strong>Request.</strong> Remove the legend and the three kinds of mark (filled dot: mentioned spontaneously; open dot: after a prompt; cross: rejected reason). All dots black.</p>
+<p><strong>Change.</strong> In the print figure every counted mention is a black dot, prompted or not. The crosses are left out: rejected reasons were never counted, so the dots in a row now add up to the number after the code. The caption was shortened to match. The count moved from the end of each code label to a bar column right of the dots, with the number at the end of each bar, and the figure reads from left to right: question (category), answers (codes), dots, bars. The interviews page shows the same figure as its first tab (“As in the supplement”); the other tabs keep the three marks.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s1-interview-codes-before.png" class="img-fluid figure-img" alt="Figure S1 before: filled dots, open dots and crosses with a legend at the top"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s1-interview-codes-after.png" class="img-fluid figure-img" alt="Figure S1 after: categories on the left, black dots only, count bars on the right, no legend"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
 <section id="r14" class="level2">
 <h2 class="anchored" data-anchor-id="r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</h2>
 <div class="finding-meta sev-moderate status-resolved">
