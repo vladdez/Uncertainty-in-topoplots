@@ -655,10 +655,82 @@
 #place.flush()
 ]
 
+#let part-hop = [
+== HOP animation <sec:hop-animation>
+
+@tab:hop-implementations compares the animation of our HOP with earlier HOPs and with the
+animated uncertainty maps of Ehlschlaeger et al. @ehlschlaeger1997visualizing. Our
+animation crossfaded between outcomes without pausing on them. A frame that mixes outcomes
+$A$ and $B$ with weights $1 - w$ and $w$ deviates from the mean by
+$sqrt((1 - w)^2 + w^2)$ SE, because the random deviations of $A$ and $B$ partly cancel.
+Halfway ($w = 0.5$) this is 0.71 SE; averaged over the 10 frames of a transition, 0.87 SE.
+Ehlschlaeger et al. avoided this with the weights $cos(w pi \/ 2)$ and $sin(w pi \/ 2)$,
+whose squares sum to 1, so that every in-between frame keeps the full spread.
+
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (1.1fr, 1.5fr, 0.9fr, 0.8fr, 1.5fr, 1.4fr, 0.9fr),
+    align: left,
+    inset: (x: 4pt, y: 3pt),
+    stroke: 0.4pt + luma(210),
+    table.header([*Study*], [*Frames show*], [*Time per outcome*], [*Outcome shown unmixed*],
+      [*Transition*], [*In-between frames keep the spread?*], [*Viewer control*]),
+    [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Spatial Autocorrelation Included"
+      movie],
+    [Shoreline under sea-level rise; spatially autocorrelated random fields],
+    [3.9 s (29 realizations in 113 s)],
+    [2 s pause],
+    [Linear interpolation],
+    [No: lower variance and wrong spatial autocorrelation (authors)],
+    [Video file],
+    [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Optimal Route Movie"],
+    [Elevation surface with route costs; spatially autocorrelated random fields],
+    [1.7 s (35 realizations in 61 s)],
+    [No pause],
+    [Nonlinear interpolation (cos and sin weights), 8 in-between images],
+    [Yes: each in-between image is a valid realization],
+    [Video file],
+    [Hullman et al. @hullman2015hypothetical],
+    [Abstract measurements of one or two variables],
+    [400 ms],
+    [400 ms],
+    [None described],
+    [No in-between frames],
+    [Pause, step back and forward, frame number],
+    [Kale et al. @kale2019hypothetical, Exp.~1],
+    [Bar charts of 12 monthly job numbers],
+    [About 2 s],
+    [1.5 s],
+    [0.5 s animated transition, cubic easing (following the NYT)],
+    [Not discussed],
+    [Not reported],
+    [Kale et al. @kale2019hypothetical, Exp.~2],
+    [Line charts of 12 monthly job numbers],
+    [Not reported],
+    [100 ms or 400 ms],
+    [Not described],
+    [Not discussed],
+    [Not reported],
+    [Our HOP],
+    [ERP topoplots; electrode voltages drawn independently, then interpolated over the scalp],
+    [0.83 s (10 frames at 12 frames/s)],
+    [About 0.17 s (2 of 10 frames)],
+    [Linear mix of voltages with sine easing, 8 in-between frames],
+    [No: 0.71 SE halfway, 0.87 SE on average],
+    [None (GIF)],
+  )),
+  caption: [Animation choices in earlier HOPs and animated uncertainty maps and in our HOP.
+    Time per outcome runs from one outcome to the next and includes the transition.],
+  placement: top,
+  scope: "parent",
+) <tab:hop-implementations>
+]
+
 #let part-quality = [
 == Data quality checks <sec:quality-checks>
 
-The checks below were not preregistered. The participant thresholds follow Leiner
+The checks below were not planned in advance. The participant thresholds follow Leiner
 @leiner2019too; the item-level check was added after inspecting the data. We excluded no
 participant and no trial: every check served as a sensitivity analysis, and the primary
 analyses use all data. @tab:quality-summary summarizes the checks.
@@ -1097,6 +1169,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
   (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
+  (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
   (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks", "sec:sensitivity",
     "tab:task1-hard-items"), body: part-quality),
   (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
