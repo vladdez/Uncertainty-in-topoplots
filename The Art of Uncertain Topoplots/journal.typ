@@ -554,10 +554,13 @@ uncertainty. The frames are not points in time. The color scale stays the same a
 frames. Regions that look alike in every frame are stable. Regions that change a lot are
 uncertain.
 
-In our study, we adapted HOPs to topoplots. We generated 20 outcomes. In each, the voltage
+In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
-mean and SE. The animation blended smoothly from one outcome to the next. All frames shared
-one color scale. Figure~1f shows the first three frames, the initial frame in front.
+mean and SE. The animation crossfaded from one outcome to the next. Each frame mixed the
+voltages of two consecutive outcomes, with a smooth (sine) easing. A transition took 10
+frames at 12 frames per second, about 0.8 s, and the animation did not pause on an outcome.
+All frames shared one color scale. Figure~1f shows the first three outcomes, the first one
+in front.
 ]
 
 = Quantitative User Study
@@ -621,8 +624,8 @@ Country-of-work percentages were calculated from #ns.n_country_valid valid respo
   scope: "parent",
 ) <fig:sample>
 
-We screened for careless responding with two checks that were not preregistered: unusually
-fast completion (relative speed index above #nq.speed_cutoff @leiner2019too;
+We screened for careless responding with two checks that were not planned in advance:
+unusually fast completion (relative speed index above #nq.speed_cutoff @leiner2019too;
 #nq.n_speeders_word participants) and the same rating on all #nq.n_rating_items rating items
 (#nq.n_straight_liners_word participants). We kept all participants and repeated the rating
 analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed == 0 [no
@@ -1183,9 +1186,33 @@ significantly from the basic topoplot in Task~1 or Task~2, but the offset may ha
 the difficulty participants reported in matching colors to the legend, and to the lower
 ratings of these designs.
 
-_Feedback coding._ The comments were coded with language-model assistance and checked
-against the coding rules, but not yet coded by a second human coder. We therefore report no
-agreement statistic.
+_Color vision._ About 8% of men have a color-vision deficiency, most often of the red--green
+type @wilke2019fundamentals. With simulated deuteranopia, the corners palette lost the sign
+of the voltage: strong negative and strong positive became nearly identical (CIEDE2000 color
+difference 6 at low SE and 10 at high SE, versus 49 and 53 for normal vision). Finding a
+usable four-corner palette was already difficult, so we did not optimize it for color-vision
+deficiency.
+
+_HOP transitions._ Our HOP crossfaded between outcomes without pausing on them, so 8 of
+every 10 frames mixed two outcomes. Earlier HOPs cut between outcomes every 400 ms
+@hullman2015hypothetical or held each outcome for 1.5 s before a 0.5 s transition
+@kale2019hypothetical (#sref("tab:hop-implementations") of the supplementary material).
+Mixing two outcomes linearly lowers the variance of the in-between frames
+@ehlschlaeger1997visualizing. Halfway between two outcomes, the voltages deviated from the
+mean by 0.71 SE instead of 1 SE; averaged over the animation, by 0.87 SE. HOP viewers judge
+uncertainty from how much the map changes, so our HOP understated it. The smooth transitions
+also had a benefit: they let viewers see the size and pattern of the changes between
+outcomes @ehlschlaeger1997visualizing. Weighting the two outcomes by a cosine and a sine
+keeps that benefit and the full spread in every frame @ehlschlaeger1997visualizing.
+
+_HOP outcomes._ Each outcome added independent random deviations to the mean at every
+electrode. In real EEG, neighboring electrodes are strongly correlated, because each source
+spreads over a large part of the scalp @luck2014introduction. Our outcomes therefore showed
+small local patches that real data would not show, and the HOP exaggerated how much
+neighboring regions differ. Ehlschlaeger et al. make the same point for maps: outcomes
+without spatial correlation keep the right error at each point but give unrealistic shapes
+@ehlschlaeger1997visualizing. Correlated outcomes need the covariance between electrodes; we
+used only the SE of each electrode.
 
 _Exploratory analyses._ The center-bias analysis was not planned. It should be confirmed
 with stimuli whose peaks are balanced between the center and the rim.
@@ -1207,7 +1234,8 @@ real analysis workflows.
 #heading(numbering: none)[Acknowledgments]
 
 Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) --
-Project-ID 251654672 -- TRR 161.
+Project-ID 251654672 -- TRR 161, in the Emmy Noether Programme -- Project-ID 538578433 --
+and under Germany's Excellence Strategy -- EXC 2075 -- 390740016.
 
 #heading(numbering: none)[Ethics Statement]
 
