@@ -1,4 +1,8 @@
-# Juxtaposed vs superimposed displays: empirical literature
+# Juxtaposed vs superimposed uncertainty displays: empirical literature
+
+**DONE (7 Dec 2026). Historical page.** Current state: [juxtaposed-superimposed-uncertainty.md](juxtaposed-superimposed-uncertainty.md).
+The 3 Dec version is in git (commit 6695333); on 7 Dec this page was partly corrected and narrowed
+before the new page was started.
 
 Search done 3 Dec 2026. Context: our six topoplot designs. Adjacent maps (value map + SE map) and the
 CI triad (mean−SE, mean, mean+SE) are juxtaposed. Bivariate color maps are integrated (superimposed,
@@ -16,40 +20,34 @@ authors' wording.
 - There is no overall winner. The evidence splits by task, and by how the two variables are combined.
 - **Reading one value at one place** (the value, or the uncertainty): adjacent maps do as well or better.
   Schneider et al. 2022 (N = 884): adjacent maps gave the most accurate uncertainty readings. Gerharz &
-  Pebesma 2009: uncertainty was read better from adjacent maps than from a bivariate map. Besançon et
-  al. 2020: two side-by-side choropleths were as accurate or more accurate than combined designs.
+  Pebesma 2009: uncertainty was read better from adjacent maps than from a bivariate map.
 - **Reading the value is rarely harmed by adding uncertainty**, in any arrangement (Edwards & Nelson
   2001; Schneider et al. 2022; MacEachren et al. 1998 for the separable overlay). This fits our null
   result for accuracy.
 - **Combining value and uncertainty in one judgment** (rank areas, pick a site, decide) tends to favor
   one integrated map. Viard et al. 2011: adjacent maps were less accurate in a complex ranking task.
-  Correll et al. 2018 and Evans 1997 point the same way. Kinkeldey et al. 2014 explain it by the eye
+  Correll et al. 2018 points the same way. Kinkeldey et al. 2014 explain it by the eye
   movements needed between two maps.
 - **How the map is integrated matters more than whether it is integrated.** Color-only bivariate maps
   (hue/lightness/saturation for both variables) do worst. MacEachren et al. 1998: an integral color
   map hid clusters and made it hard to read the two variables apart. Retchless & Brewer 2016:
   color-based bivariate maps were worse than adjacent maps for ranking uncertainty and interfered with
-  reading the value. Hagh-Shenas et al. 2007: blended colors were read worse than the same colors
-  side by side in a fine texture. Separable overlays (texture, pattern, spots, glyphs) did about as
+  reading the value. Separable overlays (texture, pattern, spots, glyphs) did about as
   well as adjacent maps. This matches our low ratings for the bivariate maps.
 - **Preference** often goes to adjacent maps: MacEachren et al. 1998 ("more pleasant and easier to
-  use", per Kinkeldey), Gerharz & Pebesma 2009, Senaratne et al. 2012/2013, and slightly Aerts et
-  al. 2003. This matches our preference result. Preference and accuracy do not always agree.
+  use", per Kinkeldey), Gerharz & Pebesma 2009, Senaratne et al. 2012/2013. This matches our preference result. Preference and accuracy do not always agree.
 - **Bounds displays** (like our CI triad) are a special case. Schneider et al. 2022: lower/upper bound
   maps were the worst for reading the uncertainty level, but the only design that made people expect
-  "surprises" in uncertain areas. Nadav-Greenberg et al. 2008: a worst-case (upper bound) map biased
-  people's estimate of the expected value.
-- **Animation vs side by side** is mixed. Small multiples beat animation for analysis tasks (Robertson
-  et al. 2008; Brehmer et al. 2020) and, for 2D scalar fields, for spotting correlated regions (Zhao &
-  Berger 2025). Animation wins for detecting motion or the biggest change (Griffin et al. 2006; Ondov
-  et al. 2019). For uncertainty maps, Evans 1997 found an animation helpful, while Aerts et al. 2003
-  found toggling worse than static side-by-side maps.
-- **General comparison studies** (Javed et al. 2010; Ondov et al. 2019; Xiong et al. 2022) agree that
-  no simple rule exists. Overlay helps local comparisons and small visual spans. Separate views help
-  over large spans and with clutter. The arrangement changes which comparison people make.
-- **Maps and heatmaps:** almost all direct adjacent-vs-coincident evidence comes from cartography
-  (choropleths, rasters, forecast maps). Direct heatmap evidence is thin (Zhao & Berger 2025; Kraus et
-  al. 2020).
+  "surprises" in uncertain areas.
+- **HOP vs side by side:** only Zhao & Berger 2025 compare an animation of samples (a HOP, in their
+  words) with small multiples of samples, on 2D scalar fields. Small multiples gave more self-reported
+  detections of a correlated region (large regions only); the animation located the region more
+  accurately. Animations of time or of a change between two datasets are left out (not HOPs).
+  Lundström et al. 2007 (radiologists) found a probabilistic animation more accurate than a static
+  rendering without uncertainty; not a layout test, but a candidate for the paper's HOP section.
+- **Maps and heatmaps:** almost all direct adjacent-vs-coincident uncertainty evidence comes from
+  cartography (choropleths, rasters, forecast maps). Direct heatmap evidence is thin (Zhao & Berger
+  2025).
 - **Neuroimaging:** I found no user study that compares juxtaposed and superimposed uncertainty displays
   for EEG, MEG or fMRI maps. Engel & Burton 2013 and Allen et al. 2012 (both cited) remain the closest.
 
@@ -64,23 +62,8 @@ authors' wording.
 | 5 | Gerharz & Pebesma 2009, Geoinformatik | Raster (air quality) | Adjacent maps vs whitening bivariate map vs interactive tool | 10 geoscientists | Juxtaposed | High |
 | 6 | Senaratne et al. 2012 (AGILE) + Senaratne, Reusser & Schreck 2013 (GeoViz) | Raster/spatial | Adjacent maps vs contouring, symbols, error bars, interactive tools | 48 (2013) | Juxtaposed (preference and performance) | High |
 | 7 | Zhao & Berger 2025, arXiv / IEEE VIS 2025 | 2D scalar fields (color-mapped) | Small multiples vs animation | 88 (Prolific) | Juxtaposed over animation (some conditions) | High |
-| 8 | Evans 1997, Comput. Geosci. | Land-cover raster | Separate reliability map, composite static, animation, toggling | n/a | Superimposed and animation | Medium |
-| 9 | Aerts, Clarke & Keuper 2003, CaGIS | Urban growth raster | Static side-by-side comparison vs toggling | Web survey, mostly planners | Juxtaposed (vs toggling) | Medium |
-| 10 | Leonowicz 2006, Geografija | Choropleth | Two-variable choropleth vs one-variable maps | 128 students | Depends on task | Medium |
 | 11 | Edwards & Nelson 2001, Cartogr. Perspect. | Graduated circles | Bivariate symbols vs legend diagram/statements | n/a | Superimposed (vs legend) | Medium |
-| 12 | Hagh-Shenas et al. 2007, TVCG | Color-coded regions | Color blending (one mixed color) vs weaving (colors side by side in texture) | n/a | Separate colors over blended | Medium |
-| 13 | Nadav-Greenberg, Joslyn & Taing 2008, JCEDM | Wind forecast maps | Uncertainty chart vs worst-case chart vs box plots | Novices + forecasters | Not a layout test; bounds bias | Medium |
-| 14 | Besançon et al. 2020, arXiv | Choropleth | Juxtaposed univariate maps vs Bertillon shading, 3D, cartograms | 58 | Juxtaposed or no difference | Medium |
-| 15 | Robertson et al. 2008, TVCG | Scatterplot trends | Animation vs overlaid traces vs small multiples | n/a in abstract | Juxtaposed (accuracy) | Medium |
-| 16 | Griffin et al. 2006, Ann. AAG | Choropleth series | Animated maps vs static small multiples | n/a in abstract | Animation (for moving clusters) | Medium |
-| 17 | Ondov et al. 2019, TVCG | Bar/slope/donut charts | Overlaid vs juxtaposed vs mirrored vs animated | 50 per exp. (MTurk) | Depends on task | Medium |
-| 18 | Javed, McDonnel & Elmqvist 2010, TVCG | Time series | Shared space (overlay) vs split space (small multiples) | n/a in abstract | Depends on visual span | Low |
-| 19 | Peña-Araya et al. 2020, TVCG | Geo-temporal maps | Juxtaposition layouts; overlaid symbols vs map channels | n/a in abstract | Depends on task | Low |
-| 20 | Brehmer et al. 2020, TVCG | Scatterplot trends | Animation vs small multiples (phones) | 96 | Juxtaposed (speed) | Low |
-| 21 | Lundström et al. 2007, TVCG | Medical volume rendering | Probabilistic animation vs static rendering | Radiologists | Animation | Low |
-| 22 | Xiong et al. 2022, TVCG | Bar charts | Vertical/horizontal juxtaposed vs overlaid vs stacked | n/a in abstract | Arrangement shapes takeaways | Low |
-| 23 | Srinivasan et al. 2018, CHI | Bar charts | Grouped bars vs difference overlays vs difference chart | 74 | Explicit/overlay helps | Low |
-| 24 | Kraus et al. 2020, CHI | Heatmaps | Juxtaposed 2D vs superimposed 3D heatmaps | 48 | Task-dependent: 3D for lookup, 2D for overview | Low |
+| 21 | Lundström et al. 2007, TVCG | Medical volume rendering | Probabilistic animation (HOP-like) vs static rendering; not a layout test | Radiologists | Animation; for the paper's HOP section | Low |
 
 ## Per-paper details
 
@@ -223,52 +206,6 @@ authors' wording.
 - **Relevance: High.** The closest stimulus to our HOP animation (samples of a 2D field shown as frames
   vs side by side).
 
-### 8. Evans 1997
-
-- **Reference:** Evans, B. J. (1997). Dynamic display of spatial data-reliability: Does it benefit the
-  map user? *Computers & Geosciences*, 23(4), 409–422.
-  https://doi.org/10.1016/S0098-3004(97)00011-3
-- **Data:** Land-cover classification raster with reliability.
-- **Compared:** Separate reliability-only map, composite static display (combined), animation (flicker),
-  interactive toggling between data and reliability.
-- **Task:** Judge reliability, confidence, and the share of highly reliable area.
-- **Participants:** Novices and experts, male and female; N not found.
-- **Main result (abstract summary):** Reliability depictions were understandable to all subjects. The
-  composite static display and the animation were helpful. The reliability-only map and toggling were
-  less efficient and effective. Per Kinkeldey et al. 2014, static and dynamic displays did not differ
-  significantly in accuracy or speed.
-- **Supports:** Superimposed (composite) and animation over separate/toggled maps.
-- **Relevance: Medium.** Early raster study with both a combined and an animated display.
-
-### 9. Aerts, Clarke & Keuper 2003
-
-- **Reference:** Aerts, J. C. J. H., Clarke, K. C., & Keuper, A. D. (2003). Testing popular
-  visualization techniques for representing model uncertainty. *Cartography and Geographic Information
-  Science*, 30(3), 249–261. https://doi.org/10.1559/152304003100011180
-- **Data:** Urban growth model raster (SLEUTH) with uncertainty.
-- **Compared:** Static comparison (maps side by side) vs toggling (switching between maps).
-- **Task:** Web survey with questions on usefulness.
-- **Participants:** Mostly planners and decision-makers; N not found.
-- **Main result (abstract):** Participants valued showing uncertainty and "slightly favored the static
-  comparison technique over toggling". Per Kinkeldey et al. 2014: significantly higher accuracy for
-  uncertainty estimation with the static adjacent view than with toggling.
-- **Supports:** Juxtaposed (vs temporal switching).
-- **Relevance: Medium.** Juxtaposed vs temporal, like our adjacent vs animation contrast.
-
-### 10. Leonowicz 2006
-
-- **Reference:** Leonowicz, A. (2006). Two-variable choropleth maps as a useful tool for visualization
-  of geographical relationship. *Geografija*, 42(1), 33–37. (Citation as given in Strode et al. 2019,
-  which we cite.) Experiment also in her ICC 2007 poster abstract: https://icaci.org/files/documents/ICC_proceedings/ICC2007/abstracts/html/1_Poster3_6_ONE-VARIABLE%20AND%20TWO-VARIABLE%20CHOROPLETH%20MAPS.htm
-- **Data:** Choropleth maps.
-- **Compared:** One two-variable (bivariate) choropleth vs one-variable choropleths.
-- **Task:** Read spatial distribution of each variable; read the relationship between variables.
-- **Participants:** 128 geography students, University of Warsaw; each did both map types.
-- **Main result:** One-variable maps were read more accurately for spatial distribution (especially the
-  general pattern). The two-variable map was read more accurately for the relationship.
-- **Supports:** Depends on task.
-- **Relevance: Medium.** Clean task split. I could not open the journal paper itself.
-
 ### 11. Edwards & Nelson 2001
 
 - **Reference:** Edwards, L. D., & Nelson, E. S. (2001). Visualizing data certainty: A case study
@@ -285,121 +222,6 @@ authors' wording.
 - **Supports:** Superimposed (but vs legend, not vs adjacent maps).
 - **Relevance: Medium.** Value reading unaffected; glyph-based integration works, like our markers.
 
-### 12. Hagh-Shenas, Kim, Interrante & Healey 2007
-
-- **Reference:** Hagh-Shenas, H., Kim, S., Interrante, V., & Healey, C. G. (2007). Weaving versus
-  blending: A quantitative assessment of the information carrying capacities of two alternative
-  methods for conveying multivariate data with color. *IEEE TVCG*, 13(6), 1270–1277.
-  https://doi.org/10.1109/TVCG.2007.70623
-- **Data:** Regions colored by 2–6 variables (map-like stimuli).
-- **Compared:** Blending (one mixed color, integral) vs weaving (component colors side by side in a fine
-  texture, separable).
-- **Task:** Read each component value.
-- **Participants:** Controlled experiments; N not checked.
-- **Main result (abstract):** Weaving was significantly better than blending, especially with more than
-  two colors. Accuracy with weaving dropped from 4 to 6 components.
-- **Supports:** Separate colors over one mixed color.
-- **Relevance: Medium.** Perceptual reason why a single blended bivariate color is hard to decode.
-
-### 13. Nadav-Greenberg, Joslyn & Taing 2008
-
-- **Reference:** Nadav-Greenberg, L., Joslyn, S. L., & Taing, M. U. (2008). The effect of uncertainty
-  visualizations on decision making in weather forecasting. *Journal of Cognitive Engineering and
-  Decision Making*, 2(1), 24–47. https://doi.org/10.1518/155534308X284354
-- **Data:** Wind-speed forecast maps.
-- **Compared:** An uncertainty chart, a worst-case (upper bound) chart, and a box-plot chart. Not a
-  juxtaposed vs superimposed test; the exact layout is not in the abstract.
-- **Task:** Judge relative uncertainty, predict wind speed, decide on a warning.
-- **Participants:** Novices (Exp. 1) and professional forecasters (Exp. 2).
-- **Main result (abstract):** The uncertainty chart raised awareness of uncertainty. Box plots improved
-  reading accuracy. The worst-case chart "introduced bias in the deterministic wind speed forecast".
-- **Supports:** No layout verdict; showing a bound map can bias value estimates.
-- **Relevance: Medium.** A caution for our CI triad (mean+SE map).
-
-### 14. Besançon, Cooper, Ynnerman & Vernier 2020
-
-- **Reference:** Besançon, L., Cooper, M., Ynnerman, A., & Vernier, F. (2020). An evaluation of
-  visualization methods for population statistics based on choropleth maps. arXiv:2005.00324.
-  https://doi.org/10.48550/arXiv.2005.00324 (preprint; no journal version found)
-- **Data:** Choropleth (unemployment and population of France).
-- **Compared:** Juxtaposed univariate maps vs Bertillon (shading) maps, 3D choropleths, deformed
-  cartograms.
-- **Task:** Five questions on single variables and combinations.
-- **Participants:** 58 valid (60 recruited); pre-registered.
-- **Main result:** Juxtaposed maps were more accurate on a population question and among the best on
-  others. Combination questions were poor for all designs (about 50%). Juxtaposed maps were sometimes
-  slower than cartograms.
-- **Supports:** Juxtaposed, or no difference.
-- **Relevance: Medium.** Another case where side-by-side maps hold up as a baseline.
-
-### 15. Robertson, Fernandez, Fisher, Lee & Stasko 2008
-
-- **Reference:** Robertson, G., Fernandez, R., Fisher, D., Lee, B., & Stasko, J. (2008). Effectiveness
-  of animation in trend visualization. *IEEE TVCG*, 14(6), 1325–1332.
-  https://doi.org/10.1109/TVCG.2008.125
-- **Data:** Gapminder-style scatterplot trends.
-- **Compared:** Animation vs traces overlaid in one display vs small multiples.
-- **Task:** Analysis and presentation questions.
-- **Main result (abstract):** Animation was least effective for analysis; both static designs were
-  significantly faster, and small multiples were more accurate.
-- **Supports:** Juxtaposed over animation and overlay (accuracy).
-- **Relevance: Medium.** Background for HOP vs adjacent.
-
-### 16. Griffin, MacEachren, Hardisty, Steiner & Li 2006
-
-- **Reference:** Griffin, A. L., MacEachren, A. M., Hardisty, F., Steiner, E., & Li, B. (2006). A
-  comparison of animated maps with static small-multiple maps for visually identifying space-time
-  clusters. *Annals of the AAG*, 96(4), 740–753. https://doi.org/10.1111/j.1467-8306.2006.00514.x
-- **Data:** Choropleth series.
-- **Compared:** Animated maps vs static small multiples.
-- **Task:** Identify clusters moving over space and time.
-- **Main result (abstract):** Animated maps gave faster answers and more correct pattern
-  identification. Pace and cluster coherence interacted.
-- **Supports:** Animation, for moving patterns.
-- **Relevance: Medium.** Shows when animation wins (motion), which our HOP task did not need.
-
-### 17. Ondov, Jardine, Elmqvist & Franconeri 2019
-
-- **Reference:** Ondov, B., Jardine, N., Elmqvist, N., & Franconeri, S. (2019). Face to face:
-  Evaluating visual comparison. *IEEE TVCG*, 25(1), 861–871.
-  https://doi.org/10.1109/TVCG.2018.2864884
-- **Data:** Bar, slope and donut charts.
-- **Compared:** Overlaid vs two juxtaposed layouts vs mirrored vs animated transitions.
-- **Task:** Find the biggest change; find the most correlated pair (staircase on difficulty).
-- **Participants:** 50 MTurk workers per experiment (about 200 in total).
-- **Main result:** Overlaid did well vs standard small multiples, but results were mixed by chart type.
-  Animation was best for the biggest-change task. The authors say no simple guideline emerged.
-- **Supports:** Depends on task.
-- **Relevance: Medium.** Standard reference next to Gleicher et al. 2011.
-
-### 18. Javed, McDonnel & Elmqvist 2010
-
-- **Reference:** Javed, W., McDonnel, B., & Elmqvist, N. (2010). Graphical perception of multiple time
-  series. *IEEE TVCG*, 16(6), 927–934. https://doi.org/10.1109/TVCG.2010.162
-- **Compared:** Shared-space (line graphs, overlaid) vs split-space (small multiples, horizon graphs).
-- **Main result (abstract):** Split-space was more efficient for comparisons over a large visual span;
-  shared-space for small spans with little overlap.
-- **Supports:** Depends on visual span. **Relevance: Low** (time series).
-
-### 19. Peña-Araya, Pietriga & Bezerianos 2020
-
-- **Reference:** Peña-Araya, V., Pietriga, E., & Bezerianos, A. (2020). A comparison of
-  visualizations for identifying correlation over space and time. *IEEE TVCG*, 26(1) (pages not
-  confirmed; Crossref lists the early-access record). https://doi.org/10.1109/TVCG.2019.2934807
-- **Compared:** Juxtaposing locations vs time steps; symbols overlaid on map features vs map channels.
-- **Task:** Judge correlation of two variables over space and time.
-- **Main result (abstract):** "Effectiveness depends strongly on the task."
-- **Supports:** Depends on task. **Relevance: Low.**
-
-### 20. Brehmer, Lee, Isenberg & Choe 2020
-
-- **Reference:** Brehmer, M., Lee, B., Isenberg, P., & Choe, E. K. (2020). A comparative evaluation of
-  animation and small multiples for trend visualization on mobile phones. *IEEE TVCG*, 26(1), 364–374.
-  https://doi.org/10.1109/TVCG.2019.2934397
-- **Main result:** 96 crowdworkers, nine tasks. Small multiples were faster on seven tasks, mostly
-  without loss of accuracy, with slightly lower confidence.
-- **Supports:** Juxtaposed over animation. **Relevance: Low.**
-
 ### 21. Lundström, Ljung, Persson & Ynnerman 2007
 
 - **Reference:** Lundström, C., Ljung, P., Persson, A., & Ynnerman, A. (2007). Uncertainty
@@ -407,46 +229,10 @@ authors' wording.
   1648–1655. https://doi.org/10.1109/TVCG.2007.70518
 - **Main result (abstract):** In a radiologist study of stenosis assessment, the animation "outperform[ed]
   traditional rendering in terms of assessment accuracy". N not in abstract.
-- **Supports:** Animation (vs a display without uncertainty). **Relevance: Low** (medical, 3D), but a
-  rare positive result for animated uncertainty with clinical experts.
-
-### 22. Xiong, Setlur, Bach, Koh, Lin & Franconeri 2022
-
-- **Reference:** Xiong, C., Setlur, V., Bach, B., Koh, E., Lin, K., & Franconeri, S. (2022). Visual
-  arrangements of bar charts influence comparisons in viewer takeaways. *IEEE TVCG*, 28(1), 955–965.
-  https://doi.org/10.1109/TVCG.2021.3114823
-- **Main result:** The arrangement (juxtaposed, overlaid, stacked) changed which comparisons people
-  wrote down; experts' predictions only partly matched.
-- **Supports:** Arrangement steers the comparison. **Relevance: Low.**
-
-### 23. Srinivasan, Brehmer, Lee & Drucker 2018
-
-- **Reference:** Srinivasan, A., Brehmer, M., Lee, B., & Drucker, S. M. (2018). What's the difference?
-  Evaluating variations of multi-series bar charts for visual comparison tasks. *Proc. CHI 2018*,
-  1–12. https://doi.org/10.1145/3173574.3173878
-- **Main result:** N = 74. Charts with difference overlays supported more comparison tasks and were
-  comparable on single tasks.
-- **Supports:** Explicit encoding/overlay adds value. **Relevance: Low.**
-
-### 24. Kraus et al. 2020
-
-- **Reference:** Kraus, M., Angerbauer, K., Buchmüller, J., Schweitzer, D., Keim, D. A., Sedlmair, M.,
-  & Fuchs, J. (2020). Assessing 2D and 3D heatmaps for comparative analysis: An empirical study.
-  *Proc. CHI 2020*, 1–14. https://doi.org/10.1145/3313831.3376675
-- **Design:** N = 48, between subjects, Screen/VR × 2D/3D. The 2D condition juxtaposes the two
-  heatmaps (side by side, plus a difference map and a sum map). The 3D condition superimposes them:
-  two single-color 3D meshes stacked on one cube, which users can shift up and down.
-- **Main result:** Lookup (compare the value offset between two marked locations): 3D had lower error
-  within each medium. Overview (is one heatmap a rotated and flipped copy of the other?): 2D was more
-  accurate and faster (screen 9.0 s vs 30.4 s; VR 6.2 s vs 15.8 s). Locate (find the shared peaks): no
-  difference among the four conditions. The authors credit the 2D overview advantage to the
-  juxtaposed layout; occlusion and perspective hamper the 3D view.
-- **Caveat:** Not a pure layout test. 2D added difference and sum maps; 3D moved value from color to
-  height and allowed vertical shifting. Synthetic data, no uncertainty. Checked in the full text
-  (wiki: `kraus2020assessing`).
-- **Supports:** Task dependence: superimposed for local value comparison, juxtaposed for whole-map
-  patterns. **Relevance: Low** (one of few heatmap juxtaposed-vs-superimposed tests, but confounded
-  and without uncertainty).
+- **Supports:** Animation (vs a display without uncertainty). Not a juxtaposed vs superimposed test.
+  **Relevance: Low** for the layout question (medical, 3D). **Use:** mention in the paper's HOP
+  section, as an early animation of uncertainty samples with a positive result for clinical experts.
+  Full text not yet obtained.
 
 ## Already in refs.bib and relevant (do not re-propose)
 
@@ -469,7 +255,73 @@ authors' wording.
 - Note: Gleicher et al. 2011 ("Visual comparison for information visualization") is in `papers/` but
   not in refs.bib.
 
+## Useful for the paper, not a layout test (how to use: to rethink)
+
+Checked against the full texts on 7 Dec 2026; PDFs kept in `papers/candidates/juxtaposed-superimposed/`.
+The uses below are first ideas, not decisions. Line numbers refer to `journal.typ` on 7 Dec 2026.
+
+Strong fit:
+
+- 15 Robertson et al. 2008: animation was fastest for presentation but slowest for analysis;
+  participants found it "enjoyable and exciting" but it led to "many participant errors" (N = 36).
+  Idea: back the recommendation "HOP: talks, web pages and teaching" (l. 1078) and "HOP divided
+  participants" (l. 1043). Caveat: animates time, not samples.
+- 8 Evans 1997: an animated (flicker) reliability display was no better than a static combined map
+  in accuracy or viewing time (N = 66, experts and novices); some found the flicker annoying. Idea:
+  a primary source next to Kinkeldey et al. 2014 for "no consistent advantage for dynamic displays"
+  (l. 249–251). Caveat: not a HOP.
+- 9 Aerts et al. 2003: 72% of 66 planners preferred static side-by-side maps over an automatic
+  value/uncertainty toggle (untested); some were annoyed by the toggling. Idea: same Related Work
+  paragraph, or the preference discussion (l. 1036–1044). Caveat: no objective accuracy measure.
+- 13 Nadav-Greenberg et al. 2008: an upper-bound map alone may bias value estimates (one-sample test
+  only); the authors suggest showing both bounds may counteract this. They chose map pairs because
+  untrained readers struggle with bivariate maps. Idea: CI map section (l. 494–509) or the
+  bivariate paragraph (l. 216–222).
+- 12 Hagh-Shenas et al. 2007: values encoded in one blended color were read worse than the same
+  colors kept apart in a fine texture. Idea: a perceptual reason for "do not mix uncertainty into
+  the voltage color scale" (l. 1057–1058). Caveat: multivariate census data, not uncertainty.
+
+Possible fit:
+
+- 10 Leonowicz 2006: one-variable maps read better for each variable's distribution, the
+  two-variable map for their relationship. Idea: next to Wainer and Olson (l. 220–222).
+- 24 Kraus et al. 2020: juxtaposed 2D heatmaps better for whole-map comparison, close to our Task 1.
+  No uncertainty.
+- 17 Ondov et al. 2019: only if the design-space section names juxtaposition and superposition; then
+  Gleicher et al. 2011 (in `papers/`, not in refs.bib) is the standard citation.
+
 ## Checked, not included (no juxtaposed vs superimposed test, or not a user study)
+
+Removed 7 Dec 2026 after reading the full texts (former numbers kept):
+
+- 8 Evans 1997, *Comput. Geosci.* 23(4), 409–422: combined static map vs a flicker between the data
+  map and the combined map (not a HOP); no side-by-side condition. N = 66.
+- 9 Aerts, Clarke & Keuper 2003, *CaGIS* 30(3), 249–261: side-by-side maps vs an automatic loop
+  between the value map and the uncertainty map (not a HOP); no superimposed condition. N = 66.
+- 12 Hagh-Shenas et al. 2007, *TVCG* 13(6), 1270–1277: blending vs weaving; both put all colors in the
+  same region, so both are superimposed.
+- 13 Nadav-Greenberg, Joslyn & Taing 2008, *JCEDM* 2(1), 24–47: every condition is a value map plus a
+  separate second display; all juxtaposed.
+- 16 Griffin et al. 2006, *Ann. AAG* 96(4), 740–753: small multiples vs animation over time (not a
+  HOP); no superimposed condition.
+- 20 Brehmer et al. 2020, *TVCG* 26(1), 364–374: small multiples vs animation over time (not a HOP);
+  no superimposed condition.
+
+Removed 7 Dec 2026 because they do not show uncertainty (juxtaposed vs superimposed layouts of two
+ordinary variables or datasets):
+
+- 10 Leonowicz 2006, *Geografija* 42(1), 33–37: two-variable vs one-variable choropleths.
+- 14 Besançon et al. 2020, arXiv:2005.00324: population statistics on choropleths.
+- 15 Robertson et al. 2008, *TVCG* 14(6), 1325–1332: overlaid traces vs small multiples showed no
+  difference in accuracy or time (full text; N = 36).
+- 17 Ondov et al. 2019, *TVCG* 25(1), 861–871: overlaid vs juxtaposed bar, slope and donut charts.
+- 18 Javed, McDonnel & Elmqvist 2010, *TVCG* 16(6), 927–934: time series.
+- 19 Peña-Araya et al. 2020, doi:10.1109/TVCG.2019.2934807: geo-temporal correlation.
+- 22 Xiong et al. 2022, *TVCG* 28(1), 955–965: bar arrangements; measured which comparisons people
+  make, not accuracy (full text; N = 74 + 45 experts).
+- 23 Srinivasan et al. 2018, CHI: multi-series bar charts.
+- 24 Kraus et al. 2020, CHI, doi:10.1145/3313831.3376675: juxtaposed 2D vs superimposed 3D heatmaps;
+  task-dependent (full text, wiki `kraus2020assessing`).
 
 - Kübler, Richter & Fabrikant 2020, *Ann. AAG* 110(3), 661–683, doi:10.1080/24694452.2019.1644992:
   color value vs focus vs texture vs no uncertainty; no adjacent condition found.
