@@ -1,0 +1,1540 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.9.38">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>Limitations – Audit</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+code{white-space: pre-wrap;}
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f23fc50b85aa20d525edd74f5d91c01c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+<style>html{ scroll-behavior: smooth; }</style>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light"><script id="quarto-html-before-body" type="application/javascript">
+    const toggleBodyColorMode = (bsSheetEl) => {
+      const mode = bsSheetEl.getAttribute("data-mode");
+      const bodyEl = window.document.querySelector("body");
+      if (mode === "dark") {
+        bodyEl.classList.add("quarto-dark");
+        bodyEl.classList.remove("quarto-light");
+      } else {
+        bodyEl.classList.add("quarto-light");
+        bodyEl.classList.remove("quarto-dark");
+      }
+    }
+    const toggleBodyColorPrimary = () => {
+      const bsSheetEl = window.document.querySelector("link#quarto-bootstrap:not([rel=disabled-stylesheet])");
+      if (bsSheetEl) {
+        toggleBodyColorMode(bsSheetEl);
+      }
+    }
+    const setColorSchemeToggle = (alternate) => {
+      const toggles = window.document.querySelectorAll('.quarto-color-scheme-toggle');
+      for (let i=0; i < toggles.length; i++) {
+        const toggle = toggles[i];
+        if (toggle) {
+          if (alternate) {
+            toggle.classList.add("alternate");
+          } else {
+            toggle.classList.remove("alternate");
+          }
+        }
+      }
+    };
+    const toggleColorMode = (alternate) => {
+      // Switch the stylesheets
+      const primaryStylesheets = window.document.querySelectorAll('link.quarto-color-scheme:not(.quarto-color-alternate)');
+      const alternateStylesheets = window.document.querySelectorAll('link.quarto-color-scheme.quarto-color-alternate');
+      manageTransitions('#quarto-margin-sidebar .nav-link', false);
+      if (alternate) {
+        // note: dark is layered on light, we don't disable primary!
+        enableStylesheet(alternateStylesheets);
+        for (const sheetNode of alternateStylesheets) {
+          if (sheetNode.id === "quarto-bootstrap") {
+            toggleBodyColorMode(sheetNode);
+          }
+        }
+      } else {
+        disableStylesheet(alternateStylesheets);
+        enableStylesheet(primaryStylesheets)
+        toggleBodyColorPrimary();
+      }
+      manageTransitions('#quarto-margin-sidebar .nav-link', true);
+      // Switch the toggles
+      setColorSchemeToggle(alternate)
+      // Hack to workaround the fact that safari doesn't
+      // properly recolor the scrollbar when toggling (#1455)
+      if (navigator.userAgent.indexOf('Safari') > 0 && navigator.userAgent.indexOf('Chrome') == -1) {
+        manageTransitions("body", false);
+        window.scrollTo(0, 1);
+        setTimeout(() => {
+          window.scrollTo(0, 0);
+          manageTransitions("body", true);
+        }, 40);
+      }
+    }
+    const disableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        stylesheet.rel = 'disabled-stylesheet';
+      }
+    }
+    const enableStylesheet = (stylesheets) => {
+      for (let i=0; i < stylesheets.length; i++) {
+        const stylesheet = stylesheets[i];
+        if(stylesheet.rel !== 'stylesheet') { // for Chrome, which will still FOUC without this check
+          stylesheet.rel = 'stylesheet';
+        }
+      }
+    }
+    const manageTransitions = (selector, allowTransitions) => {
+      const els = window.document.querySelectorAll(selector);
+      for (let i=0; i < els.length; i++) {
+        const el = els[i];
+        if (allowTransitions) {
+          el.classList.remove('notransition');
+        } else {
+          el.classList.add('notransition');
+        }
+      }
+    }
+    const isFileUrl = () => {
+      return window.location.protocol === 'file:';
+    }
+    const hasAlternateSentinel = () => {
+      let styleSentinel = getColorSchemeSentinel();
+      if (styleSentinel !== null) {
+        return styleSentinel === "alternate";
+      } else {
+        return false;
+      }
+    }
+    const setStyleSentinel = (alternate) => {
+      const value = alternate ? "alternate" : "default";
+      if (!isFileUrl()) {
+        window.localStorage.setItem("quarto-color-scheme", value);
+      } else {
+        localAlternateSentinel = value;
+      }
+    }
+    const getColorSchemeSentinel = () => {
+      if (!isFileUrl()) {
+        const storageValue = window.localStorage.getItem("quarto-color-scheme");
+        return storageValue != null ? storageValue : localAlternateSentinel;
+      } else {
+        return localAlternateSentinel;
+      }
+    }
+    const toggleGiscusIfUsed = (isAlternate, darkModeDefault) => {
+      const baseTheme = document.querySelector('#giscus-base-theme')?.value ?? 'light';
+      const alternateTheme = document.querySelector('#giscus-alt-theme')?.value ?? 'dark';
+      let newTheme = '';
+      if(authorPrefersDark) {
+        newTheme = isAlternate ? baseTheme : alternateTheme;
+      } else {
+        newTheme = isAlternate ? alternateTheme : baseTheme;
+      }
+      const changeGiscusTheme = () => {
+        // From: https://github.com/giscus/giscus/issues/336
+        const sendMessage = (message) => {
+          const iframe = document.querySelector('iframe.giscus-frame');
+          if (!iframe) return;
+          iframe.contentWindow.postMessage({ giscus: message }, 'https://giscus.app');
+        }
+        sendMessage({
+          setConfig: {
+            theme: newTheme
+          }
+        });
+      }
+      const isGiscussLoaded = window.document.querySelector('iframe.giscus-frame') !== null;
+      if (isGiscussLoaded) {
+        changeGiscusTheme();
+      }
+    };
+    const authorPrefersDark = false;
+    const darkModeDefault = authorPrefersDark;
+      document.querySelector('link#quarto-text-highlighting-styles.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+      document.querySelector('link#quarto-bootstrap.quarto-color-scheme-extra').rel = 'disabled-stylesheet';
+    let localAlternateSentinel = darkModeDefault ? 'alternate' : 'default';
+    // Dark / light mode switch
+    window.quartoToggleColorScheme = () => {
+      // Read the current dark / light value
+      let toAlternate = !hasAlternateSentinel();
+      toggleColorMode(toAlternate);
+      setStyleSentinel(toAlternate);
+      toggleGiscusIfUsed(toAlternate, darkModeDefault);
+      window.dispatchEvent(new Event('resize'));
+    };
+    // Switch to dark mode if need be
+    if (hasAlternateSentinel()) {
+      toggleColorMode(true);
+    } else {
+      toggleColorMode(false);
+    }
+  </script>
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./limitations.html">Paper</a></li><li class="breadcrumb-item"><a href="./limitations.html">Limitations</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">Audit</a> 
+        <div class="sidebar-tools-main">
+  <a href="" class="quarto-color-scheme-toggle quarto-navigation-tool  px-1" onclick="window.quartoToggleColorScheme(); return false;" title="Toggle dark mode"><i class="bi"></i></a>
+  <a href="" class="quarto-reader-toggle quarto-navigation-tool px-1" onclick="window.quartoToggleReader(); return false;" title="Toggle reader mode">
+  <div class="quarto-reader-toggle-btn">
+  <i class="bi"></i>
+  </div>
+</a>
+</div>
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="https://vladdez.github.io/Uncertainty-in-topoplots/" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">← Analysis site</span></a>
+  </div>
+</li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true">
+ <span class="menu-text">Weekly progress</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-1" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./progress-2026-12-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">25 Nov – 2 Dec 2026</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true">
+ <span class="menu-text">Statistical analysis</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-2" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-2" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Unresolved (0)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./addressed.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Addressed (3)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fixed.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fixed (34)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true">
+ <span class="menu-text">Literature</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-3" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-3" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./manuscript-citations-audit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Manuscript citations (21 open)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fixed-citations.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fixed citations (35)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./table-s3-literature-audit.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Table S3 rankings</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true">
+ <span class="menu-text">Visualization</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-4" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-4" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./figures-wilke.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Figures vs Wilke (0 open)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Fixed figures (27)</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./requested-changes.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">Requested changes (14)</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+        <li class="sidebar-item sidebar-item-section">
+      <div class="sidebar-item-container"> 
+            <a class="sidebar-item-text sidebar-link text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true">
+ <span class="menu-text">Paper</span></a>
+          <a class="sidebar-item-toggle text-start" data-bs-toggle="collapse" data-bs-target="#quarto-sidebar-section-5" role="navigation" aria-expanded="true" aria-label="Toggle section">
+            <i class="bi bi-chevron-right ms-2"></i>
+          </a> 
+      </div>
+      <ul id="quarto-sidebar-section-5" class="collapse list-unstyled sidebar-section depth1 show">  
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./limitations.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">Limitations</span></a>
+  </div>
+</li>
+      </ul>
+  </li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul class="collapse">
+  <li><a href="#overview" id="toc-overview" class="nav-link active" data-scroll-target="#overview">Overview</a></li>
+  <li><a href="#bivariate-colour-range" id="toc-bivariate-colour-range" class="nav-link" data-scroll-target="#bivariate-colour-range">Bivariate colour range</a></li>
+  <li><a href="#colour-vision" id="toc-colour-vision" class="nav-link" data-scroll-target="#colour-vision">Colour vision</a></li>
+  <li><a href="#hop-outcomes" id="toc-hop-outcomes" class="nav-link" data-scroll-target="#hop-outcomes">HOP outcomes</a></li>
+  <li><a href="#marker-scale" id="toc-marker-scale" class="nav-link" data-scroll-target="#marker-scale">Marker scale</a></li>
+  <li><a href="#se-of-stimuli" id="toc-se-of-stimuli" class="nav-link" data-scroll-target="#se-of-stimuli">Standard error of the stimuli</a></li>
+  <li><a href="#checked" id="toc-checked" class="nav-link" data-scroll-target="#checked">Checked, not limitations</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./limitations.html">Paper</a></li><li class="breadcrumb-item"><a href="./limitations.html">Limitations</a></li></ol></nav>
+<div class="quarto-title">
+<h1 class="title">Limitations</h1>
+<p class="subtitle lead">The limitations reported in the paper, with the checks behind them</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<p>This page collects the limitations of the study, as listed in the paper’s Limitations section, with the checks behind them. Only what cannot be changed any more is listed here: the study has been run. Seven of them are flaws in the stimuli themselves: participants saw them, so they can only be reported.</p>
+<section id="overview" class="level2">
+<h2 class="anchored" data-anchor-id="overview">Overview</h2>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Limitation</th>
+<th>Designs</th>
+<th>How bad</th>
+<th>Where</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Setting.</strong> Self-selected online sample, own screens, controlled tasks, no training.</td>
+<td>All</td>
+<td>General</td>
+<td>Paper</td>
+</tr>
+<tr class="even">
+<td><strong>Stimuli.</strong> 30 sampled ERP topographies; most peaks lay on the rim of the head.</td>
+<td>All</td>
+<td>General</td>
+<td>Paper</td>
+</tr>
+<tr class="odd">
+<td><strong>Standard error of the stimuli.</strong> SE in ERP CORE’s reference, not the maps’; for MMN the two SEs were subtracted.</td>
+<td>All showing SE (P3, MMN)</td>
+<td>Low: realism only</td>
+<td><a href="#se-of-stimuli">Below</a></td>
+</tr>
+<tr class="even">
+<td><strong>Ratings.</strong> Designs always listed in the same order, basic topoplot last.</td>
+<td>All</td>
+<td>Moderate</td>
+<td>Paper</td>
+</tr>
+<tr class="odd">
+<td><strong>Corner palette.</strong> Rated for black backgrounds; our stimuli were on white.</td>
+<td>Bivariate corners</td>
+<td>Low</td>
+<td>Paper</td>
+</tr>
+<tr class="even">
+<td><strong>Marker scale.</strong> Ring size scaled per map: SE varies 2.1-fold, rings 4-fold.</td>
+<td>Uncertainty markers</td>
+<td>Moderate</td>
+<td><a href="#marker-scale">Below</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Bivariate colour range.</strong> Colours shifted against their legend labels.</td>
+<td>Bivariate corners, Bivariate range</td>
+<td>Moderate</td>
+<td><a href="#bivariate-colour-range">Below</a></td>
+</tr>
+<tr class="even">
+<td><strong>Colour vision.</strong> With deuteranopia, the corners palette loses the sign of the voltage.</td>
+<td>Bivariate corners</td>
+<td>Moderate</td>
+<td><a href="#colour-vision">Below</a></td>
+</tr>
+<tr class="odd">
+<td><strong>HOP transitions.</strong> Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread.</td>
+<td>HOP</td>
+<td>Low–moderate</td>
+<td>Paper, Table S13</td>
+</tr>
+<tr class="even">
+<td><strong>HOP outcomes.</strong> Random deviations independent at each electrode, so outcomes look patchy.</td>
+<td>HOP</td>
+<td>Moderate</td>
+<td><a href="#hop-outcomes">Below</a></td>
+</tr>
+<tr class="odd">
+<td><strong>Exploratory analyses.</strong> The centre-bias analysis was not planned.</td>
+<td>All</td>
+<td>General</td>
+<td>Paper</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="bivariate-colour-range" class="level2">
+<h2 class="anchored" data-anchor-id="bivariate-colour-range">Bivariate colour range</h2>
+<p><strong>Problem.</strong> In the two bivariate designs, the legend labels the voltage axis with a range symmetric around zero (here −7.6 / 0.0 / 7.6 µV), as the scalar maps do. The map colours, though, used the 0.5–99.5% range of each stimulus’s voltages, which is not symmetric. Every colour column was therefore shifted towards the side with the larger peak, and the column labelled 0.0 did not always contain 0 µV.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/limitations-bivariate-range-scheme.png" class="img-fluid figure-img" alt="Two colour bars over a voltage axis with a dotted line at 0 µV. Top: ten bins from −7.6 to +7.6, centred on 0. Bottom: five columns from −5.9 to +7.7, labelled −7.6, 0.0 and 7.6 under the first, middle and last column; 0 µV lies near the left edge of the middle column."></p>
+<figcaption>Scalar maps (top) use the symmetric range, so 0 µV is the middle of the colour bar. The old bivariate colours (bottom) used the data range: the five columns are shifted, and the column labelled 0.0 holds −0.5 to +2.3 µV (Figure 1 stimulus, P3 8).</figcaption>
+</figure>
+</div>
+<p><strong>How large, over all 30 stimuli</strong> (script <code>bivariate_offsets.jl</code> in the UnfoldMakie worktree):</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 50%">
+<col style="width: 50%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure</th>
+<th>Result</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Shift of the colours against the legend, median</td>
+<td><strong>0.29 columns</strong></td>
+</tr>
+<tr class="even">
+<td>Maximum</td>
+<td>0.56 columns (MMN 19)</td>
+</tr>
+<tr class="odd">
+<td>Shift &gt; ¼ column / &gt; ½ column</td>
+<td>17 / 3 of 30</td>
+</tr>
+<tr class="even">
+<td>0 µV not in the column labelled 0.0</td>
+<td><strong>7 of 30</strong></td>
+</tr>
+<tr class="odd">
+<td>By pattern (median, max)</td>
+<td>N170 0.39, 0.51 · MMN 0.28, 0.56 · P3 0.21, 0.47</td>
+</tr>
+<tr class="even">
+<td>Standard-error axis (corners)</td>
+<td>at most 0.15 rows, negligible</td>
+</tr>
+</tbody>
+</table>
+<p>The direction follows the pattern: all N170 stimuli shift towards positive values (larger positive peak), so zero-voltage areas took the first negative colour; some P3 stimuli shift the other way.</p>
+<p><strong>What was done</strong> (<a href="./requested-changes.html#r14">R14</a>). The plotting code now colours bivariate maps on the legend’s symmetric range, and Figure 1 (b) and (c) show the corrected colours. The stimuli keep the offset. Neither bivariate design differed significantly from the basic topoplot in Task 1 or Task 2, but the offset may have added to the difficulty participants reported in matching colours to the legend, and to the lower ratings of these designs.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure1-09dec-bivariate-before.png" class="img-fluid figure-img" alt="Paper Figure 1 before the fix, with the bivariate panels coloured on the data range."></p>
+<figcaption>Figure 1 before: bivariate colours on the 0.5–99.5% voltage range.</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure1-09dec-bivariate-after.png" class="img-fluid figure-img" alt="Paper Figure 1 after the fix, with the bivariate panels coloured on the symmetric legend range."></p>
+<figcaption>Figure 1 after: bivariate colours on the symmetric legend range; only (b) and (c) change.</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+<details>
+<summary>
+Offset for every stimulus
+</summary>
+<p>Shift = centre of the old colours minus centre of the legend; middle column = voltages coloured as “0.0”.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+<col style="width: 16%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Stimulus</th>
+<th>Voltage range</th>
+<th>Legend</th>
+<th>Shift µV</th>
+<th>Shift columns</th>
+<th>Middle column</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MMN 1</td>
+<td>−2.49 to 2.50</td>
+<td>±2.48</td>
+<td>−0.03</td>
+<td>−0.03</td>
+<td>−0.52 to +0.46</td>
+</tr>
+<tr class="even">
+<td>MMN 2</td>
+<td>−2.34 to 3.00</td>
+<td>±2.93</td>
+<td>+0.32</td>
+<td>+0.27</td>
+<td>−0.21 to +0.85</td>
+</tr>
+<tr class="odd">
+<td>MMN 11</td>
+<td>−1.95 to 2.18</td>
+<td>±2.10</td>
+<td>+0.10</td>
+<td>+0.12</td>
+<td>−0.31 to +0.51</td>
+</tr>
+<tr class="even">
+<td>MMN 15</td>
+<td>−3.14 to 2.44</td>
+<td>±2.84</td>
+<td>−0.32</td>
+<td>−0.28</td>
+<td>−0.85 to +0.21</td>
+</tr>
+<tr class="odd">
+<td>MMN 16</td>
+<td>−1.83 to 2.04</td>
+<td>±1.88</td>
+<td>+0.10</td>
+<td>+0.13</td>
+<td>−0.28 to +0.47</td>
+</tr>
+<tr class="even">
+<td>MMN 19</td>
+<td>−0.97 to 1.72</td>
+<td>±1.52</td>
+<td>+0.34</td>
+<td>+0.56</td>
+<td>+0.09 to +0.60</td>
+</tr>
+<tr class="odd">
+<td>MMN 20</td>
+<td>−1.63 to 2.39</td>
+<td>±2.07</td>
+<td>+0.31</td>
+<td>+0.38</td>
+<td>−0.07 to +0.70</td>
+</tr>
+<tr class="even">
+<td>MMN 26</td>
+<td>−1.10 to 1.84</td>
+<td>±1.80</td>
+<td>+0.36</td>
+<td>+0.50</td>
+<td>+0.07 to +0.65</td>
+</tr>
+<tr class="odd">
+<td>MMN 29</td>
+<td>−1.99 to 1.62</td>
+<td>±1.71</td>
+<td>−0.15</td>
+<td>−0.21</td>
+<td>−0.49 to +0.20</td>
+</tr>
+<tr class="even">
+<td>MMN 30</td>
+<td>−3.57 to 5.75</td>
+<td>±4.79</td>
+<td>+0.87</td>
+<td>+0.45</td>
+<td>−0.02 to +1.75</td>
+</tr>
+<tr class="odd">
+<td>N170 6</td>
+<td>−8.43 to 9.03</td>
+<td>±8.88</td>
+<td>+0.29</td>
+<td>+0.08</td>
+<td>−1.45 to +2.02</td>
+</tr>
+<tr class="even">
+<td>N170 7</td>
+<td>−10.13 to 9.51</td>
+<td>±10.13</td>
+<td>−0.34</td>
+<td>−0.08</td>
+<td>−2.30 to +1.62</td>
+</tr>
+<tr class="odd">
+<td>N170 8</td>
+<td>−7.34 to 10.84</td>
+<td>±10.47</td>
+<td>+1.66</td>
+<td>+0.40</td>
+<td>−0.14 to +3.46</td>
+</tr>
+<tr class="even">
+<td>N170 10</td>
+<td>−4.47 to 5.22</td>
+<td>±4.99</td>
+<td>+0.37</td>
+<td>+0.18</td>
+<td>−0.58 to +1.32</td>
+</tr>
+<tr class="odd">
+<td>N170 12</td>
+<td>−9.00 to 12.47</td>
+<td>±12.34</td>
+<td>+1.73</td>
+<td>+0.35</td>
+<td>−0.40 to +3.87</td>
+</tr>
+<tr class="even">
+<td>N170 15</td>
+<td>−6.80 to 9.94</td>
+<td>±9.81</td>
+<td>+1.54</td>
+<td>+0.39</td>
+<td>−0.12 to +3.21</td>
+</tr>
+<tr class="odd">
+<td>N170 16</td>
+<td>−10.95 to 16.96</td>
+<td>±16.21</td>
+<td>+2.91</td>
+<td>+0.45</td>
+<td>+0.18 to +5.65</td>
+</tr>
+<tr class="even">
+<td>N170 24</td>
+<td>−9.32 to 15.13</td>
+<td>±14.22</td>
+<td>+2.70</td>
+<td>+0.48</td>
+<td>+0.31 to +5.10</td>
+</tr>
+<tr class="odd">
+<td>N170 26</td>
+<td>−12.41 to 20.51</td>
+<td>±20.15</td>
+<td>+4.00</td>
+<td>+0.50</td>
+<td>+0.73 to +7.26</td>
+</tr>
+<tr class="even">
+<td>N170 27</td>
+<td>−7.29 to 12.24</td>
+<td>±11.58</td>
+<td>+2.34</td>
+<td>+0.51</td>
+<td>+0.43 to +4.26</td>
+</tr>
+<tr class="odd">
+<td>P3 4</td>
+<td>−13.43 to 8.42</td>
+<td>±13.32</td>
+<td>−2.51</td>
+<td>−0.47</td>
+<td>−4.68 to −0.34</td>
+</tr>
+<tr class="even">
+<td>P3 7</td>
+<td>−13.22 to 10.94</td>
+<td>±12.96</td>
+<td>−1.20</td>
+<td>−0.23</td>
+<td>−3.57 to +1.18</td>
+</tr>
+<tr class="odd">
+<td>P3 8 (Figure 1)</td>
+<td>−5.95 to 7.84</td>
+<td>±7.62</td>
+<td>+0.91</td>
+<td>+0.30</td>
+<td>−0.46 to +2.27</td>
+</tr>
+<tr class="even">
+<td>P3 10</td>
+<td>−4.30 to 4.10</td>
+<td>±4.28</td>
+<td>−0.10</td>
+<td>−0.06</td>
+<td>−0.94 to +0.74</td>
+</tr>
+<tr class="odd">
+<td>P3 12</td>
+<td>−9.18 to 8.26</td>
+<td>±8.45</td>
+<td>−0.30</td>
+<td>−0.09</td>
+<td>−2.00 to +1.41</td>
+</tr>
+<tr class="even">
+<td>P3 13</td>
+<td>−5.51 to 6.58</td>
+<td>±6.33</td>
+<td>+0.49</td>
+<td>+0.19</td>
+<td>−0.70 to +1.68</td>
+</tr>
+<tr class="odd">
+<td>P3 16</td>
+<td>−9.50 to 10.61</td>
+<td>±10.37</td>
+<td>+0.53</td>
+<td>+0.13</td>
+<td>−1.47 to +2.52</td>
+</tr>
+<tr class="even">
+<td>P3 19</td>
+<td>−8.35 to 5.30</td>
+<td>±7.02</td>
+<td>−1.22</td>
+<td>−0.43</td>
+<td>−2.51 to +0.08</td>
+</tr>
+<tr class="odd">
+<td>P3 20</td>
+<td>−6.91 to 5.19</td>
+<td>±6.49</td>
+<td>−0.77</td>
+<td>−0.30</td>
+<td>−1.95 to +0.42</td>
+</tr>
+<tr class="even">
+<td>P3 24</td>
+<td>−7.20 to 6.94</td>
+<td>±6.86</td>
+<td>−0.17</td>
+<td>−0.06</td>
+<td>−1.54 to +1.20</td>
+</tr>
+</tbody>
+</table>
+</details>
+</section>
+<section id="colour-vision" class="level2">
+<h2 class="anchored" data-anchor-id="colour-vision">Colour vision</h2>
+<p><strong>Problem.</strong> With red–green colour blindness (deuteranopia), the corners palette loses the sign of the voltage: the colours for strong negative and strong positive voltage become nearly identical. About 8% of men have a colour-vision deficiency, most often red–green (Wilke 2019, ch.&nbsp;19). Only the corners palette is affected:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Palette</th>
+<th>Used in</th>
+<th>Normal vision</th>
+<th>Deuteranopia</th>
+<th>Verdict</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td><strong>Corners</strong> (TeulingFig3)</td>
+<td>Bivariate corners</td>
+<td>17–62</td>
+<td><strong>5–26</strong></td>
+<td><strong>Fails</strong></td>
+</tr>
+<tr class="even">
+<td>Range (blue ↔︎ orange)</td>
+<td>Bivariate range</td>
+<td>7–45</td>
+<td>6–54</td>
+<td>Fine</td>
+</tr>
+<tr class="odd">
+<td>RdBu (blue ↔︎ red)</td>
+<td>All other voltage maps</td>
+<td>12–46</td>
+<td>11–49</td>
+<td>Fine</td>
+</tr>
+<tr class="even">
+<td>Viridis</td>
+<td>Adjacent SE map</td>
+<td>100 (ends)</td>
+<td>81</td>
+<td>Fine</td>
+</tr>
+</tbody>
+</table>
+<p>CIEDE2000 colour differences between negative and positive colours of the same strength (minimum–maximum), simulated with Colors.jl.</p>
+<p><strong>Why.</strong> Finding a four-corner palette that works on topoplots at all was very difficult, so we did not invest further time in colour-vision deficiency. The palette was kept to match the stimuli; the paper reports it.</p>
+</section>
+<section id="hop-outcomes" class="level2">
+<h2 class="anchored" data-anchor-id="hop-outcomes">HOP outcomes</h2>
+<p><strong>Problem.</strong> Each HOP outcome was the mean map plus SE × a random number at every electrode, drawn independently (<code>plot_HOP!</code>). The size of the deviation at each electrode came from the data (ERP CORE’s standard error), but its pattern did not: in real EEG, when one electrode is too high, its neighbours tend to be too high as well. Independent deviations give outcomes with small local patches that real data would not show.</p>
+<p><strong>How a correct HOP looks.</strong> The single trials behind each stimulus are public (ERP CORE on OSF, the same folder our code reads). For the Figure 1 stimulus (P3, subject 8, 27 trials after artifact rejection), resampling the trials with replacement and averaging them gives bootstrap outcomes. The kept trials reproduce the stimulus mean and SE exactly.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/limitations-hop-outcomes-bootstrap.png" class="img-fluid figure-img" alt="Two rows of four topoplots on one blue-to-red colour scale. Each row starts with the same mean map, a positive central-parietal peak. Top row, three survey outcomes: patchy maps with strong red and blue spots at single electrodes. Bottom row, three bootstrap outcomes: smooth maps close to the mean, with the central-parietal peak in every one."></p>
+<figcaption>Top: the first three outcomes of the survey’s HOP (outcome 1 is the GIF’s first frame). Bottom: three bootstrap outcomes from the single trials. Same stimulus, same colour scale (±10.9 µV, the survey’s). The bootstrap outcomes keep the broad pattern of the mean; ours break it into patches.</figcaption>
+</figure>
+</div>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Measure (2,000 bootstrap resamples)</th>
+<th>Bootstrap over trials</th>
+<th>Our HOP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Correlation of deviations between nearest-neighbour electrodes, median (range)</td>
+<td><strong>0.62</strong> (0.03–0.89)</td>
+<td>0 by construction</td>
+</tr>
+<tr class="even">
+<td>Spread at each electrode / stimulus SE, original reference</td>
+<td>1.00 (0.98–1.01)</td>
+<td>1</td>
+</tr>
+<tr class="odd">
+<td>Spread at each electrode / stimulus SE, average reference (as the maps)</td>
+<td><strong>0.47</strong> (0.29–0.97)</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p><strong>A second difference, found with this check.</strong> The maps show average-referenced voltages, but the SE is ERPLAB’s standard error in ERP CORE’s original reference. Average referencing removes the part of the noise that all electrodes share, so the average-referenced voltages of this stimulus are about half as uncertain as the SE says (median 0.47). Our HOP therefore also varied about twice as much as the bootstrap. This concerns every design that shows the SE, not only the HOP; it is now checked for all 30 stimuli and reported in the paper (see <a href="#se-of-stimuli">Standard error of the stimuli</a>).</p>
+<p><strong>What was done.</strong> The paper reports the patches (Limitations, “HOP outcomes”). Script: <code>hop_bootstrap_comparison.jl</code> in the UnfoldMakie worktree (downloads the trials from OSF).</p>
+</section>
+<section id="marker-scale" class="level2">
+<h2 class="anchored" data-anchor-id="marker-scale">Marker scale</h2>
+<p><strong>Problem.</strong> In the uncertainty-markers design, ring size was scaled per map, from its smallest to its largest SE. The same ring size could therefore stand for different SEs in different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies 2.1-fold, but the largest ring is four times as wide as the smallest.</p>
+<p><strong>What was done.</strong> Reported in the paper.</p>
+</section>
+<section id="se-of-stimuli" class="level2">
+<h2 class="anchored" data-anchor-id="se-of-stimuli">Standard error of the stimuli</h2>
+<p><strong>Problem.</strong> The maps show average-referenced voltages, but the SE beside them came from ERP CORE’s averaged ERPs (ERPLAB’s <code>binerror</code>), in ERP CORE’s own reference: the average of all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al.&nbsp;2021, p.&nbsp;4). Our code re-referenced only the mean (<code>rereferencing.jl</code>). Average referencing removes the noise that all electrodes share, so the SE of average-referenced voltages is smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as se1 − se2 instead of √(se1² + se2²). The code is fixed (<a href="./fixed.html#f33">F33</a>); the stimuli keep both errors.</p>
+<p>Every use of the SE is affected:</p>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Where</th>
+<th>What it does with the SE</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Adjacent plots</td>
+<td>SE map</td>
+</tr>
+<tr class="even">
+<td>Bivariate corners, Bivariate range</td>
+<td>SE axis of the colours</td>
+</tr>
+<tr class="odd">
+<td>Uncertainty markers</td>
+<td>ring size</td>
+</tr>
+<tr class="even">
+<td>CI map</td>
+<td>mean − SE and mean + SE maps</td>
+</tr>
+<tr class="odd">
+<td>HOP</td>
+<td>size of each outcome’s deviation</td>
+</tr>
+<tr class="even">
+<td>Task 2 answer key</td>
+<td>region scores from |mean| / SE</td>
+</tr>
+</tbody>
+</table>
+<p><strong>How large, over all 30 stimuli.</strong> The SE was recomputed from ERP CORE’s single trials after average referencing each trial. In all 30 stimuli, the trials reproduce the stimulus mean and SE exactly, and the SE that participants saw reproduces the Task 2 answer key.</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+<col style="width: 25%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pattern</th>
+<th>ERP CORE reference</th>
+<th>Correct SE / shown SE (median per stimulus)</th>
+<th>Peak region changed</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>N170 (10)</td>
+<td>average of all 33 sites</td>
+<td>0.97–1.00 (correct)</td>
+<td>0 of 10</td>
+</tr>
+<tr class="even">
+<td>P3 (10)</td>
+<td>P9/P10</td>
+<td>0.47–0.74 (SE about 1.5× too large)</td>
+<td>5 of 10</td>
+</tr>
+<tr class="odd">
+<td>MMN (10)</td>
+<td>P9/P10, and se1 − se2</td>
+<td>1.55–2.21 (SE about 1.8× too small)</td>
+<td>3 of 10</td>
+</tr>
+</tbody>
+</table>
+<p>For MMN, the average reference alone would make the SE smaller, but the se1 − se2 error outweighs it, so the MMN maps showed too little uncertainty. The peak changes in 8 of 30 stimuli; in MMN 15 and 16 the old peak is a near tie (score 0.98). P3 10 kept only 6 trials after artifact rejection, so its SE is itself very noisy.</p>
+<p><strong>Why the results stand.</strong> Task 2 asked for the region with the highest SNR of the map shown, and the answer key is exactly that, so detection scores and hit classes are right for the task as defined. Every design showed the same SE for a stimulus, so the error cannot favour one design. Task 1 uses the voltage pattern, which is correct, and the ratings compare designs on the same stimuli. What the error affects is realism: for P3 and MMN, part of the uncertainty pattern that participants judged came from the reference, not the data.</p>
+<p><strong>What was done.</strong></p>
+<ul>
+<li>Paper: Limitations, “Standard error of the stimuli” (short version).</li>
+<li>Supplement: section 1.10 with Table S12, one row per stimulus (SE ratio, peak region with the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).</li>
+<li>Script: <code>se_reference_check.jl</code> in the UnfoldMakie worktree (downloads the single trials from OSF; output <code>figures/limitations/se_reference_check.csv</code>).</li>
+</ul>
+</section>
+<section id="checked" class="level2">
+<h2 class="anchored" data-anchor-id="checked">Checked, not limitations</h2>
+<p>These were checked on 9 Dec 2026 and are not flaws.</p>
+<p><strong>Latency of the maps.</strong> The code’s <code>timepoint</code> is a sample number. ERP CORE’s single-trial files give 256 Hz and an epoch from −199.2 ms for all three patterns:</p>
+<table class="caption-top table">
+<colgroup>
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+<col style="width: 20%">
+</colgroup>
+<thead>
+<tr class="header">
+<th>Pattern</th>
+<th>Sample</th>
+<th>Latency</th>
+<th>ERP CORE recommended window</th>
+<th>In window?</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MMN</td>
+<td>96</td>
+<td>172 ms</td>
+<td>125–225 ms</td>
+<td>Yes</td>
+</tr>
+<tr class="even">
+<td>N170</td>
+<td>105</td>
+<td>207 ms</td>
+<td>110–150 ms</td>
+<td>No</td>
+</tr>
+<tr class="odd">
+<td>P3</td>
+<td>129</td>
+<td>301 ms</td>
+<td>300–600 ms</td>
+<td>Yes, at the start</td>
+</tr>
+</tbody>
+</table>
+<p>Windows from Kappenman et al.&nbsp;2021, Table 2. The N170 latency was chosen on purpose. The paper names the patterns but states no latency.</p>
+<p><strong>Own colour scale per stimulus.</strong> Legend numbers change from stimulus to stimulus. This shows each pattern at full contrast, and Task 1 asked only about the shape of the pattern. It was not described in the paper; it now is (<a href="./fixed.html#f34">F34</a>).</p>
+<p><strong>Wider ranges of the CI map (±9.7 µV) and the HOP (±10.9 µV).</strong> Both are read by comparing their maps or frames, which needs one scale for all of them, with zero in the middle. The wider range is needed, or the mean + SE map would be capped.</p>
+<p><strong>Different ranges between designs.</strong> Each trial showed one design on its own page, so participants never compared designs side by side. Only readers of Figure 1 see the difference.</p>
+<p><strong>Capping beyond the 1st and 99th percentiles.</strong> Affects only the most extreme parts of a map.</p>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    // Ensure there is a toggle, if there isn't float one in the top right
+    if (window.document.querySelector('.quarto-color-scheme-toggle') === null) {
+      const a = window.document.createElement('a');
+      a.classList.add('top-right');
+      a.classList.add('quarto-color-scheme-toggle');
+      a.href = "";
+      a.onclick = function() { try { window.quartoToggleColorScheme(); } catch {} return false; };
+      const i = window.document.createElement("i");
+      i.classList.add('bi');
+      a.appendChild(i);
+      window.document.body.appendChild(a);
+    }
+    setColorSchemeToggle(hasAlternateSentinel())
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+</div> <!-- /content -->
+
+
+
+
+<script src="site_libs/quarto-html/zenscroll-min.js"></script>
+</body></html>
