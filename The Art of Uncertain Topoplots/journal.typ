@@ -650,6 +650,18 @@ All visualization types were implemented in Julia using Makie @danisch2021makie.
 this implementation to render the static plots and the HOP animations presented as stimuli
 in the online survey.
 
+Each stimulus had its own color scale, fitted to its data. This showed each pattern at full
+contrast. The voltage scale was symmetric around zero. A diverging color map shows the sign
+of a voltage by its hue: red for positive, blue for negative, and a neutral color for zero.
+This works only if zero lies at the center of the map @kovesi2015good. Symmetric scales are
+common practice for diverging data @wilke2019fundamentals and the default in EEGLAB's
+topoplot @delorme2004eeglab. The limits of our voltage scale were ± the larger absolute
+value of the 1st and 99th percentiles of the electrode voltages. Percentiles instead of the
+maximum kept a single extreme electrode from compressing the scale. The SE scale ran from
+the smallest to the largest SE of the stimulus, again for full contrast. In Task 1, the
+target and the two alternatives therefore had different scales. The task asked only about
+the shape of the pattern, so the scales did not need to match.
+
 == Tasks
 
 === Task 1: Pattern comparison
