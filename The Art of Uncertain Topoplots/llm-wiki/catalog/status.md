@@ -37,6 +37,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/danisch2021makie.pdf` | **current** | `1b57bd4b46e61388453bc43f6b1538285ae6aec22be2ff6d2c39dcfc12847f14` |
 | `The Art of Uncertain Topoplots/papers/ehinger2018eegvis.pdf` | **current** | `21dc2a8519365ee42ac63ef0b8ea8558faea499775be14912275d3bf07d2cb75` |
 | `The Art of Uncertain Topoplots/papers/ehinger2018eegvis_zenodo.pdf` | **current** | `429d858af5fd729999a7630d79cf12d781b45c610b033c36b2b0701366b4eea4` |
+| `The Art of Uncertain Topoplots/papers/ehlschlaeger1997visualizing.pdf` | **current** | `539aa91d1736ba173562b09c51029cee73852da40081e5c7c895c8c970fcbddc` |
 | `The Art of Uncertain Topoplots/papers/engel2013confidence.pdf` | **current** | `a9887f453e5e3d936b9a4cb69c48be1ad47978e336a6a7a83226d1baf087554f` |
 | `The Art of Uncertain Topoplots/papers/fernandes2018uncertainty.pdf` | **current** | `0be51a40d07f04b6779e0f821fd53481000e669ca8cf37f86ed35c38e7276a03` |
 | `The Art of Uncertain Topoplots/papers/gerslova2026diegr.pdf` | **current** | `7d0c002b1163d248657e92630fdf54e46f35cb32a7cd9a6a129f3666f4511943` |

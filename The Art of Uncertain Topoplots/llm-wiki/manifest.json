@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-12-08T14:23:31+00:00",
+  "generated_at_utc": "2026-12-09T17:39:52+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -368,6 +368,17 @@
       "passages": 69,
       "format_version": 1,
       "curated_sha256": "429d858af5fd729999a7630d79cf12d781b45c610b033c36b2b0701366b4eea4",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/ehlschlaeger1997visualizing.pdf": {
+      "source_id": "ehlschlaeger1997visualizing",
+      "sha256": "539aa91d1736ba173562b09c51029cee73852da40081e5c7c895c8c970fcbddc",
+      "bytes": 1041387,
+      "raw": "raw/ehlschlaeger1997visualizing.md",
+      "pages": 9,
+      "passages": 137,
+      "format_version": 1,
+      "curated_sha256": "539aa91d1736ba173562b09c51029cee73852da40081e5c7c895c8c970fcbddc",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/engel2013confidence.pdf": {
@@ -768,11 +779,11 @@
     },
     "The Art of Uncertain Topoplots/papers/README.md": {
       "source_id": "README",
-      "sha256": "c11c4e0e66854c3ac22b305240a2e54d6868f6c39aeb86c33a02606f5866f83c",
-      "bytes": 7311,
+      "sha256": "0fc7f92d6a9e0546446f66509925b38ecaecbbe31fec9ee29007540190e5f42b",
+      "bytes": 7878,
       "raw": "raw/README.md",
       "pages": 1,
-      "passages": 100,
+      "passages": 110,
       "format_version": 1
     },
     "The Art of Uncertain Topoplots/papers/sanyal2009user.pdf": {

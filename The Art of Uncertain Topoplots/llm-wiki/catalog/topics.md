@@ -13,6 +13,10 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Codex](../summaries/openai2026codex.md) (2026) — Archived OpenAI Codex documentation landing page.
 - [GPT-5.6 Sol Model](../summaries/openai2026gpt56sol.md) (2026) — Archived OpenAI API documentation page for GPT-5.6 Sol.
 
+## animation
+
+- [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
+
 ## biomolecular visualization
 
 - [Uncertainty Visualization for Biomolecular Structures: An Empirical Evaluation](../summaries/sterzik2025.md) (2025) — Expert and large-scale perceptual evaluation of uncertainty metaphors for proteins.
@@ -104,6 +108,10 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation](../summaries/hullman2019pursuit.md) (2019) — Evaluation taxonomy derived from 86 uncertainty-visualization papers.
 
+## geospatial uncertainty
+
+- [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
+
 ## geospatial visualization
 
 - [Adjacent versus coincident representations of geospatial uncertainty: Which promote better decisions?](../summaries/viard2011adjacent.md) (2011) — Adjacent vs coincident (pattern transparency) vs no-uncertainty pressure maps for well decisions, paper-based (N = 123).
@@ -178,6 +186,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Evaluating Judgment of Spatial Correlation in Visual Displays of Scalar Field Distributions](../summaries/zhao2026evaluating.md) (2026) — Small multiples vs HOP-style animation of 2D scalar-field samples for detecting and locating correlated regions (N = 88).
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
 - [Uncertainty Visualization in Medical Volume Rendering Using Probabilistic Animation](../summaries/lundstrom2007uncertainty.md) (2007) — Probabilistic animation of volume-rendering classification (material sync, grouped random) vs static rendering for stenosis grading by 12 physicians.
+- [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 
 ## scientific reporting
 
@@ -288,6 +297,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Visual Encodings of Temporal Uncertainty: A Comparative User Study](../summaries/gschwandtner2016visual.md) (2016) — Task-dependent comparison of six temporal-uncertainty encodings.
 - [Visual Semiotics & Uncertainty Visualization: An Empirical Study](../summaries/maceachren2012semiotics.md) (2012) — Two experiments on intuitive and effective map uncertainty symbols.
 - [Visualizing Data Certainty: A Case Study Using Graduated Circle Maps](../summaries/edwards2001visualizing.md) (2001) — Printed graduated-circle maps (N = 80): legend statement worst for certainty; bivariate symbols nominally best; values unaffected.
+- [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 - [Visualizing Uncertain Information](../summaries/maceachren1992visualizing.md) (1992) — Foundational framework for representing and interacting with uncertainty in GIS.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
 - [Why Authors Don't Visualize Uncertainty](../summaries/hullman2020why.md) (2020) — Practitioner evidence on the social and practical causes of uncertainty omission.

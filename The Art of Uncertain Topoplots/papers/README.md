@@ -98,3 +98,13 @@ Cited in Statistical Analysis. BibTeX from R's `citation()` for the installed ve
 | [brooks2017glmmtmb](brooks2017glmmtmb.pdf) | <https://journal.r-project.org/archive/2017/RJ-2017-066/RJ-2017-066.pdf> |
 | [christensen2026ordinal](christensen2026ordinal.pdf) | <https://cran.r-project.org/web/packages/ordinal/ordinal.pdf> (reference manual, version 2026.7-26, the installed version) |
 | [lenth2026emmeans](lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
+
+## Added by the user (9 December 2026)
+
+Ehlschlaeger: cited in Limitations ("HOP transitions", "HOP outcomes") and in the HOP
+animation table of the supplement. Luck (2014), also cited in Limitations ("HOP
+outcomes"), is a textbook and is kept only locally, not in this repository.
+
+| File | Source |
+| --- | --- |
+| [ehlschlaeger1997visualizing](ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |

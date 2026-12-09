@@ -2,7 +2,7 @@
 id: "README"
 title: "README.md"
 source_file: "The Art of Uncertain Topoplots/papers/README.md"
-source_sha256: "c11c4e0e66854c3ac22b305240a2e54d6868f6c39aeb86c33a02606f5866f83c"
+source_sha256: "0fc7f92d6a9e0546446f66509925b38ecaecbbe31fec9ee29007540190e5f42b"
 extraction_format: 1
 ---
 
@@ -409,3 +409,43 @@ extraction_format: 1
 <a id="line-0100"></a>
 
 `L0100` | [lenth2026emmeans](lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
+
+<a id="line-0101"></a>
+
+`L0101` 
+
+<a id="line-0102"></a>
+
+`L0102` ## Added by the user (9 December 2026)
+
+<a id="line-0103"></a>
+
+`L0103` 
+
+<a id="line-0104"></a>
+
+`L0104` Ehlschlaeger: cited in Limitations ("HOP transitions", "HOP outcomes") and in the HOP
+
+<a id="line-0105"></a>
+
+`L0105` animation table of the supplement. Luck (2014), also cited in Limitations ("HOP
+
+<a id="line-0106"></a>
+
+`L0106` outcomes"), is a textbook and is kept only locally, not in this repository.
+
+<a id="line-0107"></a>
+
+`L0107` 
+
+<a id="line-0108"></a>
+
+`L0108` | File | Source |
+
+<a id="line-0109"></a>
+
+`L0109` | --- | --- |
+
+<a id="line-0110"></a>
+
+`L0110` | [ehlschlaeger1997visualizing](ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |

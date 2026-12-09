@@ -107,6 +107,21 @@
       "related": [{"paper": "gerslova2026diegr", "reason": "Domain-specific EEG visualization software."}, {"paper": "kay2024ggdist", "reason": "Grammar-based uncertainty visualization software."}]
     },
     {
+      "id": "ehlschlaeger1997visualizing",
+      "title": "Visualizing Spatial Data Uncertainty Using Animation",
+      "year": 1997,
+      "type": "article",
+      "topics": ["uncertainty visualization", "sample-based visualization", "animation", "geospatial uncertainty"],
+      "keywords": ["animation", "realizations", "interpolation between realizations", "random fields", "spatial autocorrelation", "digital elevation model", "frame sequencing"],
+      "summary": "Methodological paper on animating simulated realizations of an uncertain elevation surface (DEM uncertainty and least-cost routes). It argues that linearly interpolated in-between frames have lower variance and wrong spatial autocorrelation, and introduces a cosine/sine interpolation that keeps every in-between frame a valid realization.",
+      "catalog_blurb": "Animated map realizations; variance-preserving (cos/sin) interpolation between frames.",
+      "key_findings": ["Linear interpolation between independent realizations keeps the mean but lowers the variance and distorts the spatial autocorrelation of the in-between images (authors' argument, no numbers given).", "Weights cos(i pi/2) and sin(i pi/2) on standardized realizations keep mean 0 and SD 1, so each in-between image is itself a realization (Eq. 8-9).", "Transitions are argued to let viewers see the magnitude and pattern of differences between realizations; no user data."],
+      "limitations": ["One demonstration case without a user study; perceptual claims are the authors' judgment."],
+      "findings": [{"claim": "Intermediate images that lack the statistical characteristics of the realizations make the animation misrepresent the data.", "anchor": "p001-b012"}, {"claim": "Linear interpolation: mean uncertainty correct, variance lower, spatial autocorrelation not representative.", "anchor": "p006-b002"}, {"claim": "Cosine/sine interpolation keeps intermediate frames valid realizations (Eq. 8-9; check equations on PDF p. 6).", "anchor": "p006-b009"}, {"claim": "Eight interpolated images between each of 35 realizations; nearly 90% of frames are interpolated.", "anchor": "p005-b002"}],
+      "sections": [{"label": "Abstract and introduction", "description": "Problem of intermediate images between realizations. Journal p. 387.", "anchor": "p001-b009"}, {"label": "Realizations and corridor analysis", "description": "Elevation uncertainty model, 250 realizations, least-cost paths. Journal pp. 388-389.", "anchor": "p003-b003"}, {"label": "Role of animation", "description": "Exploratory use, Boston Harbor videos, spatial autocorrelation. Journal pp. 390-391.", "anchor": "p004-b002"}, {"label": "Producing animations", "description": "Transitions, 8 interpolations, linear vs nonlinear interpolation, timelines (Figure 2), Eq. 8-9. Journal pp. 391-392.", "anchor": "p005-b002"}, {"label": "Conclusion and further work", "description": "Frame rate and duration as open factors. Journal pp. 392-393.", "anchor": "p007-b002"}, {"label": "Appendices", "description": "Movie versions (8 vs 2 interpolations) and procedure. Journal pp. 394-395.", "anchor": "p008-b011"}],
+      "related": [{"paper": "hullman2015hypothetical", "reason": "Cites this paper among earlier animated uncertainty displays; its HOPs advance every 400 ms without described transitions."}, {"paper": "kale2019hypothetical", "reason": "HOPs with 1.5 s holds and 0.5 s eased transitions; the in-between-frame issue is not discussed there."}, {"paper": "brodlie2012review", "reason": "Review that summarizes this paper's in-between frames for smooth animation."}, {"paper": "evans1997dynamic", "reason": "Same special issue; flickering reliability animation, cited here as Evans (1996)."}]
+    },
+    {
       "id": "engel2013confidence",
       "title": "Confidence Intervals for fMRI Activation Maps",
       "year": 2013,
