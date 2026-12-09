@@ -331,7 +331,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed (34)</span></a>
+ <span class="menu-text">Fixed (44)</span></a>
   </div>
 </li>
       </ul>
@@ -348,7 +348,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./manuscript-citations-audit.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Manuscript citations (21 open)</span></a>
+ <span class="menu-text">Manuscript citations (27 open)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -383,7 +383,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed figures (27)</span></a>
+ <span class="menu-text">Fixed figures (35)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -943,7 +943,7 @@ ul.task-list li input[type="checkbox"] {
 <li><strong>BB1.</strong> <code>year = {2019}</code>; the reference now prints “Cartographic Perspectives, no. 94, pp.&nbsp;5–24, 2019”.</li>
 <li><strong>BB2.</strong> <code>isbn = {9781492031086}</code> (the style does not print ISBNs, so only the file changes).</li>
 <li><strong>BB9.</strong> <code>pages = {144:1--144:12}</code>, ACM’s article-number pagination; prints as “pp.&nbsp;144:1–144:12”.</li>
-<li><strong>BB10.</strong> The Typst bibliography engine reads the field as a number and drops the leading zero in every form tested (braces, zero-width characters, <code>eid</code>), short of printing “p.&nbsp;Art. e03535”. The <code>pages</code> field is removed; the reference keeps volume, issue and the DOI 10.1002/ecs2.3535, which identifies the article.</li>
+<li><strong>BB10.</strong> The Typst bibliography engine reads the field as a number and drops the leading zero in every form tested (braces, zero-width characters, <code>eid</code>), short of printing “p.&nbsp;Art. e03535”. The <code>pages</code> field is removed; the reference keeps volume, issue and the DOI 10.1002/ecs2.3535, which identifies the article. <em>Update 1 Dec 2026: the zero was dropped by Typst 0.14, which Quarto bundles. The journal wrapper now requires standalone Typst 0.15 or newer, which keeps leading zeros (Hullman 2015’s article number e0142444 had printed as e142444; b36a280).</em></li>
 </ul>
 <p>Journal compiled through <code>scripts/compile-journal.ps1</code>; supplement recompiled.</p>
 </section>

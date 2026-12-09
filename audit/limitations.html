@@ -331,7 +331,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed (34)</span></a>
+ <span class="menu-text">Fixed (44)</span></a>
   </div>
 </li>
       </ul>
@@ -348,7 +348,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./manuscript-citations-audit.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Manuscript citations (21 open)</span></a>
+ <span class="menu-text">Manuscript citations (27 open)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -383,7 +383,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed figures (27)</span></a>
+ <span class="menu-text">Fixed figures (35)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -587,25 +587,17 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <p>The direction follows the pattern: all N170 stimuli shift towards positive values (larger positive peak), so zero-voltage areas took the first negative colour; some P3 stimuli shift the other way.</p>
 <p><strong>What was done</strong> (<a href="./requested-changes.html#r14">R14</a>). The plotting code now colours bivariate maps on the legend’s symmetric range, and Figure 1 (b) and (c) show the corrected colours. The stimuli keep the offset. Neither bivariate design differed significantly from the basic topoplot in Task 1 or Task 2, but the offset may have added to the difficulty participants reported in matching colours to the legend, and to the lower ratings of these designs.</p>
-<div class="quarto-layout-panel" data-layout-ncol="2">
-<div class="quarto-layout-row">
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/figure1-09dec-bivariate-before.png" class="img-fluid figure-img" alt="Paper Figure 1 before the fix, with the bivariate panels coloured on the data range."></p>
-<figcaption>Figure 1 before: bivariate colours on the 0.5–99.5% voltage range.</figcaption>
+<p><img src="img/figure1-09dec-bivariate-bc-before.png" class="img-fluid figure-img" alt="Figure 1 panels (b) Bivariate corners and (c) Bivariate range before the fix, coloured on the data range."></p>
+<figcaption>Before: Figure 1 (b) and (c), colours on the 0.5–99.5% voltage range, as in the stimuli.</figcaption>
 </figure>
 </div>
-</div>
-<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/figure1-09dec-bivariate-after.png" class="img-fluid figure-img" alt="Paper Figure 1 after the fix, with the bivariate panels coloured on the symmetric legend range."></p>
-<figcaption>Figure 1 after: bivariate colours on the symmetric legend range; only (b) and (c) change.</figcaption>
+<p><img src="img/figure1-09dec-bivariate-bc-after.png" class="img-fluid figure-img" alt="Figure 1 panels (b) Bivariate corners and (c) Bivariate range after the fix, coloured on the symmetric legend range."></p>
+<figcaption>After: colours on the symmetric legend range.</figcaption>
 </figure>
-</div>
-</div>
-</div>
 </div>
 <details>
 <summary>
@@ -972,16 +964,29 @@ Offset for every stimulus
 </tbody>
 </table>
 <p><strong>A second difference, found with this check.</strong> The maps show average-referenced voltages, but the SE is ERPLAB’s standard error in ERP CORE’s original reference. Average referencing removes the part of the noise that all electrodes share, so the average-referenced voltages of this stimulus are about half as uncertain as the SE says (median 0.47). Our HOP therefore also varied about twice as much as the bootstrap. This concerns every design that shows the SE, not only the HOP; it is now checked for all 30 stimuli and reported in the paper (see <a href="#se-of-stimuli">Standard error of the stimuli</a>).</p>
-<p><strong>What was done.</strong> The paper reports the patches (Limitations, “HOP outcomes”). Script: <code>hop_bootstrap_comparison.jl</code> in the UnfoldMakie worktree (downloads the trials from OSF).</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/limitations-se-reference-maps.png" class="img-fluid figure-img" alt="Two topoplots of the standard error on one viridis scale from 0 to 4.4 µV. Left, the SE shown in the survey: mostly green to yellow, highest at the front and at the right back. Right, the SE after average referencing: mostly dark blue, about half as large, with only the right back spot still high."></p>
+<figcaption>SE of the Figure 1 stimulus (P3, subject 8, 27 trials), on one colour scale. Left: the SE participants saw, in ERP CORE’s reference (2.0–4.4 µV). Right: the SE recomputed from the same trials after average referencing each trial (0.9–3.6 µV), the reference of the voltage maps. Median ratio right / left: 0.47 (0.29–0.98).</figcaption>
+</figure>
+</div>
+<p><strong>What was done.</strong> The paper reports the patches (Limitations, “HOP outcomes”). Script: <code>hop_bootstrap_comparison.jl</code> in the UnfoldMakie worktree (downloads the trials from OSF); the SE maps: <code>se_reference_maps.jl</code>, next to it.</p>
 </section>
 <section id="marker-scale" class="level2">
 <h2 class="anchored" data-anchor-id="marker-scale">Marker scale</h2>
 <p><strong>Problem.</strong> In the uncertainty-markers design, ring size was scaled per map, from its smallest to its largest SE. The same ring size could therefore stand for different SEs in different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies 2.1-fold, but the largest ring is four times as wide as the smallest.</p>
-<p><strong>What was done.</strong> Reported in the paper.</p>
+<p>The code sets the ring diameter to 10 + 30 × (SE − min) / (max − min) pixels and its line width to a quarter of the diameter. The smallest SE of every map therefore gets a 10-pixel ring and the largest a 40-pixel ring, whatever the two SEs are, and the line thickens with the ring. A ring proportional to SE would grow only as much as the SE does:</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/limitations-marker-scale.png" class="img-fluid figure-img" alt="Two rows of five black rings above the SE values 2.0, 2.6, 3.2, 3.8 and 4.4 µV. Top row, as in the stimuli: the rings grow from very small with a thin line to four times as wide with a very thick line. Bottom row, proportional to SE: the rings grow about twofold and keep the same thin line."></p>
+<figcaption>Ring sizes for the five SEs of the Figure 1 legend (2.0–4.4 µV, the stimulus’s smallest and largest SE are 2.04 and 4.36 µV). Top: as in the stimuli. Bottom: diameter proportional to SE with a fixed line width, same largest ring.</figcaption>
+</figure>
+</div>
+<p><strong>What was done.</strong> Reported in the paper. Illustration: <code>scripts/audit_marker_scale.py</code>.</p>
 </section>
 <section id="se-of-stimuli" class="level2">
 <h2 class="anchored" data-anchor-id="se-of-stimuli">Standard error of the stimuli</h2>
-<p><strong>Problem.</strong> The maps show average-referenced voltages, but the SE beside them came from ERP CORE’s averaged ERPs (ERPLAB’s <code>binerror</code>), in ERP CORE’s own reference: the average of all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al.&nbsp;2021, p.&nbsp;4). Our code re-referenced only the mean (<code>rereferencing.jl</code>). Average referencing removes the noise that all electrodes share, so the SE of average-referenced voltages is smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as se1 − se2 instead of √(se1² + se2²). The code is fixed (<a href="./fixed.html#f33">F33</a>); the stimuli keep both errors.</p>
+<p><strong>Problem.</strong> The maps show average-referenced voltages, but the SE beside them came from ERP CORE’s averaged ERPs (ERPLAB’s <code>binerror</code>), in ERP CORE’s own reference: the average of all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al.&nbsp;2021, p.&nbsp;4). Our code re-referenced only the mean (<code>rereferencing.jl</code>). Average referencing removes the noise that all electrodes share, so the SE of average-referenced voltages is smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as se1 − se2 instead of √(se1² + se2²). The plotting code was corrected on 30 Nov 2026 (UnfoldMakie 0c52b3e), but the survey stimuli were made before and keep both errors.</p>
 <p>Every use of the SE is affected:</p>
 <table class="caption-top table">
 <thead>
@@ -1109,7 +1114,7 @@ Offset for every stimulus
 </tbody>
 </table>
 <p>Windows from Kappenman et al.&nbsp;2021, Table 2. The N170 latency was chosen on purpose. The paper names the patterns but states no latency.</p>
-<p><strong>Own colour scale per stimulus.</strong> Legend numbers change from stimulus to stimulus. This shows each pattern at full contrast, and Task 1 asked only about the shape of the pattern. It was not described in the paper; it now is (<a href="./fixed.html#f34">F34</a>).</p>
+<p><strong>Own colour scale per stimulus.</strong> Legend numbers change from stimulus to stimulus. This shows each pattern at full contrast, and Task 1 asked only about the shape of the pattern. It was not described in the paper; it now is (<a href="./fixed.html#f33">F33</a>).</p>
 <p><strong>Wider ranges of the CI map (±9.7 µV) and the HOP (±10.9 µV).</strong> Both are read by comparing their maps or frames, which needs one scale for all of them, with zero in the middle. The wider range is needed, or the mean + SE map would be capped.</p>
 <p><strong>Different ranges between designs.</strong> Each trial showed one design on its own page, so participants never compared designs side by side. Only readers of Figure 1 see the difference.</p>
 <p><strong>Capping beyond the 1st and 99th percentiles.</strong> Affects only the most extreme parts of a map.</p>
