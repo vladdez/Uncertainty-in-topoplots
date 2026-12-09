@@ -1170,7 +1170,8 @@ limits the hit rates.
 _Standard error of the stimuli._ The SE came from ERP CORE's averaged ERPs
 @kappenman2021erp. For P3 and MMN, it used a different reference than the voltages, and for
 MMN the SEs of the two conditions were subtracted instead of combined. The SE was therefore
-about 1.5 times too large for P3, 1.8 times too small for MMN, and correct for N170. Scoring
+about 1.5 times too large for P3, 1.8 times too small for MMN, and correct for N170
+(#sref("tab:se-reference") of the supplementary material). Scoring
 is unaffected, because the answer key used the SE that participants saw, and all designs
 showed the same SE. For P3 and MMN, however, the uncertainty participants judged differed
 from that of the data.

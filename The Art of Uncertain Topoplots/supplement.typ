@@ -727,6 +727,75 @@ whose squares sum to 1, so that every in-between frame keeps the full spread.
 ) <tab:hop-implementations>
 ]
 
+#let part-se-reference = [
+== Standard error of the stimuli <sec:se-reference>
+
+The stimulus maps showed average-referenced voltages, but the SE came from ERP CORE's
+averaged ERPs, in ERP CORE's reference @kappenman2021erp: the average of all 33 sites for
+N170, and the average of P9 and P10 for P3 and MMN. For MMN, the SE of the difference wave
+(deviant minus standard) was also computed as the difference of the two conditions' SEs,
+instead of $sqrt("SE"_1^2 + "SE"_2^2)$.
+
+We recomputed the SE from ERP CORE's single trials, after average referencing each trial.
+In all 30 stimuli, the trials reproduced the stimulus mean and SE exactly, and the SE that
+participants saw reproduced the Task 2 answer key. @tab:se-reference compares the two SEs
+and the Task 2 peak regions. The correct SE was about 0.7 times the shown SE for P3, about
+1.8 times for MMN, and about the same for N170. With the correct SE, the region with the
+highest SNR would have been another one in 8 of the 30 stimuli. P3 10 kept only 6 trials
+after artifact rejection, so its SE is itself very noisy.
+
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (auto, auto, auto, auto, auto, auto, auto, auto),
+    align: (left, right, right, left, left, left, right, right),
+    inset: (x: 4pt, y: 2pt),
+    stroke: 0.4pt + luma(210),
+    table.header([*Stimulus*], [*Trials*], [*Correct SE / shown SE*], [*Peak, shown SE*],
+      [*Peak, correct SE*], [*Peak changed*], [*Rank of shown peak (score)*],
+      [*Spearman $rho$*]),
+    [MMN 1], [185 + 552], [1.92 (1.43--2.61)], [R32], [R13/R15], [*Yes*], [7 (0.83)], [0.91],
+    [MMN 2], [161 + 468], [1.78 (1.43--2.95)], [R64], [R64], [No], [1 (1.00)], [0.83],
+    [MMN 11], [195 + 572], [2.13 (1.45--3.08)], [R63], [R63], [No], [1 (1.00)], [0.90],
+    [MMN 15], [194 + 568], [2.13 (1.39--3.94)], [R60], [R14], [*Yes*], [2 (0.98)], [0.85],
+    [MMN 16], [194 + 575], [1.82 (1.35--2.44)], [R64], [R31], [*Yes*], [2 (0.98)], [0.95],
+    [MMN 19], [200 + 584], [1.69 (1.10--2.73)], [R41], [R41], [No], [1 (1.00)], [0.96],
+    [MMN 20], [189 + 554], [1.67 (1.17--2.80)], [R41], [R41], [No], [1 (1.00)], [0.92],
+    [MMN 26], [200 + 584], [1.60 (1.24--3.31)], [R55], [R48/R55], [No], [1 (1.00)], [0.81],
+    [MMN 29], [184 + 531], [2.21 (1.64--3.23)], [R64], [R64], [No], [1 (1.00)], [0.92],
+    [MMN 30], [145 + 465], [1.55 (0.93--2.17)], [R41], [R41], [No], [1 (1.00)], [0.92],
+    [N170 6], [57], [0.99 (0.90--1.05)], [R60], [R60], [No], [1 (1.00)], [0.99],
+    [N170 7], [76], [1.00 (0.93--1.05)], [R53], [R15/R20/R53], [No], [1 (1.00)], [1.00],
+    [N170 8], [69], [0.99 (0.84--1.07)], [R51], [R51], [No], [1 (1.00)], [0.99],
+    [N170 10], [59], [0.98 (0.85--1.10)], [R01], [R01], [No], [1 (1.00)], [0.99],
+    [N170 12], [66], [0.97 (0.87--1.09)], [R64], [R64], [No], [1 (1.00)], [0.99],
+    [N170 15], [66], [0.99 (0.87--1.09)], [R56], [R56], [No], [1 (1.00)], [0.99],
+    [N170 16], [77], [0.99 (0.91--1.06)], [R61], [R61], [No], [1 (1.00)], [0.99],
+    [N170 24], [62], [0.98 (0.88--1.08)], [R56], [R56], [No], [1 (1.00)], [0.99],
+    [N170 26], [77], [1.00 (0.89--1.06)], [R61], [R61], [No], [1 (1.00)], [0.98],
+    [N170 27], [59], [0.98 (0.87--1.08)], [R56], [R56], [No], [1 (1.00)], [0.99],
+    [P3 4], [29], [0.69 (0.41--1.37)], [R62], [R30], [*Yes*], [10 (0.64)], [0.81],
+    [P3 7], [34], [0.68 (0.44--1.05)], [R63], [R63], [No], [1 (1.00)], [0.94],
+    [P3 8], [27], [0.47 (0.29--0.98)], [R45/R51], [R45], [No], [1 (1.00)], [0.86],
+    [P3 10], [6], [0.57 (0.18--1.32)], [R32], [R40], [*Yes*], [9 (0.48)], [0.78],
+    [P3 12], [29], [0.67 (0.46--1.13)], [R41], [R41], [No], [1 (1.00)], [0.91],
+    [P3 13], [29], [0.54 (0.30--0.98)], [R60], [R41], [*Yes*], [6 (0.84)], [0.89],
+    [P3 16], [39], [0.69 (0.43--1.37)], [R32], [R40], [*Yes*], [9 (0.70)], [0.94],
+    [P3 19], [38], [0.68 (0.44--0.95)], [R41], [R41], [No], [1 (1.00)], [0.95],
+    [P3 20], [38], [0.62 (0.45--1.27)], [R64], [R44], [*Yes*], [31 (0.48)], [0.81],
+    [P3 24], [33], [0.74 (0.44--1.31)], [R43], [R43], [No], [1 (1.00)], [0.91],
+  )),
+  caption: [SE shown in the survey versus the SE recomputed from the single trials after
+    average referencing. Trials: trials after artifact rejection (MMN: deviant + standard).
+    Correct SE / shown SE: median over electrodes (range). Peak: Task 2 region with the
+    highest SNR; ties are separated by "/", and a tie that includes the shown peak does not
+    count as a change. Rank of shown peak: its rank under the correct SE, with its rescaled
+    score. Spearman $rho$: rank correlation of the 64 region scores under the two SEs.],
+  placement: auto,
+  scope: "parent",
+) <tab:se-reference>
+]
+
 #let part-quality = [
 == Data quality checks <sec:quality-checks>
 
@@ -1170,6 +1239,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
   (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
+  (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
   (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks", "sec:sensitivity",
     "tab:task1-hard-items"), body: part-quality),
   (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
