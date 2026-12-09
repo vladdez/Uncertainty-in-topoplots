@@ -5,7 +5,7 @@ subtitle: "The limitations reported in the paper, with the checks behind them"
 
 This page collects the limitations of the study, as listed in the paper's Limitations
 section, with the checks behind them. Only what cannot be changed any more is listed here: the study
-has been run. Six of them are flaws in the stimuli themselves: participants saw them, so
+has been run. Seven of them are flaws in the stimuli themselves: participants saw them, so
 they can only be reported.
 
 ## Overview
@@ -14,12 +14,13 @@ they can only be reported.
 |---|---|---|---|
 | **Setting.** Self-selected online sample, own screens, controlled tasks, no training. | All | General | Paper |
 | **Stimuli.** 30 sampled ERP topographies; most peaks lay on the rim of the head. | All | General | Paper |
+| **Standard error of the stimuli.** SE in ERP CORE's reference, not the maps'; for MMN the two SEs were subtracted. | All showing SE (P3, MMN) | Low: realism only | [Below](#se-of-stimuli) |
 | **Ratings.** Designs always listed in the same order, basic topoplot last. | All | Moderate | Paper |
 | **Corner palette.** Rated for black backgrounds; our stimuli were on white. | Bivariate corners | Low | Paper |
 | **Marker scale.** Ring size scaled per map: SE varies 2.1-fold, rings 4-fold. | Uncertainty markers | Moderate | [Below](#marker-scale) |
 | **Bivariate colour range.** Colours shifted against their legend labels. | Bivariate corners, Bivariate range | Moderate | [Below](#bivariate-colour-range) |
 | **Colour vision.** With deuteranopia, the corners palette loses the sign of the voltage. | Bivariate corners | Moderate | [Below](#colour-vision) |
-| **HOP transitions.** Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread. | HOP | Low–moderate | Paper, Table S12 |
+| **HOP transitions.** Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread. | HOP | Low–moderate | Paper, Table S13 |
 | **HOP outcomes.** Random deviations independent at each electrode, so outcomes look patchy. | HOP | Moderate | [Below](#hop-outcomes) |
 | **Exploratory analyses.** The centre-bias analysis was not planned. | All | General | Paper |
 
@@ -149,7 +150,8 @@ but the SE is ERPLAB's standard error in ERP CORE's original reference. Average 
 removes the part of the noise that all electrodes share, so the average-referenced voltages
 of this stimulus are about half as uncertain as the SE says (median 0.47). Our HOP therefore
 also varied about twice as much as the bootstrap. This concerns every design that shows the
-SE, not only the HOP; it is checked for one stimulus so far and not yet in the paper.
+SE, not only the HOP; it is now checked for all 30 stimuli and reported in the paper (see
+[Standard error of the stimuli](#se-of-stimuli)).
 
 **What was done.** The paper reports the patches (Limitations, "HOP outcomes"). Script:
 `hop_bootstrap_comparison.jl` in the UnfoldMakie worktree (downloads the trials from OSF).
@@ -162,3 +164,86 @@ different stimuli. The scaling also exaggerated differences: in Figure 1d, SE va
 2.1-fold, but the largest ring is four times as wide as the smallest.
 
 **What was done.** Reported in the paper.
+
+## Standard error of the stimuli {#se-of-stimuli}
+
+**Problem.** The maps show average-referenced voltages, but the SE beside them came from
+ERP CORE's averaged ERPs (ERPLAB's `binerror`), in ERP CORE's own reference: the average of
+all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman et al. 2021,
+p. 4). Our code re-referenced only the mean (`rereferencing.jl`). Average referencing
+removes the noise that all electrodes share, so the SE of average-referenced voltages is
+smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as
+se1 − se2 instead of √(se1² + se2²). The code is fixed ([F33](fixed.md#f33)); the stimuli
+keep both errors.
+
+Every use of the SE is affected:
+
+| Where | What it does with the SE |
+|---|---|
+| Adjacent plots | SE map |
+| Bivariate corners, Bivariate range | SE axis of the colours |
+| Uncertainty markers | ring size |
+| CI map | mean − SE and mean + SE maps |
+| HOP | size of each outcome's deviation |
+| Task 2 answer key | region scores from \|mean\| / SE |
+
+**How large, over all 30 stimuli.** The SE was recomputed from ERP CORE's single trials
+after average referencing each trial. In all 30 stimuli, the trials reproduce the stimulus
+mean and SE exactly, and the SE that participants saw reproduces the Task 2 answer key.
+
+| Pattern | ERP CORE reference | Correct SE / shown SE (median per stimulus) | Peak region changed |
+|---|---|---|---|
+| N170 (10) | average of all 33 sites | 0.97–1.00 (correct) | 0 of 10 |
+| P3 (10) | P9/P10 | 0.47–0.74 (SE about 1.5× too large) | 5 of 10 |
+| MMN (10) | P9/P10, and se1 − se2 | 1.55–2.21 (SE about 1.8× too small) | 3 of 10 |
+
+For MMN, the average reference alone would make the SE smaller, but the se1 − se2 error
+outweighs it, so the MMN maps showed too little uncertainty. The peak changes in 8 of 30
+stimuli; in MMN 15 and 16 the old peak is a near tie (score 0.98). P3 10 kept only 6 trials
+after artifact rejection, so its SE is itself very noisy.
+
+**Why the results stand.** Task 2 asked for the region with the highest SNR of the map
+shown, and the answer key is exactly that, so detection scores and hit classes are right for
+the task as defined. Every design showed the same SE for a stimulus, so the error cannot
+favour one design. Task 1 uses the voltage pattern, which is correct, and the ratings compare
+designs on the same stimuli. What the error affects is realism: for P3 and MMN, part of the
+uncertainty pattern that participants judged came from the reference, not the data.
+
+**What was done.**
+
+- Paper: Limitations, "Standard error of the stimuli" (short version).
+- Supplement: section 1.10 with Table S12, one row per stimulus (SE ratio, peak region with
+  the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).
+- Script: `se_reference_check.jl` in the UnfoldMakie worktree (downloads the single trials
+  from OSF; output `figures/limitations/se_reference_check.csv`).
+
+## Checked, not limitations {#checked}
+
+These were checked on 9 Dec 2026 and are not flaws.
+
+**Latency of the maps.** The code's `timepoint` is a sample number. ERP CORE's single-trial
+files give 256 Hz and an epoch from −199.2 ms for all three patterns:
+
+| Pattern | Sample | Latency | ERP CORE recommended window | In window? |
+|---|---|---|---|---|
+| MMN | 96 | 172 ms | 125–225 ms | Yes |
+| N170 | 105 | 207 ms | 110–150 ms | No |
+| P3 | 129 | 301 ms | 300–600 ms | Yes, at the start |
+
+Windows from Kappenman et al. 2021, Table 2. The N170 latency was chosen on purpose. The
+paper names the patterns but states no latency.
+
+**Own colour scale per stimulus.** Legend numbers change from stimulus to stimulus. This
+shows each pattern at full contrast, and Task 1 asked only about the shape of the pattern.
+It was not described in the paper; it now is ([F34](fixed.md#f34)).
+
+**Wider ranges of the CI map (±9.7 µV) and the HOP (±10.9 µV).** Both are read by comparing
+their maps or frames, which needs one scale for all of them, with zero in the middle. The
+wider range is needed, or the mean + SE map would be capped.
+
+**Different ranges between designs.** Each trial showed one design on its own page, so
+participants never compared designs side by side. Only readers of Figure 1 see the
+difference.
+
+**Capping beyond the 1st and 99th percentiles.** Affects only the most extreme parts of a
+map.

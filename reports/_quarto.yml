@@ -45,7 +45,7 @@ website:
           - href: addressed.md
             text: "Addressed (3)"
           - href: fixed.md
-            text: "Fixed (32)"
+            text: "Fixed (34)"
       - section: "Literature"
         contents:
           - href: manuscript-citations-audit.md

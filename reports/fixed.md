@@ -5,6 +5,8 @@ subtitle: "Resolved issues and how they were resolved"
 
 | | Issue | Area | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [F34. Colour scale of the stimuli was not described](#f34) | Stimuli, manuscript | 9 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [F33. MMN standard error computed as se1 − se2](#f33) | Stimuli code | 30 Nov 2026 |
 | [High]{.badge .sev-high} | [F32. Task 2 random-effects structure](#f32) | Task 2, manuscript | 26 Nov 2026 |
 | [Moderate]{.badge .sev-moderate} | [F31. Feedback codes were linked by row position](#f31) | Feedback, data | 24 Nov 2026 |
 | [Low]{.badge .sev-low} | [F30. Cache and duplicate-filter hazards](#f30) | Ratings, Task 2 | 24 Nov 2026 |
@@ -41,6 +43,45 @@ subtitle: "Resolved issues and how they were resolved"
 : {.findings-table}
 
 Dates are when the fix was committed (from Git history).
+
+## F34. Colour scale of the stimuli was not described {#f34}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Area:** Stimuli, manuscript
+:::
+
+**Problem.** Every stimulus had its own colour scale, so the legend numbers changed from
+stimulus to stimulus, and in Task 1 the target and the two alternatives had different
+scales. The paper did not say how the scales were set or why. See
+[Limitations → Checked, not limitations](limitations.md#checked).
+
+**Resolution (9 Dec 2026).** A paragraph at the end of Methods, Stimuli, gives each choice
+with its reason:
+
+- own scale per stimulus, to show each pattern at full contrast;
+- voltage scale symmetric around zero, because a diverging map shows the sign by hue and
+  needs zero at its centre (Kovesi 2015); this follows Wilke's advice for diverging scales
+  (ch. 4, p. 30) and is EEGLAB's default (Delorme & Makeig 2004, added to refs.bib);
+- limits at the 1st and 99th percentiles, so a single extreme electrode does not compress
+  the scale; SE scale from the smallest to the largest SE;
+- in Task 1 the scales differed, but the task asked only about the shape of the pattern.
+
+Wilke is cited for the advice, not for "common practice", which his text does not say.
+Commits 0e59fab, a4f754e.
+
+## F33. MMN standard error computed as se1 − se2 {#f33}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Area:** Stimuli code
+:::
+
+**Problem.** The MMN pattern is a difference wave (deviant − standard). Its SE was computed
+as the difference of the two conditions' SEs, se1 − se2, instead of √(se1² + se2²). The SE
+was therefore far too small: correct SE 1.55–2.21 times the SE shown.
+
+**Resolution (30 Nov 2026).** `stimuli_data.jl` now uses √(se1² + se2²) (UnfoldMakie
+0c52b3e). The survey stimuli were made before the fix and keep the error, so it is reported
+as a limitation: [Limitations → Standard error of the stimuli](limitations.md#se-of-stimuli).
 
 ## F32. Task 2 random-effects structure {#f32}
 
