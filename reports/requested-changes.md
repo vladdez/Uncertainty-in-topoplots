@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)](#r14) | Paper Figure 1 | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R13. Figure 1 (paper teaser): "Mean" label on the top map in (e)](#r13) | Paper Figure 1 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R12. Participant figure (paper Figure 2c): Brainstorm logo on white](#r12) | Sample, paper Figure 2 | 8 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R11. Figure 1 (paper teaser): larger maps in (e)](#r11) | Paper Figure 1 | 4 Dec 2026 |
@@ -25,6 +26,39 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c) {#r14}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Figure:** paper Figure 1 (`make_figure1.jl`, UnfoldMakie) · **Changed:** 9 Dec 2026
+:::
+
+**Request.** In (b) Bivariate corners and (c) Bivariate range, the legend labels and the map
+colours used two different voltage ranges. The labels (−7.6 / 0.0 / 7.6 µV) follow the
+symmetric rule of the scalar maps: ± the larger absolute value of the 1st and 99th
+percentiles of the electrode voltages. The colours used the 0.5–99.5% range of the voltages
+instead, which is not symmetric (about −5.9 to +7.7 µV in this example). Every colour column
+was therefore shifted towards positive values: the column labelled 0.0 held −0.5 to +2.3 µV,
+and the column labelled −7.6 held everything below −3.2 µV.
+
+**Change.** The bivariate colours now use the same symmetric range as their legend, so 0 µV
+is the centre of the middle column, as in (a) and (d). Code: `normalize_bivariate`
+(`overrider_bivariate.jl`) uses a fixed range when one is passed, and
+`plot_bivariate_corner!` / `plot_bivariate_range!` (`individual_uncert.jl`) pass their
+legend's range. This is the default for every future bivariate plot. In Figure 1 only (b)
+and (c) change; (a) and (d)–(f) are pixel-identical. The strongest negatives now fall in the
+second column, as in (a), whose voltage map does not reach its darkest blue either; the
+hatched "not in map" cells move slightly.
+
+**For the paper.** Participants saw the shifted colours, so Figure 1 now differs from the
+stimuli in (b) and (c) (decided on 9 Dec 2026). The offset in the stimuli belongs in
+Methods or Limitations.
+
+::: {layout-ncol=2}
+![Before](img/figure1-09dec-bivariate-before.png){fig-alt="Figure 1 before: bivariate colours in (b) and (c) on the 0.5–99.5% voltage range, shifted against the legend"}
+
+![After](img/figure1-09dec-bivariate-after.png){fig-alt="Figure 1 after: bivariate colours in (b) and (c) on the symmetric legend range"}
+:::
 
 ## R13. Figure 1 (paper teaser): "Mean" label on the top map in (e) {#r13}
 
