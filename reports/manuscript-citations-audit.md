@@ -1,6 +1,6 @@
 ---
 title: "Manuscript citation audit"
-subtitle: "What the cited sources do not fully support, open findings first"
+subtitle: "What the cited sources do not fully support, not fixed first"
 ---
 
 ::: {.callout-note}
@@ -23,9 +23,9 @@ marked *Not verifiable* rather than filled in.
 
 ## Overview
 
-27 findings are open: 17 citation claims and 10 bibliography entries. Fixed findings are on [Fixed citations](fixed-citations.md). The column *Paper text now* compares each quoted claim with the current `journal.typ` and `supplement.typ`: where the text has changed since the audit (17 Nov 2026), the finding may already be resolved.
+27 findings are not fixed: 17 citation claims and 10 bibliography entries. Fixed findings are on [Fixed citations](fixed-citations.md). The column *Paper text now* compares each quoted claim with the current `journal.typ` and `supplement.typ`: where the text has changed since the audit (17 Nov 2026), the finding may already be resolved.
 
-| Verdict | What it means | Audited | Fixed | Open |
+| Verdict | What it means | Audited | Fixed | Not fixed |
 |---|---|---|---|---|
 | Not supported | The source does not say this. | 6 | 6 | 0 |
 | Misattributed | The claim may be right, but the cited source does not say it. | 1 | 1 | 0 |
@@ -37,7 +37,7 @@ marked *Not verifiable* rather than filled in.
 
 : {.findings-table}
 
-## Open findings
+## Not fixed
 
 ### Overstated (1) {#overstated}
 

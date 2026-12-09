@@ -48,7 +48,7 @@ website:
       - section: "Literature"
         contents:
           - href: manuscript-citations-audit.md
-            text: "Manuscript citations (27 open)"
+            text: "Manuscript citations (27 not fixed)"
           - href: fixed-citations.md
             text: "Fixed citations (35)"
       - section: "Visualization"
