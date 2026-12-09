@@ -56,11 +56,9 @@ Neither bivariate design differed significantly from the basic topoplot in Task 
 Task 2, but the offset may have added to the difficulty participants reported in matching
 colours to the legend, and to the lower ratings of these designs.
 
-::: {layout-ncol=2}
-![Figure 1 before: bivariate colours on the 0.5–99.5% voltage range.](img/figure1-09dec-bivariate-before.png){fig-alt="Paper Figure 1 before the fix, with the bivariate panels coloured on the data range."}
+![Before: Figure 1 (b) and (c), colours on the 0.5–99.5% voltage range, as in the stimuli.](img/figure1-09dec-bivariate-bc-before.png){fig-alt="Figure 1 panels (b) Bivariate corners and (c) Bivariate range before the fix, coloured on the data range."}
 
-![Figure 1 after: bivariate colours on the symmetric legend range; only (b) and (c) change.](img/figure1-09dec-bivariate-after.png){fig-alt="Paper Figure 1 after the fix, with the bivariate panels coloured on the symmetric legend range."}
-:::
+![After: colours on the symmetric legend range.](img/figure1-09dec-bivariate-bc-after.png){fig-alt="Figure 1 panels (b) Bivariate corners and (c) Bivariate range after the fix, coloured on the symmetric legend range."}
 
 <details>
 <summary>Offset for every stimulus</summary>
@@ -153,8 +151,11 @@ also varied about twice as much as the bootstrap. This concerns every design tha
 SE, not only the HOP; it is now checked for all 30 stimuli and reported in the paper (see
 [Standard error of the stimuli](#se-of-stimuli)).
 
+![SE of the Figure 1 stimulus (P3, subject 8, 27 trials), on one colour scale. Left: the SE participants saw, in ERP CORE's reference (2.0–4.4 µV). Right: the SE recomputed from the same trials after average referencing each trial (0.9–3.6 µV), the reference of the voltage maps. Median ratio right / left: 0.47 (0.29–0.98).](img/limitations-se-reference-maps.png){fig-alt="Two topoplots of the standard error on one viridis scale from 0 to 4.4 µV. Left, the SE shown in the survey: mostly green to yellow, highest at the front and at the right back. Right, the SE after average referencing: mostly dark blue, about half as large, with only the right back spot still high."}
+
 **What was done.** The paper reports the patches (Limitations, "HOP outcomes"). Script:
-`hop_bootstrap_comparison.jl` in the UnfoldMakie worktree (downloads the trials from OSF).
+`hop_bootstrap_comparison.jl` in the UnfoldMakie worktree (downloads the trials from OSF);
+the SE maps: `se_reference_maps.jl`, next to it.
 
 ## Marker scale
 
@@ -163,7 +164,14 @@ smallest to its largest SE. The same ring size could therefore stand for differe
 different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies
 2.1-fold, but the largest ring is four times as wide as the smallest.
 
-**What was done.** Reported in the paper.
+The code sets the ring diameter to 10 + 30 × (SE − min) / (max − min) pixels and its line
+width to a quarter of the diameter. The smallest SE of every map therefore gets a 10-pixel
+ring and the largest a 40-pixel ring, whatever the two SEs are, and the line thickens with
+the ring. A ring proportional to SE would grow only as much as the SE does:
+
+![Ring sizes for the five SEs of the Figure 1 legend (2.0–4.4 µV, the stimulus's smallest and largest SE are 2.04 and 4.36 µV). Top: as in the stimuli. Bottom: diameter proportional to SE with a fixed line width, same largest ring.](img/limitations-marker-scale.png){fig-alt="Two rows of five black rings above the SE values 2.0, 2.6, 3.2, 3.8 and 4.4 µV. Top row, as in the stimuli: the rings grow from very small with a thin line to four times as wide with a very thick line. Bottom row, proportional to SE: the rings grow about twofold and keep the same thin line."}
+
+**What was done.** Reported in the paper. Illustration: `scripts/audit_marker_scale.py`.
 
 ## Standard error of the stimuli {#se-of-stimuli}
 
@@ -173,8 +181,8 @@ all 33 sites for N170, and the average of P9 and P10 for P3 and MMN (Kappenman e
 p. 4). Our code re-referenced only the mean (`rereferencing.jl`). Average referencing
 removes the noise that all electrodes share, so the SE of average-referenced voltages is
 smaller. For MMN, the SE of the difference wave (deviant − standard) was also computed as
-se1 − se2 instead of √(se1² + se2²). The code is fixed ([F33](fixed.md#f33)); the stimuli
-keep both errors.
+se1 − se2 instead of √(se1² + se2²). The plotting code was corrected on 30 Nov 2026
+(UnfoldMakie 0c52b3e), but the survey stimuli were made before and keep both errors.
 
 Every use of the SE is affected:
 
@@ -235,7 +243,7 @@ paper names the patterns but states no latency.
 
 **Own colour scale per stimulus.** Legend numbers change from stimulus to stimulus. This
 shows each pattern at full contrast, and Task 1 asked only about the shape of the pattern.
-It was not described in the paper; it now is ([F34](fixed.md#f34)).
+It was not described in the paper; it now is ([F33](fixed.md#f33)).
 
 **Wider ranges of the CI map (±9.7 µV) and the HOP (±10.9 µV).** Both are read by comparing
 their maps or frames, which needs one scale for all of them, with zero in the middle. The

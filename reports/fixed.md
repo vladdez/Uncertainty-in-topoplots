@@ -5,8 +5,7 @@ subtitle: "Resolved issues and how they were resolved"
 
 | | Issue | Area | Fixed on |
 |--|------------------|----|----|
-| [Low]{.badge .sev-low} | [F34. Colour scale of the stimuli was not described](#f34) | Stimuli, manuscript | 9 Dec 2026 |
-| [Moderate]{.badge .sev-moderate} | [F33. MMN standard error computed as se1 − se2](#f33) | Stimuli code | 30 Nov 2026 |
+| [Low]{.badge .sev-low} | [F33. Colour scale of the stimuli was not described](#f33) | Stimuli, manuscript | 9 Dec 2026 |
 | [High]{.badge .sev-high} | [F32. Task 2 random-effects structure](#f32) | Task 2, manuscript | 26 Nov 2026 |
 | [Moderate]{.badge .sev-moderate} | [F31. Feedback codes were linked by row position](#f31) | Feedback, data | 24 Nov 2026 |
 | [Low]{.badge .sev-low} | [F30. Cache and duplicate-filter hazards](#f30) | Ratings, Task 2 | 24 Nov 2026 |
@@ -44,7 +43,7 @@ subtitle: "Resolved issues and how they were resolved"
 
 Dates are when the fix was committed (from Git history).
 
-## F34. Colour scale of the stimuli was not described {#f34}
+## F33. Colour scale of the stimuli was not described {#f33}
 
 ::: {.finding-meta .sev-low .status-resolved}
 **Severity:** Low · **Area:** Stimuli, manuscript
@@ -68,20 +67,6 @@ with its reason:
 
 Wilke is cited for the advice, not for "common practice", which his text does not say.
 Commits 0e59fab, a4f754e.
-
-## F33. MMN standard error computed as se1 − se2 {#f33}
-
-::: {.finding-meta .sev-moderate .status-resolved}
-**Severity:** Moderate · **Area:** Stimuli code
-:::
-
-**Problem.** The MMN pattern is a difference wave (deviant − standard). Its SE was computed
-as the difference of the two conditions' SEs, se1 − se2, instead of √(se1² + se2²). The SE
-was therefore far too small: correct SE 1.55–2.21 times the SE shown.
-
-**Resolution (30 Nov 2026).** `stimuli_data.jl` now uses √(se1² + se2²) (UnfoldMakie
-0c52b3e). The survey stimuli were made before the fix and keep the error, so it is reported
-as a limitation: [Limitations → Standard error of the stimuli](limitations.md#se-of-stimuli).
 
 ## F32. Task 2 random-effects structure {#f32}
 
