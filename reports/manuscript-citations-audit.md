@@ -13,7 +13,7 @@ and the archived PDF wherever numbers, tables, figures or garbled extraction mat
 Bibliography integrity (missing/unused keys, metadata vs. PDF) was checked for both files.
 Earlier audits were re-checked against the current text: journal Table 1
 (`claim-audits/table-1.md`), Table S2 (`claim-audits/table-2.md`) and
-[Table S3](table-s3-literature-audit.md).
+Table S3 (the October source-to-claim trail, page removed 9 Dec 2026; in git).
 
 The three high-severity manuscript findings and the two high-severity Sanyal findings
 below were re-verified directly against the PDFs (Mikheev Fig. 6, Petek Table 3,
@@ -499,7 +499,7 @@ Earlier audit: [`claim-audits/table-1.md`](../The%20Art%20of%20Uncertain%20Topop
 | Hullman: completion time as a secondary measure | **Not applied** | See C12 (Low). |
 | Sterzik: 1,756 is not per experiment; check "interview" wording | **Applied** | Per-experiment values shown; "qualitative expert feedback". |
 
-###### `reports/table-s3-literature-audit.md`
+###### Table S3 source-to-claim trail (October; page removed 9 Dec 2026)
 
 | Earlier qualification / correction | Status in current text | Note |
 |---|---|---|

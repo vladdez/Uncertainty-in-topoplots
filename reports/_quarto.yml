@@ -12,7 +12,6 @@ project:
     - index.md
     - addressed.md
     - fixed.md
-    - table-s3-literature-audit.md
     - manuscript-citations-audit.md
     - fixed-citations.md
     - figures-wilke.md
@@ -52,8 +51,6 @@ website:
             text: "Manuscript citations (27 open)"
           - href: fixed-citations.md
             text: "Fixed citations (35)"
-          - href: table-s3-literature-audit.md
-            text: "Table S3 rankings"
       - section: "Visualization"
         contents:
           - href: figures-wilke.md
