@@ -1140,6 +1140,14 @@ conclusions generalize to new stimuli only as far as these represent the topogra
 researchers encounter. Most peaks lay on the rim of the head (@sec:center-bias), which
 limits the hit rates.
 
+_Standard error of the stimuli._ The SE came from ERP CORE's averaged ERPs
+@kappenman2021erp. For P3 and MMN, it used a different reference than the voltages, and for
+MMN the SEs of the two conditions were subtracted instead of combined. The SE was therefore
+about 1.5 times too large for P3, 1.8 times too small for MMN, and correct for N170. Scoring
+is unaffected, because the answer key used the SE that participants saw, and all designs
+showed the same SE. For P3 and MMN, however, the uncertainty participants judged differed
+from that of the data.
+
 _Ratings._ The visualizations were listed in the same order in every rating item, with the
 basic topoplot last. Position effects therefore cannot be separated from differences between
 designs, and this affects the basic topoplot, the reference for all comparisons. The Task~1
