@@ -18,6 +18,7 @@ project:
     - figures-wilke.md
     - fixed-figures.md
     - requested-changes.md
+    - limitations.md
     - progress-*.md
 
 website:
@@ -61,6 +62,10 @@ website:
             text: "Fixed figures (27)"
           - href: requested-changes.md
             text: "Requested changes (14)"
+      - section: "Paper"
+        contents:
+          - href: limitations.md
+            text: "Limitations"
 
 format:
   html:
