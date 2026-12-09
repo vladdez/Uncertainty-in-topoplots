@@ -35,6 +35,8 @@ website:
       # One page per week, newest first (progress-YYYY-MM-DD.md, date = end of week).
       - section: "Weekly progress"
         contents:
+          - href: progress-2026-12-10.md
+            text: "3 – 10 Dec 2026"
           - href: progress-2026-12-02.md
             text: "25 Nov – 2 Dec 2026"
       - section: "Statistical analysis"
