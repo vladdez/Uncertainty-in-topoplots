@@ -1154,6 +1154,15 @@ ring size could therefore stand for different SEs in different stimuli. The scal
 exaggerated differences: in Figure~1d, SE varies 2.1-fold, but the largest ring is four
 times as wide as the smallest.
 
+_Bivariate color range._ In the two bivariate designs, the map colors spanned the 0.5--99.5%
+range of each stimulus's voltages, while the legend labels assumed a range symmetric around
+zero. Across the #nc.n_stimuli stimuli, the colors were shifted against their labels by a
+median of 0.3 color columns (maximum 0.6); in 7 stimuli, 0 µV fell outside the column
+labeled 0.0. Figure~1 shows the corrected colors. Neither bivariate design differed
+significantly from the basic topoplot in Task~1 or Task~2, but the offset may have added to
+the difficulty participants reported in matching colors to the legend, and to the lower
+ratings of these designs.
+
 _Feedback coding._ The comments were coded with language-model assistance and checked
 against the coding rules, but not yet coded by a second human coder. We therefore report no
 agreement statistic.
