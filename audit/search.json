@@ -37,7 +37,7 @@
     "href": "progress-2026-12-10.html#supplement-supplement.typ",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Supplement (supplement.typ)",
-    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S14); standard error of the stimuli, recomputed from single trials (Table S13).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.\nNew Table S4: participants of the formative interviews (coarse: group, broad field, years in bands, software), cited in §3.\nFigure S1: one mark only, the count as bars, question → answers → dots → bars (R15). Figure S4: “exact hits”, smaller gaps, the caption says a red dot is not a significant difference (R16).\nFigure S1, labels (10 Dec): each row reads as one sentence, from the question on the left to the answer (“Uncertainty is…” “Spread around an estimate”). The labels are display labels only; the codebook keeps its names (R17).\nFigure S1, interview coding (10 Dec): two changes to the coded units.\n\nR9’s hierarchical bootstrap moved from Levels of variability to Spread and precision; Levels of variability (n = 2) leaves the figure.\nUncertainty on other EEG plots is now coded as always (4), inconsistently (2) or never shown (2), so R1 no longer appears both as “shown” and “not shown” (R18).\n\nFigure S1, Q10 (10 Dec): “Uncertainty on topoplots is helpful…” shows the reasons only (robustness 5, scientific norms 3, clinical decisions 2); the caption gives the 8 of 9 who said yes (R19). The 2-participant rows on other EEG plots and on clinical decisions are the only exceptions to the n ≥ 3 rule.",
+    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S14); standard error of the stimuli, recomputed from single trials (Table S13).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.\nNew Table S4: participants of the formative interviews (coarse: group, broad field, years in bands, software), cited in §3.\nFigure S1: one mark only, the count as bars, question → answers → dots → bars (R15). Figure S4: “exact hits”, smaller gaps, the caption says a red dot is not a significant difference (R16).\nFigure S1, labels and coding (10 Dec, in progress): rows read as sentences, and some interview units were recoded (R17).",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -59,7 +59,7 @@
     "href": "progress-2026-12-10.html#analysis-site-and-audit",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Analysis site and audit",
-    "text": "Analysis site and audit\n\nAudit: new Limitations page with illustrations (bivariate before and after, marker scale, HOP outcomes vs a bootstrap from single trials); fixes F33–F44 and V19–V26; the citation page is grouped by verdict, not fixed first; Requested changes R7–R19.\nRemoved: the separate “Table S3 rankings” page. Part C of the manuscript citation audit re-checked all its rows.",
+    "text": "Analysis site and audit\n\nAudit: new Limitations page with illustrations (bivariate before and after, marker scale, HOP outcomes vs a bootstrap from single trials); fixes F33–F44 and V19–V26; the citation page is grouped by verdict, not fixed first; Requested changes R7–R17.\nRemoved: the separate “Table S3 rankings” page. Part C of the manuscript citation audit re-checked all its rows.",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -70,7 +70,7 @@
     "href": "progress-2026-12-10.html#questions",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Questions",
-    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nCenter bias (§6.3): use the center-bias literature note?\n\nDecided this week: the interview transcripts are not published; they are stored on the lab server only. The different color ranges of the Figure 1 panels stay out of the caption (Methods already says each stimulus had its own scale). Figure S1 shows one mark only: a dot for every mention. Figure S1 labels read as sentences; R6 counts as “always shown” and R8 as “shown inconsistently” (10 Dec).",
+    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nCenter bias (§6.3): use the center-bias literature note?\n\nDecided this week:\n\nThe interview transcripts are not published; they are stored on the lab server only.\nThe different color ranges of the Figure 1 panels stay out of the caption (Methods already says each stimulus had its own scale).\nFigure S1 shows one mark only: a dot for every mention.\nFigure S1 labels read as sentences; R6 counts as “always shown” and R8 as “shown inconsistently” (10 Dec).",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -1624,40 +1624,18 @@
     "text": "Changes you asked for while the figures were reviewed. They have no V number because the Wilke review did not list them; review findings that were fixed are on Fixed figures. Newest first; each entry shows the figure before and after.",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
-    ]
-  },
-  {
-    "objectID": "requested-changes.html#r19",
-    "href": "requested-changes.html#r19",
-    "title": "Requested changes",
-    "section": "R19. Figure S1 (interview codes): “Uncertainty on topoplots is helpful…” with its reasons only",
-    "text": "R19. Figure S1 (interview codes): “Uncertainty on topoplots is helpful…” with its reasons only\n\nFigure: supplement Figure S1 (pages/interviews.qmd, interview_figure_keep, interview_figure_drop; labels in data/interviews/interview_figure_labels.csv) · Changed: 10 Dec 2026\n\nRequest. “Uncertainty on topoplots would… Help” did not say what it would help with, and R5 and R8 had no visible answer. Make the stem “Uncertainty on topoplots is helpful…” with the reasons as rows, and add the clinicians’ reason.\nChange. The plain yes to Q10 (8 of 9) is left out of the figure; the caption gives the number instead. The rows are now the reasons: To show robustness (5), To meet scientific norms (3) and To support clinical decisions (R4, R5; kept below 3, like the answers on other EEG plots). R8’s only answer to Q10 is a caveat (“it makes things more complex”, n = 1) and stays out. The sensitivity checks on the interviews page leave out the plain yes as well. Also in this round: Do not know how is labelled “Researchers do not know a good way to show it”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
-    "crumbs": [
-      "Visualization",
-      "Requested changes (16)"
-    ]
-  },
-  {
-    "objectID": "requested-changes.html#r18",
-    "href": "requested-changes.html#r18",
-    "title": "Requested changes",
-    "section": "R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown",
-    "text": "R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown\n\nFigure: supplement Figure S1 (pages/interviews.qmd, interview_figure_keep; codes in data/interviews/interview_codebook.csv) · Changed: 10 Dec 2026\n\nRequest. R1 had a dot in both “Shown” and “Not shown, or not consistently”: the two codes overlapped, since both allowed “sometimes”. Code the answers as always, inconsistently or never shown, and show all three rows even below three participants.\nChange. The two codes of Uncertainty on other plots are replaced by three in the codebook and the coded units: Always shown (R2, R6, R7, R9), Shown inconsistently (R1, R8) and Never shown (R3, R4). R6 (“Yes, of course”) and R8 (“for some types of plots it’s easier than for others”) were assigned by you. Each participant now has one answer. Figure S1 keeps all three rows as the one exception to the n ≥ 3 rule, and its caption says so.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
-    "crumbs": [
-      "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
     "objectID": "requested-changes.html#r17",
     "href": "requested-changes.html#r17",
     "title": "Requested changes",
-    "section": "R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded",
-    "text": "R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded\n\nFigure: supplement Figure S1 (pages/interviews.qmd, make_interview_code_matrix; labels in data/interviews/interview_figure_labels.csv) · Changed: 10 Dec 2026\n\nRequest. Several code labels were unclear (“Individual data”, “Levels of variability”), and the category names did not lead into the codes. Word each category as the start of a sentence that its codes complete, for example “Uncertainty is…” “Spread around an estimate”.\nChange. Figure S1, its tab on the interviews page and the sensitivity table use display labels; the codebook and the coded units keep their names. One unit was recoded: R9’s hierarchical sampling of participants and trials is a bootstrap interval method, so it moved from Levels of variability to Spread and precision. Levels of variability is left with R4 and R5 (n = 2) and drops out of the figure; Spread and precision stays at 7, since R9 was already counted.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "section": "R17. Figure S1 (interview codes): labels as sentences, interview units recoded",
+    "text": "R17. Figure S1 (interview codes): labels as sentences, interview units recoded\n\nFigure: supplement Figure S1 (pages/interviews.qmd; labels in data/interviews/interview_figure_labels.csv, codes in data/interviews/interview_codebook.csv) · Changed: 10 Dec 2026 · Not finished: the final version will be shown here when it is done.\n\nRequest. Several labels were unclear (“Individual data”, “Levels of variability”), R1 appeared both as “shown” and “not shown”, and “Uncertainty on topoplots would… Help” did not say what it would help with.\nChange so far.\n\nEach row reads as one sentence: the category is the start (“Uncertainty is…”), the code completes it (“Spread around an estimate”). These are display labels only; the codebook keeps its names.\nR9’s hierarchical bootstrap moved from Levels of variability to Spread and precision; Levels of variability (n = 2) leaves the figure.\nUncertainty on other EEG plots is coded as Always shown (4), Shown inconsistently (2) or Never shown (2), so each participant has one answer.\n“Uncertainty on topoplots is helpful…” shows the reasons only: robustness (5), scientific norms (3), clinical decisions (2). The caption gives the 8 of 9 who said yes.\nThe two 2-participant rows are the only exceptions to the n ≥ 3 rule.\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1668,7 +1646,7 @@
     "text": "R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark\n\nFigure: supplement Figure S4 (pages/task2.qmd, make_task2_peak_ppc_figure) · Changed: 9 Dec 2026\n\nRequest. “Exact-peak responses” was unclear; the gaps above and below the legend were too big; the “//” mark in the lower-left corner looked strange.\nChange. The panel title, the supplement text and the caption say “exact hits” (clicks on the region with the true peak), the term of the paper. The caption adds that a red dot lies outside the simulated interval, so the model does not reproduce that value; it is not a significant difference. The legend sits right under the axis labels, without a bottom margin, and the figure is 2.6 instead of 2.9 in high. The left “//” mark is gone; the one at the right end of the share axis stays.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1679,7 +1657,7 @@
     "text": "R15. Figure S1 (interview codes): one mark, count bars, question first\n\nFigure: supplement Figure S1 (pages/interviews.qmd, make_interview_code_matrix) · Changed: 9 Dec 2026\n\nRequest. Remove the legend and the three kinds of mark (filled dot: mentioned spontaneously; open dot: after a prompt; cross: rejected reason). All dots black.\nChange. In the print figure every counted mention is a black dot, prompted or not. The crosses are left out: rejected reasons were never counted, so the dots in a row now add up to the number after the code. The caption was shortened to match. The count moved from the end of each code label to a bar column right of the dots, with the number at the end of each bar, and the figure reads from left to right: question (category), answers (codes), dots, bars. The interviews page shows the same figure as its first tab (“As in the supplement”); the other tabs keep the three marks.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1690,7 +1668,7 @@
     "text": "R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 9 Dec 2026\n\nRequest. In (b) Bivariate corners and (c) Bivariate range, the legend labels and the map colours used two different voltage ranges. The labels (−7.6 / 0.0 / 7.6 µV) follow the symmetric rule of the scalar maps: ± the larger absolute value of the 1st and 99th percentiles of the electrode voltages. The colours used the 0.5–99.5% range of the voltages instead, which is not symmetric (about −5.9 to +7.7 µV in this example). Every colour column was therefore shifted towards positive values: the column labelled 0.0 held −0.5 to +2.3 µV, and the column labelled −7.6 held everything below −3.2 µV.\nChange. The bivariate colours now use the same symmetric range as their legend, so 0 µV is the centre of the middle column, as in (a) and (d). Code: normalize_bivariate (overrider_bivariate.jl) uses a fixed range when one is passed, and plot_bivariate_corner! / plot_bivariate_range! (individual_uncert.jl) pass their legend’s range. This is the default for every future bivariate plot. In Figure 1 only (b) and (c) change; (a) and (d)–(f) are pixel-identical. The strongest negatives now fall in the second column, as in (a), whose voltage map does not reach its darkest blue either; the hatched “not in map” cells move slightly.\nFor the paper. Participants saw the shifted colours, so Figure 1 now differs from the stimuli in (b) and (c) (decided on 9 Dec 2026). The offset in the stimuli belongs in Methods or Limitations.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1701,7 +1679,7 @@
     "text": "R13. Figure 1 (paper teaser): “Mean” label on the top map in (e)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 8 Dec 2026\n\nRequest. The top map in (e) had no label saying it is the mean, while the two lower maps are labelled “Mean − Std Error” and “Mean + Std Error” (from the Wilke check of Figure 1). Change. A “Mean” label under the top map, in the font, size and colour of the lower maps’ labels and at the same distance from its head. It sits in the free space between the two lower heads, so no panel moves and the figure keeps its size (504 × 195 pt). The small Design Space maps hide it. Figure 1 only; the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1712,7 +1690,7 @@
     "text": "R12. Participant figure (paper Figure 2c): Brainstorm logo on white\n\nFigure: compact participant figure, paper Figure 2c (pages/sample.qmd) · Changed: 8 Dec 2026\n\nRequest. Keep the yellow Brainstorm lettering but make its background white. Change. New logo file figures/icons/software_logos/brainstorm_text_white.png: the splash screen’s dark blue replaced by white, the lettering unchanged (its anti-aliased edges un-mixed from the blue, so no blue fringe remains). The original brainstorm_text.png is kept. The lettering is paler on white than on blue.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1723,7 +1701,7 @@
     "text": "R11. Figure 1 (paper teaser): larger maps in (e)\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The three maps of the confidence interval plot in (e) were small next to the other panels; make them slightly larger without the heads colliding or sitting too close. Change. The (e) maps have a fixed size, and the heads are 37.2 pt wide instead of 32.6 pt (14% larger). The heads do not touch: 10 pt between the top head and each lower head (was 13.8 pt), 39.5 pt between the two lower heads, so their labels keep their room. The figure is 3 pt taller (195 pt); the paper still has 11 pages. Figure 1 only; the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1734,7 +1712,7 @@
     "text": "R10. Figure 1 (paper teaser): thinner head outlines and contour lines\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 4 Dec 2026\n\nRequest. The lines in Figure 1 were too thick (all of them except the marker rings). Change. Head outlines, ears and noses (all twelve heads) from 0.84 pt to 0.5 pt; contour lines in (b), (c), (e) and (f) from 0.28 pt to 0.2 pt. The marker rings in (d) keep their widths, which show the standard error, as do the hatching, the bivariate legend grid and the frames in (f). Figure 1 only (f1_thin_lines!); the stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1745,7 +1723,7 @@
     "text": "R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines\n\nFigure: paper Figure 3b (figures/print/example_task2_panel.pdf, journal.typ) · Changed: 4 Dec 2026\n\nRequest. Figure 3b showed the response grid with one region greyed out, but nothing showed that participants answer by clicking a region; (b) left a large white space under it; the grid stood far from the maps; and the grid looked low-resolution. Change.\n\nA mouse pointer (white arrow with a black outline, about 11 pt tall in the paper) is drawn on the panel, its tip on the selected grey region.\nThe two panels’ widths follow their shapes (columns 1.676 : 2.167 instead of 1 : 1), so both are equally tall and (b) has no white space under it; (b) is about 20% larger.\nThe grid was moved left: 4 pt from the colour bar label instead of 13 pt.\nThe grid was vector all along, but its lines were hairlines (borders 0.16 pt in the paper), which viewers draw jagged and print nearly invisible. Borders are now about 0.4 pt and the head outline about 0.6 pt.\n\nAll are edits of the cropped panel PDF (vector; the maps keep their resolution). The survey screenshot has none of them, so re-cutting the panel from the screenshot undoes them (noted in a comment above the figure in journal.typ).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1756,7 +1734,7 @@
     "text": "R8. Figure 1 (paper teaser): hatching key, minus signs, legend text\n\nFigure: paper Figure 1 (make_figure1.jl, individual_uncert.jl, UnfoldMakie) · Changed: 3 Dec 2026\n\nRequest. In (b) and (c), some legend cells were hatched, but nothing said what the hatching means. Negative numbers used a hyphen (-7.6) instead of a minus sign; the “Std Error” and “Voltage [µV]” titles of the (b)/(c) legends were 7 pt, the other titles 8 pt; in the (d) size legend, “4.4” touched its ring. Change. A key above the (b) and (c) legends: one hatched cell labeled “not in map” (the hatched color combinations do not occur anywhere on the map). Real minus signs (−) in all tick labels and in “Mean − Std Error”. The (b)/(c) legend titles are 8 pt. Each row of the (d) size legend is now as wide as the largest ring, so every value sits clear of its own ring. These are options for Figure 1 only; the study stimuli are unchanged.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1767,7 +1745,7 @@
     "text": "R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie; figures/compose/figure1.typ) · Changed: 2 Dec 2026\n\nRequest. The Makie layout left an empty strip at the bottom and empty space right of (c); (f) showed a single frame of the hypothetical outcome plot labeled “Std Error”; the panel titles did not match the design names in the text. Change. Julia now draws the six panels without labels and writes each panel’s box; scripts/compose-figure1.ps1 assembles them in Typst on the 504 pt page with the labels (panels centered in their columns, no empty strip). Panel titles use the paper’s names (Adjacent plots, Uncertainty markers, Confidence interval plot, Hypothetical outcome plot). (f) shows a stack of three numbered frames with player controls, labeled “Selected frames”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nOriginal vs now. The first version in git (22 Oct 2026, d906640, the same image as R1’s first “before”) next to the current figure. Between them: Lato at the print width, labels and map sizes (R1, 24–25 Nov), (a)–(f) part labels and matching SE labels (1 Dec), this entry, and the hatching key and typography (R8, 3 Dec).\n\n\n\n\n\n\nOriginal (22 Oct 2026)\n\n\n\n\n\n\n\nNow (3 Dec 2026)",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1778,7 +1756,7 @@
     "text": "R6. Compact participant figure: own axis range per panel\n\nFigure: compact participant figure (Sample, Figures page, print PDF) · Changed: 25 Nov 2026\n\nRequest. The country panel wasted most of its width on a 0–100% axis (largest bar 24%). Change. Country (B) now ends at 40% and software (C) at 75% (largest bar 63%); panel A keeps 0–100%. The panels answer different questions (country sums to 100%, software allows several answers), so a shared axis gave no comparison worth the space. The caption states the two ranges. Also applies to the text-label tab.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1789,7 +1767,7 @@
     "text": "R1. Figure 1 (paper teaser): Lato, print width, labels, map size\n\nFigure: paper Figure 1 (make_figure1.jl, UnfoldMakie) · Changed: 24–25 Nov 2026 · Three passes, newest first\n\nThird pass (25 Nov 2026): the second pass made room for the lifted labels by adding vertical space, which shrank the maps in row 2 (D and F) and pushed the three heads in E into each other. The original spacing is back, so the maps have their original size and E its original spacing. The labels now take no layout space: row 1’s labels sit in the top margin, row 2’s in the empty band below row 1’s colour bars, still on one line per row and clear of the noses and electrode markers.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nSecond pass (25 Nov 2026): panel labels on one line per row (anchored to the top of each panel’s slot) and lifted clear of the topoplots (“A. Adjacent” no longer touches the nose, “D. Marker size change” clears the electrode markers); more space between the marker legend and the head and between each value and the next marker; standard-error values with one decimal (2.0 … 4.4) in the legend and on the colour bar, whose 4.4 end tick was missing.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\nFirst pass (24 Nov 2026): regenerated in Lato at the print width (504 pt, 7–9 pt text) by a separate driver, make_figure1.jl, from the same data (P3, subject 8, 129 ms, condition 1; checked against all four colour bars of the old figure).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1800,7 +1778,7 @@
     "text": "R2. Hit/miss key legends cut off\n\nFigure: hit/miss print PDFs (Makie) · Changed: 24 Nov 2026\n\nHit/miss key legends (Makie print PDFs): the “Share of responses” labels were cut off at the bottom; now complete.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1811,7 +1789,7 @@
     "text": "R3. Compact participant figure as the main figure\n\nFigure: compact participant figure (Sample, Figures page) · Changed: 24 Nov 2026\n\nCompact participant figure: print PDF at full width; now the main participant figure on the Figures page.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1822,7 +1800,7 @@
     "text": "R4. Feedback figures: line spacing in axis labels\n\nFigure: feedback intensity figures · Changed: 24 Nov 2026\n\nFeedback figures: two-line axis labels with normal line spacing (showtext drew the gap about 1.9 times too wide).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
@@ -1833,7 +1811,7 @@
     "text": "R5. Proportional-odds figure: text sizes and Lato\n\nFigure: proportional-odds figure (Subjective) · Changed: 24 Nov 2026\n\nProportional-odds figure (Subjective page): text rebalanced for the display size, Lato via plot_theme().\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Requested changes (16)"
+      "Requested changes (17)"
     ]
   },
   {
