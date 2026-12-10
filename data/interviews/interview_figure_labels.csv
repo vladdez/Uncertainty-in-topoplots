@@ -1,0 +1,32 @@
+Category,Code,Label
+Plots they use,,In their work they use…
+What uncertainty means to them,,Uncertainty is…
+Uncertainty on other plots,,"On their EEG plots, uncertainty is…"
+Uncertainty on topoplots now,,"On their topoplots, uncertainty is…"
+Why it is not shown on topoplots,,Topoplots lack uncertainty because…
+What topoplots are used for,,They use topoplots for…
+Ideas for showing uncertainty on topoplots,,Uncertainty could be shown on topoplots by…
+Would uncertainty on topoplots help?,,Uncertainty on topoplots is helpful…
+Wishes for topoplots and their tools,,An ideal topoplot has…
+What uncertainty means to them,Spread and precision,Spread around an estimate
+What uncertainty means to them,Statistical evidence,Statistical significance
+What uncertainty means to them,Individual data,Variation across single participants
+What uncertainty means to them,Concept unfamiliar,Unfamiliar concept
+Uncertainty on topoplots now,No uncertainty on topoplots,Not shown
+Uncertainty on topoplots now,Significance masking or marking,Shown as significance masks or markers
+Why it is not shown on topoplots,Do not know how,Researchers do not know a good way to show it
+Why it is not shown on topoplots,Tools and defaults,Tools do not support it
+Why it is not shown on topoplots,Not expected,Nobody expects it
+Why it is not shown on topoplots,Clutter and dimensions,It adds clutter and a dimension
+Why it is not shown on topoplots,Wish to appear certain,They want to appear certain
+What topoplots are used for,Sanity check against known patterns,Sanity checks against known patterns
+What topoplots are used for,Exploration for oneself,Exploring data for themselves
+What topoplots are used for,Data quality,Checking data quality
+What topoplots are used for,ICA and artifacts,Finding ICA components and artifacts
+Ideas for showing uncertainty on topoplots,Adjacent uncertainty map,An adjacent uncertainty map
+Would uncertainty on topoplots help?,Reason: robustness and trust,To show robustness
+Would uncertainty on topoplots help?,Reason: scientific norm,To meet scientific norms
+Would uncertainty on topoplots help?,Reason: clinical decisions,To support clinical decisions
+Wishes for topoplots and their tools,Perceptual colormap,A perceptual colormap
+Wishes for topoplots and their tools,Interpolation and projection,Sound interpolation and projection
+Wishes for topoplots and their tools,Good defaults and ease,Good defaults and ease of use

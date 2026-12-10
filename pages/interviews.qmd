@@ -21,6 +21,31 @@ interview_codebook <- readr::read_csv(
   project_path("data", "interviews", "interview_codebook.csv"),
   col_types = readr::cols(.default = "c")
 )
+# Display labels for Figure S1, its tab on this page and the sensitivity table (you,
+# 10 Dec 2026): each category is the start of a sentence that its codes complete
+# ("Uncertainty is…" "Spread around an estimate"). The coding keeps the codebook names;
+# a category or code without a label keeps its codebook name.
+interview_figure_labels <- readr::read_csv(
+  project_path("data", "interviews", "interview_figure_labels.csv"),
+  col_types = readr::cols(.default = "c")
+)
+interview_category_display <- dplyr::filter(interview_figure_labels, is.na(Code))
+interview_code_display <- dplyr::filter(interview_figure_labels, !is.na(Code))
+stopifnot(
+  all(interview_category_display$Category %in% interview_codebook$Category),
+  all(paste(interview_code_display$Category, interview_code_display$Code) %in%
+        paste(interview_codebook$Category, interview_codebook$Code)),
+  !anyDuplicated(interview_codebook$Code)
+)
+display_interview_category <- function(x) {
+  x <- as.character(x)
+  dplyr::coalesce(interview_category_display$Label[match(x, interview_category_display$Category)], x)
+}
+display_interview_code <- function(x) {
+  x <- as.character(x)
+  dplyr::coalesce(interview_code_display$Label[match(x, interview_code_display$Code)], x)
+}
+
 interview_n <- nrow(interview_participants)
 interview_n_clinicians <- sum(interview_participants$Group == "Clinician")
 ```
@@ -197,15 +222,29 @@ interview_matrix_data <- interview_presence |>
     ))
   )
 
-# Codes mentioned by at least `min_n` participants (rejections not counted).
-interview_matrix_subset <- function(min_n = 0) {
-  d <- dplyr::filter(interview_matrix_data, n >= min_n)
+# Figure S1 departs from the n >= 3 rule for a few codes (you, 10 Dec 2026):
+# - kept below 3: the answers on uncertainty in other EEG plots (always, inconsistently,
+#   never shown), meaningful only together; and the clinicians' reason that uncertainty
+#   on topoplots helps clinical decisions (R4, R5);
+# - left out: the plain yes to Q10 (8 of 9). The category reads "Uncertainty on
+#   topoplots is helpful…", so its rows are the reasons; the caption gives the 8 of 9.
+interview_figure_keep <- c(
+  "Always shown", "Shown inconsistently", "Never shown", "Reason: clinical decisions"
+)
+interview_figure_drop <- "Yes, it would help"
+
+# Codes mentioned by at least `min_n` participants (rejections not counted). With
+# figure = TRUE, the exceptions of Figure S1 above apply.
+interview_matrix_subset <- function(min_n = 0, figure = FALSE) {
+  keep <- if (figure) interview_figure_keep else character()
+  drop <- if (figure) interview_figure_drop else character()
+  d <- dplyr::filter(interview_matrix_data, (n >= min_n | Code %in% keep) & !Code %in% drop)
   dplyr::mutate(d, Category = droplevels(Category), label = droplevels(label))
 }
 
 # Figure height (inches) from the number of code rows and sections.
-interview_matrix_height <- function(min_n = 0, print = FALSE) {
-  d <- interview_matrix_subset(min_n)
+interview_matrix_height <- function(min_n = 0, print = FALSE, figure = FALSE) {
+  d <- interview_matrix_subset(min_n, figure)
   if (print) {
     0.15 * nlevels(d$label) + 0.12 * nlevels(d$Category) + 0.55
   } else {
@@ -234,7 +273,7 @@ interview_matrix_sizes <- function(print = FALSE) {
 # bar column right of the dots, with the number at the end of each bar (you, 9 Dec 2026);
 # the code labels lose their number and the category names move right of the bars.
 make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print) {
-  d <- interview_matrix_subset(min_n)
+  d <- interview_matrix_subset(min_n, figure = simple)
   s <- interview_matrix_sizes(print)
   marks <- if (simple) {
     geom_point(
@@ -313,13 +352,21 @@ make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print)
       plot.margin = if (print) margin(0, 0, 0, 4) else theme_get()$plot.margin
     )
   # Reading order left to right (you, 9 Dec 2026): question (category), answers (codes),
-  # dots, bars. The category names move to the left of the code labels.
+  # dots, bars. The category names move to the left of the code labels. Both use the
+  # display labels, so each row reads as one sentence (you, 10 Dec 2026).
+  wrap_category <- function(x) vapply(
+    display_interview_category(x),
+    function(v) paste(strwrap(v, s$wrap), collapse = "\n"), character(1),
+    USE.NAMES = FALSE
+  )
   p <- p +
     facet_grid(
       Category ~ Group, scales = "free", space = "free", switch = "y",
-      labeller = labeller(Category = label_wrap_gen(s$wrap))
+      labeller = labeller(Category = wrap_category)
     ) +
-    scale_y_discrete(labels = function(x) sub("[[:space:]]+[0-9]+$", "", x)) +
+    scale_y_discrete(
+      labels = function(x) display_interview_code(sub("[[:space:]]+[0-9]+$", "", x))
+    ) +
     theme(
       strip.text.y.left = element_text(
         size = s$strip_y, angle = 0, hjust = 0, vjust = 0.5, face = "bold",
@@ -336,11 +383,11 @@ make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print)
 
 ### As in the supplement
 
-The figure in the supplement: the `r nlevels(interview_matrix_subset(3)$label)` codes that at least 3 of the 9 participants mentioned. A dot means the participant mentioned the idea, with or without a prompt; rejected reasons are not shown. The bars on the right count the participants.
+The figure in the supplement: the codes that at least 3 of the 9 participants mentioned. Two kinds of rows are kept with two participants: the answers on uncertainty in other EEG plots (always, inconsistently or never shown), which only make sense together, and the clinicians' reason that uncertainty on topoplots supports clinical decisions. The plain yes to Q10 (`r dplyr::filter(interview_code_counts, Code == "Yes, it would help")$n` of 9 found uncertainty on topoplots helpful) is left out, so that question shows only the reasons. Each row reads as one sentence, from the question on the left to the answer. A dot means the participant mentioned the idea, with or without a prompt; rejected reasons are not shown. The bars on the right count the participants.
 
 ```{r interview-code-matrix-3-simple}
 #| fig-width: 14
-#| fig-height: !expr interview_matrix_height(3)
+#| fig-height: !expr interview_matrix_height(3, figure = TRUE)
 #| out-width: 100%
 #| fig-alt: "Dot matrix of the interview codes mentioned by at least three participants (rows, grouped by category) by nine participants (columns, seven researchers and two clinicians). A black dot marks that the participant mentioned the code, with or without a prompt. A bar column on the right shows the number of participants who mentioned each code."
 make_interview_code_matrix(3, simple = TRUE)
@@ -376,7 +423,7 @@ ggsave_print(
   project_path("figures", "print", "interview_code_matrix_figure.pdf"),
   make_interview_code_matrix(3, print = TRUE),
   width = print_width[["full"]],
-  height = interview_matrix_height(3, print = TRUE)
+  height = interview_matrix_height(3, print = TRUE, figure = TRUE)
 )
 ```
 
@@ -465,7 +512,7 @@ stopifnot(
     dplyr::left_join(interview_sens, interview_code_counts, by = c("Category", "Code"))$n
   )
 )
-interview_sens_main <- dplyr::filter(interview_sens, all >= 3)
+interview_sens_main <- dplyr::filter(interview_sens, all >= 3, !Code %in% interview_figure_drop)
 interview_n_researchers <- interview_n - interview_n_clinicians
 interview_sens_kept_res <- sum(interview_sens_main$researchers >= 3)
 interview_sens_kept_spont <- sum(interview_sens_main$spontaneous_n >= 3)
@@ -475,7 +522,7 @@ interview_sens_rho <- suppressWarnings(
 interview_sens_new_res <- dplyr::filter(interview_sens, all < 3, researchers >= 3)
 ```
 
-Do the codes in Figure S1 depend on who was counted and how? The figure shows the `r nrow(interview_sens_main)` codes that at least 3 of the `r interview_n` participants mentioned.
+Do the codes in Figure S1 depend on who was counted and how? The checks cover the `r nrow(interview_sens_main)` codes of the figure that at least 3 of the `r interview_n` participants mentioned.
 
 - **Researchers only** (without the clinicians R4 and R5): `r interview_sens_kept_res` of the `r nrow(interview_sens_main)` codes are still mentioned by at least 3 of the `r interview_n_researchers` researchers.
 - **Spontaneous mentions only** (prompted mentions not counted): `r interview_sens_kept_spont` of the `r nrow(interview_sens_main)` codes keep at least 3 participants.
@@ -488,6 +535,8 @@ interview_sens_main |>
   dplyr::mutate(Category = factor(Category, levels = interview_category_levels)) |>
   dplyr::arrange(Category, dplyr::desc(all), Code) |>
   dplyr::mutate(
+    Category = display_interview_category(Category),
+    Code = display_interview_code(Code),
     researchers = ifelse(
       researchers >= 3, researchers,
       sprintf('<span style="color:#9A9A9A">%d</span>', researchers)

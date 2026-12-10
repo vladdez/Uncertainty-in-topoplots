@@ -10,6 +10,9 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R19. Figure S1 (interview codes): "Uncertainty on topoplots is helpful…" with its reasons only](#r19) | Supplement Figure S1, Interviews | 10 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown](#r18) | Supplement Figure S1, Interviews | 10 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded](#r17) | Supplement Figure S1, Interviews | 10 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark](#r16) | Supplement Figure S4, Task 2 | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R15. Figure S1 (interview codes): one mark, count bars, question first](#r15) | Supplement Figure S1, Interviews | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)](#r14) | Paper Figure 1 | 9 Dec 2026 |
@@ -28,6 +31,80 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R19. Figure S1 (interview codes): "Uncertainty on topoplots is helpful…" with its reasons only {#r19}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S1 (`pages/interviews.qmd`, `interview_figure_keep`,
+`interview_figure_drop`; labels in `data/interviews/interview_figure_labels.csv`) ·
+**Changed:** 10 Dec 2026
+:::
+
+**Request.** "Uncertainty on topoplots would… Help" did not say what it would help with,
+and R5 and R8 had no visible answer. Make the stem "Uncertainty on topoplots is helpful…"
+with the reasons as rows, and add the clinicians' reason.
+
+**Change.** The plain yes to Q10 (8 of 9) is left out of the figure; the caption gives the
+number instead. The rows are now the reasons: *To show robustness* (5), *To meet scientific
+norms* (3) and *To support clinical decisions* (R4, R5; kept below 3, like the answers on
+other EEG plots). R8's only answer to Q10 is a caveat ("it makes things more complex",
+n = 1) and stays out. The sensitivity checks on the interviews page leave out the plain yes
+as well. Also in this round: *Do not know how* is labelled "Researchers do not know a good
+way to show it".
+
+::: {layout-ncol=2}
+![Before](img/figure-s1-c8-before.png){fig-alt="Figure S1 before: under Uncertainty on topoplots would…, the rows Help, Show robustness and build trust, Meet a scientific norm"}
+
+![After](img/figure-s1-c8-after.png){fig-alt="Figure S1 after: under Uncertainty on topoplots is helpful…, the rows To show robustness, To meet scientific norms, To support clinical decisions"}
+:::
+
+## R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown {#r18}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S1 (`pages/interviews.qmd`, `interview_figure_keep`; codes in
+`data/interviews/interview_codebook.csv`) · **Changed:** 10 Dec 2026
+:::
+
+**Request.** R1 had a dot in both "Shown" and "Not shown, or not consistently": the two
+codes overlapped, since both allowed "sometimes". Code the answers as always,
+inconsistently or never shown, and show all three rows even below three participants.
+
+**Change.** The two codes of *Uncertainty on other plots* are replaced by three in the
+codebook and the coded units: *Always shown* (R2, R6, R7, R9), *Shown inconsistently* (R1,
+R8) and *Never shown* (R3, R4). R6 ("Yes, of course") and R8 ("for some types of plots it's
+easier than for others") were assigned by you. Each participant now has one answer. Figure S1
+keeps all three rows as the one exception to the n ≥ 3 rule, and its caption says so.
+
+::: {layout-ncol=2}
+![Before](img/figure-s1-c3-before.png){fig-alt="Figure S1 before: under On their EEG plots, uncertainty is…, R1 has a dot both in Shown and in Not shown"}
+
+![After](img/figure-s1-c3-after.png){fig-alt="Figure S1 after: three rows Always shown (4), Shown inconsistently (2) and Never shown (2), one dot per participant"}
+:::
+
+## R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded {#r17}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S1 (`pages/interviews.qmd`, `make_interview_code_matrix`;
+labels in `data/interviews/interview_figure_labels.csv`) · **Changed:** 10 Dec 2026
+:::
+
+**Request.** Several code labels were unclear ("Individual data", "Levels of variability"),
+and the category names did not lead into the codes. Word each category as the start of a
+sentence that its codes complete, for example "Uncertainty is…" "Spread around an
+estimate".
+
+**Change.** Figure S1, its tab on the interviews page and the sensitivity table use display
+labels; the codebook and the coded units keep their names. One unit was recoded: R9's
+hierarchical sampling of participants and trials is a bootstrap interval method, so it moved
+from *Levels of variability* to *Spread and precision*. Levels of variability is left with
+R4 and R5 (n = 2) and drops out of the figure; Spread and precision stays at 7, since R9 was
+already counted.
+
+::: {layout-ncol=2}
+![Before](img/figure-s1-labels-before.png){fig-alt="Figure S1 before: category names such as What uncertainty means to them, and codes such as Individual data and Levels of variability"}
+
+![After](img/figure-s1-labels-after.png){fig-alt="Figure S1 after: sentence stems such as Uncertainty is… on the left, completed by codes such as Spread around an estimate; Levels of variability removed"}
+:::
 
 ## R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark {#r16}
 

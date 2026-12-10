@@ -191,9 +191,11 @@
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
   caption: [Interview codes mentioned by at least three of the nine participants. Each row
-    is a code, and each column is a participant. A dot means the participant mentioned the
-    idea, with or without a prompt. The bars on the right show how many participants
-    mentioned each code.],
+    is a code and reads as one sentence, from the question on the left; each column is a
+    participant. A dot means the participant mentioned the idea, with or without a prompt.
+    The bars on the right show how many participants mentioned each code. Eight of the nine
+    found uncertainty on topoplots helpful; the figure shows their reasons. Two kinds of rows
+    have two participants: the answers on other EEG plots and the clinical reason.],
   placement: top,
   scope: "parent",
 ) <fig:interview-codes>

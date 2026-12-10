@@ -4,7 +4,7 @@
     "href": "progress-2026-12-10.html",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "",
-    "text": "Note\n\n\n\nWritten on 9 Dec 2026. The work of 10 Dec will be added tomorrow.\nIn short. Figure 1 is finished: it passed a check against Wilke’s rules, and its caption stays short. The paper now has a Limitations section with the flaws of the stimuli: the bivariate color range, color vision, marker scale, HOP transitions and outcomes, and the standard error of the stimuli. A literature search on juxtaposed vs superimposed uncertainty displays found 8 studies that test the layout. Paper and supplement are 12 pages each.",
+    "text": "Note\n\n\n\nWritten on 9 Dec 2026; the work of 10 Dec (Figure S1 labels and recoded interview units) added on 10 Dec.\nIn short. Figure 1 is finished: it passed a check against Wilke’s rules, and its caption stays short. The paper now has a Limitations section with the flaws of the stimuli: the bivariate color range, color vision, marker scale, HOP transitions and outcomes, and the standard error of the stimuli. A literature search on juxtaposed vs superimposed uncertainty displays found 8 studies that test the layout. Paper and supplement are 12 pages each.",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -37,7 +37,7 @@
     "href": "progress-2026-12-10.html#supplement-supplement.typ",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Supplement (supplement.typ)",
-    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S14); standard error of the stimuli, recomputed from single trials (Table S13).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.\nNew Table S4: participants of the formative interviews (coarse: group, broad field, years in bands, software), cited in §3.\nFigure S1: one mark only, the count as bars, question → answers → dots → bars (R15). Figure S4: “exact hits”, smaller gaps, the caption says a red dot is not a significant difference (R16).",
+    "text": "Supplement (supplement.typ)\n\nNew: HOP animation section and table (Table S14); standard error of the stimuli, recomputed from single trials (Table S13).\nTables S2/S3: Kale et al. (2019) conditions listed per experiment.\nNew Table S4: participants of the formative interviews (coarse: group, broad field, years in bands, software), cited in §3.\nFigure S1: one mark only, the count as bars, question → answers → dots → bars (R15). Figure S4: “exact hits”, smaller gaps, the caption says a red dot is not a significant difference (R16).\nFigure S1, labels (10 Dec): each row reads as one sentence, from the question on the left to the answer (“Uncertainty is…” “Spread around an estimate”). The labels are display labels only; the codebook keeps its names (R17).\nFigure S1, interview coding (10 Dec): two changes to the coded units.\n\nR9’s hierarchical bootstrap moved from Levels of variability to Spread and precision; Levels of variability (n = 2) leaves the figure.\nUncertainty on other EEG plots is now coded as always (4), inconsistently (2) or never shown (2), so R1 no longer appears both as “shown” and “not shown” (R18).\n\nFigure S1, Q10 (10 Dec): “Uncertainty on topoplots is helpful…” shows the reasons only (robustness 5, scientific norms 3, clinical decisions 2); the caption gives the 8 of 9 who said yes (R19). The 2-participant rows on other EEG plots and on clinical decisions are the only exceptions to the n ≥ 3 rule.",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -59,7 +59,7 @@
     "href": "progress-2026-12-10.html#analysis-site-and-audit",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Analysis site and audit",
-    "text": "Analysis site and audit\n\nAudit: new Limitations page with illustrations (bivariate before and after, marker scale, HOP outcomes vs a bootstrap from single trials); fixes F33–F44 and V19–V26; the citation page is grouped by verdict, not fixed first; Requested changes R7–R14.\nRemoved: the separate “Table S3 rankings” page. Part C of the manuscript citation audit re-checked all its rows.",
+    "text": "Analysis site and audit\n\nAudit: new Limitations page with illustrations (bivariate before and after, marker scale, HOP outcomes vs a bootstrap from single trials); fixes F33–F44 and V19–V26; the citation page is grouped by verdict, not fixed first; Requested changes R7–R19.\nRemoved: the separate “Table S3 rankings” page. Part C of the manuscript citation audit re-checked all its rows.",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -70,7 +70,7 @@
     "href": "progress-2026-12-10.html#questions",
     "title": "Week of 3 – 10 Dec 2026",
     "section": "Questions",
-    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nCenter bias (§6.3): use the center-bias literature note?\n\nDecided this week: the interview transcripts are not published; they are stored on the lab server only. The different color ranges of the Figure 1 panels stay out of the caption (Methods already says each stimulus had its own scale). Figure S1 shows one mark only: a dot for every mention.",
+    "text": "Questions\n\nConclusion: please read it (about 90 words).\nMissing statements: data and code availability (GitHub, OSF?) and AI disclosure.\nJuxtaposed vs superimposed: should we read Retchless 2016 and Lundström 2007? How should we use the 8 papers that do not test the layout, and which papers go into the paper?\nStructured review for Tables S2/S3: please confirm the selection criteria C1–C5 and the coding axes A1–A6.\nUnfoldMakie figures: which go into the paper and which into the supplement?\nCenter bias (§6.3): use the center-bias literature note?\n\nDecided this week: the interview transcripts are not published; they are stored on the lab server only. The different color ranges of the Figure 1 panels stay out of the caption (Methods already says each stimulus had its own scale). Figure S1 shows one mark only: a dot for every mention. Figure S1 labels read as sentences; R6 counts as “always shown” and R8 as “shown inconsistently” (10 Dec).",
     "crumbs": [
       "Weekly progress",
       "3 – 10 Dec 2026"
@@ -1622,6 +1622,39 @@
     "title": "Requested changes",
     "section": "",
     "text": "Changes you asked for while the figures were reviewed. They have no V number because the Wilke review did not list them; review findings that were fixed are on Fixed figures. Newest first; each entry shows the figure before and after.",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (16)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r19",
+    "href": "requested-changes.html#r19",
+    "title": "Requested changes",
+    "section": "R19. Figure S1 (interview codes): “Uncertainty on topoplots is helpful…” with its reasons only",
+    "text": "R19. Figure S1 (interview codes): “Uncertainty on topoplots is helpful…” with its reasons only\n\nFigure: supplement Figure S1 (pages/interviews.qmd, interview_figure_keep, interview_figure_drop; labels in data/interviews/interview_figure_labels.csv) · Changed: 10 Dec 2026\n\nRequest. “Uncertainty on topoplots would… Help” did not say what it would help with, and R5 and R8 had no visible answer. Make the stem “Uncertainty on topoplots is helpful…” with the reasons as rows, and add the clinicians’ reason.\nChange. The plain yes to Q10 (8 of 9) is left out of the figure; the caption gives the number instead. The rows are now the reasons: To show robustness (5), To meet scientific norms (3) and To support clinical decisions (R4, R5; kept below 3, like the answers on other EEG plots). R8’s only answer to Q10 is a caveat (“it makes things more complex”, n = 1) and stays out. The sensitivity checks on the interviews page leave out the plain yes as well. Also in this round: Do not know how is labelled “Researchers do not know a good way to show it”.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (16)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r18",
+    "href": "requested-changes.html#r18",
+    "title": "Requested changes",
+    "section": "R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown",
+    "text": "R18. Figure S1 (interview codes): uncertainty on other EEG plots as always, inconsistently or never shown\n\nFigure: supplement Figure S1 (pages/interviews.qmd, interview_figure_keep; codes in data/interviews/interview_codebook.csv) · Changed: 10 Dec 2026\n\nRequest. R1 had a dot in both “Shown” and “Not shown, or not consistently”: the two codes overlapped, since both allowed “sometimes”. Code the answers as always, inconsistently or never shown, and show all three rows even below three participants.\nChange. The two codes of Uncertainty on other plots are replaced by three in the codebook and the coded units: Always shown (R2, R6, R7, R9), Shown inconsistently (R1, R8) and Never shown (R3, R4). R6 (“Yes, of course”) and R8 (“for some types of plots it’s easier than for others”) were assigned by you. Each participant now has one answer. Figure S1 keeps all three rows as the one exception to the n ≥ 3 rule, and its caption says so.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
+    "crumbs": [
+      "Visualization",
+      "Requested changes (16)"
+    ]
+  },
+  {
+    "objectID": "requested-changes.html#r17",
+    "href": "requested-changes.html#r17",
+    "title": "Requested changes",
+    "section": "R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded",
+    "text": "R17. Figure S1 (interview codes): each row reads as one sentence; one unit recoded\n\nFigure: supplement Figure S1 (pages/interviews.qmd, make_interview_code_matrix; labels in data/interviews/interview_figure_labels.csv) · Changed: 10 Dec 2026\n\nRequest. Several code labels were unclear (“Individual data”, “Levels of variability”), and the category names did not lead into the codes. Word each category as the start of a sentence that its codes complete, for example “Uncertainty is…” “Spread around an estimate”.\nChange. Figure S1, its tab on the interviews page and the sensitivity table use display labels; the codebook and the coded units keep their names. One unit was recoded: R9’s hierarchical sampling of participants and trials is a bootstrap interval method, so it moved from Levels of variability to Spread and precision. Levels of variability is left with R4 and R5 (n = 2) and drops out of the figure; Spread and precision stays at 7, since R9 was already counted.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
       "Requested changes (16)"
