@@ -223,61 +223,6 @@ medical visualization, Gillmann et al. further reported that, to their knowledge
 commercially available uncertainty-aware visualization technique was available in medical
 workstations @gillmann2021uncertainty.
 
-== Visual Encodings for Spatial Uncertainty
-
-Visualizing uncertainty in spatial data presents a challenge: viewers need to understand
-both the estimated spatial pattern and how uncertain that estimate is. Different approaches
-address this challenge by adding uncertainty information to the original map, displaying it
-in separate maps, or showing possible outcomes through animation @maceachren1992visualizing
-@kinkeldey2014assess.
-
-We examine five approaches that can be adapted to EEG topoplots: adjacent maps, bivariate
-color maps, markers and glyphs, confidence interval maps, and hypothetical outcome plots.
-These approaches differ in how uncertainty is encoded, whether it is shown alongside or
-within the original data, and whether the representation is static or animated.
-
-_Adjacent_ or _juxtaposed maps_ or _map pairs_ display an estimate and its uncertainty in
-separate, spatially aligned views @brodlie2012review @maceachren1992visualizing. Each
-quantity can use its own color scale, allowing viewers to compare the two maps.
-
-_Bivariate color maps_ show two variables in a single spatial view using a two-dimensional
-color legend @strode2019operationalizing. An early example was the U.S. Census Bureau's
-bivariate choropleth maps based on the 1970 Census @meyer1975census. These maps combined two
-color scales, making some colors hard to distinguish and match to the legend
-@strode2019operationalizing. Early studies found that readers made more errors when
-identifying values at specific locations and had more difficulty judging correlations
-between variables than with two separate maps @wainer1980colormaps @olson1981spectrally.
-MacEachren @maceachren1992visualizing later proposed using bivariate color maps to show data
-values and their uncertainty together, with hue representing the data and color saturation
-indicating uncertainty.
-
-_Markers_ and _glyphs_ represent uncertainty through graphical elements added to a spatial
-display. Their visual properties, such as size, color, or opacity, can encode uncertainty
-independently of the underlying data @maceachren1992visualizing @brodlie2012review.
-
-_Confidence interval maps_ show an estimate together with its lower and upper bounds as
-separate maps @engel2013confidence @gerslova2026diegr. The bounds can mark an interval of
-any width: a 95% confidence interval lies about 1.96 standard errors around the estimate,
-and ±1 standard error is a 68% confidence interval.
-
-_Hypothetical outcome plots_ (HOPs) use animation to display samples from a modeled
-distribution @hullman2015hypothetical. For spatial data, each frame shows a possible spatial
-pattern, communicating uncertainty through variation across successive frames.
-
-Hullman et al. found that the benefits of HOPs depended on the task: HOPs produced
-substantially more accurate ordering judgments involving two or three uncertain quantities,
-whereas results for single-variable judgments were mixed. In particular, HOPs produced
-greater error than error bars and violin plots when participants estimated the mean of a
-high-variance distribution @hullman2015hypothetical.
-
-Within the studies reviewed here, the most favorable results for HOPs came from
-one-dimensional scalar or temporal domains, including ordering judgments and trend
-discrimination @hullman2015hypothetical @kale2019hypothetical. Comparable positive evidence
-for HOP-style animation in spatial domains remains limited: a systematic review of
-geospatial uncertainty visualization found no consistent advantage for dynamic displays over
-static alternatives @kinkeldey2014assess. Benefits observed in one-dimensional tasks
-therefore should not be assumed to transfer directly to spatial fields such as topoplots.
-
 == Evaluating Uncertainty Visualizations
 
 
@@ -336,14 +281,14 @@ source localization.
 
 == Research Gap
 
-The literature provides established uncertainty-visualization techniques and individual EEG
-implementations, but little comparative evidence for EEG/ERP topoplots. To our knowledge,
-the alternative strategies have not been systematically compared in a controlled user study
-in this context, and no established visual convention guides their use. The open question is
-which representations preserve the underlying spatial signal while supporting
-uncertainty-aware judgments. Addressing this question requires evidence about performance as
-well as participants' explanations of why they prefer particular representations or struggle
-to interpret them.
+The literature provides established uncertainty-visualization techniques (reviewed with our
+designs in @sec:design) and individual EEG implementations, but little comparative evidence
+for EEG/ERP topoplots. To our knowledge, the alternative strategies have not been
+systematically compared in a controlled user study in this context, and no established
+visual convention guides their use. The open question is which representations preserve the
+underlying spatial signal while supporting uncertainty-aware judgments. Addressing this
+question requires evidence about performance as well as participants' explanations of why
+they prefer particular representations or struggle to interpret them.
 
 = Formative Qualitative Study <sec:formative>
 
@@ -422,35 +367,22 @@ precedent in EEG visualization. We combined these interview-derived requirements
 existing visualization approaches to construct the design pool evaluated in the subsequent
 study.
 
-= Design Space of Uncertainty Visualizations
+= Design Space of Uncertainty Visualizations <sec:design>
 
-We selected six approaches for representing standard error alongside estimated voltage by
-combining designs from prior visualization work with ideas from the formative interviews.
-The two bivariate topoplot designs were inspired by the range and corners models described
-by Strode et al. and by Correll et al.'s Value-Suppressing Uncertainty Palettes
-@strode2019operationalizing @correll2018task. The resulting bivariate topoplots are our
-original designs: we used these color-model concepts as starting points and adapted them to
-spatially continuous EEG/ERP topoplots that jointly encode signed voltage and standard
-error. Adjacent plots, uncertainty markers, and hypothetical outcome plots (HOPs) were also
-informed by existing visualization approaches and adapted for our study. The confidence
-interval map was suggested by participant R1 and has precedent in the three-map display
-provided by `diegr` @gerslova2026diegr. We included a conventional topoplot without
-uncertainty information as a baseline.
+Our five uncertainty designs cover the three main ways to show uncertainty on a map: in a
+separate map, within the map itself, or through animation @maceachren1992visualizing
+@kinkeldey2014assess. Adjacent plots and the confidence interval (CI) map show the standard
+error (SE) in separate maps. The two bivariate designs encode SE in color, and uncertainty
+markers are overlaid on the map. The hypothetical outcome plot (HOP) shows SE through
+animation. A basic topoplot without SE served as the baseline. The designs came from prior
+visualization work and from the formative interviews (@sec:formative).
 
-The designs differ in whether uncertainty is presented in separate maps, integrated into
-color, overlaid as markers, or conveyed through animation. This selection allowed us to
-examine how these approaches support two needs identified in the interviews: preserving
-recognizable spatial patterns and supporting judgments that combine the estimated signal and
-its uncertainty.
-
-We aimed to use _RdBu_ or similar diverging red--blue color schemes for voltage wherever
-possible, to maintain visual consistency across designs. We used discrete (binned)
-colormaps, motivated by Padilla et al.'s study of grayscale 2D scalar fields
-@padilla2017binning, which found improved accuracy for value lookup and highest-point
-identification under some binning conditions, while continuous encodings were often faster.
-For univariate voltage maps, we quantized _RdBu_ into 10 colors; the basic topoplot used
-_RdYlBu_, also quantized into 10 colors. Both bivariate designs used a $5 times 5$ grid,
-with five bins each for voltage and standard error, yielding 25 color combinations.
+To keep the designs visually consistent, all used similar binned color scales. Voltage used
+the diverging red--blue _RdBu_ scheme wherever possible, quantized into 10 colors. The basic
+topoplot used _RdYlBu_, also with 10 colors. Both bivariate designs used a $5 times 5$ grid:
+five bins each for voltage and SE, 25 colors in all. We binned the colors because binning
+can improve accuracy for value lookup and for finding the highest point in 2D scalar fields
+@padilla2017binning.
 
 == Basic topoplot
 
@@ -464,63 +396,77 @@ In our study, the basic topoplot was the baseline.
 == Adjacent plots
 
 #design-map(image("figures/design_map_adjacent.pdf"))[
-Adjacent plots show the signal and its SE as two topoplots side by side. The signal map uses
-a diverging color scale, because voltage can be negative or positive. The SE map uses a
-sequential color scale, because SE is never negative. Each map is easy to read on its own.
-But viewers must match the same regions across the two maps.
+Adjacent plots show the signal and its SE as two spatially aligned topoplots side by side.
+The signal map uses a diverging color scale, because voltage can be negative or positive.
+The SE map uses a sequential color scale, because SE is never negative. Each map is easy to
+read on its own. But viewers must match the same regions across the two maps. Such displays
+are also called juxtaposed maps or map pairs @maceachren1992visualizing @brodlie2012review.
 
-In our study, the design was inspired by the EEGVIS toolbox @ehinger2018eegvis. The voltage
-map was on the left. The SE map was on the right, in the _viridis_ color scale. Each map had
-its own color bar (Figure~1a).
+In our study, the voltage and SE maps stood side by side, each with its own color bar
+(Figure~1a). The voltage map was on the left. The SE map was on the right, in the _viridis_
+color scale. The design was inspired by the EEGVIS toolbox @ehinger2018eegvis.
 ]
 
 == Bivariate corners
 
 #design-map(image("figures/design_map_corners.pdf"))[
-The corners model of Strode et al. shows two variables in one color
-@strode2019operationalizing. Each corner of the two-dimensional legend has its own hue. So
-the four extreme combinations of the two variables stand out, and middle values fade. The
-model suits analyses that focus on such extremes. Strode et al. give two warnings
-@strode2019operationalizing. First, readers may need to check the legend more often. Second,
-the authors could not build a $4 times 4$ palette with clearly distinct colors. They used a
-$3 times 3$ grid instead.
+Bivariate color maps show two variables in one map, but readers have long found them hard to
+read. A two-dimensional color legend links each color to a pair of values
+@strode2019operationalizing. The U.S. Census Bureau used such maps for the 1970 Census
+@meyer1975census. Their colors were hard to tell apart and to match to the legend
+@strode2019operationalizing. Early studies found that readers made more errors reading
+values at specific locations than with two separate maps. They also had more difficulty
+judging correlations between the variables @wainer1980colormaps @olson1981spectrally.
 
-In our study, the two variables were voltage and SE. Our tasks asked viewers to find and
-compare regions with strong positive or negative voltage and low or high SE. The corners
-model fits such tasks. We used the TeulingFig3 four-corner palette @teuling2011bivariate.
-Our $5 times 5$ grid makes its colors harder to tell apart than a $3 times 3$ grid. We chose
-this palette because Bernard et al. rated it in the top category for three tasks: elementary
-localization and identification (ER1), equal visual importance (ER2), and elementary
-comparison (ER3) @bernard2015colormaps. This rating holds on black backgrounds. On white
-backgrounds, they did not rate it as suitable for ER1 and ER3. Our stimuli used a white
-background, as most EEG publications do. We expect the background to matter little. Inside a
-filled topoplot, most colors border other colors. The background touches only the rim of the
-head. We also adjusted the palette so that neighboring colors differ more. Strode et al.
-warn that blue--violet mixtures are hard to tell apart @strode2019operationalizing. Hatched
-legend cells mark combinations that do not occur in the map (Figure~1b).
+The corners model of Strode et al. makes extreme combinations of two variables stand out,
+but its colors are hard to tell apart @strode2019operationalizing. Each corner of the legend
+has its own hue, and middle values fade. The model suits analyses that focus on such
+extremes. Strode et al. give two warnings. First, readers may need to check the legend more
+often. Second, the authors could not build a $4 times 4$ palette with clearly distinct
+colors. They used a $3 times 3$ grid instead.
+
+In our study, the corners model fit our tasks, which focused on extreme combinations of
+voltage and SE. Viewers had to find and compare regions with strong positive or negative
+voltage and low or high SE. We adapted the model to a continuous topoplot of signed voltage
+and SE. This bivariate topoplot is our own design.
+
+We chose the TeulingFig3 four-corner palette @teuling2011bivariate because Bernard et al.
+rated it highly for such tasks @bernard2015colormaps. It was in their top category for
+elementary localization and identification (ER1), equal visual importance (ER2), and
+elementary comparison (ER3). This rating holds on black backgrounds. On white backgrounds,
+they did not rate it as suitable for ER1 and ER3. Our stimuli used a white background, as
+most EEG publications do. We expect the background to matter little. Inside a filled
+topoplot, most colors border other colors. The background touches only the rim of the head.
+Our $5 times 5$ grid makes the colors harder to tell apart than a $3 times 3$ grid. We also
+adjusted the palette so that neighboring colors differ more. Strode et al. warn that
+blue--violet mixtures are hard to tell apart @strode2019operationalizing. Hatched legend
+cells mark combinations that do not occur in the map (Figure~1b).
 ]
 
 == Bivariate range
 
 #design-map(image("figures/design_map_range.pdf"), n: 2)[
 The range model of Strode et al. shows how one variable varies within the levels of another
-@strode2019operationalizing.
+@strode2019operationalizing. MacEachren proposed a similar idea for uncertainty: hue shows
+the data, and saturation shows the uncertainty @maceachren1992visualizing.
 
-In our study, voltage set the hue, from cool (negative) to warm (positive), as in a usual
-EEG/ERP topoplot. SE set the lightness and chroma. The higher the SE, the lighter and paler
-the color. The hue stayed about the same, so the voltage stayed recognizable. Viewers can
-thus see how SE varies within positive and negative regions, and the spatial pattern stays
-readable. As in the corners design, hatched legend cells mark combinations that do not occur
+In our study, SE faded the voltage colors while keeping their hue about the same, so the
+spatial pattern stayed readable. Voltage set the hue, from cool (negative) to warm
+(positive), as in a usual EEG/ERP topoplot. SE set the lightness and chroma: the higher the
+SE, the lighter and paler the color, as in Correll et al.'s Value-Suppressing Uncertainty
+Palettes @correll2018task. Viewers can thus see how SE varies within positive and negative
+regions. Like the corners design, this adaptation of the range model to a continuous
+topoplot is our own design. Hatched legend cells again mark combinations that do not occur
 in the map (Figure~1c).
 ]
 
 == Uncertainty markers
 
 #design-map(image("figures/design_map_markers.pdf"))[
-Uncertainty markers are drawn on top of the voltage topoplot. Marker size shows SE: larger
-markers mean higher SE. So each quantity has its own visual channel: color shows the signal,
-and size shows the uncertainty. Size is an established channel for uncertainty
-@maceachren1992visualizing @brodlie2012review.
+Uncertainty markers add a second visual channel to the topoplot: color shows the signal, and
+marker size shows SE. The markers are drawn on top of the voltage topoplot. Larger markers
+mean higher SE. Besides size, marker color or opacity can also encode uncertainty
+independently of the data @maceachren1992visualizing @brodlie2012review.
 
 In our study, each electrode had an open black ring. The ring diameter grew linearly from
 the smallest to the largest SE of each map. A legend gave the SE for five ring sizes
@@ -555,6 +501,15 @@ Hypothetical outcome plots (HOPs) show uncertainty as a sequence of frames
 uncertainty. The frames are not points in time. The color scale stays the same across
 frames. Regions that look alike in every frame are stable. Regions that change a lot are
 uncertain.
+
+HOPs helped in some one-dimensional tasks, but these benefits may not transfer to spatial
+fields such as topoplots. Their benefit depends on the task. HOPs made ordering judgments of
+two or three uncertain quantities much more accurate. For single quantities, results were
+mixed: for the mean of a high-variance distribution, HOPs were less accurate than error bars
+and violin plots @hullman2015hypothetical. The most favorable results came from
+one-dimensional data, such as ordering judgments and trend discrimination
+@hullman2015hypothetical @kale2019hypothetical. For maps, a systematic review found no
+consistent advantage of animated over static displays @kinkeldey2014assess.
 
 In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
