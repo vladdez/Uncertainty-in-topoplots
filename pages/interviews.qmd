@@ -23,7 +23,7 @@ interview_codebook <- readr::read_csv(
 )
 # Display labels for Figure S1, its tab on this page and the sensitivity table (you,
 # 10 Dec 2026): each category is the start of a sentence that its codes complete
-# ("Uncertainty is…" "Spread around an estimate"). The coding keeps the codebook names;
+# ("In their work they use…" "Topoplots"). The coding keeps the codebook names;
 # a category or code without a label keeps its codebook name.
 interview_figure_labels <- readr::read_csv(
   project_path("data", "interviews", "interview_figure_labels.csv"),

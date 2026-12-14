@@ -1,6 +1,6 @@
 Category,Code,Label
 Plots they use,,In their work they use…
-What uncertainty means to them,,Uncertainty is…
+What uncertainty means to them,,"To quantify uncertainty, they use…"
 Uncertainty on other plots,,"On their EEG plots, uncertainty is…"
 Uncertainty on topoplots now,,"On their topoplots, uncertainty is…"
 Why it is not shown on topoplots,,Topoplots lack uncertainty because…
@@ -9,13 +9,13 @@ Ideas for showing uncertainty on topoplots,,Uncertainty could be shown on topopl
 Would uncertainty on topoplots help?,,Uncertainty on topoplots is helpful…
 Wishes for topoplots and their tools,,An ideal topoplot has…
 What uncertainty means to them,Spread and precision,Spread around an estimate
-What uncertainty means to them,Statistical evidence,Statistical significance
-What uncertainty means to them,Individual data,Variation across single participants
-What uncertainty means to them,Concept unfamiliar,Unfamiliar concept
+What uncertainty means to them,Statistical evidence,Significance tests
+What uncertainty means to them,Individual data,Single-participant plots
+What uncertainty means to them,Concept unfamiliar,Nothing: the term is unfamiliar
 Uncertainty on topoplots now,No uncertainty on topoplots,Not shown
-Uncertainty on topoplots now,Significance masking or marking,Shown as significance masks or markers
+Uncertainty on topoplots now,Significance masking or marking,Approximated by significance masks or markers
 Why it is not shown on topoplots,Do not know how,Researchers do not know a good way to show it
-Why it is not shown on topoplots,Tools and defaults,Tools do not support it
+Why it is not shown on topoplots,Tools and defaults,The feature is unavailable or turned off by default
 Why it is not shown on topoplots,Not expected,Nobody expects it
 Why it is not shown on topoplots,Clutter and dimensions,It adds clutter and a dimension
 Why it is not shown on topoplots,Wish to appear certain,They want to appear certain
@@ -23,9 +23,11 @@ What topoplots are used for,Sanity check against known patterns,Sanity checks ag
 What topoplots are used for,Exploration for oneself,Exploring data for themselves
 What topoplots are used for,Data quality,Checking data quality
 What topoplots are used for,ICA and artifacts,Finding ICA components and artifacts
+What topoplots are used for,Localization and interpretation,Localization of brain activity
+What topoplots are used for,Aesthetics,Making results look appealing
 Ideas for showing uncertainty on topoplots,Adjacent uncertainty map,An adjacent uncertainty map
 Would uncertainty on topoplots help?,Reason: robustness and trust,To show robustness
 Would uncertainty on topoplots help?,Reason: scientific norm,To meet scientific norms
-Would uncertainty on topoplots help?,Reason: clinical decisions,To support clinical decisions
-Wishes for topoplots and their tools,Perceptual colormap,A perceptual colormap
-Wishes for topoplots and their tools,Interpolation and projection,Sound interpolation and projection
+Would uncertainty on topoplots help?,Reason: clinical decisions,To locate abnormal brain areas in patients
+Wishes for topoplots and their tools,Perceptual colormap,An appropriate colormap
+Wishes for topoplots and their tools,Interpolation and projection,Faithful interpolation and projection
