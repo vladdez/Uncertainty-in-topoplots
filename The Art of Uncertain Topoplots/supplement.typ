@@ -327,14 +327,6 @@
       [*E1:* 50; *E2:* 150 (from released data)],
       [Trend-identification accuracy; perceptual sensitivity (JND); judgment confidence],
 
-      [Kusumastuti et al. @kusumastuti2023practice],
-      [Abstract bivariate Gaussian uncertainty],
-      [S],
-      [Ensemble (scatter), summary (ellipse), and distributional (interlace) displays],
-      [DM],
-      [*E1:* 118; *E2:* 56],
-      [Decision accuracy; response time],
-
       [Sterzik et al. @sterzik2025],
       [Protein positional uncertainty],
       [M],
@@ -583,19 +575,6 @@
       [Same judgment with other displays; rate confidence.],
       [Regular HOPs; no clear winner for confidence calibration.],
       [Fast HOPs ≈ line ensemble.],
-      paper-rule,
-
-      table.cell(rowspan: 2)[Kusumastuti et al. @kusumastuti2023practice],
-      [*E1*],
-      table.cell(rowspan: 2)[Combine two or three location estimates to find a hidden
-       location, before and after practice.],
-      [Practiced with scatter; post-practice two-source accuracy: ellipse ≈ interlace ≈
-       scatter; three-source: scatter ≈ ellipse.],
-      [Three-source accuracy: interlace.],
-      [*E2*],
-      [Practiced with ellipse; post-practice three-source accuracy: ellipse; time in both
-       experiments: interlace ≈ scatter.],
-      [Three-source accuracy: interlace ≈ scatter; time: ellipse.],
       paper-rule,
 
       table.cell(rowspan: 3)[Sterzik et al. @sterzik2025],
