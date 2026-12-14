@@ -10,7 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
-| [In progress]{.badge .status-partial} | [R17. Figure S1 (interview codes): labels as sentences, interview units recoded](#r17) | Supplement Figure S1, Interviews | 10 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R17. Figure S1 (interview codes): labels as sentences, interview units recoded](#r17) | Supplement Figure S1, Interviews | 14 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark](#r16) | Supplement Figure S4, Task 2 | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R15. Figure S1 (interview codes): one mark, count bars, question first](#r15) | Supplement Figure S1, Interviews | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)](#r14) | Paper Figure 1 | 9 Dec 2026 |
@@ -32,22 +32,22 @@ after.
 
 ## R17. Figure S1 (interview codes): labels as sentences, interview units recoded {#r17}
 
-::: {.finding-meta .sev-low .status-partial}
+::: {.finding-meta .sev-low .status-resolved}
 **Figure:** supplement Figure S1 (`pages/interviews.qmd`; labels in
 `data/interviews/interview_figure_labels.csv`, codes in
-`data/interviews/interview_codebook.csv`) · **Changed:** 10 Dec 2026 · **Not finished:**
-the final version will be shown here when it is done.
+`data/interviews/interview_codebook.csv`) · **Changed:** 10 and 14 Dec 2026
 :::
 
 **Request.** Several labels were unclear ("Individual data", "Levels of variability"), R1
 appeared both as "shown" and "not shown", and "Uncertainty on topoplots would… Help" did not
-say what it would help with.
+say what it would help with. On 14 Dec each row was checked against its coded units and,
+where needed, the transcripts.
 
-**Change so far.**
+**Change (10 Dec).**
 
-- Each row reads as one sentence: the category is the start ("Uncertainty is…"), the code
-  completes it ("Spread around an estimate"). These are display labels only; the codebook
-  keeps its names.
+- Each row reads as one sentence: the category is the start ("In their work they use…"),
+  the code completes it ("Topoplots"). These are display labels only; the codebook keeps
+  its names.
 - R9's hierarchical bootstrap moved from *Levels of variability* to *Spread and precision*;
   Levels of variability (n = 2) leaves the figure.
 - Uncertainty on other EEG plots is coded as *Always shown* (4), *Shown inconsistently* (2)
@@ -56,10 +56,31 @@ say what it would help with.
   norms (3), clinical decisions (2). The caption gives the 8 of 9 who said yes.
 - The two 2-participant rows are the only exceptions to the n ≥ 3 rule.
 
+**Change (14 Dec).**
+
+- The question behind "Uncertainty is…" was Q3 ("what methods come to mind?"), so it reads
+  "To quantify uncertainty, they use…": spread around an estimate, significance tests,
+  single-participant plots, or "Nothing: the term is unfamiliar".
+- R1 left *Localization and interpretation* (now "Localization of brain activity", n = 4):
+  R1's unit warns that topoplots do not show brain areas, so it became the caveat code
+  *Caveat: limits of localization*.
+- R6's Aesthetics quote is the Q6 sentence "they're also beautiful—pleasant to look at"
+  instead of an answer to the ideal-topoplot question; the row reads "Making results look
+  appealing".
+- *Good defaults and ease* was two ideas held by different people: *Ease of use* (R1, R5)
+  and *Better defaults* (R9). Both rows leave the figure (n = 2 and 1).
+- R7's cluster-outline unit is an idea, not current practice: it moved from significance
+  marking to *Masking or graying out* under the ideas question (n unchanged).
+- Labels said more or less than the units: "Approximated by significance masks or
+  markers" (R1 and R8 say masking is not uncertainty), "The feature is unavailable or
+  turned off by default" (R2 and R9 are about defaults), "To locate abnormal brain areas
+  in patients", "An appropriate colormap" (R8 is about the colormap type), "Faithful
+  interpolation and projection".
+
 ::: {layout-ncol=2}
 ![Before](img/figure-s1-labels-before.png){fig-alt="Figure S1 before: category names such as What uncertainty means to them, codes such as Individual data and Levels of variability, R1 in both Shown and Not shown"}
 
-![After](img/figure-s1-c8-after.png){fig-alt="Figure S1 now: sentence stems such as Uncertainty is… completed by codes, three rows Always, inconsistently and never shown, and the reasons under Uncertainty on topoplots is helpful…"}
+![After](img/figure-s1-final-after.png){fig-alt="Figure S1 final: sentence stems such as To quantify uncertainty, they use… completed by codes such as Single-participant plots; Localization of brain activity with four participants; no row for good defaults; the reasons under Uncertainty on topoplots is helpful…"}
 :::
 
 ## R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark {#r16}
