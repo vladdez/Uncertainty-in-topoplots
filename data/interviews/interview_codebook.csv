@@ -38,6 +38,7 @@ What topoplots are used for,Q5-Q7,Comparing conditions,"Showing where effects or
 What topoplots are used for,Q5-Q7,Identifying ERP components,Showing that an effect has the topography of a known ERP component.,
 What topoplots are used for,Q5-Q7,Showing statistical results,"Displaying significant clusters, channels or statistic maps.",
 What topoplots are used for,Q5-Q7,Localization and interpretation,Locating activity or relating it to anatomy or brain function.,
+What topoplots are used for,Q5-Q7,Caveat: limits of localization,A warning that a topoplot does not show which brain areas are active.,
 What topoplots are used for,Q5-Q7,Communication and reporting,"Figures for papers, talks, teaching, collaborators or clinical reports.",
 What topoplots are used for,Q5-Q7,Aesthetics,The map is used because it looks attractive or impressive.,
 Ideas for showing uncertainty on topoplots,Q9,Adjacent uncertainty map,A second topoplot of the uncertainty next to the estimate.,Adjacent plots
