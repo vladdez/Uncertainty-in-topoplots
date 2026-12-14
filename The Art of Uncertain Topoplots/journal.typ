@@ -55,21 +55,22 @@
     Visualizations for EEG/ERP Data
   ],
   abstract: [
-    Topographic maps (topoplots) are among the most common EEG/ERP visualizations, yet they
-    rarely show the uncertainty of the estimated voltage. We asked how uncertainty can be
-    added to a topoplot without hiding the pattern that researchers know how to read.
-    Interviews with nine EEG/ERP experts informed a design space, from which we selected six
-    uncertainty visualizations: adjacent plots, two bivariate color maps, uncertainty
-    markers, a confidence interval map and a hypothetical outcome plot. In an online
-    study, #ns.n_participants participants with EEG/ERP experience compared ERP patterns and
-    searched for the region with the highest signal-to-noise ratio, rated each design and
-    commented on it. No design impaired pattern comparison, and none clearly helped
-    participants find the strongest region. Participants avoided the edge of the head, where
-    most peaks lay. Every uncertainty design took longer than the basic topoplot.
-    Preferences differed much more than performance: adjacent plots and the confidence
-    interval map were preferred, whereas bivariate maps and uncertainty markers were rated less
-    helpful for comparison and less appealing. We conclude with recommendations for
-    uncertainty-aware topoplots.
+    Topographic maps (topoplots) are among the most common EEG/ERP visualizations, yet
+    scientists rarely show the uncertainties of the estimated voltages. We evaluated how
+    uncertainty can be added to a topoplot without hiding the pattern that researchers know
+    how to read. Interviews with nine EEG/ERP experts informed a design space, from which we
+    selected six uncertainty visualizations: adjacent plots, two bivariate color maps,
+    uncertainty markers, a confidence interval map and a hypothetical outcome plot. In an
+    online study, #ns.n_participants participants with EEG/ERP experience compared ERP
+    patterns, searched for the region with the highest signal-to-noise ratio (SNR), rated
+    each design and commented on it. The study showed that, while no design hindered pattern
+    comparison, none improved performance in finding the region with the highest SNR.
+    Decisions took longer with every uncertainty visualization than with the basic topoplot
+    alone. Preferences differed much more than performance: adjacent plots and the confidence
+    interval map were preferred, whereas bivariate maps and uncertainty markers were rated
+    less helpful for comparison and less appealing. In general, we found evidence in favor of
+    juxtaposed over superimposed uncertainty visualizations for topoplots. We conclude with
+    recommendations for uncertainty-aware topoplots.
   ],
   authors: (
     (
