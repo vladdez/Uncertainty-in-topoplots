@@ -1249,8 +1249,7 @@ real analysis workflows.
 #heading(numbering: none)[Acknowledgments]
 
 Funded by the Deutsche Forschungsgemeinschaft (DFG, German Research Foundation) --
-Project-ID 251654672 -- TRR 161, in the Emmy Noether Programme -- Project-ID 538578433 --
-and under Germany's Excellence Strategy -- EXC 2075 -- 390740016.
+Project-ID 251654672 -- TRR 161, and the Emmy Noether Programme -- Project-ID 538578433.
 
 #heading(numbering: none)[Ethics Statement]
 
