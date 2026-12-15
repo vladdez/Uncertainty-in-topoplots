@@ -112,9 +112,7 @@
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
     caption: [The six uncertainty designs for one example ERP (a single-participant P3).
-      (f) represents an animation. Std Error: standard error of the voltage, in µV. The
-      panels show the designs as participants saw them, with minor changes to labels and
-      layout.],
+      (f) represents an animation. Std Error: standard error of the voltage, in µV.],
   ),
   bibliography: bibliography("refs.bib"),
 )
@@ -549,8 +547,8 @@ at every electrode was drawn independently from a normal distribution with the e
 mean and SE. The animation crossfaded from one outcome to the next. Each frame mixed the
 voltages of two consecutive outcomes, with a smooth (sine) easing. A transition took 10
 frames at 12 frames per second, about 0.8 s, and the animation did not pause on an outcome.
-All frames shared one color scale. Figure~1f shows the first three outcomes, the first one
-in front.
+All frames shared one color scale. Figure~1f and the map in this section show corrected
+outcomes instead, resampled from the single trials (@sec:limitations).
 ]
 
 = Quantitative User Study
@@ -1144,7 +1142,7 @@ the voltage color scale.
   placement: auto,
 ) <tab:recommendations>
 
-= Limitations
+= Limitations <sec:limitations>
 
 _Setting._ Participants were a self-selected online sample and used their own screens, so
 display size and color rendering varied. The tasks were controlled and do not reproduce full
@@ -1215,7 +1213,9 @@ small local patches that real data would not show, and the HOP exaggerated how m
 neighboring regions differ. Ehlschlaeger et al. make the same point for maps: outcomes
 without spatial correlation keep the right error at each point but give unrealistic shapes
 @ehlschlaeger1997visualizing. Correlated outcomes need the covariance between electrodes; we
-used only the SE of each electrode.
+used only the SE of each electrode. Figure~1f shows corrected outcomes: each is the average
+of resampled single trials, which keeps the correlation. They vary about half as much as the
+SE in Figure~1a suggests, because that SE used a different reference.
 
 _Exploratory analyses._ The center-bias analysis was not planned. It should be confirmed
 with stimuli whose peaks are balanced between the center and the rim.

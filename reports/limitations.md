@@ -153,7 +153,9 @@ SE, not only the HOP; it is now checked for all 30 stimuli and reported in the p
 
 ![SE of the Figure 1 stimulus (P3, subject 8, 27 trials), on one colour scale. Left: the SE participants saw, in ERP CORE's reference (2.0–4.4 µV). Right: the SE recomputed from the same trials after average referencing each trial (0.9–3.6 µV), the reference of the voltage maps. Median ratio right / left: 0.47 (0.29–0.98).](img/limitations-se-reference-maps.png){fig-alt="Two topoplots of the standard error on one viridis scale from 0 to 4.4 µV. Left, the SE shown in the survey: mostly green to yellow, highest at the front and at the right back. Right, the SE after average referencing: mostly dark blue, about half as large, with only the right back spot still high."}
 
-**What was done.** The paper reports the patches (Limitations, "HOP outcomes"). Script:
+**What was done.** The paper reports the patches (Limitations, "HOP outcomes"). Since
+15 Dec 2026, Figure 1f and the small HOP map show bootstrap outcomes
+([V36](fixed-figures.md#v36)). Script:
 `hop_bootstrap_comparison.jl` in the UnfoldMakie worktree (downloads the trials from OSF);
 the SE maps: `se_reference_maps.jl`, next to it.
 

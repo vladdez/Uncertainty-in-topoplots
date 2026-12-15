@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V36. Figure 1f: HOP outcomes broke into patches](#v36) | Paper Figure 1, small HOP map | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V35. Figure 8: strong colors from one or two comments](#v35) | Paper Figure 8, Open-ended feedback, Summary | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V34. Literature figure: Sterzik's size encoding missing](#v34) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V33. Literature figure: error bars and interval plots in one column](#v33) | Supplement Figure S1 | 15 Dec 2026 |
@@ -53,6 +54,27 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V36. Figure 1f: HOP outcomes broke into patches {#v36}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figure 1, small HOP map (Section 4) · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** Each outcome added independent noise at every electrode, so the maps broke into
+small patches that real EEG does not show (see [HOP outcomes](limitations.md#hop-outcomes)).
+
+**Fix.** The outcomes now come from resampled single trials of the same ERP, so neighbouring
+electrodes vary together. Their colour scale is ±8.8 µV instead of ±10.9 µV. The stimuli stay as
+they were; the paper says in Section 4 and in Limitations that Figure 1f is corrected. The
+caption no longer says that the panels show the designs as participants saw them. Script:
+`make_figure1.jl` in the UnfoldMakie worktree.
+
+::: {layout-ncol=2}
+![Before](img/figure1-15dec-hop-before.png){fig-alt="Figure 1 before: panel (f) shows three patchy outcome maps"}
+
+![After](img/figure1-15dec-hop-after.png){fig-alt="Figure 1 after: panel (f) shows three smooth outcome maps"}
+:::
 
 ## V35. Figure 8: strong colors from one or two comments {#v35}
 
