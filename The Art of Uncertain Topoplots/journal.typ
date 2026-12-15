@@ -283,14 +283,45 @@ source localization.
 
 == Research Gap
 
-The literature provides established uncertainty-visualization techniques (reviewed with our
-designs in @sec:design) and individual EEG implementations, but little comparative evidence
-for EEG/ERP topoplots. To our knowledge, the alternative strategies have not been
-systematically compared in a controlled user study in this context, and no established
-visual convention guides their use. The open question is which representations preserve the
-underlying spatial signal while supporting uncertainty-aware judgments. Addressing this
-question requires evidence about performance as well as participants' explanations of why
-they prefer particular representations or struggle to interpret them.
+To our knowledge, no controlled study has compared uncertainty visualizations on topoplots,
+and no convention guides the choice. Results from other settings may not transfer
+(@tab:setting). Most studies used 1D or discrete 2D data (separate cells, regions, or
+symbols) and tested lay people or students. The only study with continuous 2D data tested
+students @sanyal2009user, not people trained in the field of the data (domain-trained). We
+therefore test whether each design keeps the voltage pattern readable and helps participants
+use uncertainty, and ask which designs they prefer.
+
+#figure(
+  {
+  set text(size: 8pt)
+  set par(justify: false)
+  // Coding: data/literature_studies.csv (data_form, participants). Sanyal (1D and 2D data)
+  // and MacEachren (students and professionals in one sample) stand in two cells.
+  table(
+    columns: (auto, 1fr, 1fr, 1fr),
+    align: left,
+    stroke: none,
+    inset: (x: 3pt, y: 2.5pt),
+    table.hline(),
+    table.header([*Data*], [*Lay people*], [*Students*], [*Domain-trained*]),
+    table.hline(stroke: 0.5pt),
+    [1D],
+    [@correll2014error @greis2015investigating @hullman2015hypothetical
+      @fernandes2018uncertainty @kale2019hypothetical],
+    [@sanyal2009user @gschwandtner2016visual], [–],
+    [2D continuous], [–], [@sanyal2009user], table.cell(fill: luma(225))[*Our study*],
+    [2D discrete], [@correll2018task],
+    [@wainer1980colormaps @maceachren2012semiotics @scholz2014uncertainty],
+    [@maceachren2012semiotics],
+    [3D], [@sterzik2025], [–], [@sterzik2025],
+    table.hline(),
+  )
+  },
+  kind: table,
+  caption: [Data and participants in the 12 selected publications. None tested continuous
+    2D data, such as topoplots, with domain-trained participants.],
+  placement: auto,
+) <tab:setting>
 
 = Formative Qualitative Study <sec:formative>
 

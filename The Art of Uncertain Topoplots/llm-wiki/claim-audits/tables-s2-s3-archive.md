@@ -134,6 +134,8 @@ Coded from the papers for the planned claim that results from the literature can
 | Sterzik et al. 2025 | 3D structure (proteins) | lay (crowd; S1–S3) **and** domain-trained (S4: six domain experts) | [p007-b002](../raw/sterzik2025.md#p007-b002): Prolific; "deliberately recruited participants from the general public … instead of relying on domain experts". The six domain experts ([p005-b002](../raw/sterzik2025.md#p005-b002)) took part in a separate qualitative assessment; coded as their own study, S4 |
 | **Our study** | 2D field (topoplot) | domain-trained (EEG/ERP researchers and students) | journal.typ:593–594: "researchers and students familiar with EEG/ERP data and topographic visualizations"; data: real ERP CORE recordings |
 
+**Update, 15 December 2026:** in Table 1 of the paper (`tab:setting`; coding in `data/literature_studies.csv`), 2D is split into *continuous* (values change smoothly across the plot: Sanyal, our study) and *discrete* (separate values for cells, regions or symbols: Correll et al. 2018, Wainer & Francolini, Scholz & Lu, MacEachren). This replaces "2D map" and "2D field" in the table above.
+
 ### Counts (12 papers)
 
 - Data form: 1D chart 7 (Sanyal, Correll & Gleicher, Greis, Hullman, Gschwandtner, Fernandes,
