@@ -573,7 +573,7 @@ intensity"
     labs(
       x = NULL, y = NULL,
       caption = paste0(
-        "Colour: median of participant-level median intensities (−2 strongly negative, +2 strongly positive). ",
+        "Colour: median of participant-level median intensities (−2 strongly negative, +2 strongly positive).\n",
         if (dot_rows) {
           "Dots: participants, in the row of their own median intensity (top +2, bottom −2; the 3 half-point medians go to the whole point towards 0)."
         } else if (dots) "Dots: participants." else "n: participants.",
@@ -624,14 +624,27 @@ intensity"
 
 ### Matrix (distribution)
 
+The version in the paper (Figure 8). Cells with one or two participants are grey; the theme
+Learnability, which has only such cells, is left out. The next tab shows every theme and cell.
+
 ```{r a305-intensity-matrix-distribution}
 #| cache: false
 #| fig-width: 15
-#| fig-height: 12
+#| fig-height: 11.2
 #| out-width: 100%
-#| fig-alt: "Matrix of evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned, so the spread of opinions is visible."
+#| fig-alt: "Matrix of evaluation themes by visualization type; cells with three or more participants are coloured by the binned median evaluation intensity, cells with one or two are grey; each cell shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned, so the spread of opinions is visible."
+# Since 15 Dec 2026 (audit V35): cells with a305_sparse_max_n or fewer participants are grey,
+# and themes with only such cells are left out. The next tab keeps the previous version.
+a305_matrix_summary <- a305_intensity_summary |>
+  group_by(theme) |>
+  filter(!all(sparse)) |>
+  ungroup()
+# The text above names the only omitted theme (the paper does not, user, 15 Dec 2026).
+stopifnot(
+  setdiff(a305_intensity_summary$theme, a305_matrix_summary$theme) == "Learnability"
+)
 a305_intensity_distribution <- make_a305_intensity_matrix(
-  a305_intensity_summary, cutoff = FALSE, dots = TRUE, values = FALSE,
+  a305_matrix_summary, cutoff = TRUE, dots = TRUE, values = FALSE,
   dot_rows = TRUE, participants = a305_participant_theme
 )
 a305_intensity_distribution
@@ -641,7 +654,7 @@ a305_intensity_distribution
 ggsave_st(
   project_path("figures", "site", "a305_intensity_distribution_figure.png"),
   a305_intensity_distribution,
-  width = 15, height = 12, units = "in", dpi = 180,
+  width = 15, height = 11.2, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 # Print version for the paper (Figure 8): laid out at the journal's full width with its
@@ -649,11 +662,28 @@ ggsave_st(
 ggsave_print(
   project_path("figures", "print", "a305_intensity_distribution_figure.pdf"),
   make_a305_intensity_matrix(
-    a305_intensity_summary, cutoff = FALSE, dots = TRUE, values = FALSE,
+    a305_matrix_summary, cutoff = TRUE, dots = TRUE, values = FALSE,
     dot_rows = TRUE, participants = a305_participant_theme, print = TRUE
   ),
   width = print_width[["full"]],
-  height = 4.6
+  height = 4.3
+)
+```
+
+### Matrix (all themes and cells)
+
+The previous version: every theme, and every cell with comments coloured, even if its colour
+rests on one or two participants.
+
+```{r a305-intensity-matrix-distribution-all}
+#| cache: false
+#| fig-width: 15
+#| fig-height: 12
+#| out-width: 100%
+#| fig-alt: "Matrix of all 13 evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned."
+make_a305_intensity_matrix(
+  a305_intensity_summary, cutoff = FALSE, dots = TRUE, values = FALSE,
+  dot_rows = TRUE, participants = a305_participant_theme
 )
 ```
 

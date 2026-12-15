@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V35. Figure 8: strong colors from one or two comments](#v35) | Paper Figure 8, Open-ended feedback, Summary | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V34. Literature figure: Sterzik's size encoding missing](#v34) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V33. Literature figure: error bars and interval plots in one column](#v33) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V32. Literature figure: column groups unnamed](#v32) | Supplement Figure S1 | 15 Dec 2026 |
@@ -52,6 +53,26 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V35. Figure 8: strong colors from one or two comments {#v35}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figure 8, Open-ended feedback, Summary · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** 37 of 69 colored cells rested on one or two participants but looked as solid as
+cells with ten. The site's table already treats such cells as too sparse to summarize.
+
+**Fix.** Cells with one or two participants are grey and keep their dots. Learnability, which
+has only such cells, is left out; the feedback page says so, and its tab
+"Matrix (all themes and cells)" keeps the previous version (`pages/feedback.qmd`). The note under the
+matrix, cut off at the right on the site, now breaks into lines.
+
+::: {layout-ncol=2}
+![Before](img/figure8-sparse-cells-before.png){fig-alt="Figure 8 before: 13 themes, every cell with comments colored"}
+
+![After](img/figure8-sparse-cells-after.png){fig-alt="Figure 8 after: 12 themes, cells with one or two participants grey"}
+:::
 
 ## V34. Literature figure: Sterzik's size encoding missing {#v34}
 
