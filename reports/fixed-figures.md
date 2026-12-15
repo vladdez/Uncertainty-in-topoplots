@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V37. Small bivariate maps: colours did not match the legend](#v37) | Paper, small maps in Section 4 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V36. Figure 1f: HOP outcomes broke into patches](#v36) | Paper Figure 1, small HOP map | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V35. Figure 8: strong colors from one or two comments](#v35) | Paper Figure 8, Open-ended feedback, Summary | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V34. Literature figure: Sterzik's size encoding missing](#v34) | Supplement Figure S1 | 15 Dec 2026 |
@@ -54,6 +55,25 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V37. Small bivariate maps: colours did not match the legend {#v37}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper, small maps in Sections 4.3 and 4.4 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** The small maps were drawn on 8 Dec, one day before the bivariate colours were
+corrected in Figure 1 ([Bivariate colour range](limitations.md#bivariate-colour-range)). They kept the old colours,
+shifted against the legend.
+
+**Fix.** Redrawn with `make_design_maps.jl` (UnfoldMakie worktree), which uses the corrected
+colours.
+
+::: {layout-ncol=2}
+![Before](img/small-bivariate-maps-before.png){fig-alt="Small bivariate corners and bivariate range maps with the old, shifted colours"}
+
+![After](img/small-bivariate-maps-after.png){fig-alt="The same two maps with colours on the symmetric legend range"}
+:::
 
 ## V36. Figure 1f: HOP outcomes broke into patches {#v36}
 

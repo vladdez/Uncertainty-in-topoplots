@@ -51,7 +51,8 @@ positive peak), so zero-voltage areas took the first negative colour; some P3 st
 the other way.
 
 **What was done** ([R14](requested-changes.md#r14)). The plotting code now colours bivariate maps on the legend's symmetric
-range, and Figure 1 (b) and (c) show the corrected colours. The stimuli keep the offset.
+range, and Figure 1 (b) and (c) show the corrected colours, as do the small maps in
+Section 4 since 15 Dec 2026 ([V37](fixed-figures.md#v37)). The stimuli keep the offset.
 Neither bivariate design differed significantly from the basic topoplot in Task 1 or
 Task 2, but the offset may have added to the difficulty participants reported in matching
 colours to the legend, and to the lower ratings of these designs.

@@ -1182,10 +1182,10 @@ _Bivariate color range._ In the two bivariate designs, the map colors spanned th
 range of each stimulus's voltages, while the legend labels assumed a range symmetric around
 zero. Across the #nc.n_stimuli stimuli, the colors were shifted against their labels by a
 median of 0.3 color columns (maximum 0.6); in 7 stimuli, 0 µV fell outside the column
-labeled 0.0. Figure~1 shows the corrected colors. Neither bivariate design differed
-significantly from the basic topoplot in Task~1 or Task~2, but the offset may have added to
-the difficulty participants reported in matching colors to the legend, and to the lower
-ratings of these designs.
+labeled 0.0. Figure~1 and the maps in @sec:design show the corrected colors. Neither
+bivariate design differed significantly from the basic topoplot in Task~1 or Task~2, but the
+offset may have added to the difficulty participants reported in matching colors to the
+legend, and to the lower ratings of these designs.
 
 _Color vision._ About 8% of men have a color-vision deficiency, most often of the red--green
 type @wilke2019fundamentals. With simulated deuteranopia, the corners palette lost the sign
