@@ -1,0 +1,22 @@
+paper,year,study,techniques,tasks,n,n_label
+Wainer & Francolini,1980,S1,bivariate;juxtaposed,PT,16,16
+Sanyal et al.,2009,S1,error_bars;color;size,PT,27,27
+MacEachren et al.,2012,S1,color;size;blur,SR,72,72
+MacEachren et al.,2012,S2,color;blur,PT,30,30
+Correll & Gleicher,2014,S1,error_bars;distributions,PJ,96,96
+Correll & Gleicher,2014,S2,error_bars;text,PJ,48,48
+Correll & Gleicher,2014,S3,error_bars;distributions,PJ,96,96
+Scholz & Lu,2014,S1,color;size;blur,SR,37,37
+Greis et al.,2015,S1,error_bars;interval_plots;distributions;text,SR,90,90
+Greis et al.,2015,S2,interval_plots;distributions;text,DM;SR,12,12
+Hullman et al.,2015,S1,error_bars;distributions;hops,PJ,288,288
+Gschwandtner et al.,2016,S1,error_bars;interval_plots;distributions,PT;PJ;SR,72,72
+Correll et al.,2018,S1,bivariate;juxtaposed,PT,24,24
+Correll et al.,2018,S2,bivariate,DM,21,21
+Fernandes et al.,2018,S1,interval_plots;distributions;text,DM,408,408
+Kale et al.,2019,S1,error_bars;hops,PT,50,50
+Kale et al.,2019,S2,hops,PT,150,150*
+Sterzik et al.,2025,S1,color;size;blur;hops;outlines,QF,540,540
+Sterzik et al.,2025,S2,color;size;blur;hops;outlines,PT,793,793
+Sterzik et al.,2025,S3,color;size;blur;hops;outlines,PT;SR,423,423
+Sterzik et al.,2025,S4,color;size;blur;hops;outlines,QF,6,6 (experts)

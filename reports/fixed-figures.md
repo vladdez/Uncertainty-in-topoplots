@@ -8,6 +8,13 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V34. Literature figure: Sterzik's size encoding missing](#v34) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V33. Literature figure: error bars and interval plots in one column](#v33) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V32. Literature figure: column groups unnamed](#v32) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V31. Literature figure: N axis title far above its axis](#v31) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V30. Literature figure: our task types not marked](#v30) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V29. Literature figure: CI map counted as an error bar](#v29) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V28. Literature figure: our technique families scattered](#v28) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V26. Figure 1a cut off the nose; grey background](#v26) | Paper Figure 1 | 3 Dec 2026 |
 | [Low]{.badge .sev-low} | [V25. Figure 1: unequal map sizes; SE legends of (b) and (c) disagreed](#v25) | Paper Figure 1 | 1 Dec 2026 |
 | [Low]{.badge .sev-low} | [V24. Interview code matrix: clipped strip labels](#v24) | Interviews, supplement | 1 Dec 2026 |
@@ -45,6 +52,137 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V34. Literature figure: Sterzik's size encoding missing {#v34}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** Sterzik's four rows had no dot under "Size, shape", although their "sausages"
+encode uncertainty as tube radius ("The radius of the tube increases linearly with
+uncertainty").
+
+**Fix.** Size added to Sterzik S1–S4 (`data/literature_studies.csv`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-sterzik-size-before.png){fig-alt="Literature figure before: no Size, shape dots in the four Sterzik rows"}
+
+![After](img/literature-studies-sterzik-size-after.png){fig-alt="Literature figure after: Size, shape dots in all four Sterzik rows"}
+:::
+
+## V33. Literature figure: error bars and interval plots in one column {#v33}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** One column, "Error bars, interval plots", mixed two different families: error
+bars mark a range around a point, interval plots and CI bands draw the interval itself.
+
+**Fix.** Two columns. Error bars: Sanyal; Correll & Gleicher S1–S3; Greis S1; Hullman;
+Gschwandtner; Kale S1. Interval plots, CI bands: Greis S1–S2 (line chart with CI),
+Gschwandtner (ambiguation), Fernandes (interval plot). Box plots count as distributions
+(`data/literature_studies.csv`, `scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-error-bars-split-before.png){fig-alt="Literature figure before: one column for error bars and interval plots"}
+
+![After](img/literature-studies-error-bars-split-after.png){fig-alt="Literature figure after: separate columns for error bars and for interval plots and CI bands"}
+:::
+
+## V32. Literature figure: column groups unnamed {#v32}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** The two matrices had no names; the reader had to infer that the left one lists
+technique families and the right one task types.
+
+**Fix.** Bold headers "Technique family" and "Task type" above the slanted column names
+(`scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-group-headers-before.png){fig-alt="Literature figure before: no headers over the two matrices"}
+
+![After](img/literature-studies-group-headers-after.png){fig-alt="Literature figure after: headers Technique family and Task type over the two matrices"}
+:::
+
+## V31. Literature figure: N axis title far above its axis {#v31}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** "N analyzed (log)" stood at the top of the figure, far above its tick labels,
+because patchwork aligned it with the tall slanted column headers of the other panels.
+
+**Fix.** The N panel's top axis is released from the alignment (`patchwork::free()`), so
+the title sits just above 10, 100, 1,000, centred over the axis
+(`scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-n-title-before.png){fig-alt="Literature figure before: N axis title at the top of the figure, far above its tick labels"}
+
+![After](img/literature-studies-n-title-after.png){fig-alt="Literature figure after: N axis title directly above its tick labels"}
+:::
+
+## V30. Literature figure: our task types not marked {#v30}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** Only the technique families our designs use were grey. The task types our
+study used (perceptual tasks, ratings, open-ended feedback) were not marked.
+
+**Fix.** Perceptual task, rating and qualitative feedback are grey and stand at the left
+of the task columns; the caption reads "grey columns are the families and task types our
+study used" (`scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-our-tasks-before.png){fig-alt="Literature figure before: no task-type column grey"}
+
+![After](img/literature-studies-our-tasks-after.png){fig-alt="Literature figure after: perceptual task, rating and qualitative feedback grey at the left of the task columns"}
+:::
+
+## V29. Literature figure: CI map counted as an error bar {#v29}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** The column "Intervals, error bars" was grey, as if our CI map were an error
+bar. The CI map is three juxtaposed maps (lower bound, estimate, upper bound).
+
+**Fix.** The CI map counts only under juxtaposed maps. The column, now "Error bars,
+interval plots", is no longer grey and stands after the four grey columns
+(`scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-error-bars-before.png){fig-alt="Literature figure before: five grey columns including intervals and error bars"}
+
+![After](img/literature-studies-error-bars-after.png){fig-alt="Literature figure after: four grey columns; error bars and interval plots not grey"}
+:::
+
+## V28. Literature figure: our technique families scattered {#v28}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** supplement Figure S1 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** In the new literature figure, the five grey columns (the technique families
+our designs use) were spread among the other families.
+
+**Fix.** The grey columns stand together at the left, in the order of Figure 1:
+juxtaposed maps, bivariate maps, size, intervals, HOPs (`scripts/literature_studies_figure.R`).
+
+::: {layout-ncol=2}
+![Before](img/literature-studies-grey-left-before.png){fig-alt="Literature figure before: grey technique columns spread across the matrix"}
+
+![After](img/literature-studies-grey-left-after.png){fig-alt="Literature figure after: the five grey technique columns together at the left"}
+:::
 
 ## V26. Figure 1a cut off the nose; grey background {#v26}
 

@@ -228,8 +228,10 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments.
-#sref("tab:uncertainty-evaluations") of the supplementary material summarizes representative
-empirical studies, distinguishing what researchers assessed from how they measured it.
+#sref("fig:lit-tasks") of the supplementary material shows which tasks representative
+studies used, and #sref("fig:lit-visualizations") which visualizations they compared and
+which performed best. Following Kinkeldey et al. @kinkeldey2014assess, we counted every
+group of participants as a separate study: 21 studies in 12 publications.
 
 _Perceptual studies_ assess how accurately and quickly participants identify areas with high
 uncertainty or compare its magnitude across different areas, typically measuring accuracy

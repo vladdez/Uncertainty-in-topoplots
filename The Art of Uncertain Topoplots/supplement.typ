@@ -7,7 +7,7 @@
   category: "Supplementary Material",
   title: [The Art of Uncertain Topoplots: Designing and Evaluating Uncertainty
     Visualizations for EEG/ERP Data],
-  abstract: [This supplement contains the interview guide, the literature tables, the data
+  abstract: [This supplement contains the interview guide, the literature overview, the data
     quality checks, the model specifications, robustness analyses for both tasks, completion
     time and ratings, and the codebook of the open-ended feedback.],
   authors: (
@@ -203,410 +203,41 @@
 #place.flush()
 ]
 
+// These figures replace two tables, archived with their notes in
+// llm-wiki/claim-audits/tables-s2-s3-archive.md.
 #let part-lit-evaluations = [
 #figure(
+  // Print PDF at one column width (scripts/literature_split_figures.R). Fixed size: with
+  // an automatic height Typst crops it to the space left on the page.
+  image("figures/literature_tasks_figure.pdf", width: 246pt, height: 286pt),
+  caption: [Task types and sample sizes of 21 studies from 12 publications
+    @wainer1980colormaps @sanyal2009user @maceachren2012semiotics @correll2014error
+    @scholz2014uncertainty @greis2015investigating @hullman2015hypothetical
+    @gschwandtner2016visual @correll2018task @fernandes2018uncertainty
+    @kale2019hypothetical @sterzik2025. Only parts that compare visualizations are
+    included. Wainer & Francolini compared maps of two variables, without uncertainty. Each
+    row is one group of participants; experiments done by the same participants count as one
+    study. Grey columns are the task types our study used. Bars give the number of
+    participants analyzed.#footnote(numbering: (..n) => "*")[Kale et al.,
+    Experiment 2: N from the released data; not reported in the paper.]],
   placement: top,
   scope: "parent",
-  {
-    set text(size: 7.5pt, hyphenate: false)
-    set par(justify: false)
+) <fig:lit-tasks>
 
-    table(
-      columns: (1.2fr, 1.1fr, auto, 2.1fr, auto, 0.9fr, 1.9fr),
-      inset: 3.5pt,
-      stroke: 0.4pt + luma(210),
-      align: (left, left, center, left, center, left, left),
-
-      table.header(
-        [*Paper*],
-        [*Study scenario*],
-        [*Data*],
-        [*Visualizations compared*],
-        [*Type*],
-        [*N (valid)*],
-        [*How it was measured*],
-      ),
-
-      [Wainer & Francolini @wainer1980colormaps],
-      [Census two-variable maps],
-      [R],
-      [Univariate and bivariate color maps],
-      [PT],
-      [*E1:* 16; *E2:* 8],
-      [Elementary map-reading error rate; response time],
-
-      [Sanyal et al. @sanyal2009user],
-      [Abstract 1D and 2D datasets],
-      [S],
-      [Error bars, glyph size, glyph color, surface color],
-      [PT],
-      [27],
-      [Search and counting accuracy; response time],
-
-      [MacEachren et al. @maceachren2012semiotics],
-      [Regional uncertainty maps],
-      [S],
-      [*E1* (Series 1): location, size, color hue, color value, color saturation,
-       orientation, grain, arrangement, shape, fuzziness, and transparency.#linebreak()
-       *E2* (Series 1): fuzziness and color value.],
-      [PT, SR],
-      [*E1:* 72; *E2:* 30],
-      [Intuitiveness ranking (from 1 to 7); comparison accuracy; response time],
-
-      [Correll & Gleicher @correll2014error],
-      [Generic mean-and-interval judgments],
-      [S],
-      [Error bars, box plots, gradients, violin plots],
-      [PJ],
-      [*E1:* 96; *E2:* 48; *E3:* 96],
-      [Adherence to the expected inference strategy; likelihood and effect-size judgments;
-       judgment confidence],
-
-      [Scholz & Lu @scholz2014uncertainty],
-      [Texas precipitation and crop siting],
-      [R],
-      [Boundary fuzziness, color lightness, symbol shape, and symbol transparency],
-      [SR],
-      [37],
-      [Subjective ranking],
-
-      [Greis et al. @greis2015investigating],
-      [Weather forecasts in a farming game],
-      [n.r.],
-      [Text: expected value, expected value + SD, and quantiles; graphics: line chart +
-       CI, box-and-whisker plot, bar + error bars, histogram bars, stacked histogram,
-       area histogram, shaded probability bars, PDF, and CDF],
-      [DM, SR],
-      [Survey: 90; game: 12],
-      [Subjective ratings; farming-game decision choices],
-
-      [Hullman et al. @hullman2015hypothetical],
-      [Fictitious seawater-solute concentrations],
-      [S],
-      [HOPs, error bars, violin plots],
-      [PJ],
-      [288],
-      [Absolute error of mean and probability estimates; completion time],
-
-      [Gschwandtner et al. @gschwandtner2016visual],
-      [Abstract uncertain time intervals],
-      [S],
-      [Gradient plots, violin plots, accumulated probability plots, error bars,
-       centered error bars, ambiguation],
-      [PT, PJ, SR],
-      [72],
-      [Start/end-time, duration, and probability-estimation error; completion time;
-       five-point preference ratings],
-
-      [Correll et al. @correll2018task],
-      [Abstract heatmaps and Battleship game],
-      [S],
-      [*E1:* VSUP, traditional bivariate, and continuous bivariate maps, each with a
-       wedge or square legend; juxtaposed univariate maps with a discrete or continuous
-       colorbar.#linebreak()
-       *E2:* VSUP and traditional bivariate maps, each with a wedge or square legend.],
-      [PT, DM],
-      [*E1:* 24; *E2:* 21],
-      [Identification accuracy; response time; decision choices],
-
-      [Fernandes et al. @fernandes2018uncertainty],
-      [Simulated real-time bus arrivals],
-      [S],
-      [Dotplots, CDFs, PDFs, intervals, text, baseline],
-      [DM],
-      [408],
-      [Expected reward relative to optimal; variability across trials],
-
-      [Kale et al. @kale2019hypothetical],
-      [Simulated monthly jobs-report trends],
-      [S],
-      [*E1:* bar HOPs, bar chart with error bars.#linebreak()
-       *E2:* line HOPs at regular (400 ms/frame) and fast (100 ms/frame) speeds, static
-       line ensembles.],
-      [PT],
-      [*E1:* 50; *E2:* 150 (from released data)],
-      [Trend-identification accuracy; perceptual sensitivity (JND); judgment confidence],
-
-      [Sterzik et al. @sterzik2025],
-      [Protein positional uncertainty],
-      [M],
-      [Color, clouds, ensembles, hulls, sausages, contours, texture, waves, noise],
-      [PT, SR, QF],
-      [*E1:* 540; *E2:* varies by metaphor (793 total); *E3:* 423; experts: 6],
-      [Free-text associations; mapping-direction judgments; uncertainty-estimation error and
-       response time; confusion/appeal ratings; qualitative expert feedback],
-    )
-
-    // Key to the table, left-aligned below it (kept out of the centred caption).
-    v(2pt)
-    block(width: 100%, align(left, text(size: 7pt)[
-      This table and @tab:uncertainty-ranking summarize only the parts of each study that
-      directly compare uncertainty visualizations; they do not describe the studies in
-      full.#linebreak()
-      Data: S = synthetic or simulated data;
-      R = real observational data;
-      M = mixed real and simulated data;
-      n.r. = data origin not reported in the archived source.#linebreak()
-      Task type: PT = perceptual tasks;
-      PJ = probability judgments;
-      DM = decision-making tasks;
-      SR = subjective ratings;
-      QF = qualitative feedback.#linebreak()
-      N = number of participants analyzed, not recruited; given per experiment where it
-      differs.#linebreak()
-      *E1–E3* = separate experiments.#linebreak()
-      Wainer & Francolini evaluate two-variable (bivariate) color maps rather than an
-      uncertainty encoding; they are included as a bivariate-map precedent.
-    ]))
-  },
-  caption: [Empirical evaluations of uncertainty visualization techniques.],
-) <tab:uncertainty-evaluations>
-
-#place.flush()
-]
-
-#let part-lit-ranking = [
-// One row per experiment: the paper spans its rows, so E1, E2, ... line up across the
-// task and outcome columns. A darker rule separates papers. The table is too tall for one
-// page, so it is split into two floats with the same columns: Table S3 (Wainer to Greis,
-// with the key) and its unnumbered continuation (Hullman to Sterzik).
-#let dag = super[†]
-#let paper-rule = table.hline(stroke: 0.6pt + luma(150))
-#let ranking-table(..cells) = {
-  set text(size: 7.5pt, hyphenate: false)
-  set par(justify: false)
-  table(
-    // Fixed Exp. width (fits "E3a–b†"), so both halves get the same columns.
-    columns: (0.9fr, 30pt, 1.55fr, 1.55fr, 1.9fr),
-    inset: (x: 3pt, y: 2.5pt),
-    stroke: 0.4pt + luma(210),
-    align: left,
-    table.header(
-      [*Paper*],
-      [*Exp.*],
-      [*Task*],
-      [*Best-performing visualization*],
-      [*Other visualizations, in descending order*],
-    ),
-    ..cells,
-  )
-}
-// Notes under each half: the key, and lettered notes that keep commentary out of the
-// outcome cells (which give rankings only).
-#let ranking-note(body) = {
-  v(2pt)
-  block(width: 100%, align(left, text(size: 7pt, body)))
-}
 #figure(
+  // Print PDF at the full page width (scripts/literature_split_figures.R).
+  image("figures/literature_visualizations_figure.pdf", width: 100%),
+  caption: [Visualizations compared in the same 21 studies. Red dots mark visualizations that
+    were best, or tied for best, in at least one task of the study, by the accuracy, scores,
+    or ratings its authors report (not response time); columns without a red dot had no clear winner or no ranking.
+    The last column counts the studies in which a visualization was best (red dots) out of
+    all studies that compared it.
+    Grey rows are the visualizations our study used. For MacEachren et al., only Series 1
+    (general uncertainty) is shown.#footnote(numbering: (..n) => "†")[Also called juxtaposed
+    maps (Correll et al.) or one-variable (univariate) map pairs (Wainer & Francolini).]],
   placement: top,
   scope: "parent",
-  {
-    ranking-table(
-      table.cell(rowspan: 2)[Wainer & Francolini @wainer1980colormaps],
-      [*E1*#dag],
-      [Identify the level of both variables at a marked map location.],
-      [Paired univariate maps; time: bivariate map.],
-      [Bivariate map; time: paired univariate maps.],
-      [*E2*#dag],
-      [E1 repeated by eight participants, plus one trial per map type without legend.],
-      [Paired univariate maps.],
-      [Bivariate map.],
-      paper-rule,
-
-      table.cell(rowspan: 2)[Sanyal et al. @sanyal2009user],
-      [*E1*#dag],
-      [Find the least or most uncertain value.],
-      [_1D_: glyph size for locating the least uncertain value; glyph color and surface
-       color for locating the most uncertain value. _2D_: surface color for locating the
-       least uncertain value; surface color (≈ glyph color) for locating the most
-       uncertain value.],
-      [_1D_ least: error bars > surface color (glyph color not different from either); _1D_ most: glyph size ≈
-       error bars; _2D_ least: glyph size ≈ glyph color ≈ error bars; _2D_ most: glyph
-       color ≈ glyph size > error bars; surface color > glyph size.],
-      [*E2*#dag],
-      [Count values matching a data or uncertainty feature.],
-      [_1D_: no clear winner. _2D_: surface color for counting uncertainty features; glyph
-       size for counting data features.],
-      [_1D_: all four performed similarly; _2D_ uncertainty features: glyph size ≈ glyph
-       color ≈ error bars; _2D_ data features: glyph color ≈ error bars > surface color.],
-      paper-rule,
-
-      table.cell(rowspan: 2)[MacEachren et al. @maceachren2012semiotics],
-      [*E1*#dag],
-      [Series 1: rate how intuitive 22 symbol sets (11 visual variables × 2 directions) are
-       for three uncertainty levels (1–7).],
-      [Series 1: fuzziness, location, and value; response time: no clear winner.],
-      [Series 1: arrangement, size, and transparency > saturation, hue, orientation, and
-       shape.#super[a]],
-      [*E2*#dag],
-      [Series 1: pick the map region (nine locations each) with more overall
-       uncertainty.],
-      [Series 1: no clear winner for accuracy or response time.],
-      [Series 1: fuzziness ≈ color value.],
-      paper-rule,
-
-      table.cell(rowspan: 3)[Correll & Gleicher @correll2014error],
-      [*E1*#dag],
-      [Given an estimate and a marked outcome: predict higher or lower, judge its
-       likelihood, rate confidence.],
-      [Gradient ≈ violin.#super[b]],
-      [Bar chart with error bars (values inside the bar judged more likely).],
-      [*E2*#dag],
-      [Judge a proposed outcome, with outcome and/or margin of error given as text.],
-      [No clear winner.],
-      [Text: less within-bar bias, but lower accuracy and more unjustified confidence.],
-      [*E3*#dag],
-      [Compare two uncertain groups: predict which is higher, rate confidence, estimate the
-       difference.],
-      [Gradient ≈ violin ≈ box plot.],
-      [Bar chart with error bars (larger predicted differences, higher confidence).],
-      paper-rule,
-
-      [Scholz & Lu @scholz2014uncertainty],
-      [*E1*#dag],
-      [Rank four uncertainty visualizations by preference.],
-      [Boundary fuzziness (mean preference score 3.35; 4 = most preferred).],
-      [Color lightness (2.97) > symbol transparency (2.38) > symbol shape (1.30).],
-      paper-rule,
-
-      table.cell(rowspan: 2)[Greis et al. @greis2015investigating],
-      [*E1*#dag],
-      [Rate 12 forecast displays on decision support, familiarity, understanding, and
-       appeal (1–5; order by overall mean).],
-      [Line chart with confidence interval (4.00/5).],
-      [Histogram bars (3.87) > PDF (3.71) > expected value (3.63) > stacked histogram
-       (3.41) > CDF (3.34) > shaded bars (3.31) > mean + SD (3.26) > bar + error bars
-       (3.16) > area histogram (3.04) > boxplot (2.74) > quantiles (2.43).],
-      [*E2*],
-      [Choose a crop from a forecast in a farming game; pick a preferred display.],
-      [Probability-density function (69% optimal; preferred by 8/12).],
-      [Decisions: histogram bars (64%) > expected value (60%) > line + CI (57%).],
-    )
-    ranking-note[
-      *E* labels distinguish task groups, experiments, or studies within a paper. Rankings
-      follow the authors' estimates and comparisons, not significance: “>” = better for
-      the stated task; “≈” = tie or no reliable difference; “no clear winner” = no
-      visualization performed better than the others.#linebreak()
-      #super[†] Significance test of visualization differences reported (not necessarily for
-      every ordering shown).#linebreak()
-      #super[a] Grain, not classified in the text, also had a mean below 4 (their
-      Fig. 4).#linebreak()
-      #super[b] Box plots matched them on strategy adherence and absence of within-bar bias,
-      but not on confidence (box = bar).
-    ]
-  },
-  caption: [Task-specific outcomes from the evaluations summarized in
-    @tab:uncertainty-evaluations.],
-) <tab:uncertainty-ranking>
-
-// Second half of Table S3 (same columns), placed on the next page; not numbered.
-#figure(
-  kind: table,
-  numbering: none,
-  outlined: false,
-  placement: top,
-  scope: "parent",
-  {
-    ranking-table(
-      table.cell(rowspan: 3)[Hullman et al. @hullman2015hypothetical],
-      [*E1*#dag],
-      [Estimate properties of one uncertain quantity.],
-      [No clear winner.],
-      [–],
-      [*E2*#dag],
-      [Estimate how often B > A for two uncertain quantities.],
-      table.cell(rowspan: 2)[HOPs (E2 and E3).],
-      table.cell(rowspan: 2)[Violin ≈ error bars (E2 and E3).],
-      [*E3*#dag],
-      [Estimate how often B is largest for three uncertain quantities.],
-      paper-rule,
-
-      table.cell(rowspan: 5)[Gschwandtner et al. @gschwandtner2016visual],
-      [*E2*#dag],
-      [Estimate start and end time.],
-      [Ambiguation ≈ error bars ≈ centered error bars.],
-      [Gradient > accumulated probability ≈ violin.],
-      [*E3a–b*#dag],
-      [Estimate maximum and minimum duration.],
-      [Ambiguation ≈ error bars ≈ centered error bars ≈ gradient.],
-      [Accumulated probability ≈ violin.],
-      [*E3c*#dag],
-      [Estimate average duration.],
-      [Centered error bars (significantly lower error than gradient, accumulated
-       probability, and violin); error bars ≈ ambiguation next.],
-      [Gradient, accumulated probability, and violin.],
-      [*E4*#dag],
-      [Estimate probability of start and end time.],
-      [Gradient.],
-      [Accumulated probability ≈ violin.],
-      [*E5*],
-      [Rate preference for each visualization.],
-      [Ambiguation.],
-      [Accumulated probability > centered error bars ≈ error bars > violin > gradient.],
-      paper-rule,
-
-      table.cell(rowspan: 2)[Correll et al. @correll2018task],
-      [*E1*#dag],
-      [Find the cell with a given value and uncertainty.],
-      [VSUP + square legend ≈ VSUP + wedge legend ≈ Traditional bivariate + wedge legend
-       ≈ Traditional bivariate + square legend.],
-      [Juxtaposed univariate + discrete colorbar > Juxtaposed univariate + continuous
-       colorbar > Continuous bivariate + wedge legend > Continuous bivariate + square
-       legend.],
-      [*E2*#dag],
-      [Place a ship on high value while avoiding uncertain cells.],
-      [No clear winner.#super[c]],
-      [Not ranked.],
-      paper-rule,
-
-      [Fernandes et al. @fernandes2018uncertainty],
-      [*E1*],
-      [Decide when to leave for a bus, trading waiting time against missing it.],
-      [50-dot quantile dotplot.],
-      [CDF ≈ 20-dot quantile dotplot > most remaining displays.#super[d]],
-      paper-rule,
-
-      table.cell(rowspan: 2)[Kale et al. @kale2019hypothetical],
-      [*E1*#dag],
-      [Judge growth or no growth in noisy jobs reports.],
-      [HOPs.],
-      [Error bars.],
-      [*E2*#dag],
-      [Same judgment with other displays; rate confidence.],
-      [Regular HOPs; no clear winner for confidence calibration.],
-      [Fast HOPs ≈ line ensemble.],
-      paper-rule,
-
-      table.cell(rowspan: 3)[Sterzik et al. @sterzik2025],
-      [*E1*],
-      [Say what each metaphor seems to show (no instruction).],
-      [No clear winner.],
-      [–],
-      [*E2*],
-      [Find the most uncertain region.],
-      [Noise (approximately 90%).],
-      [Filtered: texture ≈ color ≈ waves ≈ contours ≈ hulls (≈ 70%) > ensemble ≈ clouds ≈
-       sausages (≈ 50%; sausages lowest).],
-      [*E3*],
-      [Estimate uncertainty at a marked position.],
-      [Texture on tube (MAE 14) and tied with color on SES (MAE 13); color on
-       sticks.#super[e]],
-      [Order below the best changed by representation (tube: waves ≈ sausages ≈ noise ≈
-       contours ≈ color > hulls > ensembles > clouds).],
-    )
-    ranking-note[
-      #super[c] VSUPs reduced very-high-uncertainty placements but produced higher average
-      danger than traditional bivariate maps; legend shape had no effect. The others are not
-      ranked because of this trade-off between avoiding high uncertainty and expected
-      value.#linebreak()
-      #super[d] 99% and 60% text intervals approached the 20-dot mean performance (99% with
-      higher variability); 85% text resembled the no-uncertainty baseline. No complete
-      lower-order ranking was reported.#linebreak()
-      #super[e] The authors judge texture the most well-rounded overall.
-    ]
-  },
-  caption: [@tab:uncertainty-ranking, continued.],
-)
+) <fig:lit-visualizations>
 
 #place.flush()
 ]
@@ -1249,8 +880,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
-  (labels: ("tab:uncertainty-evaluations",), body: part-lit-evaluations),
-  (labels: ("tab:uncertainty-ranking",), body: part-lit-ranking),
+  (labels: ("fig:lit-tasks", "fig:lit-visualizations"), body: part-lit-evaluations),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
   (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
   (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
