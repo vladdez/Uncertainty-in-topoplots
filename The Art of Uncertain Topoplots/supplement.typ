@@ -203,7 +203,18 @@
 #place.flush()
 ]
 
+// Footnote numbers 2, 3 (first figure) and 4, 6 (second) are also drawn inside the figures;
+// the check below stops the compile if the numbering changes.
 // These figures replace two tables, archived with their notes in
+#context for (fn, n) in ((<fn:wainer>, 2), (<fn:kale>, 3),
+  (<fn:maceachren>, 4), (<fn:adjacent>, 6)) {
+  let found = query(fn)
+  if found.len() > 0 {
+    let now = counter(footnote).at(fn).first()
+    assert(now == n, message: "footnote " + str(fn) + " is now number " + str(now)
+      + "; change its mark in scripts/literature_split_figures.R and here")
+  }
+}
 // llm-wiki/claim-audits/tables-s2-s3-archive.md.
 #let part-lit-evaluations = [
 #figure(
@@ -214,12 +225,12 @@
     @wainer1980colormaps @sanyal2009user @maceachren2012semiotics @correll2014error
     @scholz2014uncertainty @greis2015investigating @hullman2015hypothetical
     @gschwandtner2016visual @correll2018task @fernandes2018uncertainty
-    @kale2019hypothetical @sterzik2025. Only parts that compare visualizations are
-    included. Wainer & Francolini compared maps of two variables, without uncertainty. Each
-    row is one group of participants; experiments done by the same participants count as one
-    study. Grey columns are the task types our study used. Bars give the number of
-    participants analyzed.#footnote(numbering: (..n) => "*")[Kale et al.,
-    Experiment 2: N from the released data; not reported in the paper.]],
+    @kale2019hypothetical @sterzik2025.#footnote[Wainer & Francolini compared maps of two
+    variables, without uncertainty.] <fn:wainer> Only parts that compare
+    visualizations are included. Each row is one group of participants; experiments done by
+    the same participants count as one study. Grey columns are the task types our study used.
+    Bars give the number of participants analyzed.#footnote[Kale et al.,
+    Experiment 2: N from the released data; not reported in the paper.] <fn:kale>],
   placement: top,
   scope: "parent",
 ) <fig:lit-tasks>
@@ -227,14 +238,23 @@
 #figure(
   // Print PDF at the full page width (scripts/literature_split_figures.R).
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Visualizations compared in the same 21 studies. Red dots mark visualizations that
-    were best, or tied for best, in at least one task of the study, by the accuracy, scores,
-    or ratings its authors report (not response time); columns without a red dot had no clear winner or no ranking.
-    The last column counts the studies in which a visualization was best (red dots) out of
-    all studies that compared it.
-    Grey rows are the visualizations our study used. For MacEachren et al., only Series 1
-    (general uncertainty) is shown.#footnote(numbering: (..n) => "†")[Also called juxtaposed
-    maps (Correll et al.) or one-variable (univariate) map pairs (Wainer & Francolini).]],
+  caption: [Visualizations compared in the same 21
+    studies.#footnote[For MacEachren et al., only Series 1 is shown, because it varied one
+    visual variable at a time; Series 2--10 compared abstract with pictorial
+    symbols.] <fn:maceachren> Red dots
+    mark visualizations that were best, or tied for best, in at least one task of the study,
+    by the accuracy, scores, or ratings its authors report; columns without a red dot had no
+    clear winner or no ranking. Response time is not
+    included.#footnote[Response time, where reported: bivariate maps
+    were slightly faster than adjacent maps, but less accurate (Wainer & Francolini). Error
+    bars were the slowest in Sanyal et al., but faster than most other displays for judging
+    durations in Gschwandtner et al. Surface waves were the fastest in Sterzik et al.
+    MacEachren et al. and Hullman et al. found no difference. Sanyal et al. and Sterzik et
+    al. did not test the differences.] The last column counts the studies in which a
+    visualization was best (red dots) out of all studies that compared it. Grey rows are the
+    visualizations our study used.#footnote[Adjacent maps are also called juxtaposed maps
+    (Correll et al.) or one-variable (univariate) map pairs (Wainer &
+    Francolini).] <fn:adjacent>],
   placement: top,
   scope: "parent",
 ) <fig:lit-visualizations>
@@ -427,10 +447,10 @@ after artifact rejection, so its SE is itself very noisy.
     [P3 24], [33], [0.74 (0.44--1.31)], [R43], [R43], [No], [1 (1.00)], [0.91],
   )),
   caption: [SE shown in the survey versus the SE recomputed from the single trials after
-    average referencing. Trials: trials after artifact rejection (MMN: deviant + standard).
-    Correct SE / shown SE: median over electrodes (range). Peak: Task 2 region with the
-    highest SNR; ties are separated by "/", and a tie that includes the shown peak does not
-    count as a change. Rank of shown peak: its rank under the correct SE, with its rescaled
+    average referencing. Trials: trials after artifact rejection.#footnote[For
+    MMN: deviant + standard trials.] Correct SE / shown SE: median over electrodes (range).
+    Peak: Task 2 region with the highest SNR.#footnote[Tied regions are separated by "/". A
+    tie that includes the shown peak does not count as a change.] Rank of shown peak: its rank under the correct SE, with its rescaled
     score. Spearman $rho$: rank correlation of the 64 region scores under the two SEs.],
   placement: auto,
   scope: "parent",

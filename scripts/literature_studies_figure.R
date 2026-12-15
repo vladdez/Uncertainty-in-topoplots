@@ -14,7 +14,7 @@
 # - MacEachren (72; 30) and Greis (survey 90; game 12): recruited separately,
 #   counted as two studies although overlap is not stated.
 # - Kale E2: between-subjects (E1 within), counted separately; N = 150 is from
-#   the released data, not the paper (marked *).
+#   the released data, not the paper.
 # - Sterzik: three Prolific studies ("each participant only participated in one")
 #   plus six expert interviews (S4); all nine metaphors in each.
 source("scripts/analysis_setup.R")

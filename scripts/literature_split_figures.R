@@ -18,7 +18,10 @@
 # - Gschwandtner: accumulated probability is pooled with the CDFs.
 source("scripts/analysis_setup.R")
 
-studies <- read.csv(project_path("data", "literature_studies.csv"))
+# Numbers of the footnotes in the figures' captions (supplement.typ, which checks them):
+# 2 Wainer, 3 Kale (first figure), 4 MacEachren, 6 adjacent maps (second figure).
+notes <- c("Wainer & Francolini" = "\u00b2", "Kale et al." = "\u00b3")
+studies <- read.csv(project_path("data", "literature_studies.csv"), encoding = "UTF-8")
 vis <- read.csv(project_path("data", "literature_visualizations.csv"))
 studies$id <- paste(studies$paper, studies$study)
 vis$id <- paste(vis$paper, vis$study)
@@ -51,7 +54,8 @@ y_scale <- scale_y_reverse(limits = c(n + 0.5, 0.5), expand = c(0, 0))
 
 labels <- ggplot(studies) + rule +
   geom_text(data = studies[studies$first, ],
-            aes(x = 0, y = row, label = paste0(paper, " (", year, ")")),
+            aes(x = 0, y = row, label = paste0(paper, " (", year, ")",
+                                              ifelse(paper %in% names(notes), notes[paper], ""))),
             hjust = 0, size = txt, family = "Lato") +
   geom_text(aes(x = 1, y = row, label = study), hjust = 1, size = txt, family = "Lato",
             colour = "grey35") +
@@ -83,7 +87,7 @@ ggsave_print(project_path("figures", "print", "literature_tasks_figure.pdf"), fi
 
 ## 2. Visualizations ---------------------------------------------------------
 rows <- read.csv(encoding = "UTF-8", text = "group,key,label
-Maps,juxtaposed,Adjacent maps†
+Maps,juxtaposed,Adjacent maps
 Maps,bivariate,Bivariate map
 Maps,bivariate_continuous,Bivariate map (continuous colors)
 Maps,vsup,Value-suppressing palette (VSUP)
@@ -123,7 +127,7 @@ Distributions,cdf,Cumulative probability (CDF)
 Distributions,dotplot,Quantile dotplot
 Text,text,Error or interval as text
 Baseline,none,No uncertainty shown")
-# Adjacent maps: our term (Adjacent plots). The † points to a footnote in the figure's
+# Adjacent maps: our term (Adjacent plots). The 6 points to a footnote in the figure's
 # caption (supplement.typ), not in the figure: "Also called juxtaposed maps (Correll et
 # al.) or one-variable (univariate) map pairs (Wainer & Francolini)."
 # Rows our designs use: adjacent and CI map, the two bivariate maps, uncertainty markers,
@@ -158,12 +162,16 @@ fig_vis <- ggplot() +
            linewidth = 0.3) +
   geom_text(data = rows[rows$first, ], aes(x_group, y, label = group), hjust = 0,
             size = txt, family = "Lato", fontface = "bold") +
-  geom_text(data = rows, aes(x_label, y, label = label), hjust = 0, size = txt,
-            family = "Lato", colour = "grey15") +
+  geom_text(data = rows[rows$key != "juxtaposed", ], aes(x_label, y, label = label),
+            hjust = 0, size = txt, family = "Lato", colour = "grey15") +
+  # Plotmath: Lato has no superscript 4 or 6.
+  annotate("text", x = x_label, y = rows$y[rows$key == "juxtaposed"], hjust = 0, size = txt,
+           family = "Lato", colour = "grey15", parse = TRUE, label = "'Adjacent maps'^6") +
   geom_text(data = studies, aes(x, -0.1, label = study), size = txt, family = "Lato",
             colour = "grey35") +
-  geom_text(data = heads, aes(x, -0.9, label = paste0(paper, " (", year, ")")),
-            hjust = 0, vjust = 0, angle = 45, size = txt, family = "Lato") +
+  geom_text(data = heads, aes(x, -0.9, label = paste0("'", paper, " (", year, ")'",
+                                                      ifelse(paper == "MacEachren et al.", "^4", ""))),
+            parse = TRUE, hjust = 0, vjust = 0, angle = 45, size = txt, family = "Lato") +
   geom_point(data = vis[vis$best == 0, ], aes(x, y), size = 1.5, colour = "grey45") +
   geom_point(data = vis[vis$best == 1, ], aes(x, y), size = 2.3, colour = win) +
   geom_text(data = rows, aes(x_sum, y, label = paste0(wins, "/", compared),

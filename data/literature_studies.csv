@@ -15,7 +15,7 @@ Correll et al.,2018,S1,bivariate;juxtaposed,PT,24,24,2d_discrete,lay
 Correll et al.,2018,S2,bivariate,DM,21,21,2d_discrete,lay
 Fernandes et al.,2018,S1,interval_plots;distributions;text,DM,408,408,1d,lay
 Kale et al.,2019,S1,error_bars;hops,PT,50,50,1d,lay
-Kale et al.,2019,S2,hops,PT,150,150*,1d,lay
+Kale et al.,2019,S2,hops,PT,150,150,1d,lay
 Sterzik et al.,2025,S1,color;size;blur;hops;outlines,QF,540,540,3d,lay
 Sterzik et al.,2025,S2,color;size;blur;hops;outlines,PT,793,793,3d,lay
 Sterzik et al.,2025,S3,color;size;blur;hops;outlines,PT;SR,423,423,3d,lay
