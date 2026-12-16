@@ -301,6 +301,12 @@ ul.task-list li input[type="checkbox"] {
       <ul id="quarto-sidebar-section-1" class="collapse list-unstyled sidebar-section depth1 show">  
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
+  <a href="./progress-2026-12-17.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">11 – 17 Dec 2026</span></a>
+  </div>
+</li>
+          <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
   <a href="./progress-2026-12-10.html" class="sidebar-item-text sidebar-link">
  <span class="menu-text">3 – 10 Dec 2026</span></a>
   </div>
@@ -383,7 +389,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed figures (35)</span></a>
+ <span class="menu-text">Fixed figures (47)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -477,10 +483,10 @@ ul.task-list li input[type="checkbox"] {
 </thead>
 <tbody>
 <tr class="odd">
-<td><span class="badge status-partial">In progress</span></td>
+<td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</a></td>
 <td>Supplement Figure S1, Interviews</td>
-<td>10 Dec 2026</td>
+<td>14 Dec 2026</td>
 </tr>
 <tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
@@ -582,17 +588,26 @@ ul.task-list li input[type="checkbox"] {
 </table>
 <section id="r17" class="level2">
 <h2 class="anchored" data-anchor-id="r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</h2>
-<div class="finding-meta sev-low status-partial">
-<p><strong>Figure:</strong> supplement Figure S1 (<code>pages/interviews.qmd</code>; labels in <code>data/interviews/interview_figure_labels.csv</code>, codes in <code>data/interviews/interview_codebook.csv</code>) · <strong>Changed:</strong> 10 Dec 2026 · <strong>Not finished:</strong> the final version will be shown here when it is done.</p>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> supplement Figure S1 (<code>pages/interviews.qmd</code>; labels in <code>data/interviews/interview_figure_labels.csv</code>, codes in <code>data/interviews/interview_codebook.csv</code>) · <strong>Changed:</strong> 10 and 14 Dec 2026</p>
 </div>
-<p><strong>Request.</strong> Several labels were unclear (“Individual data”, “Levels of variability”), R1 appeared both as “shown” and “not shown”, and “Uncertainty on topoplots would… Help” did not say what it would help with.</p>
-<p><strong>Change so far.</strong></p>
+<p><strong>Request.</strong> Several labels were unclear (“Individual data”, “Levels of variability”), R1 appeared both as “shown” and “not shown”, and “Uncertainty on topoplots would… Help” did not say what it would help with. On 14 Dec each row was checked against its coded units and, where needed, the transcripts.</p>
+<p><strong>Change (10 Dec).</strong></p>
 <ul>
-<li>Each row reads as one sentence: the category is the start (“Uncertainty is…”), the code completes it (“Spread around an estimate”). These are display labels only; the codebook keeps its names.</li>
+<li>Each row reads as one sentence: the category is the start (“In their work they use…”), the code completes it (“Topoplots”). These are display labels only; the codebook keeps its names.</li>
 <li>R9’s hierarchical bootstrap moved from <em>Levels of variability</em> to <em>Spread and precision</em>; Levels of variability (n = 2) leaves the figure.</li>
 <li>Uncertainty on other EEG plots is coded as <em>Always shown</em> (4), <em>Shown inconsistently</em> (2) or <em>Never shown</em> (2), so each participant has one answer.</li>
 <li>“Uncertainty on topoplots is helpful…” shows the reasons only: robustness (5), scientific norms (3), clinical decisions (2). The caption gives the 8 of 9 who said yes.</li>
 <li>The two 2-participant rows are the only exceptions to the n ≥ 3 rule.</li>
+</ul>
+<p><strong>Change (14 Dec).</strong></p>
+<ul>
+<li>The question behind “Uncertainty is…” was Q3 (“what methods come to mind?”), so it reads “To quantify uncertainty, they use…”: spread around an estimate, significance tests, single-participant plots, or “Nothing: the term is unfamiliar”.</li>
+<li>R1 left <em>Localization and interpretation</em> (now “Localization of brain activity”, n = 4): R1’s unit warns that topoplots do not show brain areas, so it became the caveat code <em>Caveat: limits of localization</em>.</li>
+<li>R6’s Aesthetics quote is the Q6 sentence “they’re also beautiful—pleasant to look at” instead of an answer to the ideal-topoplot question; the row reads “Making results look appealing”.</li>
+<li><em>Good defaults and ease</em> was two ideas held by different people: <em>Ease of use</em> (R1, R5) and <em>Better defaults</em> (R9). Both rows leave the figure (n = 2 and 1).</li>
+<li>R7’s cluster-outline unit is an idea, not current practice: it moved from significance marking to <em>Masking or graying out</em> under the ideas question (n unchanged).</li>
+<li>Labels said more or less than the units: “Approximated by significance masks or markers” (R1 and R8 say masking is not uncertainty), “The feature is unavailable or turned off by default” (R2 and R9 are about defaults), “To locate abnormal brain areas in patients”, “An appropriate colormap” (R8 is about the colormap type), “Faithful interpolation and projection”.</li>
 </ul>
 <div class="quarto-layout-panel" data-layout-ncol="2">
 <div class="quarto-layout-row">
@@ -607,7 +622,7 @@ ul.task-list li input[type="checkbox"] {
 <div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="img/figure-s1-c8-after.png" class="img-fluid figure-img" alt="Figure S1 now: sentence stems such as Uncertainty is… completed by codes, three rows Always, inconsistently and never shown, and the reasons under Uncertainty on topoplots is helpful…"></p>
+<p><img src="img/figure-s1-final-after.png" class="img-fluid figure-img" alt="Figure S1 final: sentence stems such as To quantify uncertainty, they use… completed by codes such as Single-participant plots; Localization of brain activity with four participants; no row for good defaults; the reasons under Uncertainty on topoplots is helpful…"></p>
 <figcaption>After</figcaption>
 </figure>
 </div>
