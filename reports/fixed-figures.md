@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V38. Interview bar chart: category label cut off](#v38) | Interviews | 16 Dec 2026 |
 | [Low]{.badge .sev-low} | [V37. Small bivariate maps: colours did not match the legend](#v37) | Paper, small maps in Section 4 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V36. Figure 1f: HOP outcomes broke into patches](#v36) | Paper Figure 1, small HOP map | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V35. Figure 8: strong colors from one or two comments](#v35) | Paper Figure 8, Open-ended feedback, Summary | 15 Dec 2026 |
@@ -18,6 +19,7 @@ fixed. IDs keep their review numbers.
 | [Low]{.badge .sev-low} | [V30. Literature figure: our task types not marked](#v30) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V29. Literature figure: CI map counted as an error bar](#v29) | Supplement Figure S1 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V28. Literature figure: our technique families scattered](#v28) | Supplement Figure S1 | 15 Dec 2026 |
+| [Low]{.badge .sev-low} | [V27. Interview code matrix: interviewees called "participants"](#v27) | Interviews, supplement Figure S2 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V26. Figure 1a cut off the nose; grey background](#v26) | Paper Figure 1 | 3 Dec 2026 |
 | [Low]{.badge .sev-low} | [V25. Figure 1: unequal map sizes; SE legends of (b) and (c) disagreed](#v25) | Paper Figure 1 | 1 Dec 2026 |
 | [Low]{.badge .sev-low} | [V24. Interview code matrix: clipped strip labels](#v24) | Interviews, supplement | 1 Dec 2026 |
@@ -55,6 +57,24 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V38. Interview bar chart: category label cut off {#v38}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Interviews page, bar chart of the codes · **Fixed:** 16 Dec 2026
+:::
+
+**Problem.** The category "Uncertainty on other plots" has only one bar, so its three-line
+label was cut off at the top and bottom.
+
+**Fix.** Labels may now extend beyond their row (`strip.clip = "off"`), as in the code matrix
+([V24](#v24)).
+
+::: {layout-ncol=2}
+![Before](img/interview-bars-labels-before.png){fig-alt="Bar chart of the interview codes before: the label Uncertainty on other plots is cut off"}
+
+![After](img/interview-bars-labels-after.png){fig-alt="The same bar chart after: the label is complete"}
+:::
 
 ## V37. Small bivariate maps: colours did not match the legend {#v37}
 
@@ -245,6 +265,25 @@ juxtaposed maps, bivariate maps, size, intervals, HOPs (`scripts/literature_stud
 ![Before](img/literature-studies-grey-left-before.png){fig-alt="Literature figure before: grey technique columns spread across the matrix"}
 
 ![After](img/literature-studies-grey-left-after.png){fig-alt="Literature figure after: the five grey technique columns together at the left"}
+:::
+
+## V27. Interview code matrix: interviewees called "participants" {#v27}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Interviews page, supplement Figure S2 · **Fixed:** 15 Dec 2026
+:::
+
+**Problem.** The bar column of the interview code matrix was headed "Participants", the word
+the paper uses for the survey participants.
+
+**Fix.** The header reads "Experts", as the paper and the supplement now call the
+interviewees. Since 16 Dec 2026, the page text, the table and the axis of the bar chart say
+"experts" too.
+
+::: {layout-ncol=2}
+![Before](img/interview-matrix-experts-before.png){fig-alt="Interview code matrix before: the bar column headed Participants"}
+
+![After](img/interview-matrix-experts-after.png){fig-alt="Interview code matrix after: the bar column headed Experts"}
 :::
 
 ## V26. Figure 1a cut off the nose; grey background {#v26}
