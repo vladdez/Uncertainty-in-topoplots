@@ -225,11 +225,13 @@ workstations @gillmann2021uncertainty.
 
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
-probability judgments, decision-making tasks, and subjective assessments.
-#sref("fig:lit-tasks") of the supplementary material shows which tasks representative
-studies used, and #sref("fig:lit-visualizations") which visualizations they compared and
-which performed best. Following Kinkeldey et al. @kinkeldey2014assess, we counted every
-group of participants as a separate study: 28 studies in 18 publications.
+probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
+applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 24
+publications.
+#sref("fig:lit-tasks") summarizes the 17 studies from the 15 eligible publications. Following
+Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
+#sref("fig:lit-visualizations") shows task performance and
+#sref("fig:lit-preferences") shows how participants rated the visualizations.
 
 _Perceptual studies_ assess how accurately and quickly participants identify areas with high
 uncertainty or compare its magnitude across different areas, typically measuring accuracy
@@ -283,18 +285,20 @@ source localization.
 
 To our knowledge, no controlled study has compared uncertainty visualizations on topoplots,
 and no convention guides the choice. Results from other settings may not transfer
-(@tab:setting). Most studies used 1D or discrete 2D data (separate cells, regions, or
-symbols) and tested lay people or students. The only study with continuous 2D data tested
-students @sanyal2009user, not people trained in the field of the data (domain-trained). We
-therefore test whether each design keeps the voltage pattern readable and helps participants
-use uncertainty, and ask which designs they prefer.
+(@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or
+symbols) or tested lay people or students. Studies that tested continuous 2D data with
+people trained in the field of the data (domain-trained) used maps of wind speed
+@nadavgreenberg2008uncertainty, reservoir pressure @viard2011adjacent, and air pollution
+@senaratne2012usability, not EEG. These studies did not test bivariate color maps or
+hypothetical outcome plots. We therefore test whether each design keeps the voltage pattern
+readable and helps participants use uncertainty, and ask which designs they prefer.
 
 #figure(
   {
   set text(size: 8pt)
   set par(justify: false)
-  // Coding: data/literature_studies.csv (data_form, participants). Sanyal (1D and 2D data)
-  // and MacEachren (students and professionals in one sample) stand in two cells.
+  // Coding and quotes: llm-wiki/claim-audits/table-1-setting.md.
+  // Papers can appear in more than one data or participant category.
   table(
     columns: (auto, 1fr, 1fr, 1fr),
     align: left,
@@ -307,17 +311,27 @@ use uncertainty, and ask which designs they prefer.
     [@correll2014error @greis2015investigating @hullman2015hypothetical
       @fernandes2018uncertainty @kale2019hypothetical],
     [@sanyal2009user @gschwandtner2016visual], [–],
-    [2D continuous], [–], [@sanyal2009user], table.cell(fill: luma(225))[*Our study*],
+    [2D continuous],
+    [@kubicek2011thematic @retchless2016guide @schneider2022effective
+      @zhao2026evaluating],
+    [@sanyal2009user @nadavgreenberg2008uncertainty @viard2011adjacent
+      @kubicek2011thematic],
+    table.cell(fill: luma(225))[@nadavgreenberg2008uncertainty @viard2011adjacent
+      @senaratne2012usability \ *Our study*],
     [2D discrete], [@correll2018task],
-    [@wainer1980colormaps @maceachren2012semiotics @scholz2014uncertainty],
-    [@maceachren2012semiotics],
+    [@evans1997dynamic @maceachren1998reliability
+      @blenkinsop200alternative @edwards2001visualizing @maceachren2012semiotics
+      @scholz2014uncertainty],
+    [@evans1997dynamic @blenkinsop200alternative @aerts2003testing
+      @maceachren2012semiotics],
     [3D], [@sterzik2025], [–], [@sterzik2025],
     table.hline(),
   )
   },
   kind: table,
-  caption: [Data and participants in the 12 selected publications. None tested continuous
-    2D data, such as topoplots, with domain-trained participants.],
+  caption: [Data and participants in 23 publications across data types, including
+    all 15 publications in #sref("fig:lit-tasks"). A publication can appear in
+    several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>
 

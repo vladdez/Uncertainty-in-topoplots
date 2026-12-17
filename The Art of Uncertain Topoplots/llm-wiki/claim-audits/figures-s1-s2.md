@@ -72,14 +72,67 @@
 
 ## Check against the draft rule R1–R5
 
-R1 user study, R2 compares two or more displays of a value and its uncertainty, R3 this comparison is a main aim, R4 reports task, N, measures, and results per display, R5 peer-reviewed, English, full text. The rule is not approved yet ([plan](../../../todo/PLAN-tables-s2-s3.md), step 3).
+R1 peer-reviewed, English, full text, R2 user study, R3 compares two or more displays of a value and its uncertainty, R4 this comparison is a main aim, R5 reports task, N, measures, and results per display. Numbers as in Table S2 since 17 December (before: R5, R1, R2, R3, R4). This check used the earlier draft. The approved R1–R6 are in [step 1 of the plan](../../../todo/PLAN-2d-uncertainty-review.md).
 
 | Paper | R1 | R2 | R3 | R4 | R5 | Result |
 |---|:-:|:-:|:-:|:-:|:-:|---|
 | Nadav-Greenberg et al. 2008 | yes | yes | yes | yes | yes | passes |
-| Kubíček & Šašinka 2011 | yes | yes | yes | partly | yes | passes; accuracy only for one of three tasks |
+| Kubíček & Šašinka 2011 | yes | yes | yes | yes | partly | passes; accuracy only for one of three tasks |
 | Viard et al. 2011 | yes | yes | yes | yes | yes | passes |
-| Senaratne et al. 2012 | yes | partly | yes | partly | yes | **borderline**; only two methods showed the same data, no tests, results only as a bar chart per domain, questions not printed |
+| Senaratne et al. 2012 | yes | yes | partly | yes | partly | **borderline**; only two methods showed the same data, no tests, results only as a bar chart per domain, questions not printed |
 | Retchless & Brewer 2016 | yes | yes | yes | yes | yes | passes |
 | Schneider et al. 2022 | yes | yes | yes | yes | yes | passes |
 | Zhao & Berger 2026 | yes | yes | yes | yes | yes | passes; shows samples of a distribution, not a value with its uncertainty, like Kale et al., Experiment 2 |
+
+## Significance behind the red dots of Figure S2 (17 December 2026)
+
+Every best result was checked against its paper. Data: columns `significant` and `test` in [`literature_2d_outcomes.csv`](../../../data/literature_2d_outcomes.csv). **Filled** = on at least one task, significantly better than at least one other visualization. **Open** = best, but not tested. 16 of the 21 red dots are filled, 5 are open. The last column of the figure counts filled dots, so adjacent maps have 5/10 (before: 7/10, with untested results).
+
+| Study | Group | Task | Best | Significant | Evidence |
+|---|---|---|---|---|---|
+| [maceachren1998reliability](../raw/maceachren1998reliability.md) | S1 | Compare regional reliability | juxtaposed | juxtaposed | p = .011 as printed (p. 11) |
+| [blenkinsop200alternative](../raw/blenkinsop200alternative.md) | S1 | Identify the more certain pixel | hist | – | 96% vs 75%; not tested (p. 8) |
+| [blenkinsop200alternative](../raw/blenkinsop200alternative.md) | S2 | Identify the more certain pixel | linkedgrey, hist | – | tie at 74.2%; not tested (p. 8); only signatures vs animation alone tested, p = .70 (p. 10) |
+| [edwards2001visualizing](../raw/edwards2001visualizing.md) | S1 | Recall certainty | outline | outline | better than the legend statement only (p. 14); other differences not significant (p. 15) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S1 | Read the median | box_plot | box_plot | better than both others; p < .02 and p < .04 (p. 10) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S1 | Estimate the range | juxtaposed | juxtaposed | better than the upper bound; p < .05; box plot p = .07 (p. 11) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S2 | Read the median | box_plot | box_plot | better than the upper bound only; p < .05 (p. 15) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S2 | Estimate the range | juxtaposed | juxtaposed | better than the box plot only; p < .05 (p. 15) |
+| [sanyal2009user](../raw/sanyal2009user.md) | S1 | Find minimum uncertainty | surface_color | surface_color | better than all others; p ≤ .0083 (Table 1) |
+| [sanyal2009user](../raw/sanyal2009user.md) | S1 | Find maximum uncertainty | surface_color, symbol_color | surface_color, symbol_color | surface color better than size and error bars; symbol color better than error bars (Table 1) |
+| [sanyal2009user](../raw/sanyal2009user.md) | S1 | Count uncertainty features | surface_color | surface_color | better than all others; p ≤ .0083 (Table 1) |
+| [sanyal2009user](../raw/sanyal2009user.md) | S1 | Count data features | symbol_size | symbol_size | better than all others; p ≤ .0083 (Table 1) |
+| [kubicek2011thematic](../raw/kubicek2011thematic.md) | S1 | Find value and uncertainty | juxtaposed | – | accuracy not tested (p. 8) |
+| [viard2011adjacent](../raw/viard2011adjacent.md) | S1 | Rank five wells | texture, none | texture, none | both better than separate maps; p = .0043 and p = .0002 (Table 6) |
+| [senaratne2012usability](../raw/senaratne2012usability.md) | S1 | Answer PM10 decision questions | juxtaposed | – | no test |
+| [retchless2016guide](../raw/retchless2016guide.md) | S1 | Rank certainty | juxtaposed | juxtaposed | better than all five color styles; p < .01; patterns not different (p. 14) |
+| [correll2018task](../raw/correll2018task.md) | S1 | Find a target cell | vsup, bivariate | vsup, bivariate | tested as groups: superimposed over juxtaposed p = .01; discrete over continuous p < .01 (pp. 5-6) |
+| [schneider2022effective](../raw/schneider2022effective.md) | S1 | Read uncertainty | juxtaposed | juxtaposed | better than both others; 95% CIs exclude zero (p. 11) |
+| [schneider2022effective](../raw/schneider2022effective.md) | S1 | Locate given rate and uncertainty | juxtaposed | juxtaposed | better than both others; 95% CIs exclude zero (p. 11) |
+| [zhao2026evaluating](../raw/zhao2026evaluating.md) | S1 | Mark a correlated region | hops | hops | p < .001 (p. 7) |
+
+- **Corrected, Blenkinsop 2000, S2:** "the success rate increased from 68.3%, using only random animations, to 74.2% for both the map pair and histogram visualizations" (p. 8). The histogram was missing as a joint best result.
+- **Open dots re-checked** on the PDF pages, not only in the extracted text: Senaratne reports no tests at all; Kubíček & Šašinka tested response times, not accuracy.
+- **Judgment, MacEachren 1998:** filled, because the paper reports p = .011. With the printed χ² = 8.94 and df = 4, p would be .063 (see [table-layout.md](table-layout.md), "Mistakes in the sources").
+- **Judgment, Correll 2018:** filled, but no test compares the bivariate map or the VSUP alone with another design. Both belong to the two groups that did significantly better. They did not differ from each other (p = .24).
+- **Judgment, Edwards & Nelson 2001:** filled, but the circle outline was significantly better than the legend statement only.
+
+## Significance behind the red dots of Figure S3 (17 December 2026)
+
+Same rule as for Figure S2, by the authors' own tests only, but here **open** = not significant or not tested: 5 of the 12 red dots are filled, 7 are open. Last column: filled dots out of all questions (before: studies): adjacent maps 2/8, texture or pattern 2/3, box plot 1/4, all others 0.
+
+| Study | Group | Question | Top rated | Significant | Evidence |
+|---|---|---|---|---|---|
+| [maceachren1998reliability](../raw/maceachren1998reliability.md) | S1 | Readability | juxtaposed, texture | juxtaposed, texture | both better than color merger; p < .001 (pp. 12-13) |
+| [maceachren1998reliability](../raw/maceachren1998reliability.md) | S1 | Pleasantness | juxtaposed, texture | juxtaposed, texture | both better than color merger; p < .001 (pp. 12-13) |
+| [aerts2003testing](../raw/aerts2003testing.md) | S1 | Preference | juxtaposed | – | 72% chose static; not tested (p. 10) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S1 | Ease of use | box_plot | box_plot | better than the margin-of-error map only; p < .02 (p. 12) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S1 | Clarity | juxtaposed | – | no significant difference mentioned (p. 12) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S2 | Ease of use | box_plot | – | approached significance; p < .06 and p < .09 (p. 16) |
+| [nadavgreenberg2008uncertainty](../raw/nadavgreenberg2008uncertainty.md) | S2 | Clarity | box_plot | – | no significant difference mentioned (p. 16) |
+| [senaratne2012usability](../raw/senaratne2012usability.md) | S1 | Would use | contours | – | no test |
+| [scholz2014uncertainty](../raw/scholz2014uncertainty.md) | S1 | Preference | fuzziness | – | agreement on the whole ranking significant; p ≤ .005; pairs not tested (p. 7) |
+| [retchless2016guide](../raw/retchless2016guide.md) | S1 | Preference | texture | – | 32% chose Spots; not tested (p. 14) |
+
+- **Open does not mean equal.** Most open dots were never tested (Aerts, Senaratne, Retchless; Scholz & Lu only as a whole ranking). Only the forecasters' ease of use (Nadav-Greenberg, S2) was clearly tested and missed significance.
+- **Judgment, Scholz & Lu 2014:** open, as in the layout figures, where one test over all designs does not count as a test of a pair.

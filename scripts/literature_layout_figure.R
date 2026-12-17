@@ -15,9 +15,8 @@
 #   ("indirect"), or only numbers or words ("descriptive").
 # - Task performance only (decision of 17 Dec). Everything people rated has its own figure:
 #   literature_ratings_figure.R, data/literature_ratings.csv. Response times are in the data
-#   but not in the figure. Kubicek & Sasinka 2011 is therefore left out too: it measured
-#   mostly time, and its only other result is an untested difference in accuracy that points
-#   the other way.
+#   but not in the figure. Kubicek & Sasinka 2011 therefore has one open dot: its accuracy
+#   for finding a place by value and uncertainty (L20), not tested (added later on 17 Dec).
 # - Experiments of one paper stand below each other without their numbers: the task says what
 #   is different (decision of 16 Dec). Experiments without this comparison are left out:
 #   Correll E2; Olson E1, E3 (open question, not scored) and E4 (ratings, see above).
@@ -33,7 +32,7 @@ source("scripts/analysis_setup.R")
 
 res <- read.csv(project_path("data", "literature_layout.csv"), encoding = "UTF-8",
                 colClasses = c(n = "integer"))
-res <- res[res$measure != "time" & res$key != "kubicek2011thematic", ]
+res <- res[res$measure != "time", ]
 performance <- c("accuracy", "agreement", "answers", "blank responses", "errors", "mismatch",
                  "proportion wrong", "rank error")
 stopifnot(setequal(res$measure, performance))
@@ -59,6 +58,7 @@ uncertainty,color,,,Compare two regions,,L5,
 uncertainty,color,,,Locate extreme region,L46,L6,
 uncertainty,symbol,Small map in the legend,Circle fill or outline,Locate extremes from memory,L10,L11,
 uncertainty,symbol,,,Report data from memory,L12,L13,
+uncertainty,color,Two maps,Whitening,Locate given data,,,L20
 uncertainty,overlay,Two maps,Pattern,Locate maximum,L14,,
 uncertainty,overlay,,,Compare two points,,,L15
 uncertainty,overlay,,,Rank five points,,,L16
@@ -67,7 +67,7 @@ uncertainty,overlay,\"Two maps, one smaller\",Lines,Rank seven regions,L24,L26,
 uncertainty,overlay,,2 other patterns,Rank seven regions,L52,L26,
 uncertainty,color,,2 color styles,Rank seven regions,L23,L25,
 uncertainty,color,,3 other color styles,Rank seven regions,L51,L25,
-uncertainty,color,Two maps,\"Bivariate color, VSUP\",Locate given data,,,L27
+uncertainty,color,Two maps,Bivariate color,Locate given data,,,L27
 uncertainty,color,Two maps,Transparency,Report data for given point,L28,L29,
 uncertainty,color,,,Locate given data,,,L30
 uncertainty,color,,,Compare two points,,,L31
@@ -165,8 +165,8 @@ marks$fill <- ifelse(marks$tested, ink, "white")
 
 ## Drawing -----------------------------------------------------------------------
 txt <- print_text$small / .pt
-lab <- function(x, y, label, ...) {
-  annotate("text", x = x, y = y, label = label, size = txt, family = "Lato", ...)
+lab <- function(x, y, label, ..., family = "Lato") {
+  annotate("text", x = x, y = y, label = label, size = txt, family = family, ...)
 }
 point <- function(x, y, open = FALSE) {
   annotate("point", x = x, y = y, shape = 21, size = 1.75, stroke = 0.6, colour = ink,
@@ -174,7 +174,11 @@ point <- function(x, y, open = FALSE) {
 }
 column <- function(x, label, hjust = 0) {
   keep <- !is.na(label) & label != ""
-  lab(x, rows$y[keep], label[keep], hjust = hjust, colour = "grey15", lineheight = 0.95)
+  # The downloaded Lato lacks the caron in Kubicek's name (as in literature_split_figures.R).
+  lapply(split(which(keep), grepl("\u010d", label[keep], fixed = TRUE)), function(i) {
+    lab(x, rows$y[i], label[i], hjust = hjust, colour = "grey15", lineheight = 0.95,
+        family = if (grepl("\u010d", label[i[1]], fixed = TRUE)) "Arial" else "Lato")
+  })
 }
 # Symbols of the two layouts; orange and blue = the two variables. Superimposed: both in one
 # map. Juxtaposed: one map each. x = center.

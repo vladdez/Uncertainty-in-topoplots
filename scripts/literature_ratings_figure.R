@@ -10,7 +10,8 @@
 #   rating has no correct answer. Left = two maps, middle = no difference, right = one map.
 # - Filled and open dots as in literature_layout_figure.R: filled = significance test of
 #   exactly this pair, open = no test of this pair.
-# - Columns and rows as in literature_layout_figure.R: by study (year), then by design.
+# - Columns, rows and the two sections as in literature_layout_figure.R: uncertainty
+#   studies, then precedents; within them by study (year), then by design.
 # - Olson 1981, Experiment 4: medians without a test. A difference of at least two points
 #   (scale 0 to 10) counts. Only the ratings that Leonowicz asked too, out of 21.
 # - In the data but not in the figure (decisions of 17 Dec): MacEachren's ratings of the
@@ -19,7 +20,7 @@
 #   (the two maps had none).
 # - Not in the data: MacEachren's ratings of clustering and complexity of the whole map, and
 #   Retchless' preference task (two maps were not among the choices).
-# - Sum: filled dots left and right, as in literature_layout_figure.R.
+# - Sums: filled dots left and right, one sum per section, as in literature_layout_figure.R.
 source("scripts/analysis_setup.R")
 
 res <- read.csv(project_path("data", "literature_ratings.csv"), encoding = "UTF-8")
@@ -39,7 +40,10 @@ one <- c("texture overlay" = "Texture", "color merger" = "Mixed color",
 stopifnot(setequal(res$rating, names(ratings)), res$juxtaposed %in% names(two),
           res$superimposed %in% names(one), !duplicated(res$id),
           res$evidence %in% c("test", "indirect", "descriptive"))
-res <- res[order(res$year, res$key,
+groups <- c(uncertainty = "1. Uncertainty studies: a value and its uncertainty",
+            precedent = "2. Precedents: two variables, no uncertainty")
+stopifnot(setequal(res$group, names(groups)))
+res <- res[order(match(res$group, names(groups)), res$year, res$key,
                  match(res$superimposed, names(one)), match(res$rating, names(ratings))), ]
 res$slot <- match(res$rated_higher, c("juxtaposed", "no_difference", "superimposed"))
 stopifnot(!is.na(res$slot))
@@ -64,12 +68,19 @@ res$row <- seq_len(nrow(res))
 # Study, maps and N only where they change, as in Figure S3.
 new_study <- !duplicated(res$key)
 new_one <- !duplicated(res[c("key", "superimposed")])
-res$y <- top + line * (res$row - 1) + 2.5 * (cumsum(new_study) - 1)
-y_sum <- max(res$y) + line + 5
-sums <- data.frame(slot = c(1, 3))
-sums$wins <- sapply(sums$slot, function(s) sum(res$tested & res$slot == s))
+# Every section has a title line and a sum row; spacing as in Figure S4.
+first <- !duplicated(res$group)
+sum_gap <- line + 5
+res$y <- top + line * (res$row + cumsum(first) - 1) + (4 + sum_gap) * (cumsum(first) - 1) +
+  2.5 * cumsum(new_study & !first)
+heads <- data.frame(y = res$y[first] - line, label = unname(groups[res$group[first]]))
+res$part <- ifelse(res$group == "precedent", "precedents", "uncertainty studies")
+y_sum <- tapply(res$y, res$part, max) + sum_gap
+sums <- expand.grid(slot = c(1, 3), part = names(y_sum), stringsAsFactors = FALSE)
+sums$wins <- mapply(function(p, s) sum(res$tested & res$part == p & res$slot == s),
+                    sums$part, sums$slot)
 stopifnot(sum(sums$wins) == sum(res$tested & res$slot != 2))
-y_key <- y_sum + line + 10
+y_key <- max(y_sum) + line + 10
 bottom <- y_key + line / 2 + 1
 res$x <- x_panel + (res$slot - 0.5) * slot_w
 
@@ -124,8 +135,9 @@ fig <- ggplot() +
   geom_rect(data = panels, aes(xmin = x + 0.4, xmax = x + slot_w - 0.4,
                                ymin = y - line / 2 + 0.4, ymax = y + line / 2 - 0.4),
             fill = "grey94") +
-  annotate("segment", x = 0, xend = full, y = top - line / 2 - 1.5, colour = "grey75",
+  annotate("segment", x = 0, xend = full, y = heads$y - line / 2 - 1.5, colour = "grey75",
            linewidth = 0.3) +
+  lab(x_left, heads$y, heads$label, hjust = 0, fontface = "bold") +
   column(x_left, paste0(res$paper, " (", res$year, ")"), keep = new_study) +
   column(x_two, unname(two[res$juxtaposed]), keep = new_study) +
   column(x_one, unname(one[res$superimposed]), keep = new_one) +
@@ -137,9 +149,9 @@ fig <- ggplot() +
   # Sums.
   annotate("segment", x = 0, xend = full, y = y_sum - line / 2 - 1.5, colour = "grey75",
            linewidth = 0.3) +
-  lab(x_n, y_sum, "Sum of significant differences", hjust = 1, colour = "grey15",
+  lab(x_n, y_sum, paste0("Sum of significant differences, ", names(y_sum)), hjust = 1, colour = "grey15",
       fontface = "italic") +
-  lab(x_panel + (sums$slot - 0.5) * slot_w, y_sum, sums$wins, fontface = "bold") +
+  lab(x_panel + (sums$slot - 0.5) * slot_w, y_sum[sums$part], sums$wins, fontface = "bold") +
   # Column titles.
   lab(x_left, y_head, "Study", hjust = 0, colour = "grey35") +
   lab(x_rating, y_head, "Rating", hjust = 0, colour = "grey35") +

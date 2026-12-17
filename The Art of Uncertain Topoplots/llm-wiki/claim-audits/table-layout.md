@@ -4,7 +4,7 @@
 
 **Status:** in the supplement since 16 Dec 2026 (`fig:lit-layout`), not cited in the paper yet. The task labels were decided on 17 Dec; proofreading is open.
 **Data for the figure:** [`data/literature_layout.csv`](../../../data/literature_layout.csv), one line per result. Its `id` is the L number here. L36 and L37 are not in it (decision 4). Ratings are in [`data/literature_ratings.csv`](../../../data/literature_ratings.csv).
-**Figure (16 Dec):** [`literature_layout_figure.pdf`](../../../figures/print/literature_layout_figure.pdf), made by [`literature_layout_figure.R`](../../../scripts/literature_layout_figure.R). It shows task performance only: 37 results from 10 papers, with one row for each task. Ratings have their own figure since 17 Dec: see "Ratings" below. Sums of significant differences (two maps : one map): value only 2 : 0, uncertainty only 5 : 0, both together 1 : 2, precedents 4 : 3. Response times (L17, L18, L19, L39, L45) are in the data but not in the figure. Kubíček & Šašinka is therefore not in the figure either: its only other result (L20) is an untested difference in accuracy that points the other way. Retchless & Brewer asked one task with 8 combined styles; styles with the same results share a row.
+**Figure (16 Dec):** [`literature_layout_figure.pdf`](../../../figures/print/literature_layout_figure.pdf), made by [`literature_layout_figure.R`](../../../scripts/literature_layout_figure.R). It shows task performance only: 38 results from 11 papers, with one row for each task. Ratings have their own figure since 17 Dec: see "Ratings" below. Sums of significant differences (two maps : one map): value only 2 : 0, uncertainty only 5 : 0, both together 1 : 2, precedents 4 : 3. Response times (L17, L18, L19, L39, L45) are in the data but not in the figure. Kubíček & Šašinka has one dot, its untested difference in accuracy (L20), added later on 17 December. Retchless & Brewer asked one task with 8 combined styles; styles with the same results share a row.
 
 The table asks one question: is it better to show a value and its uncertainty in two maps side by side (juxtaposed) or in one map (superimposed)?
 
@@ -68,6 +68,20 @@ The table asks one question: is it better to show a value and its uncertainty in
 | descriptive | numbers or words without a test |
 
 Data and participants are coded as in [table-1-setting.md](table-1-setting.md).
+
+## Selection criteria (Table S3, 17 December 2026)
+
+Written down on 17 December from the decisions above and below; the papers were chosen before. Table S3 in the supplement (`tab:layout-criteria`) covers both layout figures, now Figures S4 (task performance) and S5 (ratings). C1–C5 are not the R1–R6 of Table S2.
+
+| Rule | Criterion | Left out by it |
+|---|---|---|
+| C1 | Peer-reviewed publication with full text in English | Senaratne 2013 (extended abstract); Kunz 2011 (no PDF). Peer review was not checked paper by paper. |
+| C2 | User study measuring task performance, subjective ratings of the maps, or both | reviews and concept papers |
+| C3 | The same data shown in juxtaposed maps and in a superimposed map | Nadav-Greenberg 2008, Evans 1997, Aerts 2003, Lundström 2007, Haghshenas 2007; Zhao & Berger 2026 |
+| C4 | Results comparing the two layouts for at least one task or rating, other than response time | the preference task of Retchless & Brewer (two maps were not among the choices) |
+| C5 | 2D data showing a value and its uncertainty, or two variables without uncertainty (precedents) | Kraus 2020 (3D), Ondov 2019 (charts), Robertson 2008 (trends) |
+
+**No exceptions.** Kubíček & Šašinka 2011 meets C1–C5 through L20 (accuracy 64 vs 56%, not tested). It was added to Figure S4 as an open dot on 17 December (your decision), like Senaratne's L21. Its response times (L17–L19) stay out.
 
 ## Study facts
 
@@ -160,7 +174,7 @@ Data and participants are coded as in [table-1-setting.md](table-1-setting.md).
 
 **Figure:** [`literature_ratings_figure.pdf`](../../../figures/print/literature_ratings_figure.pdf), made by [`literature_ratings_figure.R`](../../../scripts/literature_ratings_figure.R) from [`data/literature_ratings.csv`](../../../data/literature_ratings.csv) (30 lines from 5 papers; the figure shows 15 of them, from 4 papers). Figure S3 shows task performance only, so everything people rated moved here: L2, L3, L7, L8, L9, L22, L43, L53, L54, L55. Their rows stay in "Results" above, with the quotes.
 
-**In the data but not in the figure** (decisions of 17 Dec): MacEachren's ratings of the data, which the paper never compares with a correct answer: number of clusters (L2, L3, L54, L55) and reliability (L7, L53, L56), confidence (L57, L58: the score depends on whether the answer was right) and Olson's map with an explanatory note (L59b–L63b: the two maps had no note). Note that in L2 and L54 people saw fewer clusters with mixed color than with two maps. Sums of significant differences (two maps : one map): 4 : 3. Also left out of both figures with this: in L7 and L53 the data looked more reliable with two maps, which the authors read as an advantage of one map (the uncertainty is harder to ignore).
+**In the data but not in the figure** (decisions of 17 Dec): MacEachren's ratings of the data, which the paper never compares with a correct answer: number of clusters (L2, L3, L54, L55) and reliability (L7, L53, L56), confidence (L57, L58: the score depends on whether the answer was right) and Olson's map with an explanatory note (L59b–L63b: the two maps had no note). Note that in L2 and L54 people saw fewer clusters with mixed color than with two maps. Sums of significant differences (two maps : one map): uncertainty studies 2 : 0, precedents 2 : 3 (two sections since 17 Dec). Also left out of both figures with this: in L7 and L53 the data looked more reliable with two maps, which the authors read as an advantage of one map (the uncertainty is harder to ignore).
 
 The dots show which layout was **rated higher**, not which one was better. For reliability the direction is therefore the reverse of "Better" above: in L7 and L53 the two maps were rated *more* reliable. L8, L9 and L53 are split into a and b, one per dot (L8 and L9: a = easy to read, b = pleasant; L53: a = texture, b = mixed color).
 
@@ -246,7 +260,7 @@ The real values can be recovered. Table 8 counts how often each number of errors
 | Errors without the legend, two maps | 1.4% | 1.4% |
 | Exact signed-rank test | p = .0078 | p = .0078 |
 
-The dot and the p value stay. Footnote 10 in the supplement says that one row was recovered.
+The dot and the p value stay. The supplement no longer mentions the recovered row (footnote shortened on 17 December 2026), because it does not change the p value.
 
 ## Mistakes in the sources
 
@@ -332,7 +346,7 @@ The table now uses the choice in the column "Now". Write the decision into the l
 
 | # | Question | Now | Alternative | If you choose the alternative | Your decision |
 |---|---|---|---|---|---|
-| 1 | Kubíček & Šašinka 2011: new in the list. It compares both layouts with interpolated maps and 104 participants. Keep it? | in | leave out | The "time" results disappear; "use both" has one study less. | **yes, keep** (16 Dec); later the same day taken out of the figure, because the figure shows only task performance. It stays here and in Table 1 |
+| 1 | Kubíček & Šašinka 2011: new in the list. It compares both layouts with interpolated maps and 104 participants. Keep it? | in | leave out | The "time" results disappear; "use both" has one study less. | **yes, keep** (16 Dec); later the same day taken out of the figure; its accuracy result (L20) is back in since 17 Dec |
 | 2 | Should Kubíček also go into Table 1 of the paper (2D continuous; lay people and students)? | added on 16 Dec ([table-1-setting.md](table-1-setting.md), D22, P25, P26) | leave out | 20 papers instead of 21. | **yes, add** (16 Dec) |
 | 3 | Which precedents? You chose Wainer on 14 Dec. Olson 1981 and Leonowicz 2006 did the same comparison. | all three, marked | only Wainer | The figure shows one side only: Olson and Leonowicz disagree on judging relationships. | **all three, marked** (16 Dec) |
 | 4 | Zhao & Berger 2026: samples side by side vs HOP. In the same figure? | left out on 16 Dec; kept in its own section above | separate block | The figure answers a second question: samples side by side or one after another. | **leave out** (16 Dec): relevant, but not for this figure |

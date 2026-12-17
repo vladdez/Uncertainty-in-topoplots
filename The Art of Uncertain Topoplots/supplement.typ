@@ -82,6 +82,15 @@
 
 // Numbers of this paper's own figures in the main text ("Figure 6"), written by
 // scripts/compile-journal.ps1 from journal.typ.
+// Dots of the literature figures, for their captions: same colors as in the R scripts.
+#let caption-dot(color, open: false) = box(baseline: -0.7pt, inset: (x: 0.5pt), circle(
+  radius: 2pt, stroke: 0.7pt + color, fill: if open { white } else { color },
+))
+#let red-dot = caption-dot(rgb("#C8102E"))
+#let red-ring = caption-dot(rgb("#C8102E"), open: true)
+#let grey-dot = caption-dot(rgb("#595959"))
+#let grey-ring = caption-dot(rgb("#595959"), open: true)
+
 #let journal-numbers = json("journal-numbers.json")
 #let jref(key) = journal-numbers.at(key, default: "Figure ??")
 
@@ -203,89 +212,142 @@
 #place.flush()
 ]
 
-// These figures replace two tables, archived with their notes in
-// llm-wiki/claim-audits/tables-s2-s3-archive.md.
-// Quotes for the seven papers added on 17 Dec 2026: llm-wiki/claim-audits/figures-s1-s2.md.
-// No footnote marks inside the figures (17 Dec): the notes stand in the captions.
+// R1–R6 screening and separate outcomes: data/literature_2d_{screening,outcomes}.csv.
+// Regenerate all three print PDFs with scripts/literature_split_figures.R.
 #let part-lit-evaluations = [
+// Keep the sources named in the study matrix in the supplement bibliography.
+#for paper in (
+  <evans1997dynamic>, <maceachren1998reliability>, <blenkinsop200alternative>,
+  <edwards2001visualizing>, <aerts2003testing>, <nadavgreenberg2008uncertainty>,
+  <sanyal2009user>, <kubicek2011thematic>, <viard2011adjacent>,
+  <senaratne2012usability>, <scholz2014uncertainty>, <retchless2016guide>,
+  <correll2018task>, <schneider2022effective>, <zhao2026evaluating>,
+) { cite(paper, form: none) }
 #figure(
-  // Print PDF at one column width (scripts/literature_split_figures.R). Fixed size: with
-  // an automatic height Typst crops it to the space left on the page.
-  image("figures/literature_tasks_figure.pdf", width: 246pt, height: 380pt),
-  caption: [Task types and sample sizes of 28 studies from 18 publications
-    @nadavgreenberg2008uncertainty @sanyal2009user @kubicek2011thematic @viard2011adjacent
-    @maceachren2012semiotics @senaratne2012usability @correll2014error
-    @scholz2014uncertainty @greis2015investigating @hullman2015hypothetical
-    @gschwandtner2016visual @retchless2016guide @correll2018task @fernandes2018uncertainty
-    @kale2019hypothetical @schneider2022effective @sterzik2025 @zhao2026evaluating.
-    Only parts that compare visualizations are included. Each row is one group of participants; experiments done by
-    the same participants count as one study. Grey columns are the task types our study used.
-    Bars give the number of participants analyzed. The last row adds up the studies with each
-    task type and all participants.#footnote[Nadav-Greenberg
-    et al., Experiment 2: eight of nine forecasters. The ninth was completely color-blind and
-    saw only the box plots. Kale et al., Experiment 2: N from the released data; not
-    reported in the paper.]],
+  kind: table,
+  placement: top,
+  scope: "parent",
+  caption: [Selection criteria for studies of uncertainty visualization in 2D data.
+    Of 24 publications screened, 15 met all six criteria. @fig:lit-tasks summarizes
+    tasks and sample sizes, @fig:lit-visualizations task performance, and
+    @fig:lit-preferences subjective ratings.],
+  {
+    set text(size: 8pt)
+    set par(justify: false)
+    table(
+      columns: (auto, auto),
+      align: left,
+      inset: (x: 6pt, y: 4pt),
+      stroke: none,
+      table.hline(),
+      table.header([*Rule*], [*Selection criterion*]),
+      table.hline(stroke: 0.5pt),
+      [R1], [Peer-reviewed publication with full text in English],
+      [R2], [User study measuring task performance, subjective ratings of the visualization, or both],
+      [R3], [At least two visual encodings of a value and its uncertainty],
+      [R4], [Comparing encodings as a main study aim],
+      [R5], [At least one eligible outcome],
+      [R6], [2D data],
+      table.hline(),
+    )
+  },
+) <tab:lit-criteria>
+
+#figure(
+  image("figures/literature_tasks_figure.pdf", width: 246pt),
+  caption: [Tasks and sample sizes in 17 studies of uncertainty visualization in 2D
+    data selected according to @tab:lit-criteria. Dots indicate task types. Gray
+    columns highlight those used in our study. Bars show sample sizes on a
+    logarithmic scale.],
   placement: top,
   scope: "parent",
 ) <fig:lit-tasks>
 
 #figure(
-  // Print PDF at the full page width (scripts/literature_split_figures.R).
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Visualizations compared in the same 28
-    studies.#footnote[MacEachren et al.: only Series 1, because it varied one visual variable
-    at a time; Series 2--10 compared abstract with pictorial symbols. Senaratne et al.: only
-    the two methods that showed the same data. Retchless and Brewer: eight combined maps in
-    four rows; the pattern "Squares" is under symbol size.] Red dots
-    mark visualizations that were best, or tied for best, in at least one task of the study,
-    by the accuracy, scores, or ratings its authors report; columns without a red dot had no
-    clear winner or no ranking. Response time is not
-    included.#footnote[Response time, where reported: error
-    bars were the slowest in Sanyal et al., but faster than most other displays for judging
-    durations in Gschwandtner et al. Surface waves were the fastest in Sterzik et al.
-    The bivariate map was faster than adjacent maps in Kubíček and Šašinka, except for reading
-    the value. MacEachren et al., Hullman et al., and Schneider et al. (two of three tasks)
-    found no difference. Sanyal et al., Schneider et al., and Sterzik et al. did not test the
-    differences.] The last column counts the studies in which a
-    visualization was best (red dots) out of all studies that compared it. Grey rows are the
-    visualizations our study used.#footnote[Adjacent maps are also called juxtaposed maps
-    (Correll et al.).]],
+  caption: [Comparison of the 15 studies that measured task performance, out of the 17
+    selected according to @tab:lit-criteria. "Best" means the highest performance on at least
+    one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
+    from at least one other visualization was significant; an open red dot (#red-ring)
+    means that it was
+    not tested. The last column counts winners among the studies that
+    compared each visualization; only significant ones (#red-dot) are
+    counted. Several visualizations can be best in
+    one study. A column without a red dot had no clear leader.],
   placement: top,
   scope: "parent",
 ) <fig:lit-visualizations>
+
+#figure(
+  image("figures/literature_preferences_figure.pdf", width: 100%),
+  caption: [Comparison of the eight studies that collected subjective ratings of the
+    visualizations, out
+    of the 17 selected according to @tab:lit-criteria. Each column is one question. "Top
+    rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
+    the difference from at least one other visualization was significant; an open red dot (#red-ring)
+    means that it was not significant or not tested. The last column counts winners among
+    the questions that compared each visualization; only significant ones (#red-dot) are
+    counted. One study can count several times. Several visualizations can be top rated for one question. A
+    column without a red dot had no clear leader.],
+  placement: top,
+  scope: "parent",
+) <fig:lit-preferences>
 
 #place.flush()
 ]
 
 // No footnote marks inside the figure (17 Dec): each note stands at its citation. Quotes and
 // reasons for every dot: llm-wiki/claim-audits/table-layout.md.
+// Rules behind both layout figures: llm-wiki/claim-audits/table-layout.md, "Selection criteria".
 #let part-lit-layout = [
+// Keep the sources named in the figure in the supplement bibliography.
+#for paper in (
+  <maceachren1998reliability>, <edwards2001visualizing>, <kubicek2011thematic>,
+  <viard2011adjacent>, <senaratne2012usability>, <retchless2016guide>, <correll2018task>,
+  <schneider2022effective>, <wainer1980colormaps>, <olson1981spectrally>,
+  <leonowicz2006two>,
+) { cite(paper, form: none) }
+#figure(
+  kind: table,
+  placement: top,
+  scope: "parent",
+  caption: [Selection criteria for studies comparing juxtaposed and superimposed maps.
+    @fig:lit-layout shows task performance in 11 publications, and @fig:lit-ratings shows
+    subjective ratings from four of them.],
+  {
+    set text(size: 8pt)
+    set par(justify: false)
+    table(
+      columns: (auto, auto),
+      align: left,
+      inset: (x: 6pt, y: 4pt),
+      stroke: none,
+      table.hline(),
+      table.header([*Rule*], [*Selection criterion*]),
+      table.hline(stroke: 0.5pt),
+      [C1], [Peer-reviewed publication with full text in English],
+      [C2], [User study measuring task performance, subjective ratings of the maps, or both],
+      [C3], [The same data shown in juxtaposed maps and in a superimposed map],
+      [C4], [Results comparing the two layouts for at least one task or rating, other than response time],
+      [C5], [2D data showing a value and its uncertainty, or two variables without uncertainty (precedents)],
+      table.hline(),
+    )
+  },
+) <tab:layout-criteria>
+
 #figure(
   // Print PDF at the full page width (scripts/literature_layout_figure.R).
   image("figures/literature_layout_figure.pdf", width: 100%),
-  caption: [Which layout worked better in earlier user studies: juxtaposed maps (two maps
-    side by side) or superimposed maps (both variables in one map). Each row is one task; the
-    position of the dot shows the better layout. A point is one location with a single value;
-    a region is a larger area with many values. A filled dot means that this pair of layouts
-    was tested for significance; an open dot means that it was not tested directly. The sums
-    count filled dots, so one study can count several times. Only task performance is
-    included; for ratings, see @fig:lit-ratings. Precedents mapped two
-    variables without uncertainty, so all their results are under "Value only." N is the
-    number of participants. Studies from top to bottom:
-    @maceachren1998reliability @edwards2001visualizing#footnote[The second map was a small one in the legend, so map
-    size and layout changed together.]
-    @viard2011adjacent @senaratne2012usability @retchless2016guide
-    @correll2018task#footnote[Average over two juxtaposed and six superimposed designs.
-    Superimposed maps with clear color steps did best. Those with smooth colors did worse
-    than juxtaposed maps, but the authors did not test this.]
-    @schneider2022effective#footnote["Lower + upper bounds": one map shows the lower and one the upper bound of a 95%
-    confidence interval, similar to our CI map.]
-    @wainer1980colormaps#footnote["Without legend": eight of the 16 participants repeated the task several
-    weeks later. The legend was removed in the last of five rounds; the dot shows this round.
-    The authors tested all five rounds together, so we tested the last one from the errors in
-    their Table 5 (exact signed-rank test, $p = .008$). One row of that table is a misprint; we
-    recovered its values from their Tables 7 and 8.]
-    @olson1981spectrally @leonowicz2006two.],
+  caption: [Comparison of task performance with juxtaposed maps (two maps side by side) and
+    superimposed maps (both variables in one map) in the 11 publications selected
+    according to @tab:layout-criteria. Each row is one task; the position of the dot shows
+    which layout was better. A filled dot (#grey-dot) means that the difference between the two layouts
+    was tested; an open dot (#grey-ring) means that it was not tested directly. The sums count wins of each
+    layout; only significant ones (#grey-dot) are counted. One study can count several
+    times. A point is one location with a single value; a region is a larger area with many
+    values.#footnote[Wainer and Francolini tested the task without a legend only together with
+    the rounds with a legend. We tested it separately (exact signed-rank test on their
+    Table 5, $p = .008$).]],
   placement: top,
   scope: "parent",
 ) <fig:lit-layout>
@@ -295,27 +357,21 @@
 
 // Everything people rated, taken out of fig:lit-layout on 17 Dec 2026.
 #let part-lit-ratings = [
+// Keep the sources named in the figure in the supplement bibliography.
+#for paper in (
+  <maceachren1998reliability>, <senaratne2012usability>, <olson1981spectrally>,
+  <leonowicz2006two>,
+) { cite(paper, form: none) }
 #figure(
   // Print PDF at the full page width (scripts/literature_ratings_figure.R).
   image("figures/literature_ratings_figure.pdf", width: 100%),
-  caption: [How participants rated juxtaposed maps (two maps side by side) and superimposed
-    maps (both variables in one map) in earlier user studies. Each row is one rating; the
-    position of the dot shows which layout was rated higher. The ratings are subjective opinions of the map, and
-    higher does not always mean better. A filled dot means that this pair of layouts was tested for
-    significance; an open dot means that it was not tested directly. The sums count filled
-    dots, so one study can count several times. N is the number of participants. Studies by
-    year:
-    @olson1981spectrally#footnote[Two variables without uncertainty. Different groups of
-    students rated each design. We count a difference of at least two points between the
-    medians (scale from 0 to 10). Of the 21 ratings, we show the five that Leonowicz also
-    asked for. A version of the superimposed map with an explanatory note was rated higher; it
-    is not shown, because the juxtaposed maps had no note.]
-    @maceachren1998reliability#footnote[Ratings of the data on the map (clusters,
-    complexity, reliability) are not shown, because the paper does not compare them with a
-    correct answer.]
-    @leonowicz2006two#footnote[Two variables without uncertainty.]
-    @senaratne2012usability#footnote[Participants chose the methods they would use and could
-    choose several.].],
+  caption: [Comparison of subjective ratings of juxtaposed maps (two maps side by side)
+    and superimposed maps (both variables in one map) in the four publications with such
+    ratings among the 11 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
+    the dot shows which layout was rated higher. A filled dot (#grey-dot) means that the difference between the two
+    layouts was tested; an open dot (#grey-ring) means that it was not tested. The sums count how often
+    each layout was rated higher; only significant differences (#grey-dot) are counted. One
+    study can count several times.],
   placement: top,
   scope: "parent",
 ) <fig:lit-ratings>
@@ -961,8 +1017,8 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
-  (labels: ("fig:lit-tasks", "fig:lit-visualizations"), body: part-lit-evaluations),
-  (labels: ("fig:lit-layout",), body: part-lit-layout),
+  (labels: ("tab:lit-criteria", "fig:lit-tasks", "fig:lit-visualizations", "fig:lit-preferences"), body: part-lit-evaluations),
+  (labels: ("tab:layout-criteria", "fig:lit-layout"), body: part-lit-layout),
   (labels: ("fig:lit-ratings",), body: part-lit-ratings),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
   (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
