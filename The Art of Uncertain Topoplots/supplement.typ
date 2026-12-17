@@ -257,6 +257,72 @@
 #place.flush()
 ]
 
+// No footnote marks inside the figure (17 Dec): each note stands at its citation. Quotes and
+// reasons for every dot: llm-wiki/claim-audits/table-layout.md.
+#let part-lit-layout = [
+#figure(
+  // Print PDF at the full page width (scripts/literature_layout_figure.R).
+  image("figures/literature_layout_figure.pdf", width: 100%),
+  caption: [Which layout worked better in earlier user studies: juxtaposed maps (two maps
+    side by side) or superimposed maps (both variables in one map). Each row is one task; the
+    position of the dot shows the better layout. A point is one location with a single value;
+    a region is a larger area with many values. A filled dot means that this pair of layouts
+    was tested for significance; an open dot means that it was not tested directly. The sums
+    count filled dots, so one study can count several times. Only task performance is
+    included; for ratings, see @fig:lit-ratings. Precedents mapped two
+    variables without uncertainty, so all their results are under "Value only." N is the
+    number of participants. Studies from top to bottom:
+    @maceachren1998reliability @edwards2001visualizing#footnote[The second map was a small one in the legend, so map
+    size and layout changed together.]
+    @viard2011adjacent @senaratne2012usability @retchless2016guide
+    @correll2018task#footnote[Average over two juxtaposed and six superimposed designs.
+    Superimposed maps with clear color steps did best. Those with smooth colors did worse
+    than juxtaposed maps, but the authors did not test this.]
+    @schneider2022effective#footnote["Lower + upper bounds": one map shows the lower and one the upper bound of a 95%
+    confidence interval, similar to our CI map.]
+    @wainer1980colormaps#footnote["Without legend": eight of the 16 participants repeated the task several
+    weeks later. The legend was removed in the last of five rounds; the dot shows this round.
+    The authors tested all five rounds together, so we tested the last one from the errors in
+    their Table 5 (exact signed-rank test, $p = .008$). One row of that table is a misprint; we
+    recovered its values from their Tables 7 and 8.]
+    @olson1981spectrally @leonowicz2006two.],
+  placement: top,
+  scope: "parent",
+) <fig:lit-layout>
+
+#place.flush()
+]
+
+// Everything people rated, taken out of fig:lit-layout on 17 Dec 2026.
+#let part-lit-ratings = [
+#figure(
+  // Print PDF at the full page width (scripts/literature_ratings_figure.R).
+  image("figures/literature_ratings_figure.pdf", width: 100%),
+  caption: [How participants rated juxtaposed maps (two maps side by side) and superimposed
+    maps (both variables in one map) in earlier user studies. Each row is one rating; the
+    position of the dot shows which layout was rated higher. The ratings are subjective opinions of the map, and
+    higher does not always mean better. A filled dot means that this pair of layouts was tested for
+    significance; an open dot means that it was not tested directly. The sums count filled
+    dots, so one study can count several times. N is the number of participants. Studies by
+    year:
+    @olson1981spectrally#footnote[Two variables without uncertainty. Different groups of
+    students rated each design. We count a difference of at least two points between the
+    medians (scale from 0 to 10). Of the 21 ratings, we show the five that Leonowicz also
+    asked for. A version of the superimposed map with an explanatory note was rated higher; it
+    is not shown, because the juxtaposed maps had no note.]
+    @maceachren1998reliability#footnote[Ratings of the data on the map (clusters,
+    complexity, reliability) are not shown, because the paper does not compare them with a
+    correct answer.]
+    @leonowicz2006two#footnote[Two variables without uncertainty.]
+    @senaratne2012usability#footnote[Participants chose the methods they would use and could
+    choose several.].],
+  placement: top,
+  scope: "parent",
+) <fig:lit-ratings>
+
+#place.flush()
+]
+
 #let part-lit-reporting = [
 #figure(
   table(
@@ -896,6 +962,8 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
   (labels: ("fig:lit-tasks", "fig:lit-visualizations"), body: part-lit-evaluations),
+  (labels: ("fig:lit-layout",), body: part-lit-layout),
+  (labels: ("fig:lit-ratings",), body: part-lit-ratings),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
   (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
   (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),

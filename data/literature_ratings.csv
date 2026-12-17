@@ -1,0 +1,31 @@
+id,paper,year,key,study,group,data_form,participants,n,design,juxtaposed,superimposed,superimposed_type,about,rating,result_juxtaposed,result_superimposed,unit,rated_higher,evidence,p,page
+L3,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,data,many clusters in a region,,,,no_difference,test,n.s.,11
+L2,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,data,many clusters in a region,,,,juxtaposed,test,0.035,11
+L55,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,data,many clusters on the whole map,,,,no_difference,test,n.s.,12
+L54,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,data,many clusters on the whole map,,,,juxtaposed,test,0.009,12
+L53a,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,data,reliable data in a region,,,,juxtaposed,test,<0.001,11
+L53b,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,data,reliable data in a region,,,,juxtaposed,test,<0.001,11
+L7,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,data,reliable data on the whole map,,,,juxtaposed,test,0.001,12
+L56,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,data,reliable data on the whole map,,,,no_difference,test,n.s.,12
+L57,Edwards & Nelson,2001,edwards2001visualizing,E2,uncertainty,2d_discrete,students,80,within,small map in the legend,circle value; circle outline,symbol,answer,confident in the answer about the value,,,,no_difference,indirect,0.494,14
+L58,Edwards & Nelson,2001,edwards2001visualizing,E2,uncertainty,2d_discrete,students,80,within,small map in the legend,circle value; circle outline,symbol,answer,confident in the answer about the uncertainty,10.0,10.0-10.5,0-14,no_difference,test,n.s.,14
+L9a,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,map,easy to read,,,,no_difference,test,n.s.,13
+L8a,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,map,easy to read,,,,juxtaposed,test,<0.001,13
+L59a,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,44,between,two one-variable maps,"bivariate color, no note",color,map,easy to read,9,4,"median, 0-10",juxtaposed,descriptive,,14
+L59b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between,two one-variable maps,bivariate color with a note,color,map,easy to read,9,7,"median, 0-10",juxtaposed,descriptive,,14
+L43,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,easy to read,,,,juxtaposed,test,<0.05,4
+L9b,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,texture overlay,overlay,map,pleasant,,,,no_difference,test,n.s.,13
+L8b,MacEachren et al.,1998,maceachren1998reliability,S1,uncertainty,2d_discrete,students,84,within,map pair,color merger,color,map,pleasant,,,,juxtaposed,test,<0.001,13
+L60a,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,44,between,two one-variable maps,"bivariate color, no note",color,map,shows each variable clearly,6,5,"median, 0-10",no_difference,descriptive,,14
+L60b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between,two one-variable maps,bivariate color with a note,color,map,shows each variable clearly,6,6,"median, 0-10",no_difference,descriptive,,14
+L65,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,shows each variable clearly,,,,juxtaposed,test,<0.05,4
+L61a,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,44,between,two one-variable maps,"bivariate color, no note",color,map,shows how the variables relate,9,6,"median, 0-10",juxtaposed,descriptive,,14
+L61b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between,two one-variable maps,bivariate color with a note,color,map,shows how the variables relate,9,7,"median, 0-10",juxtaposed,descriptive,,14
+L66,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,shows how the variables relate,,,,superimposed,test,<0.05,4
+L62a,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,44,between,two one-variable maps,"bivariate color, no note",color,map,interesting method,7,5,"median, 0-10",juxtaposed,descriptive,,14
+L62b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between,two one-variable maps,bivariate color with a note,color,map,interesting method,7,9,"median, 0-10",superimposed,descriptive,,14
+L67,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,interesting method,,,,superimposed,test,<0.05,4
+L63a,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,44,between,two one-variable maps,"bivariate color, no note",color,map,unusual method,5,5,"median, 0-10",no_difference,descriptive,,14
+L63b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between,two one-variable maps,bivariate color with a note,color,map,unusual method,5,7,"median, 0-10",superimposed,descriptive,,14
+L68,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,unusual method,,,,superimposed,test,<0.05,4
+L22,Senaratne et al.,2012,senaratne2012usability,S1,uncertainty,2d_continuous,domain,81,within,two maps,contour overlay,overlay,map,would use this method,,,,superimposed,descriptive,,14
