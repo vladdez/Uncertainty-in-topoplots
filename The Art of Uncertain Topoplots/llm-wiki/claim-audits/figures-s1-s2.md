@@ -1,0 +1,85 @@
+# Claim audit — Figures S1 and S2: the seven papers with continuous 2D data
+
+17 December 2026
+
+**Status:** coding of the seven papers added to `fig:lit-tasks` (Figure S1) and `fig:lit-visualizations` (Figure S2) on 17 December 2026. Not committed, for review. The other 11 papers come from the former Tables S2 and S3: [tables-s2-s3-archive.md](tables-s2-s3-archive.md).
+**Data:** [`literature_studies.csv`](../../../data/literature_studies.csv) (tasks, N) and [`literature_visualizations.csv`](../../../data/literature_visualizations.csv) (visualizations, best = 1). Script: [`literature_split_figures.R`](../../../scripts/literature_split_figures.R).
+
+- **Page** = page of the archived PDF. Every quote was found word for word on that page by a script, ignoring spaces, line breaks, and hyphens.
+- **Best** = best, or tied for best, in at least one task, by the accuracy, scores, or ratings the authors report. Response time does not count. When nearly all displays did equally well in a task, it has no winner.
+- **Judgment** = the quote is correct, but the category is our decision.
+- S1, S2 = groups of participants, as in the figures.
+
+## Tasks and N (Figure S1)
+
+| # | Paper | Study | Coded as | Quote (page) | Note |
+|---|---|---|---|---|---|
+| T1 | Nadav-Greenberg et al. 2008 | S1 | N = 26 | “Participants were 26 students from the University of Washington.” ([p. 5](../raw/nadavgreenberg2008uncertainty.md#page-005)) |  |
+| T2 | Nadav-Greenberg et al. 2008 | S2 | N = 8 | “Nine professional weather forecasters” ([p. 14](../raw/nadavgreenberg2008uncertainty.md#page-014))<br>“This participant was eliminated from all comparative analyses.” ([p. 14](../raw/nadavgreenberg2008uncertainty.md#page-014)) | The ninth was completely color-blind and saw only the box plots. |
+| T3 | Nadav-Greenberg et al. 2008 | S1, S2 | Perceptual task | “We analyzed participants’ ability to read the predicted wind speeds, estimate the uncertainty level associated with the forecast, make their own wind speed forecasts, and decide whether to post high-wind advisories.” ([p. 10](../raw/nadavgreenberg2008uncertainty.md#page-010)) | Reading the median; rating the uncertainty, scored against the true range. |
+| T4 | Nadav-Greenberg et al. 2008 | S1, S2 | Decision-making | “Participants were instructed to post an advisory if wind speeds were expected to be equal to or greater than 20 knots.” ([p. 11](../raw/nadavgreenberg2008uncertainty.md#page-011)) | No differences among the displays in either experiment. |
+| T5 | Nadav-Greenberg et al. 2008 | S1, S2 | Rating | “The second two questions asked them to rate the ease of use of each graphic.” ([p. 9](../raw/nadavgreenberg2008uncertainty.md#page-009)) | The interview of Experiment 2 is not reported as a result, so no "Qualitative feedback". |
+| T6 | Kubíček & Šašinka 2011 | S1 | N = 104 | “The first group comprised 15 students of the University of Defence” ([p. 6](../raw/kubicek2011thematic.md#page-006))<br>“The second group was created by 39 geography and geoinformatics students” ([p. 6](../raw/kubicek2011thematic.md#page-006))<br>“The third group of 50 participants was tested during the ‘open door day’” ([p. 6](../raw/kubicek2011thematic.md#page-006)) | **Judgment:** one study, because all three groups did the same test and were analyzed together. |
+| T7 | Kubíček & Šašinka 2011 | S1 | Perceptual task | “Testers were asked to mark the polygon number exceeding a certain level of soil depth” ([p. 6](../raw/kubicek2011thematic.md#page-006)) | The first part (is whitening intuitive?) tested one method only and is left out. |
+| T8 | Viard et al. 2011 | S1 | N = 123 | “Our study involved 123 participants with a background in geology” ([p. 6](../raw/viard2011adjacent.md#page-006)) | Four of them were left out of questions 2 and 3 (p. 8). |
+| T9 | Viard et al. 2011 | S1 | Perceptual task | “This question was intended as a simple map reading test” ([p. 7](../raw/viard2011adjacent.md#page-007)) | Question 1. |
+| T10 | Viard et al. 2011 | S1 | Decision-making | “We designed this question to study how uncertainty could affect decision in binary choices” ([p. 7](../raw/viard2011adjacent.md#page-007))<br>“involves much more qualitative decision making” ([p. 7](../raw/viard2011adjacent.md#page-007)) | Questions 2 and 3. **Judgment:** the authors’ word; the answers were scored against the highest possible pressure. |
+| T11 | Senaratne et al. 2012 | S1 | N = 81 | “81 participants completed the survey” ([p. 12](../raw/senaratne2012usability.md#page-012)) |  |
+| T12 | Senaratne et al. 2012 | S1 | Decision-making | “The second stage of the study involved decision making questions” ([p. 11](../raw/senaratne2012usability.md#page-011)) |  |
+| T13 | Senaratne et al. 2012 | S1 | Rating | “in the third stage users had to mark their preferred uncertainty visualisation methods” ([p. 11](../raw/senaratne2012usability.md#page-011)) | A choice of preferred methods, coded like the preference ranking of Scholz & Lu. The first stage (do users notice uncertainty?) has no reported result. |
+| T14 | Retchless & Brewer 2016 | S1 | N = 274 | “Of the 346 respondents who began the survey, 274 (79%) completed it.” ([p. 12](../raw/retchless2016guide.md#page-012)) |  |
+| T15 | Retchless & Brewer 2016 | S1 | Perceptual task | “The first task asked respondents to rank seven regions” ([p. 10](../raw/retchless2016guide.md#page-010))<br>“rank the same seven regions from highest overall certainty (#1) to lowest overall certainty (#7)” ([p. 10](../raw/retchless2016guide.md#page-010)) |  |
+| T16 | Retchless & Brewer 2016 | S1 | Rating | “completed a map preference task” ([p. 11](../raw/retchless2016guide.md#page-011)) | Only the eight combined maps were offered. The ranking by harm is not coded: the authors did not analyze it by map. |
+| T17 | Schneider et al. 2022 | S1 | N = 884 | “leaving a final sample of 884 participants” ([p. 6](../raw/schneider2022effective.md#page-006)) |  |
+| T18 | Schneider et al. 2022 | S1 | Perceptual task | “Two map-reading tasks evaluated how well participants could retrieve and integrate the rate and uncertainty levels from the map(s).” ([p. 7](../raw/schneider2022effective.md#page-007)) |  |
+| T19 | Schneider et al. 2022 | S1 | Probability judgment | “participants were asked to select in which one they would expect more aftershocks to occur in the following week” ([p. 9](../raw/schneider2022effective.md#page-009)) | **Judgment:** like "which group will be higher" in Correll & Gleicher, coded the same. Confidence ratings are not coded there either. |
+| T20 | Zhao & Berger 2026 | S1 | N = 88 | “We recruited 88 participants in total” ([p. 6](../raw/zhao2026evaluating.md#page-006)) |  |
+| T21 | Zhao & Berger 2026 | S1 | Perceptual task | “Our study aims to test how well participants can recognize a spatially correlated region.” ([p. 5](../raw/zhao2026evaluating.md#page-005)) | Recognizing the region and painting it. |
+
+## Visualizations (Figure S2)
+
+| # | Paper | Study | Coded as | Quote (page) | Note |
+|---|---|---|---|---|---|
+| V1 | Nadav-Greenberg et al. 2008 | S1, S2 | Adjacent maps: **best** | “participants received a margin-of-error chart, which presented the range of wind speeds between the median and the upper bound” ([p. 6](../raw/nadavgreenberg2008uncertainty.md#page-006))<br>“c. The margin-of-error chart was best for detecting relative uncertainty in the forecast.” ([p. 17](../raw/nadavgreenberg2008uncertainty.md#page-017)) | Median map + uncertainty map. S1: better than the upper-bound map (p < .05), close to the box plot (p = .07). S2: better than the box plot (p < .05). |
+| V2 | Nadav-Greenberg et al. 2008 | S1, S2 | Box plot: **best** | “b. The box plot was read most accurately and was rated as the easiest to use.” ([p. 17](../raw/nadavgreenberg2008uncertainty.md#page-017)) | S1: better than both maps for reading the median. S2: better than the upper-bound map. |
+| V3 | Nadav-Greenberg et al. 2008 | S1, S2 | Maps of interval bounds: compared | “participants received the upper-bound chart, showing the wind speeds at the 90% upper bound of the probability distribution” ([p. 6](../raw/nadavgreenberg2008uncertainty.md#page-006)) | Only the upper bound. Never best. |
+| V4 | Kubíček & Šašinka 2011 | S1 | Adjacent maps: **best** | “serial is more time consuming but yielded better quality results (67 of 104 correct answers, 64%, Figure 8a)” ([p. 10](../raw/kubicek2011thematic.md#page-010))<br>“Maps compared achieved slightly better results than maps combined.” ([p. 10](../raw/kubicek2011thematic.md#page-010)) | Task with both variables; not tested. Accuracy is reported only for this task. |
+| V5 | Kubíček & Šašinka 2011 | S1 | Bivariate map (continuous colors): compared | “hue is used to visualize values of thematic space and whiteness (paleness) is used to visualize uncertainty” ([p. 4](../raw/kubicek2011thematic.md#page-004))<br>“only 59 of 104 correct answers, 56%, Figure 8b” ([p. 10](../raw/kubicek2011thematic.md#page-010)) | Whitening. Faster, but time does not count. |
+| V6 | Viard et al. 2011 | S1 | Texture, grain, or pattern: **best** | “This suggests that the joint display of uncertainty presented in this paper has the same level of clarity than the map by itself” ([p. 9](../raw/viard2011adjacent.md#page-015)) | Question 3, tied with the map without uncertainty (p = 0.9957). Questions 1 and 2 have no winner. |
+| V7 | Viard et al. 2011 | S1 | No uncertainty shown: **best** | “group 1 was closer to the actual pressure ordering than group 3, who in turn performed better than group 2” ([p. 8](../raw/viard2011adjacent.md#page-014)) | Question 3, tie as above. |
+| V8 | Viard et al. 2011 | S1 | Adjacent maps: compared | “a separate display of the data and the uncertainty obscures perception when compared to the other methods” ([p. 9](../raw/viard2011adjacent.md#page-015)) |  |
+| V9 | Senaratne et al. 2012 | S1 | Adjacent maps: **best** | “A majority of users from the five domains answered correctly for the Adjacent Maps and Symbols methods, with the method Contouring following shortly behind.” ([p. 13](../raw/senaratne2012usability.md#page-013)) | Decision questions. No test. |
+| V10 | Senaratne et al. 2012 | S1 | Contours: **best** | “the methods Contouring, Aguila and the Web client remain dominant as a majority choice” ([p. 14](../raw/senaratne2012usability.md#page-014)) | Preference; adjacent maps were the second choice. No test. |
+| V11 | Senaratne et al. 2012 | S1 | Left out: symbols, web client, Aguila | “This data was encoded in conformance to the Observations and Measurements standard” ([p. 6](../raw/senaratne2012usability.md#page-006))<br>“a video clip was recorded for a given scenario” ([p. 10](../raw/senaratne2012usability.md#page-010)) | **Judgment:** symbols and web client showed other data (land use, ozone), so they were not compared with the maps. Aguila is an interactive tool, shown as a video. |
+| V12 | Retchless & Brewer 2016 | S1 | Adjacent maps: **best** | “it was in fact observed to have the lowest Kendal’s Tau Distance (highest accuracy) for both temperature-change and certainty ranking tasks” ([p. 13](../raw/retchless2016guide.md#page-013)) |  |
+| V13 | Retchless & Brewer 2016 | S1 | Texture, grain, or pattern: **best**; Symbol size: **best** | “none of the three patterned styles were significantly different, while all five of the colour-based styles were significantly worse” ([p. 14](../raw/retchless2016guide.md#page-014))<br>“varies the visual variable size for the thematic data at gridded points based on its certainty” ([p. 10](../raw/retchless2016guide.md#page-010)) | Certainty task, tied with adjacent maps. Lines and Spots are patterns. **Judgment:** Squares is symbol size (their Table 1: "Size (small to large)"), although the authors group it with the patterns. |
+| V14 | Retchless & Brewer 2016 | S1 | Bivariate map, Bivariate map (continuous colors): compared | “The Overlay/Unclassed style did not classify the certainty values used in the grey overlay” ([p. 10](../raw/retchless2016guide.md#page-010)) | Chroma, Chroma & Value, Overlay/Classed and White Mixing have color classes; Overlay/Unclassed does not. |
+| V15 | Retchless & Brewer 2016 | S1 | No uncertainty shown: compared | “respondents who performed the task without any certainty information (None) performed worst” ([p. 13](../raw/retchless2016guide.md#page-013)) |  |
+| V16 | Retchless & Brewer 2016 | S1 | Temperature task: no clear winner | “Most respondents were quite accurate when ranking the map regions by temperature change, regardless of the map style used.” ([p. 12](../raw/retchless2016guide.md#page-012)) | **Judgment, changes the figure:** three styles were worse than adjacent maps, the other six and the map without uncertainty were not. If such ties counted, both bivariate rows and "No uncertainty shown" would be red too. |
+| V17 | Schneider et al. 2022 | S1 | Adjacent maps: **best** | “Compared to the Adjacent condition, which was most accurate” ([p. 11](../raw/schneider2022effective.md#page-011)) | Reading the uncertainty, and finding a place with a given rate and uncertainty. Reading the rate had no winner. |
+| V18 | Schneider et al. 2022 | S1 | Maps of interval bounds: **best** | “it was the only one where users demonstrated an understanding that forecasts with high uncertainty could have outcomes worse than forecasted” ([p. 15](../raw/schneider2022effective.md#page-015)) | Lower + upper bound of a 95% interval. Pairs of places with the same rate. |
+| V19 | Schneider et al. 2022 | S1 | Transparency, No uncertainty shown: compared | “The Transparency UV (Fig. 3) was developed from the rate map by changing the alpha levels” ([p. 7](../raw/schneider2022effective.md#page-007))<br>“Figure 2a shows the Rate Only condition, which omits forecast uncertainty.” ([p. 6](../raw/schneider2022effective.md#page-006)) | Transparency stands in the row of that name, as in MacEachren 2012 and Scholz & Lu. The map without uncertainty matched the bounds for low rates (85.9% vs 87.6%), but its readers could not see the uncertainty. |
+| V20 | Zhao & Berger 2026 | S1 | HOPs (animated): **best** | “We find that the accuracy for animation is significantly” ([p. 7](../raw/zhao2026evaluating.md#page-007))<br>“more accurate than small multiples visualization” ([p. 7](../raw/zhao2026evaluating.md#page-007)) | Painting the region. |
+| V21 | Zhao & Berger 2026 | S1 | Static ensemble: **best** | “small multiples has a significantly” ([p. 6](../raw/zhao2026evaluating.md#page-006))<br>“small multiples can better help humans recognize the existence of correlation” ([p. 9](../raw/zhao2026evaluating.md#page-009)) | 10 samples side by side (small multiples). Recognition, large regions only. **Judgment:** the measure is self-reported frequency; the authors call it better recognition. |
+
+## Response time (footnote of Figure S2)
+
+| Paper | Result | Page |
+|---|---|---|
+| Kubíček & Šašinka 2011 | Whitening was faster than adjacent maps for uncertainty and for both variables together, not for the value (tested) | 6, 8 |
+| Schneider et al. 2022 | "no meaningful difference across the UV conditions" in two of three tasks; not tested | 14 |
+| The other five | no comparison of the displays by time | |
+
+## Check against the draft rule R1–R5
+
+R1 user study, R2 compares two or more displays of a value and its uncertainty, R3 this comparison is a main aim, R4 reports task, N, measures, and results per display, R5 peer-reviewed, English, full text. The rule is not approved yet ([plan](../../../todo/PLAN-tables-s2-s3.md), step 3).
+
+| Paper | R1 | R2 | R3 | R4 | R5 | Result |
+|---|:-:|:-:|:-:|:-:|:-:|---|
+| Nadav-Greenberg et al. 2008 | yes | yes | yes | yes | yes | passes |
+| Kubíček & Šašinka 2011 | yes | yes | yes | partly | yes | passes; accuracy only for one of three tasks |
+| Viard et al. 2011 | yes | yes | yes | yes | yes | passes |
+| Senaratne et al. 2012 | yes | partly | yes | partly | yes | **borderline**; only two methods showed the same data, no tests, results only as a bar chart per domain, questions not printed |
+| Retchless & Brewer 2016 | yes | yes | yes | yes | yes | passes |
+| Schneider et al. 2022 | yes | yes | yes | yes | yes | passes |
+| Zhao & Berger 2026 | yes | yes | yes | yes | yes | passes; shows samples of a distribution, not a value with its uncertainty, like Kale et al., Experiment 2 |

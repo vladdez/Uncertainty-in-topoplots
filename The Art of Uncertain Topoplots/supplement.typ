@@ -203,34 +203,28 @@
 #place.flush()
 ]
 
-// Footnote numbers 2, 3 (first figure) and 4, 6 (second) are also drawn inside the figures;
-// the check below stops the compile if the numbering changes.
 // These figures replace two tables, archived with their notes in
-#context for (fn, n) in ((<fn:wainer>, 2), (<fn:kale>, 3),
-  (<fn:maceachren>, 4), (<fn:adjacent>, 6)) {
-  let found = query(fn)
-  if found.len() > 0 {
-    let now = counter(footnote).at(fn).first()
-    assert(now == n, message: "footnote " + str(fn) + " is now number " + str(now)
-      + "; change its mark in scripts/literature_split_figures.R and here")
-  }
-}
 // llm-wiki/claim-audits/tables-s2-s3-archive.md.
+// Quotes for the seven papers added on 17 Dec 2026: llm-wiki/claim-audits/figures-s1-s2.md.
+// No footnote marks inside the figures (17 Dec): the notes stand in the captions.
 #let part-lit-evaluations = [
 #figure(
   // Print PDF at one column width (scripts/literature_split_figures.R). Fixed size: with
   // an automatic height Typst crops it to the space left on the page.
-  image("figures/literature_tasks_figure.pdf", width: 246pt, height: 286pt),
-  caption: [Task types and sample sizes of 21 studies from 12 publications
-    @wainer1980colormaps @sanyal2009user @maceachren2012semiotics @correll2014error
+  image("figures/literature_tasks_figure.pdf", width: 246pt, height: 380pt),
+  caption: [Task types and sample sizes of 28 studies from 18 publications
+    @nadavgreenberg2008uncertainty @sanyal2009user @kubicek2011thematic @viard2011adjacent
+    @maceachren2012semiotics @senaratne2012usability @correll2014error
     @scholz2014uncertainty @greis2015investigating @hullman2015hypothetical
-    @gschwandtner2016visual @correll2018task @fernandes2018uncertainty
-    @kale2019hypothetical @sterzik2025.#footnote[Wainer & Francolini compared maps of two
-    variables, without uncertainty.] <fn:wainer> Only parts that compare
-    visualizations are included. Each row is one group of participants; experiments done by
+    @gschwandtner2016visual @retchless2016guide @correll2018task @fernandes2018uncertainty
+    @kale2019hypothetical @schneider2022effective @sterzik2025 @zhao2026evaluating.
+    Only parts that compare visualizations are included. Each row is one group of participants; experiments done by
     the same participants count as one study. Grey columns are the task types our study used.
-    Bars give the number of participants analyzed.#footnote[Kale et al.,
-    Experiment 2: N from the released data; not reported in the paper.] <fn:kale>],
+    Bars give the number of participants analyzed. The last row adds up the studies with each
+    task type and all participants.#footnote[Nadav-Greenberg
+    et al., Experiment 2: eight of nine forecasters. The ninth was completely color-blind and
+    saw only the box plots. Kale et al., Experiment 2: N from the released data; not
+    reported in the paper.]],
   placement: top,
   scope: "parent",
 ) <fig:lit-tasks>
@@ -238,23 +232,24 @@
 #figure(
   // Print PDF at the full page width (scripts/literature_split_figures.R).
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Visualizations compared in the same 21
-    studies.#footnote[For MacEachren et al., only Series 1 is shown, because it varied one
-    visual variable at a time; Series 2--10 compared abstract with pictorial
-    symbols.] <fn:maceachren> Red dots
+  caption: [Visualizations compared in the same 28
+    studies.#footnote[MacEachren et al.: only Series 1, because it varied one visual variable
+    at a time; Series 2--10 compared abstract with pictorial symbols. Senaratne et al.: only
+    the two methods that showed the same data. Retchless and Brewer: eight combined maps in
+    four rows; the pattern "Squares" is under symbol size.] Red dots
     mark visualizations that were best, or tied for best, in at least one task of the study,
     by the accuracy, scores, or ratings its authors report; columns without a red dot had no
     clear winner or no ranking. Response time is not
-    included.#footnote[Response time, where reported: bivariate maps
-    were slightly faster than adjacent maps, but less accurate (Wainer & Francolini). Error
+    included.#footnote[Response time, where reported: error
     bars were the slowest in Sanyal et al., but faster than most other displays for judging
     durations in Gschwandtner et al. Surface waves were the fastest in Sterzik et al.
-    MacEachren et al. and Hullman et al. found no difference. Sanyal et al. and Sterzik et
-    al. did not test the differences.] The last column counts the studies in which a
+    The bivariate map was faster than adjacent maps in Kubíček and Šašinka, except for reading
+    the value. MacEachren et al., Hullman et al., and Schneider et al. (two of three tasks)
+    found no difference. Sanyal et al., Schneider et al., and Sterzik et al. did not test the
+    differences.] The last column counts the studies in which a
     visualization was best (red dots) out of all studies that compared it. Grey rows are the
     visualizations our study used.#footnote[Adjacent maps are also called juxtaposed maps
-    (Correll et al.) or one-variable (univariate) map pairs (Wainer &
-    Francolini).] <fn:adjacent>],
+    (Correll et al.).]],
   placement: top,
   scope: "parent",
 ) <fig:lit-visualizations>

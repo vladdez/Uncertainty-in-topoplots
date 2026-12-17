@@ -1,8 +1,13 @@
 paper,year,study,techniques,tasks,n,n_label,data_form,participants
 Wainer & Francolini,1980,S1,bivariate;juxtaposed,PT,16,16,2d_discrete,students
+Nadav-Greenberg et al.,2008,S1,juxtaposed;bounds;distributions,PT;DM;SR,26,26,2d_continuous,students
+Nadav-Greenberg et al.,2008,S2,juxtaposed;bounds;distributions,PT;DM;SR,8,8,2d_continuous,domain
 Sanyal et al.,2009,S1,error_bars;color;size,PT,27,27,1d;2d_continuous,students
+Kubíček & Šašinka,2011,S1,bivariate;juxtaposed,PT,104,104,2d_continuous,lay;students
+Viard et al.,2011,S1,juxtaposed;texture,PT;DM,123,123,2d_continuous,students;domain
 MacEachren et al.,2012,S1,color;size;blur,SR,72,72,2d_discrete,students;domain
 MacEachren et al.,2012,S2,color;blur,PT,30,30,2d_discrete,students;domain
+Senaratne et al.,2012,S1,juxtaposed;contours,DM;SR,81,81,2d_continuous,domain
 Correll & Gleicher,2014,S1,error_bars;distributions,PJ,96,96,1d,lay
 Correll & Gleicher,2014,S2,error_bars;text,PJ,48,48,1d,lay
 Correll & Gleicher,2014,S3,error_bars;distributions,PJ,96,96,1d,lay
@@ -11,12 +16,15 @@ Greis et al.,2015,S1,error_bars;interval_plots;distributions;text,SR,90,90,1d,la
 Greis et al.,2015,S2,interval_plots;distributions;text,DM;SR,12,12,1d,lay
 Hullman et al.,2015,S1,error_bars;distributions;hops,PJ,288,288,1d,lay
 Gschwandtner et al.,2016,S1,error_bars;interval_plots;distributions,PT;PJ;SR,72,72,1d,students
+Retchless & Brewer,2016,S1,bivariate;juxtaposed;texture;size,PT;SR,274,274,2d_continuous,lay
 Correll et al.,2018,S1,bivariate;juxtaposed,PT,24,24,2d_discrete,lay
 Correll et al.,2018,S2,bivariate,DM,21,21,2d_discrete,lay
 Fernandes et al.,2018,S1,interval_plots;distributions;text,DM,408,408,1d,lay
 Kale et al.,2019,S1,error_bars;hops,PT,50,50,1d,lay
 Kale et al.,2019,S2,hops,PT,150,150,1d,lay
+Schneider et al.,2022,S1,juxtaposed;bounds;transparency,PT;PJ,884,884,2d_continuous,lay
 Sterzik et al.,2025,S1,color;size;blur;hops;outlines,QF,540,540,3d,lay
 Sterzik et al.,2025,S2,color;size;blur;hops;outlines,PT,793,793,3d,lay
 Sterzik et al.,2025,S3,color;size;blur;hops;outlines,PT;SR,423,423,3d,lay
 Sterzik et al.,2025,S4,color;size;blur;hops;outlines,QF,6,6 (experts),3d,domain
+Zhao & Berger,2026,S1,hops;ensemble,PT,88,88,2d_continuous,lay

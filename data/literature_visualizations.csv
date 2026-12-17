@@ -1,10 +1,21 @@
 paper,study,visualization,best
 Wainer & Francolini,S1,juxtaposed,1
 Wainer & Francolini,S1,bivariate,0
+Nadav-Greenberg et al.,S1,box_plot,1
+Nadav-Greenberg et al.,S1,juxtaposed,1
+Nadav-Greenberg et al.,S1,bound_maps,0
+Nadav-Greenberg et al.,S2,box_plot,1
+Nadav-Greenberg et al.,S2,juxtaposed,1
+Nadav-Greenberg et al.,S2,bound_maps,0
 Sanyal et al.,S1,symbol_size,1
 Sanyal et al.,S1,symbol_color,1
 Sanyal et al.,S1,surface_color,1
 Sanyal et al.,S1,error_bars,0
+Kubíček & Šašinka,S1,juxtaposed,1
+Kubíček & Šašinka,S1,bivariate_continuous,0
+Viard et al.,S1,texture,1
+Viard et al.,S1,none,1
+Viard et al.,S1,juxtaposed,0
 MacEachren et al.,S1,fuzziness,1
 MacEachren et al.,S1,location,1
 MacEachren et al.,S1,lightness,1
@@ -18,6 +29,8 @@ MacEachren et al.,S1,orientation,0
 MacEachren et al.,S1,symbol_shape,0
 MacEachren et al.,S2,fuzziness,0
 MacEachren et al.,S2,lightness,0
+Senaratne et al.,S1,juxtaposed,1
+Senaratne et al.,S1,contours,1
 Correll & Gleicher,S1,gradient,1
 Correll & Gleicher,S1,violin,1
 Correll & Gleicher,S1,box_plot,0
@@ -54,6 +67,12 @@ Gschwandtner et al.,S1,centered_error_bars,1
 Gschwandtner et al.,S1,gradient,1
 Gschwandtner et al.,S1,cdf,0
 Gschwandtner et al.,S1,violin,0
+Retchless & Brewer,S1,juxtaposed,1
+Retchless & Brewer,S1,texture,1
+Retchless & Brewer,S1,symbol_size,1
+Retchless & Brewer,S1,bivariate,0
+Retchless & Brewer,S1,bivariate_continuous,0
+Retchless & Brewer,S1,none,0
 Correll et al.,S1,vsup,1
 Correll et al.,S1,bivariate,1
 Correll et al.,S1,bivariate_continuous,0
@@ -71,6 +90,10 @@ Kale et al.,S1,hops,1
 Kale et al.,S1,error_bars,0
 Kale et al.,S2,hops,1
 Kale et al.,S2,ensemble,0
+Schneider et al.,S1,juxtaposed,1
+Schneider et al.,S1,bound_maps,1
+Schneider et al.,S1,transparency,0
+Schneider et al.,S1,none,0
 Sterzik et al.,S1,lightness,0
 Sterzik et al.,S1,cloud,0
 Sterzik et al.,S1,ensemble,0
@@ -107,3 +130,5 @@ Sterzik et al.,S4,contours,0
 Sterzik et al.,S4,texture,0
 Sterzik et al.,S4,waves,0
 Sterzik et al.,S4,noise,0
+Zhao & Berger,S1,hops,1
+Zhao & Berger,S1,ensemble,1
