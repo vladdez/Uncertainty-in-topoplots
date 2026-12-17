@@ -148,12 +148,9 @@ marks <- do.call(rbind, lapply(seq_len(nrow(results)), function(i) {
 
 encodings <- read.csv(text = "group,key,label
 Maps,juxtaposed,Adjacent maps
-Maps,upper,Upper-bound map
-Maps,bound_maps,Lower and upper bounds
-Maps,bivariate,Bivariate map
-Maps,bivariate_continuous,Bivariate map (continuous colors)
+Maps,bivariate,Bivariate map (discrete)
+Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
-Maps,static,Static reliability overlay
 Color,lightness,Lightness
 Color,symbol_color,Symbol color
 Color,surface_color,Surface color
@@ -168,11 +165,13 @@ Blur and texture,contours,Contours
 Animation,flicker,Flickering overlay
 Animation,toggle,Alternating maps
 Animation,random,Random animation
-Linked views,linkedgrey,Animation + greyscale
-Linked views,hist,Animation + histogram
-Linked views,signature,Animation + spectral signatures
+Animation,linkedgrey,Animation + greyscale
+Animation,hist,Animation + histogram
+Animation,signature,Animation + spectral signatures
 Samples,hops,Hypothetical outcome plot (HOP)
 Samples,ensemble,Static ensemble
+Intervals,upper,Upper-bound map
+Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars
 Distributions,box_plot,Box plot
 Text,legend,Legend statement
@@ -221,7 +220,7 @@ draw_outcome <- function(ratings, filename) {
   legend <- c(if (ratings) "Top rated, significantly better than another" else
                 "Best, significantly better than another",
               if (ratings) "Top rated, but not significant or not tested" else
-                "Best, but not tested",
+                "Best, but not significant or not tested",
               "Also compared", "Used in our study")
   legend_y <- -2.2 - 1.4 * rev(seq_along(legend) - 1)
   top <- if (ratings) 11 else 10

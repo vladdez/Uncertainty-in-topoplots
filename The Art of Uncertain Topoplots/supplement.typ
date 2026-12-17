@@ -269,8 +269,7 @@
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
-    means that it was
-    not tested. The last column counts winners among the studies that
+    means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
     counted. Several visualizations can be best in
     one study. A column without a red dot had no clear leader.],

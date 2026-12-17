@@ -1,6 +1,6 @@
 key,study,type,question,compared,leaders,significant,test,source
-evans1997dynamic,S1,PT,Land cover and reliability,static;flicker,,,no leader,Fig. 12 no clear advantage
-evans1997dynamic,S1,SR,Helpfulness,static;flicker,,,no leader,Fig. 5 and text reverse the two nearly identical means
+evans1997dynamic,S1,PT,Land cover and reliability,bivariate;flicker,,,no leader,Fig. 12 no clear advantage
+evans1997dynamic,S1,SR,Helpfulness,bivariate;flicker,,,no leader,Fig. 5 and text reverse the two nearly identical means
 maceachren1998reliability,S1,PT,Read area values or reliability,juxtaposed;texture;bivariate,,,no leader,p. 11
 maceachren1998reliability,S1,PT,Compare regional reliability,juxtaposed;texture;bivariate,juxtaposed,juxtaposed,p = .011 as printed (p. 11),p. 11
 maceachren1998reliability,S1,SR,Readability,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
@@ -38,5 +38,5 @@ correll2018task,S1,PT,Find a target cell,juxtaposed;bivariate;bivariate_continuo
 schneider2022effective,S1,PT,Read the rate,juxtaposed;bound_maps;transparency;none,,,no leader,p. 11 no clear difference
 schneider2022effective,S1,PT,Read uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
 schneider2022effective,S1,PT,Locate given rate and uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
-schneider2022effective,S1,PJ,Compare forecasts at equal rates,juxtaposed;bound_maps;transparency;none,,,no leader,pp. 11 and 15 choice frequency alone does not establish accuracy
+schneider2022effective,S1,PJ,Compare forecasts at equal rates,juxtaposed;bound_maps;transparency;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
 zhao2026evaluating,S1,PT,Mark a correlated region,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays
