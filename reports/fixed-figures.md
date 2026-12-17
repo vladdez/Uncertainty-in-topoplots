@@ -8,6 +8,8 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Moderate]{.badge .sev-moderate} | [V40. Figure S3: two results missing, six dots wrongly filled](#v40) | Supplement Figure S3 | 17 Dec 2026 |
+| [Low]{.badge .sev-low} | [V39. Figures S1–S3: no sums in S1, footnote marks inside the figures](#v39) | Supplement Figures S1–S3 | 17 Dec 2026 |
 | [Low]{.badge .sev-low} | [V38. Interview bar chart: category label cut off](#v38) | Interviews | 16 Dec 2026 |
 | [Low]{.badge .sev-low} | [V37. Small bivariate maps: colours did not match the legend](#v37) | Paper, small maps in Section 4 | 15 Dec 2026 |
 | [Low]{.badge .sev-low} | [V36. Figure 1f: HOP outcomes broke into patches](#v36) | Paper Figure 1, small HOP map | 15 Dec 2026 |
@@ -57,6 +59,49 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V40. Figure S3: two results missing, six dots wrongly filled {#v40}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Figures:** Supplement Figure S3 (juxtaposed vs superimposed maps) · **Fixed:** 17 Dec 2026
+:::
+
+**Problem.** A second reading of all 40 results, without seeing the first coding, found:
+
+- Two results of MacEachren et al. (1998) were missing. Single regions looked less
+  reliable when the uncertainty was in the same map; we count that as noticing it better. People saw
+  fewer clusters on the whole map with mixed colors.
+- Six dots of the same paper were filled, although one test covered three methods and no pair was
+  tested.
+- One row of Table 5 in Wainer & Francolini (1980) is a misprint, and our test had used it.
+
+**Fix.** Both results added and the six dots opened. The sums for "Uncertainty only" change from 5 : 1
+to 5 : 3, and for "Value only" from 3 : 0 to 4 : 0. The misprinted row was recovered from their Tables
+7 and 8: 40.3% errors without the legend instead of 38.9%. Its dot and p value stay.
+
+::: {layout-ncol=2}
+![Before](img/figure-s3-second-reading-before.png){fig-alt="Figure S3 before: sums 3 to 0, 5 to 1 and 1 to 2"}
+
+![After](img/figure-s3-second-reading-after.png){fig-alt="Figure S3 after: four more rows for MacEachren, six open dots, sums 4 to 0, 5 to 3 and 1 to 2"}
+:::
+
+## V39. Figures S1–S3: no sums in S1, footnote marks inside the figures {#v39}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figures S1, S2 and S3 · **Fixed:** 17 Dec 2026
+:::
+
+**Problem.** Figure S1 did not say how many studies used each task type. All three figures had small
+footnote numbers next to names and labels.
+
+**Fix.** Figure S1 has a last row with the number of studies per task type and all participants. The
+footnote numbers stand only in the captions.
+
+::: {layout-ncol=2}
+![Before](img/figure-s1-sums-before.png){fig-alt="Figure S1 before: no sum row, footnote marks after two names"}
+
+![After](img/figure-s1-sums-after.png){fig-alt="Figure S1 after: last row with the sums 15, 10, 2, 6, 7 and 4,871 participants"}
+:::
 
 ## V38. Interview bar chart: category label cut off {#v38}
 
