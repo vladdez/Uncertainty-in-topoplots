@@ -5,8 +5,8 @@ maceachren1998reliability,S1,PT,Read area values or reliability,juxtaposed;textu
 maceachren1998reliability,S1,PT,Compare regional reliability,juxtaposed;texture;bivariate,juxtaposed,juxtaposed,p = .011 as printed (p. 11),p. 11
 maceachren1998reliability,S1,SR,Readability,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
 maceachren1998reliability,S1,SR,Pleasantness,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
-blenkinsop200alternative,S1,PT,Identify the more certain pixel,random;linkedgrey;hist;signature,hist,,96% vs 75%; not tested (p. 8),Fig. 11 experienced participants; descriptive
-blenkinsop200alternative,S2,PT,Identify the more certain pixel,random;linkedgrey;hist;signature,linkedgrey;hist,,tie at 74.2%; not tested (p. 8); only signatures vs animation alone tested; p = .70 (p. 10),p. 8 and Fig. 11 novice participants; descriptive
+blenkinsop200alternative,S1,PT,Identify the more certain pixel,hops;linkedgrey;hist;signature,hist,,96% vs 75%; not tested (p. 8),Fig. 11 experienced participants; descriptive
+blenkinsop200alternative,S2,PT,Identify the more certain pixel,hops;linkedgrey;hist;signature,linkedgrey;hist,,tie at 74.2%; not tested (p. 8); only signatures vs animation alone tested; p = .70 (p. 10),p. 8 and Fig. 11 novice participants; descriptive
 edwards2001visualizing,S1,PT,Recall thematic values,legend;juxtaposed;fill;outline,,,no leader,p. 14
 edwards2001visualizing,S1,PT,Recall certainty,legend;juxtaposed;fill;outline,outline,outline,better than the legend statement only (p. 14); other differences not significant (p. 15),Table 5 focus highest numerically; only legend statement clearly worse
 aerts2003testing,S1,SR,Preference,juxtaposed;toggle,juxtaposed,,72% chose static; not tested (p. 10),p. 10 Q7 overall 72% static; descriptive

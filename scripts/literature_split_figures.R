@@ -164,11 +164,10 @@ Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
 Animation,flicker,Flickering overlay
 Animation,toggle,Alternating maps
-Animation,random,Random animation
-Animation,linkedgrey,Animation + greyscale
-Animation,hist,Animation + histogram
-Animation,signature,Animation + spectral signatures
 Samples,hops,Hypothetical outcome plot (HOP)
+Samples,linkedgrey,HOP + greyscale
+Samples,hist,HOP + histogram
+Samples,signature,HOP + spectral signatures
 Samples,ensemble,Static ensemble
 Intervals,upper,Upper-bound map
 Intervals,bound_maps,Lower and upper bounds

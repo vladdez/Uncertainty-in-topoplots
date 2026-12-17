@@ -272,7 +272,8 @@
     means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
     counted. Several visualizations can be best in
-    one study. A column without a red dot had no clear leader.],
+    one study. A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
+    although the term was introduced later @hullman2015hypothetical.]],
   placement: top,
   scope: "parent",
 ) <fig:lit-visualizations>
