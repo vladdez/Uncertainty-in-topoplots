@@ -35,8 +35,21 @@ retchless2016guide,S1,PT,Rank temperature change,juxtaposed;texture;symbol_size;
 retchless2016guide,S1,PT,Rank certainty,juxtaposed;texture;symbol_size;bivariate;bivariate_continuous;none,juxtaposed,juxtaposed,better than all five color styles; p < .01; patterns not different (p. 14),pp. 13-14 lowest error; patterns not clearly worse
 retchless2016guide,S1,SR,Preference,texture;symbol_size;bivariate;bivariate_continuous,texture,,32% chose Spots; not tested (p. 14),Fig. 16 Spots; eight combined maps only
 correll2018task,S1,PT,Find a target cell,juxtaposed;bivariate;bivariate_continuous;vsup,vsup;bivariate,vsup;bivariate,tested as groups: superimposed over juxtaposed p = .01; discrete over continuous p < .01 (pp. 5-6),Fig. 7 discrete combined palettes; grouped variants
+gebauer2019uni,S1,PT,Find the largest mean,surface_color;glyph,,,no difference; p = .76 (p. 3),p. 3
+gebauer2019uni,S1,PT,Find the largest standard deviation,surface_color;glyph,surface_color,surface_color,lower error; p = .019 (p. 3),p. 3
+gebauer2019uni,S1,PT,Read the mean,surface_color;glyph,,,no difference; p = .40 (p. 3),p. 3
+gebauer2019uni,S1,PT,Read the standard deviation,surface_color;glyph,surface_color,surface_color,lower error; p = .000005 (p. 3),p. 3
+gebauer2019uni,S1,PT,Compare means,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
+gebauer2019uni,S1,PT,Compare standard deviations,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
+gebauer2019uni,S1,PT,Six tasks with several modes,surface_animated;glyph,,,no difference; p = .19 to .95 (p. 4),p. 4 pie and ring glyphs grouped
 schneider2022effective,S1,PT,Read the rate,juxtaposed;bound_maps;transparency;none,,,no leader,p. 11 no clear difference
 schneider2022effective,S1,PT,Read uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
 schneider2022effective,S1,PT,Locate given rate and uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
 schneider2022effective,S1,PJ,Compare forecasts at equal rates,juxtaposed;bound_maps;transparency;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
+srabanti2022comparative,S1,PJ,Estimate a probability,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
+srabanti2022comparative,S1,PJ,Find the most or least probable region,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
+srabanti2022comparative,S1,PJ,Compare two regions,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 13),p. 13
+srabanti2022comparative,S1,PT,Estimate the mean,dot_map;hops;probability_map,hops,hops,lower error than both others; p <= .01 (pp. 13 and 16),pp. 13 and 16
+islam2024visualizing,S1,PT,Find a target cell,chromatic;vsup,chromatic,chromatic,5.94 vs 5.42 of 8; paired t(31) = 3.61; the authors' one-sided test (pp. 10-11),pp. 10-11 grid and circle chart combined
+islam2024visualizing,S1,SR,Usability (SUS),chromatic;vsup,,,60.1 vs 61.1; H = 0.146; not significant (p. 13),p. 13
 zhao2026evaluating,S1,PT,Mark a correlated region,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays

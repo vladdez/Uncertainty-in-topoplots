@@ -24,6 +24,15 @@ correll2018task,Correll et al.,2018,S1,24,include,Accuracy of locating a specifi
 correll2018task,Correll et al.,2018,S2,21,R2,Choice distributions and risk taking without a scored performance measure or rating of the display,pp. 7-8,
 fernandes2018uncertainty,Fernandes et al.,2018,,,R6,1D forecasts,literature_studies.csv,
 kale2019hypothetical,Kale et al.,2019,,,R6,1D trends,literature_studies.csv,
+gebauer2019uni,Gebauer & Linsen,2019,S1,15,include,Height surface versus circular glyphs; workshop proceedings; the same participants did both experiments,pp. 2-4,
+bannister2021,Bannister et al.,2021,,,R6,Temperature values per decade and scenario; not spatial data,p. 2 and Fig. 1,
+daron2021,Daron et al.,2021,,,R3,Same map type with different ensemble statistics; only two of the four ensemble-mean maps showed uncertainty,pp. 5-13,
 schneider2022effective,Schneider et al.,2022,S1,884,include,Rate and uncertainty reading plus forecast judgments; confidence in answers excluded,pp. 6-11,
+srabanti2022comparative,Srabanti et al.,2022,S1,78,include,Dot map versus hypothetical outcome map versus interactive probability map; between participants,pp. 9-13,Comments at the end and thinking aloud on each display (p. 15)
+preston2022communicating,Preston & Ma,2022,S1,17,R2,Willingness to reduce activity and confidence without a scored performance measure or rating of the display,arXiv v2,
+ndlovu2023,Ndlovu et al.,2023,,,R3,Surprise is not the uncertainty of the mapped value,arXiv version,
+islam2024visualizing,Islam & Brooks,2024,S1,32,include,Chromatic aberration versus value-suppressing palette for a value and its uncertainty in grids and circle charts,pp. 8-14,Volunteered comments on both displays (p. 14)
+relmap2025,Chen et al.,2025,,,R3,Participants rated one design only,arXiv version,
 sterzik2025,Sterzik et al.,2025,,,R6,3D molecular structures,literature_studies.csv,
 zhao2026evaluating,Zhao & Berger,2026,S1,88,include,2D distributions encoded by samples; only scored localization and not self-reported frequency,pp. 6-7,
+bazzurri2026,Bazzurri & Fabrikant,2026,S1,109,R2,Trust ratings concern the forecast and no answer was scored,accepted version,

@@ -151,6 +151,7 @@ Maps,juxtaposed,Adjacent maps
 Maps,bivariate,Bivariate map (discrete)
 Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
+Maps,probability_map,Interactive probability map
 Color,lightness,Lightness
 Color,symbol_color,Symbol color
 Color,surface_color,Surface color
@@ -158,17 +159,21 @@ Symbols,symbol_size,Symbol size
 Symbols,symbol_shape,Symbol shape
 Symbols,fill,Circle fill
 Symbols,outline,Circle outline
+Symbols,glyph,Circular glyph
 Blur and texture,fuzziness,Fuzziness
 Blur and texture,transparency,Transparency
 Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
+Blur and texture,chromatic,Chromatic aberration
 Animation,flicker,Flickering overlay
 Animation,toggle,Alternating maps
+Animation,surface_animated,Animated surface
 Samples,hops,Hypothetical outcome plot (HOP)
 Samples,linkedgrey,HOP + greyscale
 Samples,hist,HOP + histogram
 Samples,signature,HOP + spectral signatures
 Samples,ensemble,Static ensemble
+Samples,dot_map,Dot map
 Intervals,upper,Upper-bound map
 Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars

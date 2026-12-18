@@ -221,14 +221,15 @@
   <edwards2001visualizing>, <aerts2003testing>, <nadavgreenberg2008uncertainty>,
   <sanyal2009user>, <kubicek2011thematic>, <viard2011adjacent>,
   <senaratne2012usability>, <scholz2014uncertainty>, <retchless2016guide>,
-  <correll2018task>, <schneider2022effective>, <zhao2026evaluating>,
+  <correll2018task>, <gebauer2019uni>, <schneider2022effective>,
+  <srabanti2022comparative>, <islam2024visualizing>, <zhao2026evaluating>,
 ) { cite(paper, form: none) }
 #figure(
   kind: table,
   placement: top,
   scope: "parent",
   caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-    Of 24 publications screened, 15 met all six criteria. @fig:lit-tasks summarizes
+    Of 33 publications screened, 18 met all six criteria. @fig:lit-tasks summarizes
     tasks and sample sizes, @fig:lit-visualizations task performance, and
     @fig:lit-preferences subjective ratings.],
   {
@@ -255,7 +256,7 @@
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 17 studies of uncertainty visualization in 2D
+  caption: [Tasks and sample sizes in 20 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
     columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
@@ -265,7 +266,7 @@
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 15 studies that measured task performance, out of the 17
+  caption: [Comparison of the 18 studies that measured task performance, out of the 20
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
@@ -280,9 +281,9 @@
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the eight studies that collected subjective ratings of the
+  caption: [Comparison of the nine studies that collected subjective ratings of the
     visualizations, out
-    of the 17 selected according to @tab:lit-criteria. Each column is one question. "Top
+    of the 20 selected according to @tab:lit-criteria. Each column is one question. "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among

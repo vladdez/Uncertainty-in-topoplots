@@ -226,9 +226,9 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
-applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 24
+applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 33
 publications.
-#sref("fig:lit-tasks") summarizes the 17 studies from the 15 eligible publications. Following
+#sref("fig:lit-tasks") summarizes the 20 studies from the 18 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
 #sref("fig:lit-preferences") shows how participants rated the visualizations.
@@ -330,7 +330,7 @@ readable and helps participants use uncertainty, and ask which designs they pref
   },
   kind: table,
   caption: [Data and participants in 23 publications across data types, including
-    all 15 publications in #sref("fig:lit-tasks"). A publication can appear in
+    15 of the 18 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>
