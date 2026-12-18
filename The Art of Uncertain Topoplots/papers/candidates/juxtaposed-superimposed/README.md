@@ -1,6 +1,6 @@
 # Juxtaposed vs superimposed: candidate PDFs
 
-Full texts for the papers in `todo/juxtaposed-superimposed-uncertainty.md` (stage 2; history in `todo/DONE-juxtaposed-superimposed-literature.md`) (search of
+Full texts for the papers in `todo/PLAN-juxtaposed-superimposed-uncertainty.md` (stage 2; history in `todo/DONE-juxtaposed-superimposed-literature.md`) (search of
 3 December 2026). They are not cited yet, so they live outside `papers/` and `refs.bib`.
 The wiki indexes their PDFs like any other paper (`llm-wiki/tools/build_wiki.py` reads
 every PDF under `papers/candidates/` and skips the READMEs here). When a paper is cited in
