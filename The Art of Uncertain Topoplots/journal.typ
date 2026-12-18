@@ -226,8 +226,11 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
-applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 34
-publications.
+collected 411 publications from the reference lists of three reviews @hullman2019pursuit
+@kinkeldey2014assess @tennant2025human, from papers citing Hullman et al.
+@hullman2019pursuit, and from other searches (#sref("fig:lit-flow")). After screening titles
+and abstracts, we read 36 in full and applied the criteria in #sref("tab:lit-criteria").
+Another 40 still await full-text screening.
 #sref("fig:lit-tasks") summarizes the 21 studies from the 19 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
@@ -343,9 +346,9 @@ they encounter when communicating it in spatial EEG representations. The intervi
 served to identify relevant user tasks and requirements for the subsequent visualization
 design and quantitative study.
 
-== Participants
+== Experts
 
-We conducted semi-structured interviews with nine participants with experience in EEG/ERP
+We conducted semi-structured interviews with nine experts with experience in EEG/ERP
 research or clinical EEG. The sample covered different application contexts, including
 fundamental neuroscience, brain-computer interface research, and clinical EEG practice
 (#sref("tab:interview-participants") of the supplementary material).
@@ -354,24 +357,24 @@ fundamental neuroscience, brain-computer interface research, and clinical EEG pr
 
 We used a semi-structured interview guide consisting of 14 main questions; the complete
 guide is provided in the supplementary material. A shortened version containing the main
-questions was provided to participants, while the interviewer used an extended version
+questions was provided to the experts, while the interviewer used an extended version
 containing optional probes.
 
-The interview covered six main topics: participants' EEG/ERP background and visualization
+The interview covered six main topics: the experts' EEG/ERP background and visualization
 practices; their understanding and current use of uncertainty; the purposes and audiences
 for which they use topoplots; current and potential approaches to showing uncertainty on
 topoplots; perceived value and barriers to uncertainty visualization; and requirements for
 future topoplot tools.
 
 Questions were deliberately open-ended, and the order and depth of follow-up questions could
-vary depending on the participant's responses. The interviewer maintained a neutral stance
-and did not suggest that uncertainty should or should not be visualized.
+vary depending on the expert's responses. The interviewer maintained a neutral stance and
+did not suggest that uncertainty should or should not be visualized.
 
 == Procedure and Transcription
 
 The interviews lasted approximately 15--30 minutes and were audio-recorded. The full
 interview guide is provided in #sref("tab:interview-guide") of the supplementary material.
-At the beginning of each interview, participants explicitly consented to the recording, to
+At the beginning of each interview, the experts explicitly consented to the recording, to
 public sharing of an anonymized transcript for research purposes, and to the use of
 anonymized quotations in publications.
 
@@ -382,30 +385,33 @@ through the Academic Cloud/GWDG @gwdgVoiceAI. Transcripts were anonymized before
 
 The interviews were analyzed using a structured qualitative content-analysis approach.
 Responses were first organized according to the interview questions and then compared across
-participants to identify recurring practices, concerns, and requirements.
+experts to identify recurring practices, concerns, and requirements.
 #sref("fig:interview-codes") of the supplementary material shows the codes that at least
-three of the nine participants mentioned.
+three of the nine experts mentioned.
 
-Participants saw value in communicating uncertainty, but rarely visualized spread-related
+The experts saw value in communicating uncertainty, but rarely visualized spread-related
 uncertainty directly on topoplots. They reported ambiguity about how to represent it,
 limited support in the software they used, and a lack of clear conventions or guidance.
 Together with the individual implementations described in the related work, these findings
 motivate evaluating alternative representations and developing practical guidance for
 communicating uncertainty spatially.
 
-Participants' accounts referred both to variability or precision, such as standard deviation
+The experts' accounts referred both to variability or precision, such as standard deviation
 or standard error, and to statistical evidence or signal reliability, such as
 signal-to-noise ratios, test statistics, or significance values. These quantities answer
 different questions: significance does not directly describe the precision of a voltage
 estimate. We focused the subsequent study on representing standard error alongside estimated
 voltage.
 
-Several recurring uses of topoplots were identified, including recognizing expected spatial
-ERP patterns, comparing experimental conditions, assessing plausible spatial distributions,
-and locating relevant signals. We used these common practices as the basis for constructing
-the tasks in the quantitative study.
+The two tasks of the quantitative study follow the most common uses of topoplots
+(#sref("fig:interview-codes")). Seven of the nine interviewed experts used topoplots as sanity
+checks against known spatial patterns, and three to compare conditions. Task 1 (pattern
+comparison) therefore asks participants to recognize an ERP pattern. Four experts used
+topoplots to localize brain activity, and five said that showing uncertainty would show how
+robust a result is. Task 2 (uncertainty integration) therefore asks participants to find the
+region where the signal is most reliable.
 
-Participants also proposed possible uncertainty representations. For example, R1 suggested
+The experts also proposed possible uncertainty representations. For example, R1 suggested
 showing three topoplots representing an uncertainty interval together with the estimate.
 This suggestion helped motivate the inclusion of the confidence interval map, a design with
 precedent in EEG visualization. We combined these interview-derived requirements with
@@ -414,20 +420,36 @@ study.
 
 = Design Space of Uncertainty Visualizations <sec:design>
 
-Our five uncertainty designs cover the three main ways to show uncertainty on a map: in a
-separate map, within the map itself, or through animation @maceachren1992visualizing
-@kinkeldey2014assess. Adjacent plots and the confidence interval (CI) map show the standard
-error (SE) in separate maps. The two bivariate designs encode SE in color, and uncertainty
-markers are overlaid on the map. The hypothetical outcome plot (HOP) shows SE through
-animation. A basic topoplot without SE served as the baseline. The designs came from prior
-visualization work and from the formative interviews (@sec:formative).
+To locate the highest signal-to-noise ratio, readers must judge voltage and uncertainty
+together. Yet adding uncertainty to a topoplot can make the voltage pattern harder to
+recognize. We tested six designs that distribute this information across maps, within one
+map, or across animation frames @maceachren1992visualizing @kinkeldey2014assess.
 
-To keep the designs visually consistent, all used similar binned color scales. Voltage used
-the diverging red--blue _RdBu_ scheme wherever possible, quantized into 10 colors. The basic
-topoplot used _RdYlBu_, also with 10 colors. Both bivariate designs used a $5 times 5$ grid:
-five bins each for voltage and SE, 25 colors in all. We binned the colors because binning
-can improve accuracy for value lookup and for finding the highest point in 2D scalar fields
-@padilla2017binning.
+_Juxtaposed_ displays show estimated voltage and its uncertainty on separate maps. This
+leaves the voltage map unchanged, but readers must match locations across maps. We paired
+the voltage map with either a map of the standard error (SE) or two maps showing the lower
+and upper bounds of the confidence interval (CI).
+
+_Superimposed_ displays encode voltage and uncertainty at the same location on a single map.
+Readers no longer need to match locations, but the visual cues for voltage and uncertainty
+may interfere with each other. Two designs encoded both quantities in color. A third used
+color for voltage and marker size for SE.
+
+Earlier studies that compared the two layouts on the same data found no general winner
+(#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
+better for reading the value or the uncertainty alone, superimposed maps when a task needed
+both. Ratings in the uncertainty studies favored juxtaposed maps (#sref("fig:lit-ratings")).
+
+The sixth design, a hypothetical outcome plot (HOP), animates a sequence of possible voltage
+maps. Readers judge uncertainty at each location by how much the voltage varies from frame
+to frame.
+
+A basic topoplot showing voltage alone served as the baseline for all six designs. Across
+all seven conditions, we used binned color scales. Wherever possible, we mapped voltage to
+10 colors from the diverging red--blue _RdBu_ scheme. The basic topoplot used 10 colors from
+_RdYlBu_. Both bivariate designs used a $5 times 5$ grid: five bins each for voltage and SE,
+25 colors in all. We binned the colors because binning can improve accuracy for value lookup
+and for finding the highest point in 2D scalar fields @padilla2017binning.
 
 == Basic topoplot
 
@@ -975,6 +997,20 @@ in Task~1
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
 #sym.times#ntm.task2.slowest_ratio). Only one comparison depended on the outlier rule (#sref("sec:time-checks") of the supplementary material).
 
+// Layout before number order (you, 15 Dec 2026): defined before its text, this figure fits on
+// the page of the Center Bias section. It is then Figure 5 and completion time Figure 6,
+// although the text cites completion time first. Defined later, it shares a page with the
+// completion-time and ratings figures, has too little room there and is cut off.
+#figure(
+  // Fixed size (the PDF's own, 246 x 169 pt): with an automatic height Typst shrinks the
+  // frame to the space left in the column and cuts off the top and bottom of the head.
+  image("figures/centre_bias_head_map.pdf", width: 246pt, height: 169pt),
+  caption: [Clicks on each region relative to what its score predicts, pooled over all
+    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
+    less often.],
+  placement: auto,
+) <fig:center-bias>
+
 == Additional Finding: Center Bias <sec:center-bias>
 
 Participants avoided the edge of the head (@fig:center-bias). In #nc.peak_border_stimuli of
@@ -986,9 +1022,6 @@ visualization showed this bias, from #nc.vistype_min for #lower(nc.vistype_min_n
 #nc.vistype_max for #lower(nc.vistype_max_name) (#sref("tab:hit-rates") of the supplementary material). This center bias likely explains much of why exact
 hits were rare.
 
-// The completion-time figure is defined after the Center Bias text, not after the
-// Completion Time text (4 Dec 2026). Since 8 Dec 2026 the center-bias figure follows the
-// Subjective Evaluation text, so this float is Figure 5 and center bias Figure 6.
 #figure(
   grid(
     columns: (1fr, 1fr),
@@ -1020,21 +1053,6 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and HOP
 (#rating("A304", "HOP")) were rated more appealing. Uncertainty markers
 (#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
 #rating("A304", "Bivariate corners"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
-
-#figure(
-  image("figures/centre_bias_head_map.pdf", width: 100%),
-  caption: [Clicks on each region relative to what its score predicts, pooled over all
-    stimuli and visualizations. Green: chosen more often than the score predicts; brown:
-    less often.],
-  // In the text flow, not a float: as a float (auto or top) Typst kept it on a page whose
-  // column had too little room left under the completion-time and ratings figures, fitted
-  // the image into a shorter frame and cut off the top and bottom of the head. In the flow
-  // it moves on instead.
-  // Defined after the Subjective Evaluation text (8 Dec 2026): defined after the Center
-  // Bias text, it left half a column empty on p. 7 once the Design Space maps moved the
-  // text; here the ratings text fills that column first. It is now Figure 6, after the
-  // completion-time figure (Figure 5), in the order the text cites them.
-) <fig:center-bias>
 
 #figure(
   grid(
@@ -1093,9 +1111,11 @@ adjacent plots were positive. HOP split opinion: on interpretability,
 None of the six uncertainty visualizations measurably impaired pattern comparison. Adding
 uncertainty to a topoplot therefore need not break the map that EEG researchers know how to
 read. However, no design clearly helped participants find the region with the strongest
-signal either. We see three likely reasons. First, participants avoided the edge of the
-head, where #nc.peak_border_stimuli of the #nc.n_stimuli peaks lay (@sec:center-bias).
-Second, some participants may have looked for the voltage peak rather than the SNR peak: for
+signal either. Earlier studies also found no single best design: the winner changed with the
+task, even within one study @sanyal2009user @gschwandtner2016visual @sterzik2025. We see
+three likely reasons for our result. First, participants avoided the edge of the head, where
+#nc.peak_border_stimuli of the #nc.n_stimuli peaks lay (@sec:center-bias). Second, some
+participants may have looked for the voltage peak rather than the SNR peak: for
 #n2.p3_low_modal_n of #n2.p3_n P3 stimuli, the most chosen region ranked only
 #n2.p3_rank_min to #n2.p3_rank_max by score. Third, participants are practiced at reading
 plain topoplots and had little time to learn the new designs.
@@ -1109,10 +1129,15 @@ change a decision.
 Ratings and comments differed much more than performance. Designs that keep the familiar
 voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
 colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
-comparison and less appealing. Since accuracy hardly differed, these preferences likely
-reflect familiarity, reading effort and legend complexity. They still matter: a display that
-researchers find hard to read is unlikely to be used. HOP divided participants, and its
-value depends on the medium.
+comparison and less appealing. Earlier studies also found that people do not always prefer
+what works best. Gradient plots were best for judging probabilities but liked least
+@gschwandtner2016visual. The forecast display rated highest in a survey performed worst in a
+farming game @greis2015investigating. Since accuracy hardly differed in our study, these
+preferences likely reflect familiarity, reading effort and legend complexity. Sterzik et al.
+expected such a bias toward familiar visualizations in domain experts and therefore ran
+their perceptual studies with lay participants @sterzik2025. The preferences still matter: a
+display that researchers find hard to read is unlikely to be used. HOP divided participants,
+and its value depends on the medium.
 
 == Reading the Edge of a Topoplot
 
@@ -1245,6 +1270,12 @@ rather than inside it. Future studies should test the designs after practice, ba
 positions between the center and the rim of the head, and evaluate uncertainty displays in
 real analysis workflows.
 
+#heading(numbering: none)[Supplementary Material]
+
+The supplement reviews prior studies and includes our interview guide and rating questions.
+It details our sensitivity analyses (#sref("sec:sensitivity")) and statistical models
+(#sref("sec:models")).
+
 // References are generated automatically from refs.bib by the journal template.
 // TODO: Add and cite all manuscript references.
 
@@ -1265,7 +1296,6 @@ No competing interests.
 // TODO: Add further acknowledgments if needed (funding above is final).
 // TODO: Add data and code availability statement.
 // TODO: Add an AI-use disclosure if required by IEEE or the venue.
-// TODO: Describe and cite the separate supplementary material where relevant.
 
 // For scripts/compile-journal.ps1: the order in which this paper first cites each
 // supplement label (supp-order.json), and the numbers of this paper's labeled figures and

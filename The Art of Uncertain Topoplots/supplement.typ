@@ -104,27 +104,29 @@
 #let part-interview-participants = [
 #figure(
   // Coarse version of data/interviews/interview_participants.csv (you, 9 Dec 2026): broad
-  // field, years in bands, no continent, so that no participant can be identified.
+  // field and no continent. R7 reported a start year and unspecified breaks.
+  // Use the transcript year for the elapsed span, not the current year.
   kind: table,
   placement: top,
   scope: "parent",
-  caption: [Participants of the formative interviews. Field and years of EEG experience are
-    coarsened to protect anonymity.],
+  caption: [Experts interviewed in the formative study. Years of EEG experience are
+    approximate. For R7, the span from 2008 to 2026 includes breaks. Fields are
+    grouped to protect anonymity.],
   table(
     columns: (auto, auto, 1fr, auto, 1fr),
     align: (center, left, left, center, left),
     inset: (x: 6pt, y: 5pt),
     stroke: 0.4pt + luma(210),
-    table.header([*ID*], [*Group*], [*Field*], [*Years*], [*Main software*]),
-    [R1], [Researcher], [ERP research], [\>15], [EEGLAB, Unfold, R],
-    [R2], [Researcher], [ERP research], [5--15], [MNE-Python, in-house tools],
-    [R3], [Researcher], [MEG research], [\<5], [MNE-Python],
-    [R6], [Researcher], [ERP and time-frequency research], [5--15], [MNE-Python],
-    [R7], [Researcher], [EEG/MEG research], [\>15], [FieldTrip],
-    [R8], [Researcher], [EEG/MEG research], [5--15], [MNE-Python],
-    [R9], [Researcher], [ERP research], [\>15], [MATLAB],
-    [R4], [Clinician], [Clinical EEG], [5--15], [Neurosoft, MITSAR, Encephalan],
-    [R5], [Clinician], [Clinical EEG], [5--15], [Neurosoft],
+    table.header([*ID*], [*Group*], [*Field*], [*Years with EEG*], [*Main software*]),
+    [R1], [Researcher], [ERP research], [18], [EEGLAB, Unfold, R],
+    [R2], [Researcher], [ERP research], [15], [MNE-Python, in-house tools],
+    [R3], [Researcher], [MEG research], [1], [MNE-Python],
+    [R6], [Researcher], [ERP and time-frequency research], [13], [MNE-Python],
+    [R7], [Researcher], [EEG/MEG research], [#(2026 - 2008)], [FieldTrip],
+    [R8], [Researcher], [EEG/MEG research], [10], [MNE-Python],
+    [R9], [Researcher], [ERP research], [26], [MATLAB],
+    [R4], [Clinician], [Clinical EEG], [10], [Neurosoft, MITSAR, Encephalan],
+    [R5], [Clinician], [Clinical EEG], [8], [Neurosoft],
   ),
 ) <tab:interview-participants>
 
@@ -199,12 +201,10 @@
 #figure(
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
-  caption: [Interview codes mentioned by at least three of the nine participants. Each row
-    is a code and reads as one sentence, from the question on the left; each column is a
-    participant. A dot means the participant mentioned the idea, with or without a prompt.
-    The bars on the right show how many participants mentioned each code. Eight of the nine
-    found uncertainty on topoplots helpful; the figure shows their reasons. Two kinds of rows
-    have two participants: the answers on other EEG plots and the clinical reason.],
+  caption: [Interview codes mentioned by at least three of the nine experts. Each row
+    is a code and reads as one sentence, from the question on the left; each column is an
+    expert. A dot means the expert mentioned the idea, with or without a prompt.
+    The bars on the right show how many experts mentioned each code.],
   placement: top,
   scope: "parent",
 ) <fig:interview-codes>
@@ -230,7 +230,8 @@
   placement: top,
   scope: "parent",
   caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-    Of 34 publications screened, 19 met all six criteria. @fig:lit-tasks summarizes
+    Of 36 publications read in full, 19 met all six criteria. @fig:lit-flow shows how the
+    publications were found and screened. @fig:lit-tasks summarizes
     tasks and sample sizes, @fig:lit-visualizations task performance, and
     @fig:lit-preferences subjective ratings.],
   {
@@ -246,7 +247,7 @@
       table.hline(stroke: 0.5pt),
       [R1], [Peer-reviewed publication with full text in English],
       [R2], [User study measuring task performance, subjective ratings of the visualization, or both],
-      [R3], [At least two visual encodings of a value and its uncertainty],
+      [R3], [At least two visual encodings from which a value and its uncertainty can be read separately],
       [R4], [Comparing encodings as a main study aim],
       [R5], [At least one eligible outcome],
       [R6], [2D data],
@@ -254,6 +255,18 @@
     )
   },
 ) <tab:lit-criteria>
+
+#figure(
+  // Print PDF at the full page width (scripts/literature_2d_flow_figure.R); counts come
+  // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
+  image("figures/literature_2d_flow_figure.pdf", width: 100%),
+  caption: [Search and screening of studies of uncertainty visualization in 2D data,
+    with the rules of @tab:lit-criteria. Publications came from the reference lists of three
+    reviews @hullman2019pursuit @kinkeldey2014assess @tennant2025human, from papers citing
+    Hullman et al. @hullman2019pursuit, and from other searches.],
+  placement: top,
+  scope: "parent",
+) <fig:lit-flow>
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
@@ -284,7 +297,9 @@
   image("figures/literature_preferences_figure.pdf", width: 100%),
   caption: [Comparison of the ten studies that collected subjective ratings of the
     visualizations, out
-    of the 21 selected according to @tab:lit-criteria. Each column is one question. "Top
+    of the 21 selected according to @tab:lit-criteria. Each column represents one
+    rating question or scale. The usability column reflects the overall score on the
+    ten-item System Usability Scale (SUS). "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
@@ -1019,7 +1034,8 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("tab:interview-participants",), body: part-interview-participants),
   (labels: ("tab:interview-guide",), body: part-interview-guide),
   (labels: ("fig:interview-codes",), body: part-interview-codes),
-  (labels: ("tab:lit-criteria", "fig:lit-tasks", "fig:lit-visualizations", "fig:lit-preferences"), body: part-lit-evaluations),
+  (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
+    "fig:lit-preferences"), body: part-lit-evaluations),
   (labels: ("tab:layout-criteria", "fig:lit-layout"), body: part-lit-layout),
   (labels: ("fig:lit-ratings",), body: part-lit-ratings),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
