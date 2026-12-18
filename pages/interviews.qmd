@@ -58,9 +58,9 @@ Before the quantitative study, we interviewed `r interview_n` people who work wi
 All nine interviews are coded. Two interviews were coded first as a pilot, and the rules and the codebook were revised before the other seven. The coded units, the figures and the sensitivity analysis follow on this page.
 :::
 
-## Participants
+## Experts
 
-`r interview_n - interview_n_clinicians` participants are researchers and `r interview_n_clinicians` are clinicians. The clinicians use EEG for diagnosis and reports, not for group statistics. A pilot interview (R0) tested the guide and is not analysed.
+`r interview_n - interview_n_clinicians` experts are researchers and `r interview_n_clinicians` are clinicians. The clinicians use EEG for diagnosis and reports, not for group statistics. A pilot interview (R0) tested the guide and is not analysed.
 
 ```{r interview-participants}
 interview_participants |>
@@ -69,7 +69,7 @@ interview_participants |>
 
 ## Interviews and transcripts
 
-The interviews followed a structured guide of 14 questions and lasted about 15 to 30 minutes. Participants received the main questions in advance. At the start of each interview, they consented to the recording, to the public sharing of an anonymised transcript and to the use of anonymised quotations. The recordings were transcribed with Voice AI (Academic Cloud/GWDG). In the transcripts, names of people, institutions and cities are replaced by black squares (■■■■■); countries are kept.
+The interviews followed a structured guide of 14 questions and lasted about 15 to 30 minutes. Experts received the main questions in advance. At the start of each interview, they consented to the recording, to the public sharing of an anonymised transcript and to the use of anonymised quotations. The recordings were transcribed with Voice AI (Academic Cloud/GWDG). In the transcripts, names of people, institutions and cities are replaced by black squares (■■■■■); countries are kept.
 
 ```{r interview-guide}
 interview_guide |>
@@ -80,9 +80,9 @@ interview_guide |>
 
 The transcripts are coded with one fixed prompt ([`data/interviews/interview_content_analysis_prompt.md`](https://github.com/vladdez/Uncertainty-in-topoplots/blob/main/data/interviews/interview_content_analysis_prompt.md)), as for the open-ended feedback in the survey. The main rules:
 
-- Only the participant's speech is coded. Each meaning unit expresses one idea and keeps the participant's wording.
+- Only the expert's speech is coded. Each meaning unit expresses one idea and keeps the expert's wording.
 - Each unit records the guide question it answered, but its code follows its content. A reason for not showing uncertainty, named while answering Q8, is coded under *Why it is not shown on topoplots*.
-- **Prompted** marks a unit whose idea the interviewer had named or given as an example before the participant mentioned it.
+- **Prompted** marks a unit whose idea the interviewer had named or given as an example before the expert mentioned it.
 - **Stance** (−2 to +2) is coded only for units that evaluate something: the value of uncertainty on topoplots, or a specific encoding or practice.
 
 ### Codebook
@@ -188,7 +188,7 @@ interview_units |>
     showPageSizeOptions = TRUE,
     pageSizeOptions = c(10, 20, 50, 100, 250),
     columns = list(
-      Respondent = reactable::colDef(name = "Participant", minWidth = 80, align = "center"),
+      Respondent = reactable::colDef(name = "Expert", minWidth = 80, align = "center"),
       Question = reactable::colDef(minWidth = 75, align = "center"),
       `Meaning unit` = reactable::colDef(minWidth = 420),
       Category = reactable::colDef(minWidth = 150),
@@ -199,9 +199,9 @@ interview_units |>
   )
 ```
 
-## Codes by participant
+## Codes by expert
 
-Each row is a code and each column a participant. A dot means that the participant expressed the idea at least once: filled if at least once without a prompt, open if only after the interviewer had named the idea. Researchers and clinicians are shown apart. The number after each code counts the participants who mentioned it. In *Why it is not shown on topoplots*, a cross marks a reason that the participant explicitly rejected (for example "I don't think people do it because they want to hide something"); it is not counted.
+Each row is a code and each column an expert. A dot means that the expert expressed the idea at least once: filled if at least once without a prompt, open if only after the interviewer had named the idea. Researchers and clinicians are shown apart. The number after each code counts the experts who mentioned it. In *Why it is not shown on topoplots*, a cross marks a reason that the expert explicitly rejected (for example "I don't think people do it because they want to hide something"); it is not counted.
 
 ```{r interview-code-matrix-setup}
 #| include: false
@@ -326,7 +326,7 @@ make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print)
   if (!simple) return(p)
 
   counts <- dplyr::distinct(d, Category, label, n) |>
-    dplyr::mutate(Header = "Participants")
+    dplyr::mutate(Header = "Experts")  # interviewees are "experts" in the paper (15 Dec 2026)
   bars <- ggplot(counts, aes(n, label)) +
     section_bands("Category", levels(d$Category)) +
     geom_col(width = 0.55, fill = "#555555") +
@@ -383,13 +383,13 @@ make_interview_code_matrix <- function(min_n = 0, print = FALSE, simple = print)
 
 ### As in the supplement
 
-The figure in the supplement: the codes that at least 3 of the 9 participants mentioned. Two kinds of rows are kept with two participants: the answers on uncertainty in other EEG plots (always, inconsistently or never shown), which only make sense together, and the clinicians' reason that uncertainty on topoplots supports clinical decisions. The plain yes to Q10 (`r dplyr::filter(interview_code_counts, Code == "Yes, it would help")$n` of 9 found uncertainty on topoplots helpful) is left out, so that question shows only the reasons. Each row reads as one sentence, from the question on the left to the answer. A dot means the participant mentioned the idea, with or without a prompt; rejected reasons are not shown. The bars on the right count the participants.
+The figure in the supplement: the codes that at least 3 of the 9 experts mentioned. Two kinds of rows are kept with two experts: the answers on uncertainty in other EEG plots (always, inconsistently or never shown), which only make sense together, and the clinicians' reason that uncertainty on topoplots supports clinical decisions. The plain yes to Q10 (`r dplyr::filter(interview_code_counts, Code == "Yes, it would help")$n` of 9 found uncertainty on topoplots helpful) is left out, so that question shows only the reasons. Each row reads as one sentence, from the question on the left to the answer. A dot means the expert mentioned the idea, with or without a prompt; rejected reasons are not shown. The bars on the right count the experts.
 
 ```{r interview-code-matrix-3-simple}
 #| fig-width: 14
 #| fig-height: !expr interview_matrix_height(3, figure = TRUE)
 #| out-width: 100%
-#| fig-alt: "Dot matrix of the interview codes mentioned by at least three participants (rows, grouped by category) by nine participants (columns, seven researchers and two clinicians). A black dot marks that the participant mentioned the code, with or without a prompt. A bar column on the right shows the number of participants who mentioned each code."
+#| fig-alt: "Dot matrix of the interview codes mentioned by at least three experts (rows, grouped by category) by nine experts (columns, seven researchers and two clinicians). A black dot marks that the expert mentioned the code, with or without a prompt. A bar column on the right shows the number of experts who mentioned each code."
 make_interview_code_matrix(3, simple = TRUE)
 ```
 
@@ -399,19 +399,19 @@ make_interview_code_matrix(3, simple = TRUE)
 #| fig-width: 14
 #| fig-height: !expr interview_matrix_height(0)
 #| out-width: 100%
-#| fig-alt: "Dot matrix of all 68 interview codes in nine categories (rows) by nine participants (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of participants who mentioned it."
+#| fig-alt: "Dot matrix of all 68 interview codes in nine categories (rows) by nine experts (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of experts who mentioned it."
 make_interview_code_matrix(0)
 ```
 
 ### Mentioned by 3 or more
 
-Only the `r nlevels(interview_matrix_subset(3)$label)` codes that at least 3 of the 9 participants mentioned.
+Only the `r nlevels(interview_matrix_subset(3)$label)` codes that at least 3 of the 9 experts mentioned.
 
 ```{r interview-code-matrix-3}
 #| fig-width: 14
 #| fig-height: !expr interview_matrix_height(3)
 #| out-width: 100%
-#| fig-alt: "Dot matrix of the interview codes mentioned by at least three participants (rows, grouped by category) by nine participants (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of participants who mentioned it."
+#| fig-alt: "Dot matrix of the interview codes mentioned by at least three experts (rows, grouped by category) by nine experts (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of experts who mentioned it."
 make_interview_code_matrix(3)
 ```
 
@@ -429,13 +429,13 @@ ggsave_print(
 
 ### Bar chart (3 or more)
 
-The same `r nlevels(interview_matrix_subset(3)$label)` codes as bars: the number of participants who mentioned each code. Prompted mentions count; rejected reasons do not.
+The same `r nlevels(interview_matrix_subset(3)$label)` codes as bars: the number of experts who mentioned each code. Prompted mentions count; rejected reasons do not.
 
 ```{r interview-code-bars}
 #| fig-width: 14
 #| fig-height: !expr interview_matrix_height(3)
 #| out-width: 100%
-#| fig-alt: "Horizontal stacked bar chart of the interview codes mentioned by at least three of nine participants, grouped by category. Each blue bar shows the number of participants who mentioned the code, with the number at the end of the bar."
+#| fig-alt: "Horizontal stacked bar chart of the interview codes mentioned by at least three of nine experts, grouped by category. Each blue bar shows the number of experts who mentioned the code, with the number at the end of the bar."
 # A softer blue than the Basic topoplot accent (basic_accent), so the bars do
 # not read as that visualization.
 interview_bar_colour <- "#6A9AC8"
@@ -454,7 +454,7 @@ ggplot(interview_bar_data, aes(n, Code)) +
   ) +
   scale_x_continuous(
     limits = c(0, 9.6), breaks = c(0, 3, 6, 9), expand = c(0, 0),
-    name = "Participants (of 9)", position = "top"
+    name = "Experts (of 9)", position = "top"
   ) +
   facet_grid(
     Category ~ ., scales = "free_y", space = "free_y",
@@ -471,6 +471,7 @@ ggplot(interview_bar_data, aes(n, Code)) +
     panel.grid.major.x = element_line(colour = "#DADADA", linewidth = 0.4),
     panel.spacing.y = grid::unit(1.6, "lines"),
     strip.background = element_blank(),
+    strip.clip = "off",
     strip.text.y = element_text(size = 22, angle = 0, hjust = 0, face = "bold", lineheight = 0.5),
     legend.position = "top",
     legend.justification = "left",
@@ -484,7 +485,7 @@ ggplot(interview_bar_data, aes(n, Code)) +
 
 ```{r interview-sensitivity-setup}
 #| include: false
-# Three checks of the codes in Figure S1 (mentioned by at least 3 of the 9 participants;
+# Three checks of the codes in Figure S5 (mentioned by at least 3 of the 9 participants;
 # you, 9 Dec 2026): researchers only (without the clinicians R4 and R5), spontaneous
 # mentions only, and meaning units instead of participants. Rejected reasons are not
 # counted in any of them.
@@ -522,13 +523,13 @@ interview_sens_rho <- suppressWarnings(
 interview_sens_new_res <- dplyr::filter(interview_sens, all < 3, researchers >= 3)
 ```
 
-Do the codes in Figure S1 depend on who was counted and how? The checks cover the `r nrow(interview_sens_main)` codes of the figure that at least 3 of the `r interview_n` participants mentioned.
+Do the codes in Figure S5 depend on who was counted and how? The checks cover the `r nrow(interview_sens_main)` codes of the figure that at least 3 of the `r interview_n` experts mentioned.
 
 - **Researchers only** (without the clinicians R4 and R5): `r interview_sens_kept_res` of the `r nrow(interview_sens_main)` codes are still mentioned by at least 3 of the `r interview_n_researchers` researchers.
-- **Spontaneous mentions only** (prompted mentions not counted): `r interview_sens_kept_spont` of the `r nrow(interview_sens_main)` codes keep at least 3 participants.
-- **Units instead of participants:** across all codes, the number of meaning units and the number of participants rank the codes almost alike (Spearman ρ = `r sprintf("%.2f", interview_sens_rho)`).
+- **Spontaneous mentions only** (prompted mentions not counted): `r interview_sens_kept_spont` of the `r nrow(interview_sens_main)` codes keep at least 3 experts.
+- **Units instead of experts:** across all codes, the number of meaning units and the number of experts rank the codes almost alike (Spearman ρ = `r sprintf("%.2f", interview_sens_rho)`).
 
-The table lists the codes of Figure S1; a grey number marks a code that falls below 3 participants in that check.
+The table lists the codes of Figure S5; a grey number marks a code that falls below 3 experts in that check.
 
 ```{r interview-sensitivity-table}
 interview_sens_main |>
@@ -557,13 +558,13 @@ The second check, agreement with an independent human coder (kappa), is still op
 
 ## Proposed encodings and the study designs
 
-The encodings that participants proposed when asked how they would show uncertainty on a topoplot (Q9), grouped by the design of the quantitative study that they resemble. The colour shows the stance where the participant also evaluated the encoding; a small dot marks an encoding proposed without an evaluation.
+The encodings that experts proposed when asked how they would show uncertainty on a topoplot (Q9), grouped by the design of the quantitative study that they resemble. The colour shows the stance where the expert also evaluated the encoding; a small dot marks an encoding proposed without an evaluation.
 
 ```{r interview-encodings}
 #| fig-width: 14
 #| fig-height: 7
 #| out-width: 100%
-#| fig-alt: "Dot matrix of the uncertainty encodings proposed in the interviews (rows), grouped by the study design they resemble, by participant (columns). Large dots are coloured by stance from strongly negative (brown) to strongly positive (green); small black dots mark encodings proposed without an evaluation."
+#| fig-alt: "Dot matrix of the uncertainty encodings proposed in the interviews (rows), grouped by the study design they resemble, by expert (columns). Large dots are coloured by stance from strongly negative (brown) to strongly positive (green); small black dots mark encodings proposed without an evaluation."
 interview_design_levels <- c(
   "Adjacent plots", "Confidence intervals", "Bivariate corner and range",
   "Uncertainty markers", "Animation", "Not in the study"
