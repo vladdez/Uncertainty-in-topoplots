@@ -2,7 +2,8 @@
 """Build and validate the LLM-oriented literature wiki.
 
 The source PDFs are immutable inputs.  Extraction is incremental: raw Markdown is
-rewritten only when a source hash or the extraction format version changes.
+rewritten only when a source hash, its transcript or the extraction format version changes.
+Scans without usable text are transcribed once; see load_transcript().
 Curated summaries live in metadata/papers.json and are never inferred here.
 """
 
@@ -41,6 +42,7 @@ HANDBOOKS = WIKI / "handbooks"
 WILKE_SOURCE = HANDBOOKS / "wilke2019fundamentals.pdf"
 BIB = PROJECT / "refs.bib"
 RAW = WIKI / "raw"
+TRANSCRIPTS = WIKI / "transcripts"
 INDEX = WIKI / "index"
 SUMMARIES = WIKI / "summaries"
 META = WIKI / "metadata" / "papers.json"
@@ -132,7 +134,21 @@ def split_passages(page_text: str) -> list[str]:
     return [block.strip() for block in blocks if block.strip()]
 
 
-def extract_pdf(source: Path, target: Path, metadata: dict[str, str], digest: str) -> tuple[int, int]:
+def load_transcript(path: Path, digest: str) -> dict[int, str]:
+    """Read a proofread transcript: front matter, then one "## page N" section per page.
+
+    Its pages replace the text layer of the PDF, for scans that have none or a broken one.
+    """
+    if not path.exists():
+        return {}
+    text = path.read_text(encoding="utf-8")
+    if f'source_sha256: "{digest}"' not in text:
+        raise RuntimeError(f"{path.name} in transcripts/ was made from another version of the PDF; proofread it again")
+    parts = re.split(r"^## page (\d+)$", text, flags=re.M)
+    return {int(number): page for number, page in zip(parts[1::2], parts[2::2])}
+
+
+def extract_pdf(source: Path, target: Path, metadata: dict[str, str], digest: str, transcript: Path) -> tuple[int, int]:
     pdftotext = shutil.which("pdftotext")
     if not pdftotext:
         raise RuntimeError("pdftotext was not found on PATH")
@@ -150,6 +166,17 @@ def extract_pdf(source: Path, target: Path, metadata: dict[str, str], digest: st
     pages = extracted.split("\f")
     if pages and not pages[-1].strip():
         pages.pop()
+    transcribed = load_transcript(transcript, digest)
+    if transcribed and max(transcribed) > len(pages):
+        raise RuntimeError(f"{transcript.name} in transcripts/ has more pages than the PDF")
+    pages = [transcribed.get(number, page) for number, page in enumerate(pages, 1)]
+    origin = "Machine-extracted from the archived PDF."
+    if transcribed:
+        origin = (
+            f"Text of {len(transcribed)} of {len(pages)} pages from the proofread transcript `transcripts/{transcript.name}`, "
+            "because the PDF has no usable text layer. Quotation marks are straight and line-end hyphens are resolved; "
+            "text in square brackets describes images."
+        )
     title = clean_bib(metadata.get("title", source.stem))
     lines = [
         "---",
@@ -162,7 +189,7 @@ def extract_pdf(source: Path, target: Path, metadata: dict[str, str], digest: st
         "",
         f"# {title} — extracted text",
         "",
-        "> Machine-extracted from the archived PDF. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.",
+        f"> {origin} Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.",
         "",
     ]
     passage_count = 0
@@ -756,12 +783,19 @@ def build() -> None:
                 (info for old_relative, info in old_files.items() if Path(old_relative).stem == key),
                 {},
             )
-        unchanged = previous.get("sha256") == digest and previous.get("format_version") == FORMAT_VERSION and target.exists()
+        transcript = TRANSCRIPTS / f"{key}.md"
+        transcript_digest = sha256(transcript) if transcript.exists() else None
+        unchanged = (
+            previous.get("sha256") == digest
+            and previous.get("transcript_sha256") == transcript_digest
+            and previous.get("format_version") == FORMAT_VERSION
+            and target.exists()
+        )
         if unchanged:
             pages = previous.get("pages", 0)
             passages = previous.get("passages", 0)
         elif source.suffix.lower() == ".pdf":
-            pages, passages = extract_pdf(source, target, citations.get(key, {}), digest)
+            pages, passages = extract_pdf(source, target, citations.get(key, {}), digest, transcript)
         elif source.suffix.lower() in {".md", ".txt", ".bib"}:
             pages, passages = extract_markdown(source, target, digest)
         else:
@@ -776,6 +810,8 @@ def build() -> None:
             "passages": passages,
             "format_version": FORMAT_VERSION,
         }
+        if transcript_digest:
+            files_manifest[relative]["transcript_sha256"] = transcript_digest
         if source.suffix.lower() == ".pdf":
             files_manifest[relative]["curated_sha256"] = curated_digest
             files_manifest[relative]["curation_status"] = "current" if curated_digest == digest else "review_required"
@@ -893,6 +929,9 @@ def validate() -> None:
         raw = WIKI / info["raw"]
         if not raw.exists():
             errors.append(f"Raw output missing: {info['raw']}")
+        transcript = TRANSCRIPTS / f"{info['source_id']}.md"
+        if (sha256(transcript) if transcript.exists() else None) != info.get("transcript_sha256"):
+            errors.append(f"Transcript changed since the last build: {info['source_id']}")
     if errors:
         print("VALIDATION FAILED", file=sys.stderr)
         for error in errors:

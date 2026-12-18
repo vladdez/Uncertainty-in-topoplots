@@ -29,14 +29,14 @@ topics: ["bivariate color maps", "empirical evaluation", "geospatial visualizati
 
 ## Evidence-linked findings
 
-- Sixteen participants completed the first repeated-trials experiment. ([source passage](../raw/wainer1980colormaps.md#p009-b004))
-- Bivariate maps had a .24 mean error rate versus .08 for paired univariate maps but were answered a little faster. ([source passage](../raw/wainer1980colormaps.md#p011-b001))
-- Removing the legend sharply degraded bivariate-map performance but not univariate-map performance. ([source passage](../raw/wainer1980colormaps.md#p012-b003))
+- Sixteen participants completed the first repeated-trials experiment. ([source passage](../raw/wainer1980colormaps.md#p009-b002))
+- Bivariate maps had a transformed error mean of .24 versus .08 for paired univariate maps but were answered a little faster. ([source passage](../raw/wainer1980colormaps.md#p011-b001))
+- Removing the legend sharply degraded bivariate-map performance but not univariate-map performance. ([source passage](../raw/wainer1980colormaps.md#p012-b010))
 - The authors propose alternative bivariate schemes (white instead of yellow for the lowest degree; monochrome figuration plus color saturation; two crossed monochrome figurations) whose merit must be tested empirically. ([source passage](../raw/wainer1980colormaps.md#p013-b001))
 
 ## Passage map
 
-- **Experiment 1 methods** — Participants, design, Census maps, and repeated trials. ([raw](../raw/wainer1980colormaps.md#p009-b004))
+- **Experiment 1 methods** — Participants, design, Census maps, and repeated trials. ([raw](../raw/wainer1980colormaps.md#p009-b002))
 - **Experiment 1 results** — Error-rate and response-time comparison. ([raw](../raw/wainer1980colormaps.md#p011-b001))
 - **Legend-removal results and conclusion** — Experiment 2 degradation and interpretation. ([raw](../raw/wainer1980colormaps.md#p012-b004))
 

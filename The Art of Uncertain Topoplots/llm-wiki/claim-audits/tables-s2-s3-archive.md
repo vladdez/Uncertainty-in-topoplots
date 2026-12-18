@@ -120,7 +120,7 @@ Coded from the papers for the planned claim that results from the literature can
 
 | Study | Data form | Participants | Evidence |
 |---|---|---|---|
-| Wainer & Francolini 1980 | 2D map (choropleth) | students | [p009-b004](../raw/wainer1980colormaps.md#p009-b004): "Sixteen graduate students in psychology at Johns Hopkins University" |
+| Wainer & Francolini 1980 | 2D map (choropleth) | students | [p009-b002](../raw/wainer1980colormaps.md#p009-b002): "Sixteen graduate students in psychology at Johns Hopkins University" |
 | Sanyal et al. 2009 | 1D chart **and** 2D field (rendered height surface) | students | PDF p. 1213, §4.3 (text layer garbled): "mostly graduates and under-graduates of Mississippi State University", plus "two senior participants who are researchers at the university" |
 | MacEachren et al. 2012 | 2D map (E2: map regions; E1: symbol sets) | students **and** domain-trained (GIScience) | [p003-b003](../raw/maceachren2012semiotics.md#p003-b003) (E1) and [p007-b003](../raw/maceachren2012semiotics.md#p007-b003) (E2): "undergraduate students with a GIScience major, graduate students researching a GIScience topic, and professionals working in GIScience and related fields" |
 | Correll & Gleicher 2014 | 1D chart | lay (crowd) | [p004-b004](../raw/correll2014error.md#p004-b004): Mechanical Turk, "recruited solely from the North American Turker population" |

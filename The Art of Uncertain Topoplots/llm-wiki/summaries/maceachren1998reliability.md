@@ -24,4 +24,4 @@ Compares three ways of adding binary reliability (coefficient of variation >= 20
 
 ## Scope and cautions
 
-- Reliability was binary (CV threshold 20%), the adjacent reliability map was smaller than the data map (one quarter of its area), maps were desktop color prints, no response times were recorded, and adjacent-vs-texture contrasts on the reliability tasks were tested only as omnibus chi-squared tests. The archived scan has no text layer, so all record content was checked against rendered page images.
+- Reliability was binary (CV threshold 20%), the adjacent reliability map was smaller than the data map (one quarter of its area), maps were desktop color prints, no response times were recorded, and adjacent-vs-texture contrasts on the reliability tasks were tested only as omnibus chi-squared tests. The archived PDF is a scan; its raw text comes from a proofread transcript.

@@ -8,7 +8,7 @@ extraction_format: 1
 
 # An Empirical Inquiry Concerning Human Understanding of Two-Variable Color Maps — extracted text
 
-> Machine-extracted from the archived PDF. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
+> Text of 4 of 14 pages from the proofread transcript `transcripts/wainer1980colormaps.md`, because the PDF has no usable text layer. Quotation marks are straight and line-end hyphens are resolved; text in square brackets describes images. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
 
 <a id="page-001"></a>
 
@@ -512,70 +512,62 @@ C) The American Statistician, May 1980, Vol. 34, No. 2 87
 <a id="p009-b001"></a>
 
 <!-- p009-b001 -->
-EE
-this place?' it is not likely to be diminished in the                                              E-5
+this place?" it is not likely to be diminished in the inverse task (which has this identification as a subtask). Thus if this error rate is unacceptably large in the task we tested, an alternative display ought to be developed. To jump ahead for a moment, our results indicate that the performance we expect with these bivariate maps on almost any task is a lot like that expected of a dog walking on its hind legs.
 
 <a id="p009-b002"></a>
 
 <!-- p009-b002 -->
-5678
-inverse task (which has this identification as a subtask).
-Thus if this error rate is unacceptably large in the task
-we tested, an alternative display ought to be developed.
-To jump ahead for a moment, our results indicate that
+Subjects. Sixteen graduate students in psychology at Johns Hopkins University participated in sessions lasting about 45 minutes.
 
 <a id="p009-b003"></a>
 
 <!-- p009-b003 -->
-GG
-the performance we expect with these bivariate maps
-on almost any task is a lot like that expected of a dog
-walking on its hind legs.                                                                     F ~~~~~~F
+Design. A mixed design with one within factor and one between factor was used. The within factor was map type (bivariate versus univariate) in which all subjects received both types of maps. The between factor pertained to the order in which the subjects received the two types of maps. Subjects were randomly assigned to one of two groups; subjects 1 through 8 received the trials with the bivariate maps first, subjects 9 through 16 received the trials with the univariate maps first.
 
 <a id="p009-b004"></a>
 
 <!-- p009-b004 -->
-HH
-  Subjects. Sixteen graduate students in psychology at
-Johns Hopkins University participated in sessions
-lasting about 45 minutes.
-   Design. A mixed design with one within factor and
-one between factor was used. The within factor was
-map type (bivariate versus univariate) in which all
-subjects received both types of maps. The between
-factor pertained to the order in which the subjects
+Stimuli. Examples of the map types are shown here (Figures F, G, and H). These were labeled every half inch, numerically along the y axis and alphabetically along the x axis, yielding a familiar coordinate system for maps. In addition a monochrome rendering of a section of the colored map was also prepared with the specific area in question shaded. Both the letter-number coordinate of the approximate area and the monochrome rendering were presented simultaneously to indicate to the subject exactly what place was being asked about. A sample "question" is shown in Figure I.
 
 <a id="p009-b005"></a>
 
 <!-- p009-b005 -->
-5678
-received the two types of maps. Subjects were randomly
-assigned to one of two groups; subjects 1 through 8
-received the trials with the bivariate maps first,
-subjects 9 through 16 received the trials with the uni-                    1. A Sample "Question" From the Experiments
-variate maps first.
-  Stimnuli. Examples of the map types are shown
-here (Figures F, G, and H). These were labeled                          number coordinate of the approximate area and the
-every half inch, numerically along the y axis and alpha-                monochrome rendering were presented simultaneously
-betically along the x axis, yielding a familiar coordinate              to indicate to the subject exactly what place was being
-system for maps. In addition a monochrome rendering                     asked about. A sample "question" is shown in Figure I.
-of a section of the colored map was also prepared with                     All maps were of the same geographic area, but nine
-the specific area in question shaded. Both the letter-                  different variables were displayed. In addition to the
+All maps were of the same geographic area, but nine different variables were displayed. In addition to the
 
 <a id="p009-b006"></a>
 
 <!-- p009-b006 -->
-J'14: ixl^.
-   11 j!-'T0/D / /4
-     (.AToVrial oo a hwn h on itiuin fHre Ped)adCt/ Rnvc)i
- 1Easter Iavaria u/ne ccrdintoShm 1(FmMar87.
+[Figure I: black-and-white outline map of a section of the area, headed "E-5". Columns are labeled 5, 6, 7, 8 (top and bottom), rows E, F, G, H (left and right). One area near E-5 is filled black.]
 
 <a id="p009-b007"></a>
 
 <!-- p009-b007 -->
-88 C) The American Statistician, May 1980, Vol. 34, No. 2
-                               This content downloaded from 129.69.167.83 on Thu, 22 Oct 2026 15:09:04 UTC
-                                                All use subject to https://about.jstor.org/terms
+I. A Sample "Question" From the Experiments
+
+<a id="p009-b008"></a>
+
+<!-- p009-b008 -->
+[Figure J: color photograph of a printed map from 1874. Horses are shown by vertical red stripes, cattle by horizontal green stripes; wider or denser stripes mean more animals, and the two patterns cross on the map. Heading and legend in German, "Fig: XIX. Auf 1 □ Kilometer treffen:" (per square kilometer):]
+
+<a id="p009-b009"></a>
+
+<!-- p009-b009 -->
+| Pferde, Stück | Rindvieh, Stück |
+| --- | --- |
+| 0,4–4,0 | 12,2–25,7 |
+| 4,1–7,7 | 25,8–39,3 |
+| 7,8–11,4 | 39,4–52,9 |
+| 11,5–15,2 | 53,0–66,5 |
+
+<a id="p009-b010"></a>
+
+<!-- p009-b010 -->
+J. A Two-Variable Color Map Showing the Joint Distribution of Horses (Pferde) and Cattle (Rindvich) in Eastern Bavaria Done According to Scheme 1 (From Mayr 1874.)
+
+<a id="p009-b011"></a>
+
+<!-- p009-b011 -->
+88 © The American Statistician, May 1980, Vol. 34, No. 2
 
 <a id="page-010"></a>
 
@@ -584,117 +576,111 @@ J'14: ixl^.
 <a id="p010-b001"></a>
 
 <!-- p010-b001 -->
-nine distinct univariate maps there were nine combina-                   1. Experiment 1-Response Times (Seconds/10)
-tions of the variables to yield nine different bivariate
-                                                                                                             Map Type
-maps. All maps were supplied by Census and were
-identical to those used by them.                                                      Bivariate Univariate Bivariate
-   Procedure. Before the experiment, subjects were
-read instructions explaining the purpose of the project
-                                                                                        Trial Trial Trial
-                                                                        ject 1 2 3 4 1 2 3 4 1 2 3 4
-                                                                        Sub-
-and were introduced to the two map types. The two
-map types were divided into two separate booklets
-containing 9 bivariate maps and 18 (nine pairs) uni-
-                                                                          1 16 13 13 13 16 12 12 13
-                                                                          2 15 13 13 13 14 13 12 14
-variate maps, respectively. One pass through an entire                    3 28 20 17 15 18 14 21 13
-booklet is termed a "trial." Each trial was composed of                   4 16 16 13 16 15 16 13 12
-nine "tests."' An experimental test consisted of finding
-                                                                          5 19 18 18 16 19 20 19 20
-                                                                          6 14 14 1 1 9 15 14 1 1 10
-the degree of each of the two variables on a specific                     7 28 23 20 X 20 22 18 28
-map type for one particular location. This yielded 18                     8 15 16 17 11 17 16 19 18
-responses per trial for both map types. Even though a
-test with the univariate maps required subjects to use
-                                                                          9 16 12 16 12 14 13 13 10
-                                                                         10 13 12 10 10 1 1 1 1 10 8
-                                                                         1 1 20 20 17 18 14 X 13 12
-two maps, the booklets were arranged so that the same
-                                                                         12 31 22 16 16 21 15 13 13
-number of page turns were required to pass through
-                                                                         13 20 13 16 14 16 19 18 18
-the booklets of both map types. Two different variables                  14 17 15 15 10 X 12 13 1 1
-                                                                         15 29 24 20 19 22 17 16 16
-with only a letter name such as "Variable A" or
-"Variable B" were used on each test. The univariate                      16 19 19 14 15 18 X 18 16
-booklet contained exactly the same variable pairs that
-were used with the bivariate map booklet. The color
-                                                                       trial are shown in Table 2. There are missing response
-key indicating the degrees of the variables was located
-                                                                       times for four trials; in three cases this was because the
-on the map sheets directly to the left of the maps.
-                                                                       timer failed to operate properly and error counts were
-Each different variable pair actually represented dif-
-                                                                       still obtained. In one case (subject 16, trial 2) the cue
-ferent variables, but the respective color keys for both
-                                                                       booklet and the map booklet became misaligned and
-the bivariate and the univariate maps remained the
-                                                                       neither response times nor error counts were obtained.
-same on each test.
-                                                                         A careful examination of the data matrices shown in
-  On each trial, subjects were presented with a new
-                                                                       Tables 1 and 2 indicates quite clearly what has
-cue booklet and an answer sheet containing 18 places
-                                                                       happened. We shall point out the highlights of the
-for the subject to write in the degrees of each of the
-                                                                       analysis without going into too much detail when the
-two variables for each of the nine tests. Subjects were
-                                                                       analysis was standard. We shall give more information
-instructed to flip a page of the cue booklet each time
-                                                                       when something that was done deviated from standard
-a page of the map booklet was changed.
-                                                                       practice. We did separate analyses of the response time
-   The location of the specific area to be reported was
-randomly determined. All subjects received the same
-location cues. Since some locations were more easy to                             2. Experiment 1-Errors per Trial
-find because of peculiar shape or location, the same                                    (Out of a Possible 18)
-locations and cues were used for both map types. Each
-                                                                                                         Map Type
-subject received four trials of each map type. All four
-trials with one map type were completed before the                                   Bivariate Univariate Bivariate
-four trials with the other map type were begun.
-  Two dependent variables, response time and number
-                                                                                       Trial Trial Trial
-                                                                       ject 1 2 3 4 1 2 3 4 1 2 3 4
-                                                                       Sub-
-of errors, were recorded. Response time was recorded
-with a stopwatch from the time the subjects began
-                                                                         111000000
-the first test until the last response was written.                      2
-                                                                         30101220300100 001
-  Three practice tests with each map type were pre-
-                                                                         403000000
-sented to subjects before the actual trials. These
-                                                                         5 12220000
-practice tests enabled the experimenter to determine if                  6 5 3 2 11 3 0 0 0
-                                                                         702110100
-the subjects understood the task instructions. The
-                                                                         812410308
-                                                                        9 00 00 00 00 00 13 32 01
-instructions emphasized both speed and accuracy.
-Because subjects often commented even before the
-                                                                        10
-                                                                        11 0  0  0  0  1  2  4  5
-                                                                        12 0  0  0  0  3  1  0  1
-actual experiment that the color discriminations would
+nine distinct univariate maps there were nine combinations of the variables to yield nine different bivariate maps. All maps were supplied by Census and were identical to those used by them.
 
 <a id="p010-b002"></a>
 
 <!-- p010-b002 -->
-13 2  1  0  2  1  0  0  2
-be more difficult for the bivariate maps, subjects were
-instructed to make their best guess if confused and to
-continue working.                                                          00
-                                                                        14 3
-                                                                        15    01 00 04 01 21 22 0
-  Results. The response times for all subjects on all
-trials are shown in Table 1; the number of errors per
-                                                                        16 2 3 1 3 1 X 0 0
-                                                       ?C) The American Statistician, May 1980, Vol. 34, No. 2 89
-                               This content downloaded from 129.69.167.83 on Thu, 22 Oct 2026 15:09:04 UTC
-                                                All use subject to https://about.jstor.org/terms
+Procedure. Before the experiment, subjects were read instructions explaining the purpose of the project and were introduced to the two map types. The two map types were divided into two separate booklets containing 9 bivariate maps and 18 (nine pairs) univariate maps, respectively. One pass through an entire booklet is termed a "trial." Each trial was composed of nine "tests." An experimental test consisted of finding the degree of each of the two variables on a specific map type for one particular location. This yielded 18 responses per trial for both map types. Even though a test with the univariate maps required subjects to use two maps, the booklets were arranged so that the same number of page turns were required to pass through the booklets of both map types. Two different variables with only a letter name such as "Variable A" or "Variable B" were used on each test. The univariate booklet contained exactly the same variable pairs that were used with the bivariate map booklet. The color key indicating the degrees of the variables was located on the map sheets directly to the left of the maps. Each different variable pair actually represented different variables, but the respective color keys for both the bivariate and the univariate maps remained the same on each test.
+
+<a id="p010-b003"></a>
+
+<!-- p010-b003 -->
+On each trial, subjects were presented with a new cue booklet and an answer sheet containing 18 places for the subject to write in the degrees of each of the two variables for each of the nine tests. Subjects were instructed to flip a page of the cue booklet each time a page of the map booklet was changed.
+
+<a id="p010-b004"></a>
+
+<!-- p010-b004 -->
+The location of the specific area to be reported was randomly determined. All subjects received the same location cues. Since some locations were more easy to find because of peculiar shape or location, the same locations and cues were used for both map types. Each subject received four trials of each map type. All four trials with one map type were completed before the four trials with the other map type were begun.
+
+<a id="p010-b005"></a>
+
+<!-- p010-b005 -->
+Two dependent variables, response time and number of errors, were recorded. Response time was recorded with a stopwatch from the time the subjects began the first test until the last response was written.
+
+<a id="p010-b006"></a>
+
+<!-- p010-b006 -->
+Three practice tests with each map type were presented to subjects before the actual trials. These practice tests enabled the experimenter to determine if the subjects understood the task instructions. The instructions emphasized both speed and accuracy. Because subjects often commented even before the actual experiment that the color discriminations would be more difficult for the bivariate maps, subjects were instructed to make their best guess if confused and to continue working.
+
+<a id="p010-b007"></a>
+
+<!-- p010-b007 -->
+Results. The response times for all subjects on all trials are shown in Table 1; the number of errors per trial are shown in Table 2. There are missing response times for four trials; in three cases this was because the timer failed to operate properly and error counts were still obtained. In one case (subject 16, trial 2) the cue booklet and the map booklet became misaligned and neither response times nor error counts were obtained.
+
+<a id="p010-b008"></a>
+
+<!-- p010-b008 -->
+A careful examination of the data matrices shown in Tables 1 and 2 indicates quite clearly what has happened. We shall point out the highlights of the analysis without going into too much detail when the analysis was standard. We shall give more information when something that was done deviated from standard practice. We did separate analyses of the response time
+
+<a id="p010-b009"></a>
+
+<!-- p010-b009 -->
+1. Experiment 1—Response Times (Seconds/10)
+
+<a id="p010-b010"></a>
+
+<!-- p010-b010 -->
+[Columns are in the printed order: bivariate trials on the left for subjects 1 to 8, univariate trials in the middle, bivariate trials on the right for subjects 9 to 16. Empty cells are empty in print; X is printed.]
+
+<a id="p010-b011"></a>
+
+<!-- p010-b011 -->
+| Subject | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Univariate, Trial 1 | Univariate, Trial 2 | Univariate, Trial 3 | Univariate, Trial 4 | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 16 | 13 | 13 | 13 | 16 | 12 | 12 | 13 | | | | |
+| 2 | 15 | 13 | 13 | 13 | 14 | 13 | 12 | 14 | | | | |
+| 3 | 28 | 20 | 17 | 15 | 18 | 14 | 21 | 13 | | | | |
+| 4 | 16 | 16 | 13 | 16 | 15 | 16 | 13 | 12 | | | | |
+| 5 | 19 | 18 | 18 | 16 | 19 | 20 | 19 | 20 | | | | |
+| 6 | 14 | 14 | 11 | 9 | 15 | 14 | 11 | 10 | | | | |
+| 7 | 28 | 23 | 20 | X | 20 | 22 | 18 | 28 | | | | |
+| 8 | 15 | 16 | 17 | 11 | 17 | 16 | 19 | 18 | | | | |
+| 9 | | | | | 16 | 12 | 16 | 12 | 14 | 13 | 13 | 10 |
+| 10 | | | | | 13 | 12 | 10 | 10 | 11 | 11 | 10 | 8 |
+| 11 | | | | | 20 | 20 | 17 | 18 | 14 | X | 13 | 12 |
+| 12 | | | | | 31 | 22 | 16 | 16 | 21 | 15 | 13 | 13 |
+| 13 | | | | | 20 | 13 | 16 | 14 | 16 | 19 | 18 | 18 |
+| 14 | | | | | 17 | 15 | 15 | 10 | X | 12 | 13 | 11 |
+| 15 | | | | | 29 | 24 | 20 | 19 | 22 | 17 | 16 | 16 |
+| 16 | | | | | 19 | 19 | 14 | 15 | 18 | X | 18 | 16 |
+
+<a id="p010-b012"></a>
+
+<!-- p010-b012 -->
+2. Experiment 1—Errors per Trial (Out of a Possible 18)
+
+<a id="p010-b013"></a>
+
+<!-- p010-b013 -->
+[Same column order as Table 1.]
+
+<a id="p010-b014"></a>
+
+<!-- p010-b014 -->
+| Subject | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Univariate, Trial 1 | Univariate, Trial 2 | Univariate, Trial 3 | Univariate, Trial 4 | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | 0 | | | | |
+| 2 | 1 | 1 | 2 | 3 | 0 | 0 | 0 | 1 | | | | |
+| 3 | 0 | 0 | 2 | 0 | 0 | 1 | 0 | 0 | | | | |
+| 4 | 0 | 3 | 0 | 0 | 0 | 0 | 0 | 0 | | | | |
+| 5 | 1 | 2 | 2 | 2 | 0 | 0 | 0 | 0 | | | | |
+| 6 | 5 | 3 | 2 | 11 | 3 | 0 | 0 | 0 | | | | |
+| 7 | 0 | 2 | 1 | 1 | 0 | 1 | 0 | 0 | | | | |
+| 8 | 1 | 2 | 4 | 1 | 0 | 3 | 0 | 8 | | | | |
+| 9 | | | | | 0 | 0 | 0 | 0 | 0 | 1 | 3 | 0 |
+| 10 | | | | | 0 | 0 | 0 | 0 | 0 | 3 | 2 | 1 |
+| 11 | | | | | 0 | 0 | 0 | 0 | 1 | 2 | 4 | 5 |
+| 12 | | | | | 0 | 0 | 0 | 0 | 3 | 1 | 0 | 1 |
+| 13 | | | | | 2 | 1 | 0 | 2 | 1 | 0 | 0 | 2 |
+| 14 | | | | | 0 | 0 | 0 | 0 | 0 | 2 | 2 | 0 |
+| 15 | | | | | 3 | 0 | 1 | 0 | 4 | 1 | 1 | 2 |
+| 16 | | | | | 2 | 3 | 1 | 3 | 1 | X | 0 | 0 |
+
+<a id="p010-b015"></a>
+
+<!-- p010-b015 -->
+© The American Statistician, May 1980, Vol. 34, No. 2 89
 
 <a id="page-011"></a>
 
@@ -703,99 +689,76 @@ trials are shown in Table 1; the number of errors per
 <a id="p011-b001"></a>
 
 <!-- p011-b001 -->
-and the errors. The dependent variables analyzed were                        3. F Ratios From an Analysis of Variance
-the square root of time and arcsin (errors/18)112, which                                      of Experiment 1
-are reasonably traditional variance equalizing trans-
-formations for data of these types. Table 3 shows the                      Factor df Sin-' (Errors/18)112 VTime
-F values for the main effects; there were a couple of
-                                                                       A.
-                                                                       B.  Order 1
-                                                                          Subjects 14 .92.915.3
-                                                                                            25.6
-                                                                       C. Map Type  1  34.9  7.8
-significant interactions of the time variable (A x D and
-B x D), which reflect that how quickly one learns
-depends on order (which map type was presented first)
-                                                                       D. Trials 3 .7 30.6
-and also that some people learn faster than others.
-These interactions are minor, however, and do not
-enter into our main argument. The principal finding is                part of the task before the beginning of the experiment.
-clear: The biggest differences in response time are                   It should be remembered that by the time the subjects
-individual differences and learning (mneans for trials 1              got to this fifth trial they had seen 36 bivariate maps in
-through 4 are 13.4, 12.6, 12.3, and 11.8), and the                    the first experiment and 36 more in this one. Thus for
-biggest differences in error rates were between map                   the bivariate case they had made 72 previous judgments
-types (bivariate = .24, univariate =.08). Bivariate                   as well as 6 in practice tests. In the univariate case
-maps are responded to a bit more quickly but result in                they had seen 72 blue maps and 72 red ones. It was
-much larger error rates. The significant effects due                  felt that this was a sufficient amount of practice to
-to order probably relate to the number of maps viewed.                assure that the subjects had learned as much as they
-Subjects who view univariate maps first have seen                     were going to. Subjects 4, 6, 7, and 15 had bivariate
-twice as many maps when they begin work on bivariate                   maps first; 2, 5, 10, and 13 had univariate maps.
-maps than have been seen by bivariate-first subjects                     Results. Response times and error counts for each
-when they begin work on univariate maps. Also, the                     subject and all 10 trials are shown in Tables 4 and 5. The
-subjects who view univariate maps first have the                       message is clear. There is no significant change in
-opportunity to practice a more familiar task before                   either error rate or response time for the univariate
-going to the less familiar bivariate maps.                             maps when the legend is absent. For the bivariate case
-                                                                       response times increase and error rates go through
-                                                                      the roof.
-                   5. EXPERIMENT 2                                       Shown in Tables 6 and 7 are some of the results of the
-                                                                       analysis. Table 6 clearly indicates that the only
-  The second experiment is virtually identical to the                  difference in error rates is between the two map types,
-first in procedure. Our aim was to discover to what                   the univariate maps being vastly superior. Once again
-extent the legend has been internalized by the subjects,              there are very large individual differences among the
-since its internalization is clearly necessary for an                  subjects in response time, and there are learning
-easy reading of the map at higher levels. Several weeks               effects. There is also an A x C interaction in the time
-after the first experiment eight of the same subjects                 variable, which reflects the notion that it is a better
-were re-recruited and assigned to one of two experi-                  training procedure to go from the simple to the com-
-mental groups as before. The experimental procedure                   plex, rather than vice versa. This is the only significant
-was repeated exactly, except that a fifth trial for each               interaction.
-map type was added. In this trial the legend was re-                     Table 7 shows the means of the transformed vari-
-moved, and the subjects had to answer the questions                   ables for trials 4 and 5. The increase in response time
-by using the map and their memory of the meaning of                   for trial 5, is significant for bivariate maps. It is not for
-the color key. Subjects were told that this would be                  univariate maps. There is, as suspected from Table 5, a
+and the errors. The dependent variables analyzed were the square root of time and arcsin (errors/18)^(1/2), which are reasonably traditional variance equalizing transformations for data of these types. Table 3 shows the F values for the main effects; there were a couple of significant interactions of the time variable (A × D and B × D), which reflect that how quickly one learns depends on order (which map type was presented first) and also that some people learn faster than others. These interactions are minor, however, and do not enter into our main argument. The principal finding is clear: The biggest differences in response time are individual differences and learning (means for trials 1 through 4 are 13.4, 12.6, 12.3, and 11.8), and the biggest differences in error rates were between map types (bivariate = .24, univariate = .08). Bivariate maps are responded to a bit more quickly but result in much larger error rates. The significant effects due to order probably relate to the number of maps viewed. Subjects who view univariate maps first have seen twice as many maps when they begin work on bivariate maps than have been seen by bivariate-first subjects when they begin work on univariate maps. Also, the subjects who view univariate maps first have the opportunity to practice a more familiar task before going to the less familiar bivariate maps.
 
 <a id="p011-b002"></a>
 
 <!-- p011-b002 -->
-4. Experiment 2-Response Times (Seconds11O). Fifth Trial Was Without Legend
+5. EXPERIMENT 2
 
 <a id="p011-b003"></a>
 
 <!-- p011-b003 -->
-Map Type
+The second experiment is virtually identical to the first in procedure. Our aim was to discover to what extent the legend has been internalized by the subjects, since its internalization is clearly necessary for an easy reading of the map at higher levels. Several weeks after the first experiment eight of the same subjects were re-recruited and assigned to one of two experimental groups as before. The experimental procedure was repeated exactly, except that a fifth trial for each map type was added. In this trial the legend was removed, and the subjects had to answer the questions by using the map and their memory of the meaning of the color key. Subjects were told that this would be part of the task before the beginning of the experiment. It should be remembered that by the time the subjects got to this fifth trial they had seen 36 bivariate maps in the first experiment and 36 more in this one. Thus for the bivariate case they had made 72 previous judgments as well as 6 in practice tests. In the univariate case they had seen 72 blue maps and 72 red ones. It was felt that this was a sufficient amount of practice to assure that the subjects had learned as much as they were going to. Subjects 4, 6, 7, and 15 had bivariate maps first; 2, 5, 10, and 13 had univariate maps.
 
 <a id="p011-b004"></a>
 
 <!-- p011-b004 -->
-Bivariate Univariate Bivariate
-         Trial   Trial    Trial
-Subject 1 2 3 4 5 1 2 3 4 5 1 2 3 4 5
-  4
-  6  12
-     9  9   1010
-         1010  10 14       1 10
-                     1291 12
-                  13 9        12 9 13
-                                   10
-  7 13
-  15     17 12
-      17 14 12 12 14 21
-               15 18    15 16
-                     18 17      14 17
-                            13 16   16
-  2 121 19     1022132 17
-           18 23           16 13  17 16
-  10
-  5 2 10169159 13
-  13 17
-        24 20   7 168 10
-                       1 1 6
-                       19 159 14
-                             1 8 71312
-                               3 1 4 20
-                                     23
-90 C) The American Statistician, May 1980, Vol. 34, No. 2
-                              This content downloaded from 129.69.167.83 on Thu, 22 Oct 2026 15:09:04 UTC
-                                               All use subject to https://about.jstor.org/terms
+Results. Response times and error counts for each subject and all 10 trials are shown in Tables 4 and 5. The message is clear. There is no significant change in either error rate or response time for the univariate maps when the legend is absent. For the bivariate case response times increase and error rates go through the roof.
+
+<a id="p011-b005"></a>
+
+<!-- p011-b005 -->
+Shown in Tables 6 and 7 are some of the results of the analysis. Table 6 clearly indicates that the only difference in error rates is between the two map types, the univariate maps being vastly superior. Once again there are very large individual differences among the subjects in response time, and there are learning effects. There is also an A × C interaction in the time variable, which reflects the notion that it is a better training procedure to go from the simple to the complex, rather than vice versa. This is the only significant interaction.
+
+<a id="p011-b006"></a>
+
+<!-- p011-b006 -->
+Table 7 shows the means of the transformed variables for trials 4 and 5. The increase in response time for trial 5, is significant for bivariate maps. It is not for univariate maps. There is, as suspected from Table 5, a
+
+<a id="p011-b007"></a>
+
+<!-- p011-b007 -->
+3. F Ratios From an Analysis of Variance of Experiment 1
+
+<a id="p011-b008"></a>
+
+<!-- p011-b008 -->
+| Factor | df | Sin⁻¹ (Errors/18)^(1/2) | √Time |
+| --- | --- | --- | --- |
+| A. Order | 1 | .9 | 15.3 |
+| B. Subjects | 14 | 2.9 | 25.6 |
+| C. Map Type | 1 | 34.9 | 7.8 |
+| D. Trials | 3 | .7 | 30.6 |
+
+<a id="p011-b009"></a>
+
+<!-- p011-b009 -->
+4. Experiment 2—Response Times (Seconds/10). Fifth Trial Was Without Legend
+
+<a id="p011-b010"></a>
+
+<!-- p011-b010 -->
+[Columns are in the printed order: bivariate trials on the left for subjects 4, 6, 7 and 15, univariate trials in the middle, bivariate trials on the right for subjects 2, 5, 10 and 13. Empty cells are empty in print.]
+
+<a id="p011-b011"></a>
+
+<!-- p011-b011 -->
+| Subject | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Bivariate, Trial 5 | Univariate, Trial 1 | Univariate, Trial 2 | Univariate, Trial 3 | Univariate, Trial 4 | Univariate, Trial 5 | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Bivariate, Trial 5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4 | 12 | 10 | 10 | 10 | 13 | 12 | 11 | 10 | 9 | 10 | | | | | |
+| 6 | 9 | 9 | 10 | 10 | 14 | 9 | 9 | 12 | 12 | 13 | | | | | |
+| 7 | 13 | 14 | 12 | 12 | 14 | 18 | 15 | 13 | 14 | 16 | | | | | |
+| 15 | 17 | 17 | 12 | 15 | 18 | 21 | 17 | 16 | 16 | 17 | | | | | |
+| 2 | | | | | | 12 | 19 | 18 | 10 | 13 | 17 | 16 | 13 | 17 | 16 |
+| 5 | | | | | | 21 | 24 | 20 | 23 | 22 | 21 | 16 | 13 | 14 | 20 |
+| 10 | | | | | | 10 | 9 | 9 | 7 | 8 | 10 | 9 | 8 | 7 | 12 |
+| 13 | | | | | | 17 | 16 | 15 | 13 | 16 | 19 | 15 | 14 | 13 | 23 |
+
+<a id="p011-b012"></a>
+
+<!-- p011-b012 -->
+90 © The American Statistician, May 1980, Vol. 34, No. 2
 
 <a id="page-012"></a>
 
@@ -804,138 +767,113 @@ Subject 1 2 3 4 5 1 2 3 4 5 1 2 3 4 5
 <a id="p012-b001"></a>
 
 <!-- p012-b001 -->
-5. Errors per Trial (Out of a Possible 18).                          7. Performance Degradation With Removal
-            Fifth Trial Was Without Legend                                                of the Legend
+5. Errors per Trial (Out of a Possible 18). Fifth Trial Was Without Legend
 
 <a id="p012-b002"></a>
 
 <!-- p012-b002 -->
-Map Type                                                   Time Means Error Means
-                 Bivariate Univariate Bivariate                                     Bivariate Univariate Bivariate Univariate
+[Same column order as Table 4. The last row is copied as printed: its subject number is 15, where Table 4 and the text on journal page 90 have 13, and its values repeat the row of subject 5.]
 
 <a id="p012-b003"></a>
 
 <!-- p012-b003 -->
-Sub-
-                  Trial Trial Trial
-ject 1 2 3 4 5 1 2 3 4 5 1 2 3 4 5
-                                                                       Trial 5 11.0
-                                                                       Trial 4 12.7 11.4 .67 .06
-                                                                                    12.0 .24 .06
-  40212800000
-  6 0 3 3 4 12 1 0 1 0 1                                                 Note that not being able to read a display at an
-  70111100000                                                         elementary level does not preclude the possibility of
- 1 5 2 0 0 2 11 1 0 1 0 1                                             reading it at a higher level. For example, consider a
- 2
- 5  0
-    0 2
-      1 0
-        1 0
-          0 0
-            o 02
-              o  10
-                11 05
-                    6                                                 bivariate scatterplot with axes labeled only at their
+| Subject | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Bivariate, Trial 5 | Univariate, Trial 1 | Univariate, Trial 2 | Univariate, Trial 3 | Univariate, Trial 4 | Univariate, Trial 5 | Bivariate, Trial 1 | Bivariate, Trial 2 | Bivariate, Trial 3 | Bivariate, Trial 4 | Bivariate, Trial 5 |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| 4 | 0 | 2 | 1 | 2 | 8 | 0 | 0 | 0 | 0 | 0 | | | | | |
+| 6 | 0 | 3 | 3 | 4 | 12 | 1 | 0 | 1 | 0 | 1 | | | | | |
+| 7 | 0 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | 0 | | | | | |
+| 15 | 2 | 0 | 0 | 2 | 11 | 1 | 0 | 1 | 0 | 1 | | | | | |
+| 2 | | | | | | 0 | 2 | 0 | 0 | 0 | 0 | 1 | 1 | 0 | 6 |
+| 5 | | | | | | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 5 |
+| 10 | | | | | | 0 | 3 | 0 | 1 | 0 | 4 | 2 | 2 | 1 | 8 |
+| 15 | | | | | | 0 | 1 | 1 | 0 | 0 | 0 | 2 | 1 | 0 | 5 |
 
 <a id="p012-b004"></a>
 
 <!-- p012-b004 -->
-15 0
- 10   10
-     03 11000402 11
-                22 08
-                    5
-                                                                      ends "high" and "low." The determination of any
-                                                                      particular point cannot be made accurately, but one can
-                                                                      quite accurately estimate the degree of relationship
-                                                                      between the two displayed components (intermediate
-huge increase in error rates from trial 4 to 5 for bivariate          level) and compare this structure with that of other
-maps, none for univariate. An analysis of residuals                   bivariate plots (superior level).
-from the time analysis shows that there is a definite                    The learning of the legend does not mean that the
-negative association between residuals and number of                  legend is internalized sufficiently for visual compre-
-errors after accounting for factors A, B, C, and D and                hension of forms. This is easily demonstrated. Consider
-interactions (if we ignore those who made no errors).                 a bivariate scatterplot. Suppose we divide it up into
-The conclusion is that, for those who perform the task                small square partitions and instead of showing a dense
-less than perfectly, there is a speed/accuracy trade-off.             array of dots within each square we represent the
-This pattern is clear in Experiment 2, less so in Experi-             number of dots by their number (in dense areas we plot
-ment 1. These results are shown in Table 8.                           a 7 or an 8 or a 9, in more sparse areas a 1 or a 2). Of
-                                                                      course we must take care to shrink such symbols as 8
-                                                                      so that the amount of ink on the paper is the same as
-         6. CONCLUSIONS AND DISCUSSION                                for a 1, and so the perceptual clues from the somewhat
-                                                                      graphical character of the Arabic numeral system are
-  The results from these two modest experiments point
-                                                                      removed. There are few symbols that are so well
-clearly toward one conclusion: The search for an effec-
-                                                                      learned as the numbers; yet we contend that such a
-tive display technique for bivariate data on a geographic
-                                                                      scatterplot would not offer a very compelling picture of
-background must not stop with the current Two-
-                                                                      the bivariate structure of the data. This may be one of
-Variable Color Maps. Experiment 1 indicated that
-                                                                      the reasons that the statisticians in Relles and Rogers's
-reading the Two-Variable Color Map at the elementary
-                                                                      (1977) experiment were only "fairly robust.'"
-level is not possible with acceptable accuracy. Thus,
-                                                                        Much of our argument about the inutility of Two-
-the only purpose for such a map would be for its virtues
-                                                                      Variable Color Maps rests on the notion that the legend
-at the intermediate or superior level. In order for
-                                                                      scheme for these maps cannot be easily learned, and
-reading at these levels to be possible, however, the
-                                                                      that even if it could be learned, a spontaneous per-
-legend must be internalized. Experiment 2 showed that
-                                                                      ception of the structure through such a learned legend
-memorizing this legend is very difficult, if not
-                                                                      is difficult if not impossible. There is some evidence
-impossible. Memorization of the legend is a necessary,
-though not sufficient, condition for its internalization.
-To truly internalize the legend and so be able to see                      8. Analysis of Residuals From Time Analysis
-its structure more or less spontaneously is more
-difficult still. Consequently, reading Two-Variable
-                                                                                         Experiment 1 Experiment 2
-                                                                       No. of
-Color Maps at the elementary, intermediate, or                         Errors No. Cases Residual No. Cases Residual
-superior level is at the very least difficult, and may
-                                                                          1 68
-                                                                          0     .52 37
-                                                                            24 -.10 22 -.09
-                                                                                       .65
-be impossible.
-                                                                          2
-                                                                          3 17
-                                                                            1 1 -.50
-                                                                                 .65 9 .47
-                                                                                     3 .53
-                                                                          4    .37 12-2.09
-                                                                            3 .54     -.08
-                                                                          6 0 1 -2.72
-                                                                          5 2
-                                                                         9     0   0
-       6. F Ratios From an Analysis of Variance
-                     of Experiment 2
+huge increase in error rates from trial 4 to 5 for bivariate maps, none for univariate. An analysis of residuals from the time analysis shows that there is a definite negative association between residuals and number of errors after accounting for factors A, B, C, and D and interactions (if we ignore those who made no errors). The conclusion is that, for those who perform the task less than perfectly, there is a speed/accuracy trade-off. This pattern is clear in Experiment 2, less so in Experiment 1. These results are shown in Table 8.
 
 <a id="p012-b005"></a>
 
 <!-- p012-b005 -->
-1 -2.52
-                                                                          7 10-3.73
-                                                                         10
-                                                                          8
-                                                                                0   0
-                                                                                    2 -2.32
-   Factor df Sin-l (Errors/18)l'2 VTime
-A.
-B.                 .4
-    Order 61.8.328.7
-   Subjects
-D.Map
-C.     Type 4
-    Trials  1 18.4 1.9
-              .9 3.2                                                     1 2 0 1 -2.55
-                                                                         1 1 1 -3.06 1 -2.30
-                                                       ?C) The American Statistician, May 1980, Vol. 34, No. 2 91
-                              This content downloaded from 129.69.167.83 on Thu, 22 Oct 2026 15:09:04 UTC
-                                               All use subject to https://about.jstor.org/terms
+6. CONCLUSIONS AND DISCUSSION
+
+<a id="p012-b006"></a>
+
+<!-- p012-b006 -->
+The results from these two modest experiments point clearly toward one conclusion: The search for an effective display technique for bivariate data on a geographic background must not stop with the current Two-Variable Color Maps. Experiment 1 indicated that reading the Two-Variable Color Map at the elementary level is not possible with acceptable accuracy. Thus, the only purpose for such a map would be for its virtues at the intermediate or superior level. In order for reading at these levels to be possible, however, the legend must be internalized. Experiment 2 showed that memorizing this legend is very difficult, if not impossible. Memorization of the legend is a necessary, though not sufficient, condition for its internalization. To truly internalize the legend and so be able to see its structure more or less spontaneously is more difficult still. Consequently, reading Two-Variable Color Maps at the elementary, intermediate, or superior level is at the very least difficult, and may be impossible.
+
+<a id="p012-b007"></a>
+
+<!-- p012-b007 -->
+6. F Ratios From an Analysis of Variance of Experiment 2
+
+<a id="p012-b008"></a>
+
+<!-- p012-b008 -->
+| Factor | df | Sin⁻¹ (Errors/18)^(1/2) | √Time |
+| --- | --- | --- | --- |
+| A. Order | 1 | .3 | .4 |
+| B. Subjects | 6 | .8 | 28.7 |
+| C. Map Type | 1 | 18.4 | 1.9 |
+| D. Trials | 4 | .9 | 3.2 |
+
+<a id="p012-b009"></a>
+
+<!-- p012-b009 -->
+7. Performance Degradation With Removal of the Legend
+
+<a id="p012-b010"></a>
+
+<!-- p012-b010 -->
+| | Time Means, Bivariate | Time Means, Univariate | Error Means, Bivariate | Error Means, Univariate |
+| --- | --- | --- | --- | --- |
+| Trial 4 | 11.0 | 11.4 | .24 | .06 |
+| Trial 5 | 12.7 | 12.0 | .67 | .06 |
+
+<a id="p012-b011"></a>
+
+<!-- p012-b011 -->
+Note that not being able to read a display at an elementary level does not preclude the possibility of reading it at a higher level. For example, consider a bivariate scatterplot with axes labeled only at their ends "high" and "low." The determination of any particular point cannot be made accurately, but one can quite accurately estimate the degree of relationship between the two displayed components (intermediate level) and compare this structure with that of other bivariate plots (superior level).
+
+<a id="p012-b012"></a>
+
+<!-- p012-b012 -->
+The learning of the legend does not mean that the legend is internalized sufficiently for visual comprehension of forms. This is easily demonstrated. Consider a bivariate scatterplot. Suppose we divide it up into small square partitions and instead of showing a dense array of dots within each square we represent the number of dots by their number (in dense areas we plot a 7 or an 8 or a 9, in more sparse areas a 1 or a 2). Of course we must take care to shrink such symbols as 8 so that the amount of ink on the paper is the same as for a 1, and so the perceptual clues from the somewhat graphical character of the Arabic numeral system are removed. There are few symbols that are so well learned as the numbers; yet we contend that such a scatterplot would not offer a very compelling picture of the bivariate structure of the data. This may be one of the reasons that the statisticians in Relles and Rogers's (1977) experiment were only "fairly robust."
+
+<a id="p012-b013"></a>
+
+<!-- p012-b013 -->
+Much of our argument about the inutility of Two-Variable Color Maps rests on the notion that the legend scheme for these maps cannot be easily learned, and that even if it could be learned, a spontaneous perception of the structure through such a learned legend is difficult if not impossible. There is some evidence
+
+<a id="p012-b014"></a>
+
+<!-- p012-b014 -->
+8. Analysis of Residuals From Time Analysis
+
+<a id="p012-b015"></a>
+
+<!-- p012-b015 -->
+| No. of Errors | Experiment 1, No. Cases | Experiment 1, Residual | Experiment 2, No. Cases | Experiment 2, Residual |
+| --- | --- | --- | --- | --- |
+| 0 | 68 | −.10 | 37 | −.09 |
+| 1 | 24 | .52 | 22 | .65 |
+| 2 | 17 | −.50 | 9 | .53 |
+| 3 | 11 | .65 | 3 | .47 |
+| 4 | 3 | .37 | 2 | −.08 |
+| 5 | 2 | .54 | 1 | −2.09 |
+| 6 | 0 | | 1 | −2.72 |
+| 7 | 0 | | 1 | −2.52 |
+| 8 | 1 | −3.73 | 2 | −2.32 |
+| 9 | 0 | | 0 | |
+| 10 | 0 | | 0 | |
+| 11 | 1 | −3.06 | 1 | −2.30 |
+| 12 | 0 | | 1 | −2.55 |
+
+<a id="p012-b016"></a>
+
+<!-- p012-b016 -->
+© The American Statistician, May 1980, Vol. 34, No. 2 91
 
 <a id="page-013"></a>
 

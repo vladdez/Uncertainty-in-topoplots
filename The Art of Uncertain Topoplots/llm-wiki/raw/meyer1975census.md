@@ -8,7 +8,7 @@ extraction_format: 1
 
 # Color Statistical Mapping by the U.S. Bureau of the Census — extracted text
 
-> Machine-extracted from the archived PDF. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
+> Text of 11 of 19 pages from the proofread transcript `transcripts/meyer1975census.md`, because the PDF has no usable text layer. Quotation marks are straight and line-end hyphens are resolved; text in square brackets describes images. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
 
 <a id="page-001"></a>
 
@@ -218,60 +218,52 @@ series, one of the most difficult problems      its two-variable technique are d
 <a id="p004-b001"></a>
 
 <!-- p004-b001 -->
-I
+[Figure 3: county map of the United States, printed sideways, two-variable color scheme with 16 colors, with insets of Hawaii and Alaska ("ALASKA: DATA NOT AVAILABLE"). Text on the map:]
 
 <a id="p004-b002"></a>
 
 <!-- p004-b002 -->
-:I
-                                                                                            II!
-                                                                                            ••I
-                                                                                            "
-                                                                                            J
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+UNITED STATES DEPARTMENT OF COMMERCE; SOCIAL AND ECONOMIC STATISTICS ADMINISTRATION, BUREAU OF THE CENSUS
 
 <a id="p004-b003"></a>
 
 <!-- p004-b003 -->
-z
-                                                                                      o
-                                                                                      i=
-                                                                               0:3
-                                                                               ""'::l
-                                                                               O>Q..
-                                                                                0
-                                                                               •....
-                                                                               zQ..
+DISTRIBUTION OF OLDER AMERICANS IN 1970 RELATED TO YEAR OF MAXIMUM COUNTY POPULATION
 
 <a id="p004-b004"></a>
 
 <!-- p004-b004 -->
-(J)~
-                                                                               ZZ
-                                                                               «::l
-                                                                               uO
-                                                                               a:U
-                                                                               UJ
-                                                                               ~~
-                                                                               «::l
-                                                                               c::~
-                                                                               UJ-
-                                                                               o~
-                                                                               6~
-                                                                               u..u..
-                                                                               00
-                                                                               zC::
-                                                                               0«
-                                                                               _w
-                                                                               ~>
-                                                                               ~o
-                                                                               c::1-
-                                                                               I-
-                                                                               enO
-                                                                               o~
-                                                                                :3
-                                                                                w
-                                                                                      c::
+[Legend, four by four color squares:]
+
+<a id="p004-b005"></a>
+
+<!-- p004-b005 -->
+PERCENT OF POPULATION 65 YEARS OLD AND OVER: 20.0 AND OVER; 10.0-19.9; 5.0-9.9; UNDER 5.0
+
+<a id="p004-b006"></a>
+
+<!-- p004-b006 -->
+CENSUS YEAR: 1970; 1930-1960; 1910-1920; 1900 OR EARLIER
+
+<a id="p004-b007"></a>
+
+<!-- p004-b007 -->
+[Colors of the legend, percent 65 and over from high to low: 1970: green, blue, violet-blue, dark purple; 1930-1960: light green, pale violet, violet, purple; 1910-1920: yellow-green, lilac, pink-violet, magenta; 1900 or earlier: yellow, light orange, orange, red.]
+
+<a id="p004-b008"></a>
+
+<!-- p004-b008 -->
+ALBERS EQUAL AREA PROJECTION [scale bar in miles]
+
+<a id="p004-b009"></a>
+
+<!-- p004-b009 -->
+Prepared by Geography Division in cooperation with Population Division, Bureau of the Census, U.S. Department of Commerce. Data from Census of Population: 1970
+
+<a id="p004-b010"></a>
+
+<!-- p004-b010 -->
+Figure 3.
 
 <a id="page-005"></a>
 
@@ -350,60 +342,32 @@ Income (Figs. 4 and 5), were crossed to          of classes.
 <a id="p006-b001"></a>
 
 <!-- p006-b001 -->
-'"
-                                                                                                                              :n
-                                                                                                                              J2
-                                                                                                                              ·0
-                                                                                                                              «"
-                                                                                                                              '0
-                                                                                                                              z
-                                                                                                                              o
-                                                                                                                              '0
-                                                                                                                              o
-                                                                                          .:s .•    00:      0'.:    Goo;
+[Figure 4: county map of the United States, printed sideways, one variable, three blues and yellow for the lowest class. Text on the map:]
 
 <a id="p006-b002"></a>
 
 <!-- p006-b002 -->
-~l ~ ~ V:i
-                                                                                         ~          0        ~       0
-                                                                                                    :;;      :;!
-                                                                                        ("PrJ.)!)     'S'H ItJljII:l.JllId)
-                                                                                             NOI1V:lnm
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+HIGH SCHOOL GRADUATES AS A PERCENT OF PERSONS 25 YEARS OLD AND OLDER: 1970
 
 <a id="p006-b003"></a>
 
 <!-- p006-b003 -->
-LL.
-                                                                               00
-                                                                               1-"""
-                                                                               :z~
-                                                                               w
-                                                                               Ua:
-                                                                               O::w
-                                                                               wo
-                                                                               D..-l
-                                                                               <to
-                                                                               (/)0
-                                                                               <tz
-                                                                               (/)«
-                                                                               wo
-                                                                               ~-l
-                                                                               ~O
-                                                                               O(/)
-                                                                               <to::
-                                                                               o::<t
-                                                                               ~~
-                                                                               -lL()
-                                                                               ON
-                                                                               O(/)
-                                                                               IZ
-                                                                               Uo
-                                                                               (/)(/)
-                                                                               I 0::
-                                                                               t9w
-                                                                               Ie...
+EDUCATION (Percent H.S. Grads.): 65.0 or More [dark blue]; 50.0-64.9 [medium blue]; 30.0-49.9 [pale blue]; 0-29.9 [yellow]
+
+<a id="p006-b004"></a>
+
+<!-- p006-b004 -->
+Data Not Available [gray]
+
+<a id="p006-b005"></a>
+
+<!-- p006-b005 -->
+Department of Commerce, Social and Economic Statistics Administration, Bureau of the Census
+
+<a id="p006-b006"></a>
+
+<!-- p006-b006 -->
+Figure 4.
 
 <a id="page-007"></a>
 
@@ -412,62 +376,32 @@ LL.
 <a id="p007-b001"></a>
 
 <!-- p007-b001 -->
-·,-.                  :;g"
-                                                                                                                             i,
-                                                                                                                            • E
-                                                                                               "'Ir_<q,l'            .2
-                                                                                                                            p1$
-                                                                                                  C''''s:             ,.
-                                                                                                                     '0
-                                                                                                                            £; t
-                                                                                       o~ ~E     ~.
-                                                                                               6•.
-                                                                                                            i!~      «      .3~~
-                                                                                       u'O            .t-oS"'<,,:    a      D~_
+[Figure 5: county map of the United States, printed sideways, one variable, three pinks and yellow for the lowest class. Text on the map:]
 
 <a id="p007-b002"></a>
 
 <!-- p007-b002 -->
-z 9. d"••.<_                  Z
-                                                                                       -          I .•.•
-                                                                                                                 {
-                                                                                                                      0     p~
-                                                                                                                            -~.
-                                                                                                           "~        a
-                                                                                                                     0      ~!~
-                                                                                                                            c~
+PER CAPITA INCOME: 1970
 
 <a id="p007-b003"></a>
 
 <!-- p007-b003 -->
-D       ~
-                                                                                                                             j
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+INCOME (Dollars): Under 1,749 [yellow]; 1,750-2,249 [pale pink]; 2,250-2,999 [pink]; 3,000 or More [magenta]
 
 <a id="p007-b004"></a>
 
 <!-- p007-b004 -->
-a
-                                                                               r-..
-                                                                               en
-                                                                               ,....
-                                                                               w
-                                                                               2
-                                                                               0                                                   .,.;
-                                                                               U
-                                                                               Z                                                    •..v
-                                                                               -                                                    61
-                                                                               «~                                                  ~
+Data Not Available [gray]
 
 <a id="p007-b005"></a>
 
 <!-- p007-b005 -->
-a..
-                                                                               «
-                                                                               u
-                                                                               c:
-                                                                               w
-                                                                               a..
+Department of Commerce, Social and Economic Statistics Administration, Bureau of the Census
+
+<a id="p007-b006"></a>
+
+<!-- p007-b006 -->
+Figure 5.
 
 <a id="page-008"></a>
 
@@ -476,67 +410,47 @@ a..
 <a id="p008-b001"></a>
 
 <!-- p008-b001 -->
-'"
-                                                                                             :D
-                                                                                             ~
-                                                                                             ]
-                                                                                             o
-                                                                                             Z
-                                                                                             D
-                                                                                             C
-                                                                                             o
+[Figure 6: county map of the United States, printed sideways, two-variable color scheme with 16 colors. Text on the map:]
 
 <a id="p008-b002"></a>
 
 <!-- p008-b002 -->
-D
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+INTERRELATIONSHIP OF EDUCATIONAL ATTAINMENT AND PER CAPITA INCOME
 
 <a id="p008-b003"></a>
 
 <!-- p008-b003 -->
-I-
-                                                                               Z
-                                                                               w
-                                                                               ~
-                                                                               Z
-                                                                               <{
-                                                                               l-
-                                                                               I-
-                                                                               <{
-                                                                               --.J   L..U
-                                                                               <{~
-                                                                               ZO
-                                                                               ou
-                                                                               I-Z
-                                                                               <{-
-                                                                               u<{
-                                                                               :::>1-
-                                                                               oC:::
-                                                                               w<{
-                                                                               LLU
-                                                                               00:::
-                                                                               o...~
-                                                                               IO
-                                                                               (/)Z
+[Legend, four by four color squares:]
 
 <a id="p008-b004"></a>
 
 <!-- p008-b004 -->
-~<{
+INCOME (Dollars): Under 1,749; 1,750-2,249; 2,250-2,999; 3,000 or More
 
 <a id="p008-b005"></a>
 
 <!-- p008-b005 -->
-I-
-                                                                               <{
-                                                                               --.J
-                                                                               W
-                                                                               0:::
-                                                                               0:::
-                                                                               W
-                                                                               I-
-                                                                               Z
+EDUCATION (Percent H.S. Grads.): 65.0 or More; 50.0-64.9; 30.0-49.9; 0-29.9
+
+<a id="p008-b006"></a>
+
+<!-- p008-b006 -->
+Data Not Available [gray]
+
+<a id="p008-b007"></a>
+
+<!-- p008-b007 -->
+[Colors of the legend, income from low to high: education 65.0 or more: green, blue, violet-blue, dark purple; 50.0-64.9: light green, pale violet, violet, purple; 30.0-49.9: yellow-green, lilac, pink-violet, magenta; 0-29.9: yellow, light orange, orange, red.]
+
+<a id="p008-b008"></a>
+
+<!-- p008-b008 -->
+Department of Commerce, Social and Economic Statistics Administration, Bureau of the Census
+
+<a id="p008-b009"></a>
+
+<!-- p008-b009 -->
+Figure 6.
 
 <a id="page-009"></a>
 
@@ -545,55 +459,37 @@ I-
 <a id="p009-b001"></a>
 
 <!-- p009-b001 -->
-:2
-                                                                               a::
-                                                                               <t:
-                                                                               u..
-                                                                               u..
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+[Figure 7: county map of the United States, printed sideways, two-variable color scheme with 16 colors. Inset of Alaska and Hawaii with the words "DATA NOT AVAILABLE". Text on the map:]
 
 <a id="p009-b002"></a>
 
 <!-- p009-b002 -->
-o
-                                                                               w
-                                                                               N
-                                                                               (/)
+AVERAGE VALUE OF ALL PRODUCTS SOLD TO SIZE OF FARM
 
 <a id="p009-b003"></a>
 
 <!-- p009-b003 -->
-o
-                                                                               t-
-                                                                               O
-                                                                               ...J
-                                                                               o
-                                                                               (/)
-                                                                               (/)
-                                                                               t-
-                                                                               U
-                                                                               :J
-                                                                               C
-                                                                               o
-                                                                               a::
-                                                                               c..
-                                                                               ...J
-                                                                               ...J
-                                                                               <t:
-                                                                               u..
-                                                                               o
-                                                                               w
-                                                                               :J
-                                                                               ...J
-                                                                               <t:
-                                                                               >
-                                                                               w
-                                                                               (!)
-                                                                               <t:
-                                                                               a::
-                                                                               w
-                                                                               >
-                                                                               <t:
+[Legend, four by four color squares:]
+
+<a id="p009-b004"></a>
+
+<!-- p009-b004 -->
+Size in Acres: Under 50; 50-199; 200-499; 500 and Over
+
+<a id="p009-b005"></a>
+
+<!-- p009-b005 -->
+Value in Dollars: 40,000 and Over; 20,000-39,999; 5,000-19,999; Under 5,000
+
+<a id="p009-b006"></a>
+
+<!-- p009-b006 -->
+Department of Commerce, Social and Economic Statistics Administration, Bureau of the Census
+
+<a id="p009-b007"></a>
+
+<!-- p009-b007 -->
+Figure 7.
 
 <a id="page-010"></a>
 
@@ -677,114 +573,67 @@ Vol. 2, No.2, October 1975                                                      
 <a id="p011-b001"></a>
 
 <!-- p011-b001 -->
-O.!
-                                                                                                                                lP{~i~IP
-                                                                                                     Ii
-                                                                                                    sil
-                                                                                                                                ~Jj
-                                                                                                                                I.
-                                                                                                                                    ~ II"I
-                                                                                                                                   Ill)   'I
-                                                                                                    ~1i                         i.( if cord
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+[Figure 8, first half: flow chart, printed sideways, yellow text boxes joined by red arrows. It continues on PDF page 12. Order of the arrows: data file and control cards go to the extractor; the outline file goes to scan image; extractor and scan image go to match; match goes to the FR 80 device.]
 
 <a id="p011-b002"></a>
 
 <!-- p011-b002 -->
-fi
-                                                                               ::::>
-                                                                               «
-                                                                               w
-                                                                                                    ~l~
-                                                                                                    ;of
-                                                                                                                                I!lii tt.!
-                                                                                                                                if',  PAr: J
-                                                                                                                                z i1> lh fI ~
-                                                                               CI::
-                                                                               ::::>
-                                                                               cO
-                                                                                                    til.                       Illlliij!jil j J f
-                                                                               U)
-                                                                                                    ilHI                       ~hijllhh I! J
-                                                                               ::::>
-                                                                               U)
-                                                                               Z
-                                                                               w
-                                                                               U
+MICROGRAPHIC MAPPING AT THE CENSUS BUREAU
 
 <a id="p011-b003"></a>
 
 <!-- p011-b003 -->
-W
-                                                                                           ,                         ~   I!:
-                                                                                        "
-                                                                                       '!                                Ii
-                                                                               I
-                                                                               l-
-                                                                                       i
-                                                                                                                         -I
-                                                                                                                         I
-                                                                                                                         i
-                                                                                                                                           HUH
-                                                                                                                                            11>1.;
-                                                                                                                                           Z1
-                                                                                       1E
-                                                                               I-
-                                                                               «       ~1                            I Ii                  i!~IH
-                                                                                       l'
-                                                                                       .i s
-                                                                                               -
-                                                                                                            1:1           i
-                                                                                                                          I
-                                                                                                                          I
-                                                                                                                                           Ul!~'
-                                                                                                                                            j;r
-                                                                               C)
-                                                                               z
-                                                                                       '" i
-                                                                                       ~ 1                  tl~                            d1   l lJ !
-                                                                               ~
-                                                                               0..
-                                                                                           s ~
-                                                                                           - 1
-                                                                                                           iltH ~" r                           t~I
-                                                                                                                                           h!1 f
-                                                                               «
-                                                                                                                                           tzH ~ i
-                                                                                                                                          ~HUizi
-                                                                                       ~       fi
-                                                                                               ~           III.! "
-                                                                               :E
-                                                                                               .
-                                                                                               I-
-                                                                                               ~            t~f
-                                                                               U
-                                                                               I
-                                                                               0..
-                                                                               «
-                                                                               CI::
-                                                                                                                               iU~                   P"i
-                                                                               C)                                                                    Iii
-                                                                                                                               iUt
-                                                                                                                                                          0
+Translation of Census data files and digitized boundary files to maps via computer output on microfilm.
 
 <a id="p011-b004"></a>
 
 <!-- p011-b004 -->
-0                                                                      -"U
-                                                                               CI::
-                                                                               u
-                                                                               :E
-                                                                                                                               :z.lli
-                                                                                                                               f;lI~l
-                                                                                                                                                     IUt
-                                                                                                                                                     z~t
-                                                                                                                               lil                   ilJ-
-                                                                                                                               iul                   zjJ
-                                                                                                                                                     Ij;1
-                                                                                                                               ItH
-                                                                                                                                dl                   hi'
-                                                                                                                                                     HI
+DATA FILE. This file contains a geographic code and statistical information for each area to be mapped. [Picture of a tape reel.]
+
+<a id="p011-b005"></a>
+
+<!-- p011-b005 -->
+CONTROL CARDS. These cards specify which statistic is to be mapped and the class intervals of the statistic. Up to six different maps may be produced at one time. [Picture of a stack of punch cards.]
+
+<a id="p011-b006"></a>
+
+<!-- p011-b006 -->
+OUTLINE FILE (DIGITIZED BOUNDARY FILE). This file contains a geographic code and a series of coordinates describing the boundary of each area to be mapped. [Picture of a tape reel.]
+
+<a id="p011-b007"></a>
+
+<!-- p011-b007 -->
+EXTRACTOR. Under control of the control cards, this operation extracts the specified statistic from the data file for each area, codes it to the correct class interval, and outputs the class code with the geographic code to an intermediate file.
+
+<a id="p011-b008"></a>
+
+<!-- p011-b008 -->
+SCAN IMAGE. This program takes the outline file coordinates for each geographic area and produces a file of scan lines. The scan lines are the beginning and end point coordinates of each sweep needed by the microfilm plotter's electron beam to "paint" the geographic area on the film. The geographic code for each area along with its associated scan coordinates are output to an intermediate file. Executing this program can be expensive in computer time when thousands of geographic areas are being scanned. Therefore, this intermediate file is usually stored and used again when the same area is to be mapped.
+
+<a id="p011-b009"></a>
+
+<!-- p011-b009 -->
+Normal run time: 3 min. 50 sec.
+
+<a id="p011-b010"></a>
+
+<!-- p011-b010 -->
+[Small drawing of two areas filled with scan lines, labels:] Each line is a scan line. Area boundary points
+
+<a id="p011-b011"></a>
+
+<!-- p011-b011 -->
+MATCH. This program uses the geographic codes in the files from the extractor and scan programs to match and assign a class code to the scan image records for each geographic area. The resulting records are then sorted by class code. Finally, the program outputs the image by class to a tape for the microfilm plotter. All the images for a class are plotted on one frame.
+
+<a id="p011-b012"></a>
+
+<!-- p011-b012 -->
+Normal run time: 2 min.
+
+<a id="p011-b013"></a>
+
+<!-- p011-b013 -->
+FR 80 COMPUTER OUTPUT ON MICROFILM DEVICE. This device reads the tape from the match program and produces the 35mm microfilm. The device is capable of addressing up to 16 thousand points along each axis. It plots the microfilm frames at approximately three a minute.
 
 <a id="page-012"></a>
 
@@ -793,22 +642,42 @@ W
 <a id="p012-b001"></a>
 
 <!-- p012-b001 -->
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+[Figure 8, second half: the flow chart of PDF page 11 continues, printed sideways. Boxes in the order of the arrows:]
 
 <a id="p012-b002"></a>
 
 <!-- p012-b002 -->
-~~
-                                                                               .
-                                                                                                   ~1l.~
-                                                                                                   •  __f>
+MICROFILM OUTPUT. This film is a typical series of frames used to make a map of the U.S. by county. From this point, conventional techniques are used to produce the maps. [Picture of a strip of 35mm film.]
 
 <a id="p012-b003"></a>
 
 <!-- p012-b003 -->
-"f.r
-                                                                                 :~ '\. .....u.•
-                                                                                                   ••
+The frames are enlarged and registered to each other. [Picture of one class of counties in black on white.]
+
+<a id="p012-b004"></a>
+
+<!-- p012-b004 -->
+Lettering is applied to the outline plot. [Picture of the outline map of the states with title and legend.]
+
+<a id="p012-b005"></a>
+
+<!-- p012-b005 -->
+Contact negatives are made of each positive. [Picture of one class of counties in white on black.]
+
+<a id="p012-b006"></a>
+
+<!-- p012-b006 -->
+Negatives are screened and composited into one negative for each color. [Picture of a negative in several grays.]
+
+<a id="p012-b007"></a>
+
+<!-- p012-b007 -->
+Final product. [Picture of the finished county map in six classes, dark red to pale yellow. Title on the map: "Average Value of Land and Buildings Per Farm, 1969"; below the map "UNITED STATES AVERAGE $75,725". Legend "DOLLARS": class limits [unreadable] in this reduction.]
+
+<a id="p012-b008"></a>
+
+<!-- p012-b008 -->
+Figure 8.
 
 <a id="page-013"></a>
 
@@ -817,56 +686,43 @@ Downloaded by [University of California, San Diego] at 01:48 07 January 2016
 <a id="p013-b001"></a>
 
 <!-- p013-b001 -->
->-
-                                                                               w
-                                                                               CJ)
-                                                                               ex::
-                                                                               w
-                                                                               J
-                                                                               ~~
-                                                                               woe{
-                                                                               Zro
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+[Figure 9: census tract map, printed sideways, one variable, dark red to pale yellow. Text on the map:]
 
 <a id="p013-b002"></a>
 
 <!-- p013-b002 -->
-(.)
-                                                                                 -..::;
-                                                                                ... !-
-                                                                               u .~ Z
-                                                                               «S ~
-                                                                               CJ) Cf)      f-
-                                                                               CJ) c:       ~
-                                                                               «.~
-                                                                               c.. - ~
-                                                                                     :z
-                                                                               z 0g. 0u
-                                                                                 I
+PATERSON-CLIFTON-PASSAIC, NEW JERSEY
+Standard Metropolitan Statistical Area
 
 <a id="p013-b003"></a>
 
 <!-- p013-b003 -->
-0':::        ~
-                                                                               ~Q)          25
-                                                                               u..::;!      w
-                                                                               -"0          ~
-                                                                               ...J •...
-                                                                               u<o
-                                                                                 1"0
-                                                                               z~
-                                                                               000
-                                                                               CJ)
-                                                                               c:::
-                                                                               w
-                                                                               I-
-                                                                               «
-                                                                               c..
+MEDIAN CONTRACT RENT
 
 <a id="p013-b004"></a>
 
 <!-- p013-b004 -->
-N
+DOLLARS: 150 or Over; 120 - 149; 100 - 119; 80 - 99; 60 - 79; Under 60; Data Not Available
+
+<a id="p013-b005"></a>
+
+<!-- p013-b005 -->
+SMSA Average: 121 Dollars
+
+<a id="p013-b006"></a>
+
+<!-- p013-b006 -->
+[Scale bar, 0 to 10 miles.] UA-SMSA 6040-10
+
+<a id="p013-b007"></a>
+
+<!-- p013-b007 -->
+Prepared through the cooperation of the U.S. Department of Commerce, Social and Economic Statistics Administration, Bureau of the Census; U.S. Department of Labor, Manpower Administration; and, Lawrence Berkeley Laboratory, 1974
+
+<a id="p013-b008"></a>
+
+<!-- p013-b008 -->
+Figure 9.
 
 <a id="page-014"></a>
 
@@ -875,79 +731,43 @@ N
 <a id="p014-b001"></a>
 
 <!-- p014-b001 -->
-II;
-                                                                                                                            I'
+[Figure 10: census tract map, printed sideways, one variable, dark red to pale yellow. Text on the map:]
 
 <a id="p014-b002"></a>
 
 <!-- p014-b002 -->
-•.     ~
-                                                                                                              ..!!!         1~1
-                                                                                                        D     0             ' JI
-                                                                               <Il
-                                                                                     CD CD QlI
-                                                                                     .- CD ,....
-                                                                                               0
-                                                                                                        .!!
-                                                                                                        ~
-                                                                                                        4;(
-                                                                                                        _
-                                                                                                              a
-                                                                                                              CD
-                                                                                                              ~
-                                                                                                                            I~I
-                                                                                                                            iJ.
-                                                                               0::
-                                                                                     8 ~ ~ ~::>~ z!t
-                                                                                     -             '"    Q
-                                                                               ~
-                                                                               -'
-                                                                               0
-                                                                                         CD   cc    C   D
-                                                                                                              izi
-                                                                                                              Ol
-                                                                                                              I!            ill
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+ANAHEIM-SANTA ANA-GARDEN GROVE, CALIF.
+Standard Metropolitan Statistical Area
 
 <a id="p014-b003"></a>
 
 <!-- p014-b003 -->
-a
-                                                                                                        0
-                                                                                                              ••>
-                                                                                                              <[
-                                                                                                              «             ill
-                                                                                                              Ul
-                                                                                                              ~
-                                                                                                              Ul
-                                                                                                                            Jh
+MEDIAN CONTRACT RENT
 
 <a id="p014-b004"></a>
 
 <!-- p014-b004 -->
-d
-                                                                                                                                   •....•
+DOLLARS: 150 or Over; 120 - 149; 100 - 119; 80 - 99; 60 - 79; Under 60; Data Not Available
 
 <a id="p014-b005"></a>
 
 <!-- p014-b005 -->
-I-
-                                                                                                                      Z
-                                                                                                                      w
-                                                                                                                      a::
-                                                                                                                      I-
-                                                                                                                      U
-                                                                                                                      «
-                                                                                                                      a::
-                                                                                                                      I-
-                                                                                                                      Z
-                                                                                                                      o
-                                                                                                                      U
-                                                                                                                      z
-                                                                                                                      «
-                                                                                                                      o
-                                                                                                                      w
-                                                                                                                      :;e
+SMSA Average: 138 Dollars
+
+<a id="p014-b006"></a>
+
+<!-- p014-b006 -->
+[Scale bar, 0 to 10 miles.] UA-SMSA 0360-10
+
+<a id="p014-b007"></a>
+
+<!-- p014-b007 -->
+[Credit line of the map, same as on Figure 9.]
+
+<a id="p014-b008"></a>
+
+<!-- p014-b008 -->
+Figure 10.
 
 <a id="page-015"></a>
 
@@ -956,84 +776,43 @@ I-
 <a id="p015-b001"></a>
 
 <!-- p015-b001 -->
->-
-                                                                               w
-                                                                               U)
-                                                                               a:
-                                                                               UJ
-                                                                               """')
+[Figure 11: census tract map, printed sideways, one variable, purple-red through purple and blue to pale blue. Text on the map:]
 
 <a id="p015-b002"></a>
 
 <!-- p015-b002 -->
-s~
-                                                                               w<l:
-                                                                                             w(/)
-                                                                                             uZ
-                                                                                             a:: 0
-                                                                                             0-
-                                                                                             1.1..1-
-                                                                               Zmu           a::«
-                                                                                             Oa..
-                                                                                   ....;:;
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+PATERSON-CLIFTON-PASSAIC, NEW JERSEY
+Standard Metropolitan Statistical Area
 
 <a id="p015-b003"></a>
 
 <!-- p015-b003 -->
-u.~ m:J
-                                                                               <c:ffi :3g
-                                                                               U)en ...Ja::
-                                                                               U)e:          ~:3
-                                                                                             O...J
-                                                                               <c.~ 1-0
-                                                                               0..- wL)
-                                                                                  I    0     :I:w
-                                                                                Zg.          1-::>
-                                                                                             u.....J
-                                                                                0'::-        Oal
-                                                                                l-Q)         wZ
-                                                                                              e,,-
-                                                                                u..~ «0
-                                                                                -"0  I-W
-                                                                                --'~
-                                                                                uco
-                                                                                     z>-
-                                                                                   ."'0
-                                                                                              wO
-                                                                                              u...J
-                                                                                              a:: a..          ....;
-                                                                                Z~            w~               ....•
-                                                                                              a..w
-                                                                                QU)
-                                                                                C/)
-                                                                                 a::
-                                                                                 w
-                                                                                 ~
-                                                                                 a..
+PERCENTAGE OF THE TOTAL LABOR FORCE EMPLOYED IN BLUE COLLAR OCCUPATIONS
 
 <a id="p015-b004"></a>
 
 <!-- p015-b004 -->
-c•.
-                                                                                                        u
-                                                                                                        ;;;
-                                                                                                        0-
-                                                                                                        <0
-                                                                                                        M
-                                                                                                        co>
-                                                                                                         iii
-                                                                                                        e.,
-                                                                                                         01
+PERCENT: 50.0 or Over; 40.0 - 49.9; 30.0 - 39.9; 20.0 - 29.9; 10.0 - 19.9; 0.0 - 9.9; Data Not Available
 
 <a id="p015-b005"></a>
 
 <!-- p015-b005 -->
-~
-                                                                                                        «
-                                                                                                        <J>
-                                                                                                        :;
-                                                                                                        CIl
+SMSA Average: 33.6 Percent
+
+<a id="p015-b006"></a>
+
+<!-- p015-b006 -->
+[Scale bar, 0 to 10 miles.] UA-SMSA 6040-8
+
+<a id="p015-b007"></a>
+
+<!-- p015-b007 -->
+[Credit line of the map, same as on Figure 9.]
+
+<a id="p015-b008"></a>
+
+<!-- p015-b008 -->
+Figure 11.
 
 <a id="page-016"></a>
 
@@ -1042,85 +821,43 @@ c•.
 <a id="p016-b001"></a>
 
 <!-- p016-b001 -->
-l'
-                                                                                                                               1)1
-                                                                                                           c
-                                                                                                           ••"                 J;J
-                                                                                                           ~                   'Jf
-                                                                                  , ai ai
-                                                                               I- 0
-                                                                                     i
+[Figure 12: census tract map, printed sideways, one variable, purple-red through purple and blue to pale blue. Text on the map:]
 
 <a id="p016-b002"></a>
 
 <!-- p016-b002 -->
-z ~ '" '"
-                                                                                          Ol   Ol
-                                                                                                    .,;
-                                                                                                    Ol    "-
-                                                                                                          '"
-                                                                                                          ai
-                                                                                                          N
-                                                                                                                               J~l
-                                                                                                                               ill
-                                                                               W                           ;,;
+ANAHEIM-SANTA ANA-GARDEN GROVE, CALIF.
+Standard Metropolitan Statistical Area
 
 <a id="p016-b003"></a>
 
 <!-- p016-b003 -->
-ill
-                                                                               u     0    00        0
-                                                                               a::   ci   00        ci     e!'"
-Downloaded by [University of California, San Diego] at 01:48 07 January 2016
+PERCENTAGE OF THE TOTAL LABOR FORCE EMPLOYED IN BLUE COLLAR OCCUPATIONS
 
 <a id="p016-b004"></a>
 
 <!-- p016-b004 -->
-w
-                                                                                     '"   '" '"
-                                                                               "-                         «"
-                                                                                                           :>
+PERCENT: 50.0 or Over; 40.0 - 49.9; 30.0 - 39.9; 20.0 - 29.9; 10.0 - 19.9; 0.0 - 9.9; Data Not Available
 
 <a id="p016-b005"></a>
 
 <!-- p016-b005 -->
-«
-                                                                                                          fJ)
-                                                                                                                               ilj
-                                                                                                          :E
-                                                                                                          fJ)                  III
+SMSA Average: 29.6 Percent
 
 <a id="p016-b006"></a>
 
 <!-- p016-b006 -->
-wCl)
-                                                                                                                  uz
-                                                                                                                  a:o
-                                                                                                                  0-
-                                                                                                                  u...1-
-                                                                                                                  a:~
-                                                                                                                  0:)
-                                                                                                                  mu
-                                                                                                                  :sg
-                                                                                                                  ....Ja:
-                                                                                                                  ~:s
-                                                                                                                  O....J
-                                                                                                                  1-0
-                                                                                                                  wu
-                                                                                                                  Iw
-                                                                                                                  1-:)
-                                                                                                                  u... ....J
-                                                                                                                  om
-                                                                                                                  wz
-                                                                                                                  (!)-
-                                                                                                                  <0
-                                                                                                                  I-W
-                                                                                                                  z>-
-                                                                                                                  wO
-                                                                                                                  U....J
-                                                                                                                  a:ll...
-                                                                                                                  w~
-                                                                                                                  ll...w
+[Scale bar, 0 to 10 miles.] UA-SMSA 0360-8
+
+<a id="p016-b007"></a>
+
+<!-- p016-b007 -->
+[Credit line of the map, same as on Figure 9.]
+
+<a id="p016-b008"></a>
+
+<!-- p016-b008 -->
+Figure 12.
 
 <a id="page-017"></a>
 

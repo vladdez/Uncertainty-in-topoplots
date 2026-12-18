@@ -37,13 +37,14 @@ Use `rg -n -i "term1|term2" "The Art of Uncertain Topoplots/llm-wiki/catalog" "T
 
 ## Known source caveats
 
-- `sanyal2009user`: broken PDF font mapping makes most extracted text unreadable. Use the rendered PDF for verification.
+- `sanyal2009user`: the PDF has a broken font map. Its raw text comes from a transcript proofread against every page image (`transcripts/sanyal2009user.md`), so quote it like any other paper. Only the images themselves (Figures 1–11) need the PDF.
 - `gwdgVoiceAI`: the PDF is a complete GWDG newsletter; the Voice-AI article occupies only part of it.
 - `wilke2019fundamentals`: a full book. Search `catalog/wilke-principles.md`, then open the relevant file under `index/wilke2019fundamentals/`; never load the entire raw extraction by default. Each principle separates the problem, recommendation, rationale, applicability, exceptions, example, and evidence. Preserve those qualifications. If an `inference` field appears, report it as an inference rather than Wilke's recommendation.
 - `gelman2020regression`: a full statistical-methods book. Begin with `index/gelman2020regression/README.md`; retrieve only chapters and passages relevant to the estimand, model, uncertainty, checking, or interpretation under audit.
 - `greis2015investigating`: a full INTERACT proceedings volume; the indexed article is localized to PDF pages 286–293.
-- `maceachren1998reliability`: a scan without a text layer; every raw page is empty. Its claims cite page anchors (`page-001` … `page-015` = journal pp. 1547–1561) and were checked against rendered page images. Verify on the PDF.
-- `evans1997dynamic`: a scan with OCR; figures print as black boxes and figure captions have irregular spacing. Check figure values on the PDF.
+- `maceachren1998reliability`: a scan without a text layer. Its raw text comes from a transcript that was proofread against every page image (`transcripts/maceachren1998reliability.md`), so quote it like any other paper. PDF pages 1–15 are journal pp. 1547–1561. Only the images themselves (Plate 1, Figure 1) need the PDF.
+- `wainer1980colormaps`, `olson1981spectrally`, `meyer1975census`, `evans1997dynamic`: scans whose OCR text is partly damaged. The damaged pages (Wainer 9–12; Olson 3, 5, 6, 8–11, 13, 14, 16; Meyer 4, 6–9, 11–16; Evans 2, 4–6, 9–14) come from transcripts proofread against the page images, so their tables can be quoted. The other pages are the OCR text with small slips, such as "111" for "III".
+- `wainer1980colormaps`: the .24 and .08 that the paper calls error rates are means of arcsine-transformed values (real rates: 8.6% and 3.0%). The last row of Table 5 is a printing error; see `claim-audits/table-layout.md`.
 - `viard2011adjacent`: the raw extraction has more pages than the 10-page PDF; journal p. 518 spreads over several raw pages. Check page numbers on the PDF.
 - Machine extraction may interleave columns or detach captions. A clean-looking passage is not proof that layout was preserved.
 
@@ -51,7 +52,7 @@ Use `rg -n -i "term1|term2" "The Art of Uncertain Topoplots/llm-wiki/catalog" "T
 
 The source directory `The Art of Uncertain Topoplots/papers/` is read-only input. Never modify it as part of wiki maintenance.
 
-Edit only `metadata/papers.json`, `metadata/evidence.json`, `metadata/syntheses.json`, handbook metadata in `handbooks/`, and tool or documentation files. Regenerate derived content from the repository root:
+Edit only `metadata/papers.json`, `metadata/evidence.json`, `metadata/syntheses.json`, handbook metadata in `handbooks/`, proofread transcripts in `transcripts/`, and tool or documentation files. Regenerate derived content from the repository root:
 
 ```powershell
 python "The Art of Uncertain Topoplots/llm-wiki/tools/build_wiki.py" build

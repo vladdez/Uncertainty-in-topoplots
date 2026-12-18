@@ -35,6 +35,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/correll2014error.pdf` | **current** | `4496ad9c1342aeae07cb4ef4f28265c27cc680a3557fb5f5cd1f4ab6af76bf44` |
 | `The Art of Uncertain Topoplots/papers/correll2018task.pdf` | **current** | `cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817` |
 | `The Art of Uncertain Topoplots/papers/danisch2021makie.pdf` | **current** | `1b57bd4b46e61388453bc43f6b1538285ae6aec22be2ff6d2c39dcfc12847f14` |
+| `The Art of Uncertain Topoplots/papers/delorme2004eeglab.pdf` | **current** | `81b14a865f7f2d7037da8cb0e8b5087a2304f7993eb1489106db2b3f48afad26` |
 | `The Art of Uncertain Topoplots/papers/ehinger2018eegvis.pdf` | **current** | `21dc2a8519365ee42ac63ef0b8ea8558faea499775be14912275d3bf07d2cb75` |
 | `The Art of Uncertain Topoplots/papers/ehinger2018eegvis_zenodo.pdf` | **current** | `429d858af5fd729999a7630d79cf12d781b45c610b033c36b2b0701366b4eea4` |
 | `The Art of Uncertain Topoplots/papers/ehlschlaeger1997visualizing.pdf` | **current** | `539aa91d1736ba173562b09c51029cee73852da40081e5c7c895c8c970fcbddc` |
@@ -54,11 +55,14 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/kangas2023understanding.pdf` | **current** | `02091e3a199e8bbfac9bca7cd0c139fb974a035f0069fac22c9d9e40f028da26` |
 | `The Art of Uncertain Topoplots/papers/kappenman2021erp.pdf` | **current** | `1bd34cc7718e94d205ce889f3f54dcf9850b0061200b0b25c9c82010717bc1ce` |
 | `The Art of Uncertain Topoplots/papers/kay2024ggdist.pdf` | **current** | `9120101bd416a4f7a6ece08bec8eb94e914e83c6e2c0e5b36932e3c6e1ae8ae2` |
+| `The Art of Uncertain Topoplots/papers/kay2024tidybayes.pdf` | **current** | `5c8a4bfccfe83663786336daed8649784fb1b0fe78b4955d768290a7315c706b` |
 | `The Art of Uncertain Topoplots/papers/kinkeldey2014assess.pdf` | **current** | `fafb766d5c8afc54c70f4f0dd80e97aa712e18829c29c4b45f73d2ffa11d29c3` |
 | `The Art of Uncertain Topoplots/papers/koo2018geovisualizing.pdf` | **current** | `b1199064405d3a331b60219053659033033977ab1e0267737828de90a40d78c4` |
+| `The Art of Uncertain Topoplots/papers/kovesi2015good.pdf` | **current** | `456d03eff9c497cb5495d03472e942af9348d8f842307fb2ae87e610e1172e9a` |
 | `The Art of Uncertain Topoplots/papers/kubicek2011thematic.pdf` | **current** | `9c493f5131ef3586668cf98909a8dd808d3f55ecf423c597f45166c7546a0b88` |
 | `The Art of Uncertain Topoplots/papers/kusumastuti2023practice.pdf` | **current** | `23d0b9e3df1f6f6ea2972908f69f6df34d29f7892b1a65b91209be7ffb7571c1` |
 | `The Art of Uncertain Topoplots/papers/lam2012seven.pdf` | **current** | `117c2915a5f8721830cef146fdfd8f4b3a7e1018a63495168df139fc5d511c0e` |
+| `The Art of Uncertain Topoplots/papers/leiner2019too.pdf` | **current** | `e536f73e0bf0cf2820a763a46c07ef1f46f6a10589c5680cfc02540839cd4fd0` |
 | `The Art of Uncertain Topoplots/papers/lenth2026emmeans.pdf` | **current** | `f80101251de6207ec69f97c15d5938e2228ee9497a0e6fac32334bee6b1f57c5` |
 | `The Art of Uncertain Topoplots/papers/maceachren1992visualizing.pdf` | **current** | `b937baf4fdae639d45ca6d848d49c3cd61d2d90a52dda7645285a53d5c3d95b7` |
 | `The Art of Uncertain Topoplots/papers/maceachren2012semiotics.pdf` | **current** | `91230d71dfe301ce86b24772b82aebc2ee18433e9d83413ad11590616e2629a5` |

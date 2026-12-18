@@ -91,6 +91,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
 - [The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting](../summaries/nadavgreenberg2008uncertainty.md) (2008) — Median map plus a juxtaposed upper-bound map, margin-of-error map or box plots for wind forecasts; students (N = 26) and forecasters (N = 9).
 - [Thematic Uncertainty Visualization Usability: Comparison of Basic Methods](../summaries/kubicek2011thematic.md) (2011) — User comparison of basic thematic-map uncertainty encodings.
+- [Too Fast, Too Straight, Too Weird: Non-Reactive Indicators for Meaningless Data in Internet Surveys](../summaries/leiner2019too.md) (2019) — Careless responding in web surveys: completion time and the relative speed index.
 - [Two-variable choropleth maps as a useful tool for visualization of geographical relationship](../summaries/leonowicz2006two.md) (2006) — One-variable vs two-variable choropleths: distribution vs relationship reading by 128 students.
 - [Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making](../summaries/fernandes2018uncertainty.md) (2018) — Large incentivized study of uncertainty displays for transit decisions.
 - [Uncertainty Visualization for Biomolecular Structures: An Empirical Evaluation](../summaries/sterzik2025.md) (2025) — Expert and large-scale perceptual evaluation of uncertainty metaphors for proteins.
@@ -167,6 +168,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
 - [Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality](../summaries/allen2012data.md) (2012) — Survey and practical checklist for clearer, more honest neuroscience figures.
+- [EEGLAB: An Open Source Toolbox for Analysis of Single-Trial EEG Dynamics Including Independent Component Analysis](../summaries/delorme2004eeglab.md) (2004) — Software paper for the EEGLAB toolbox in MATLAB.
 - [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
@@ -205,6 +207,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Claude Opus 5.5 Model](../summaries/anthropic2026opus55.md) (2026) — Archived Anthropic model overview page for Claude Opus 5.5.
 - [Code generation (OpenAI API guide)](../summaries/openai2026codex_api_guide.md) (2026) — Archived OpenAI code-generation guide, the earlier target of the Codex citation.
 - [Codex](../summaries/openai2026codex.md) (2026) — Archived OpenAI Codex documentation landing page.
+- [EEGLAB: An Open Source Toolbox for Analysis of Single-Trial EEG Dynamics Including Independent Component Analysis](../summaries/delorme2004eeglab.md) (2004) — Software paper for the EEGLAB toolbox in MATLAB.
 - [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
 - [Fitting Linear Mixed-Effects Models Using lme4](../summaries/bates2015lme4.md) (2015) — Software paper for the lme4 mixed-model package in R.
@@ -221,6 +224,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
 - [glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling](../summaries/brooks2017glmmtmb.md) (2017) — Software paper for the glmmTMB mixed-model package in R.
 - [ordinal: Regression Models for Ordinal Data](../summaries/christensen2026ordinal.md) (2026) — CRAN reference manual for the ordinal package (version 2026.7-26).
+- [tidybayes: Tidy Data and 'Geoms' for Bayesian Models](../summaries/kay2024tidybayes.md) (2024) — CRAN reference manual for the tidybayes package (version 3.0.7).
 
 ## statistical graphics
 
@@ -228,10 +232,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error](../summaries/correll2014error.md) (2014) — Experimental evidence on error-bar biases and alternative uncertainty encodings.
 - [Face to Face: Evaluating Visual Comparison](../summaries/ondov2019face.md) (2019) — Staircase experiments: overlaid vs juxtaposed vs mirrored vs animated layouts for two-series comparison; results depend on task and chart type.
 - [Fundamentals of Data Visualization](../summaries/wilke2019fundamentals.md) (2019) — Practical handbook with detailed chapter indexes and evidence-linked figure-design principles.
+- [Good Colour Maps: How to Design Them](../summaries/kovesi2015good.md) (2015) — Design of perceptually uniform color maps; diverging maps need the reference value at their center.
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
 - [Spherical Splines for Scalp Potential and Current Density Mapping](../summaries/perrin1989spherical.md) (1989) — Foundational spherical-spline interpolation for EEG scalp maps and current density.
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
+- [tidybayes: Tidy Data and 'Geoms' for Bayesian Models](../summaries/kay2024tidybayes.md) (2024) — CRAN reference manual for the tidybayes package (version 3.0.7).
 
 ## statistical methodology
 
@@ -241,6 +247,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Fitting Linear Mixed-Effects Models Using lme4](../summaries/bates2015lme4.md) (2015) — Software paper for the lme4 mixed-model package in R.
 - [R: A Language and Environment for Statistical Computing](../summaries/rcoreteam2026r.md) (2026) — Archived R Project homepage for the R Core Team software citation.
+- [Too Fast, Too Straight, Too Weird: Non-Reactive Indicators for Meaningless Data in Internet Surveys](../summaries/leiner2019too.md) (2019) — Careless responding in web surveys: completion time and the relative speed index.
 - [emmeans: Estimated Marginal Means, aka Least-Squares Means](../summaries/lenth2026emmeans.md) (2026) — CRAN reference manual for emmeans (archived version 2.0.5).
 - [glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling](../summaries/brooks2017glmmtmb.md) (2017) — Software paper for the glmmTMB mixed-model package in R.
 - [ordinal: Regression Models for Ordinal Data](../summaries/christensen2026ordinal.md) (2026) — CRAN reference manual for the ordinal package (version 2026.7-26).
@@ -314,6 +321,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Face to Face: Evaluating Visual Comparison](../summaries/ondov2019face.md) (2019) — Staircase experiments: overlaid vs juxtaposed vs mirrored vs animated layouts for two-series comparison; results depend on task and chart type.
 - [Figures in Clinical Trial Reports: Current Practice & Scope for Improvement](../summaries/pocock2007figures.md) (2007) — Audit and concrete guidance for figures in randomized clinical-trial reports.
 - [Fundamentals of Data Visualization](../summaries/wilke2019fundamentals.md) (2019) — Practical handbook with detailed chapter indexes and evidence-linked figure-design principles.
+- [Good Colour Maps: How to Design Them](../summaries/kovesi2015good.md) (2015) — Design of perceptually uniform color maps; diverging maps need the reference value at their center.
 - [Makie.jl: Flexible High-Performance Data Visualization for Julia](../summaries/danisch2021makie.md) (2021) — Architecture and capabilities of the Makie.jl visualization ecosystem.
 - [Operationalizing Trumbo's Principles of Bivariate Choropleth Map Design](../summaries/strode2019operationalizing.md) (2020) — Purpose-driven focal models and palettes for bivariate choropleth maps.
 - [The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices](../summaries/mikheev2024art.md) (2024) — Large practitioner survey of ERP visualization tools, conventions, and problems.

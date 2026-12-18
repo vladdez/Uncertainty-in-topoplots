@@ -42,7 +42,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Local rate retrieval was very accurate and did not differ significantly among adjacent, coincident separable and coincident integral methods; rate-retrieval accuracy also did not differ between maps with and without reliability depicted. HSA reliability judgments were somewhat less accurate, again with no significant method difference overall.  
 **Quantitative detail:** All three rate judgments correct in 93% of cases; HSA reliability judgments 82% correct; method differences not significant (statistics not reported). The only significant factor for rate retrieval was level of clustering.  
-**Evidence:** [page-010](../raw/maceachren1998reliability.md#page-010) (passage); [page-011](../raw/maceachren1998reliability.md#page-011) (passage)
+**Evidence:** [PDF p. 10](../raw/maceachren1998reliability.md#p010-b008) (passage); [PDF p. 11](../raw/maceachren1998reliability.md#p011-b002) (passage); [PDF p. 11](../raw/maceachren1998reliability.md#p011-b003) (passage)
 <a id="claim-maceachren-map-pairs-small-size-drop"></a>
 
 ### maceachren-map-pairs-small-size-drop
@@ -50,7 +50,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Reliability judgments showed an interaction between representation method and map scale: performance was significantly lower on quarter-page maps, almost entirely because of poor performance with map pairs, which the authors attribute to the small size of some HSAs on the eighth-page reliability maps.  
 **Quantitative detail:** Map pairs at quarter-page size: 64% of maps with all three HSA reliability judgments correct (vs 82% overall); interaction test statistics not reported.  
-**Evidence:** [page-011](../raw/maceachren1998reliability.md#page-011) (passage)
+**Evidence:** [PDF p. 11](../raw/maceachren1998reliability.md#p011-b003) (passage)
 <a id="claim-maceachren-integral-fewer-clusters"></a>
 
 ### maceachren-integral-fewer-clusters
@@ -58,7 +58,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Participants saw significantly fewer within-region clusters when reliability was depicted with integral color than with separable or adjacent depiction; across experiments, fewer clusters were seen on maps with reliability than without, mostly attributable to integral colors. Whole-map clustering ratings did not differ by method.  
 **Quantitative detail:** Within-region clusters: F = 3.43, df = 2, p = 0.035. With vs without reliability: F = 2.76, df = 3, p = 0.041. Table 2: number of clusters F = 4.90, p = 0.009; clustering F = 1.53, p = 0.220.  
-**Evidence:** [page-011](../raw/maceachren1998reliability.md#page-011) (passage); [page-012](../raw/maceachren1998reliability.md#page-012) (passage)
+**Evidence:** [PDF p. 11](../raw/maceachren1998reliability.md#p011-b006) (passage); [PDF p. 11](../raw/maceachren1998reliability.md#p011-b007) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b003) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b005) (passage)
 <a id="claim-maceachren-adjacent-best-for-unreliable-regions"></a>
 
 ### maceachren-adjacent-best-for-unreliable-regions
@@ -66,7 +66,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** On the regional reliability tasks, adjacent map pairs were the most accurate: they gave significantly more correct comparisons of region reliability, and accuracy in selecting the census division with the lowest proportion of reliable data was highest with map pairs and lowest with integral colors. Map pairs also produced significantly higher ratings of reliability for individual regions. No method difference was found for selecting the region with the most distinct cluster of high rates.  
 **Quantitative detail:** Region reliability comparisons: chi-squared = 8.94, df = 4, p = 0.011. Least-reliable region: chi-squared = 12.74, df = 4, p = 0.013. Region reliability ratings: F = 11.41, df = 2, p = 0.000. Omnibus tests only; adjacent vs texture overlay was not tested pairwise.  
-**Evidence:** [page-011](../raw/maceachren1998reliability.md#page-011) (passage)
+**Evidence:** [PDF p. 11](../raw/maceachren1998reliability.md#p011-b006) (passage)
 <a id="claim-maceachren-reliability-not-harming-rate-reading"></a>
 
 ### maceachren-reliability-not-harming-rate-reading
@@ -74,7 +74,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Compared with the earlier experiment without reliability depiction, adding reliability had no impact on estimates of mean death rate by region or on any region comparisons, and whole-map clustering and number-of-clusters ratings did not differ.  
 **Quantitative detail:** Table 3 (between subjects): clustering F = 1.34, p = 0.260; number of clusters F = 2.22, p = 0.085.  
-**Evidence:** [page-011](../raw/maceachren1998reliability.md#page-011) (passage); [page-012](../raw/maceachren1998reliability.md#page-012) (passage)
+**Evidence:** [PDF p. 11](../raw/maceachren1998reliability.md#p011-b007) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b006) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b008) (passage)
 <a id="claim-maceachren-ratings-pairs-equal-texture"></a>
 
 ### maceachren-ratings-pairs-equal-texture
@@ -82,7 +82,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Map pairs and the visually separable texture overlay were judged significantly more pleasant and easier to read than the visually integral color merger, and Tukey HSD found no difference between map pairs and the separable display on either rating. Adjacent map pairs were judged to depict significantly more reliable rates than the texture overlay. Maps with integral color were also rated more complex than maps without reliability, map pairs or texture overlay.  
 **Quantitative detail:** Table 2 (within subjects, df = 2): pleasant F = 13.09, p = 0.000; easy to read F = 21.52, p = 0.000; reliability F = 8.04, p = 0.001; complexity F = 2.08, p = 0.128. Table 3 (vs no-reliability experiment, df = 3): complexity F = 3.43, p = 0.017; pleasant F = 19, p = 0.000; easy to read F = 40.54, p = 0.000.  
-**Evidence:** [page-012](../raw/maceachren1998reliability.md#page-012) (passage); [page-013](../raw/maceachren1998reliability.md#page-013) (passage)
+**Evidence:** [PDF p. 12](../raw/maceachren1998reliability.md#p012-b003) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b005) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b006) (passage); [PDF p. 12](../raw/maceachren1998reliability.md#p012-b008) (passage); [PDF p. 13](../raw/maceachren1998reliability.md#p013-b003) (passage)
 <a id="claim-maceachren-no-reliability-easier"></a>
 
 ### maceachren-no-reliability-easier
@@ -90,7 +90,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `empirical_finding`  
 **Claim:** Maps without reliability representation were rated significantly easier to read than maps with it, and ratings of pleasantness were lower for maps depicting reliability, largely because of the integral-color maps.  
 **Quantitative detail:** Table 3: easy to read F = 40.54, p = 0.000; pleasant F = 19, p = 0.000 (between subjects).  
-**Evidence:** [page-012](../raw/maceachren1998reliability.md#page-012) (passage); [page-013](../raw/maceachren1998reliability.md#page-013) (passage)
+**Evidence:** [PDF p. 12](../raw/maceachren1998reliability.md#p012-b008) (passage); [PDF p. 13](../raw/maceachren1998reliability.md#p013-b004) (passage)
 <a id="claim-maceachren-texture-overlay-interpretation"></a>
 
 ### maceachren-texture-overlay-interpretation
@@ -98,7 +98,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 **Type:** `author_interpretation`  
 **Claim:** The authors conclude that the coincident separable texture overlay is particularly successful because death rates and reliability can be interpreted independently, that like adjacent display it can be disregarded when noticing clusters, and that it is more effective than adjacent display in prompting readers to recognize maps or areas to treat with caution; they suggest adjacent maps were rated more reliable because reliability is harder to ignore on the same map. For exploratory atlas use they recommend separable representation, and integral representation if presentation uses were paramount. The 'more effective than adjacent' statement is not backed by a direct accuracy test: on the reliability-locating tasks map pairs were the most accurate.  
 **Quantitative detail:** Not applicable.  
-**Evidence:** [page-012](../raw/maceachren1998reliability.md#page-012) (passage); [page-013](../raw/maceachren1998reliability.md#page-013) (passage)
+**Evidence:** [PDF p. 12](../raw/maceachren1998reliability.md#p012-b005) (passage); [PDF p. 13](../raw/maceachren1998reliability.md#p013-b006) (passage); [PDF p. 13](../raw/maceachren1998reliability.md#p013-b007) (passage)
 
 
 ## Conclusions
@@ -109,7 +109,7 @@ topics: ["juxtaposition versus superposition", "separate versus combined display
 
 - The authors note that poor performance on choosing the more clustered region (near chance) may reflect the task (arbitrary region bounds) or the clustering measure rather than readers' abilities, and that robustness of the texture overlay in electronic maps remains to be investigated. **Provenance:** `authors`. **Evidence:** [page-011](../raw/maceachren1998reliability.md#page-011) (passage); [page-014](../raw/maceachren1998reliability.md#page-014) (passage)
 - Reliability was a binary category (CV threshold 20%), not a continuous uncertainty measure; the adjacent reliability map was smaller than the data map, which the authors link to the map-pair drop at quarter-page size; no response times were recorded; the adjacent-vs-overlay contrasts on the reliability tasks are omnibus chi-squared tests across three methods. The preference result is a tie between map pairs and texture overlay, both above integral color, not a preference for adjacent maps. **Provenance:** `wiki_scope_note`. **Evidence:** [page-007](../raw/maceachren1998reliability.md#page-007) (passage); [page-008](../raw/maceachren1998reliability.md#page-008) (passage); [page-011](../raw/maceachren1998reliability.md#page-011) (passage); [page-013](../raw/maceachren1998reliability.md#page-013) (passage)
-- The archived PDF is a scan of the printed journal pages (journal pp. 1547-1561 = PDF pages 1-15) with no text layer, so the raw extraction is empty and only page anchors can be cited. All claims in this record were checked against rendered page images; quoted wording and statistics are transcriptions. The issue number and DOI are not printed on the scanned pages. **Provenance:** `source_quality_note`. **Evidence:** [page-001](../raw/maceachren1998reliability.md#page-001) (passage); [page-015](../raw/maceachren1998reliability.md#page-015) (passage)
+- The archived PDF is a scan of the printed journal pages (journal pp. 1547-1561 = PDF pages 1-15) with no text layer. The raw text comes from a transcript that was proofread against every page image (16 Dec 2026), so claims cite exact passages. The issue number and DOI are not printed on the scanned pages. **Provenance:** `source_quality_note`. **Evidence:** [page-001](../raw/maceachren1998reliability.md#page-001) (passage); [page-015](../raw/maceachren1998reliability.md#page-015) (passage)
 
 ## Citation discipline
 

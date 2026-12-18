@@ -2,7 +2,7 @@
 id: "README"
 title: "README.md"
 source_file: "The Art of Uncertain Topoplots/papers/README.md"
-source_sha256: "0fc7f92d6a9e0546446f66509925b38ecaecbbe31fec9ee29007540190e5f42b"
+source_sha256: "8f3e849d3aae6eb54b6bb707572e07d98ea4a085921ab753f7f5101035d6f423"
 extraction_format: 1
 ---
 
@@ -449,3 +449,47 @@ extraction_format: 1
 <a id="line-0110"></a>
 
 `L0110` | [ehlschlaeger1997visualizing](ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |
+
+<a id="line-0111"></a>
+
+`L0111` 
+
+<a id="line-0112"></a>
+
+`L0112` ## Missing papers found online (17 December 2026)
+
+<a id="line-0113"></a>
+
+`L0113` 
+
+<a id="line-0114"></a>
+
+`L0114` Cited in the manuscript, but not in this folder before.
+
+<a id="line-0115"></a>
+
+`L0115` 
+
+<a id="line-0116"></a>
+
+`L0116` | File | Source |
+
+<a id="line-0117"></a>
+
+`L0117` | --- | --- |
+
+<a id="line-0118"></a>
+
+`L0118` | [delorme2004eeglab](delorme2004eeglab.pdf) | <https://sccn.ucsd.edu/eeglab/download/eeglab_jnm03.pdf> (authors' version with the journal's volume and page numbers in the header) |
+
+<a id="line-0119"></a>
+
+`L0119` | [leiner2019too](leiner2019too.pdf) | <https://ojs.ub.uni-konstanz.de/srm/article/download/7403/6815> |
+
+<a id="line-0120"></a>
+
+`L0120` | [kovesi2015good](kovesi2015good.pdf) | <https://arxiv.org/pdf/1509.03700> |
+
+<a id="line-0121"></a>
+
+`L0121` | [kay2024tidybayes](kay2024tidybayes.pdf) | <https://cran.r-project.org/web/packages/tidybayes/tidybayes.pdf> (reference manual, version 3.0.7, the cited version) |

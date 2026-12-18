@@ -108,3 +108,14 @@ outcomes"), is a textbook and is kept only locally, not in this repository.
 | File | Source |
 | --- | --- |
 | [ehlschlaeger1997visualizing](ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |
+
+## Missing papers found online (17 December 2026)
+
+Cited in the manuscript, but not in this folder before.
+
+| File | Source |
+| --- | --- |
+| [delorme2004eeglab](delorme2004eeglab.pdf) | <https://sccn.ucsd.edu/eeglab/download/eeglab_jnm03.pdf> (authors' version with the journal's volume and page numbers in the header) |
+| [leiner2019too](leiner2019too.pdf) | <https://ojs.ub.uni-konstanz.de/srm/article/download/7403/6815> |
+| [kovesi2015good](kovesi2015good.pdf) | <https://arxiv.org/pdf/1509.03700> |
+| [kay2024tidybayes](kay2024tidybayes.pdf) | <https://cran.r-project.org/web/packages/tidybayes/tidybayes.pdf> (reference manual, version 3.0.7, the cited version) |

@@ -30,21 +30,21 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 ## Evidence-linked findings
 
 - The abstract reports that the static composite and the animation were both found helpful, while the reliability-only map and interactive toggling were not found as efficient or effective as the combination methods. ([source passage](../raw/evans1997dynamic.md#p001-b008))
-- In segments 2-5 subjects could interactively access the land-use map, the '95% reliable' map and one combined display (flickering or static) for any time and in any order; results from 66 subjects were analyzed. ([source passage](../raw/evans1997dynamic.md#p005-b002))
+- In segments 2-5 subjects could interactively access the land-use map, the '95% reliable' map and one combined display (flickering or static) for any time and in any order; results from 66 subjects were analyzed. ([source passage](../raw/evans1997dynamic.md#p005-b003))
 - Toggling was not designed into the data capture and cannot be compared on an equal basis with flickering and static; flickering and static did not differ significantly in viewing times or proportion correct. ([source passage](../raw/evans1997dynamic.md#p008-b011))
-- About half the subjects toggled at least once; it is not clear whether toggling is helpful, and togglers had a higher accuracy rate. ([source passage](../raw/evans1997dynamic.md#p010-b013))
+- About half the subjects toggled at least once; it is not clear whether toggling is helpful, and togglers had a higher accuracy rate. ([source passage](../raw/evans1997dynamic.md#p010-b008))
 
 ## Passage map
 
 - **Abstract and introduction** — Reliability metadata in digital maps and the study questions. Journal p. 409. ([raw](../raw/evans1997dynamic.md#p001-b008))
-- **Study questions and methodology** — Four depiction versions named in the research questions; rationale for land-use/land-cover rasters. Journal p. 410. ([raw](../raw/evans1997dynamic.md#p002-b043))
+- **Study questions and methodology** — Four depiction versions named in the research questions; rationale for land-use/land-cover rasters. Journal p. 410. ([raw](../raw/evans1997dynamic.md#p002-b005))
 - **Maps, animation and subjects** — Static bivariate composite, two-frame flickering loop at 4 fps, '95% reliable' map construction, Director/Lingo environment, novice/expert recruitment. Journal p. 411. ([raw](../raw/evans1997dynamic.md#p003-b001))
-- **Experimental design and procedure** — Six segments, groups A and B alternating flickering and static (Figure 3), Figure 2 subgroup counts, tutorial and button interface. Journal p. 413. ([raw](../raw/evans1997dynamic.md#p005-b002))
+- **Experimental design and procedure** — Six segments, groups A and B alternating flickering and static (Figure 3), Figure 2 subgroup counts, tutorial and button interface. Journal p. 413. ([raw](../raw/evans1997dynamic.md#p005-b006))
 - **Comprehension and viewing-time results** — Figure 5 summary table, proportion of time each map was viewed, correct-answer rates for questions 3-5. Journal pp. 414-415. ([raw](../raw/evans1997dynamic.md#p007-b016))
 - **Opinions and flickering versus static** — Helpfulness ratings, comparisons of viewing time, accuracy and preference for flickering vs static. Journal p. 416. ([raw](../raw/evans1997dynamic.md#p008-b011))
-- **95% reliable map and toggling** — Viewing of the '95% reliable' map, Figure 13, unplanned toggling episodes (Figure 14). Journal pp. 417-418. ([raw](../raw/evans1997dynamic.md#p009-b015))
-- **Novices versus experts** — Viewing times, accuracy, reliability ratings and opinions by expertise (Figures 15-17). Journal pp. 418-420. ([raw](../raw/evans1997dynamic.md#p010-b013))
-- **Broader implications and discussion** — Whether flickering is offensive, comparison with Monmonier and Gluck's blinking, suggested improvements. Journal pp. 420-421. ([raw](../raw/evans1997dynamic.md#p012-b005))
+- **95% reliable map and toggling** — Viewing of the '95% reliable' map, Figure 13, unplanned toggling episodes (Figure 14). Journal pp. 417-418. ([raw](../raw/evans1997dynamic.md#p009-b009))
+- **Novices versus experts** — Viewing times, accuracy, reliability ratings and opinions by expertise (Figures 15-17). Journal pp. 418-420. ([raw](../raw/evans1997dynamic.md#p010-b009))
+- **Broader implications and discussion** — Whether flickering is offensive, comparison with Monmonier and Gluck's blinking, suggested improvements. Journal pp. 420-421. ([raw](../raw/evans1997dynamic.md#p012-b008))
 
 ## Related papers
 

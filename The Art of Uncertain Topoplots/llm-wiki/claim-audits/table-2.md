@@ -24,21 +24,21 @@
 
 **Typst:** `@wainer1980colormaps`  **DOI:** https://doi.org/10.1080/00031305.1980.10483006
 
-**Project evidence:** [record](../evidence/wainer1980colormaps.md) · [index](../index/wainer1980colormaps.md) · [participants and design](../raw/wainer1980colormaps.md#p009-b004) · [stimuli and procedure](../raw/wainer1980colormaps.md#p010-b001) · [Experiment 1 results](../raw/wainer1980colormaps.md#p011-b001).
+**Project evidence:** [record](../evidence/wainer1980colormaps.md) · [index](../index/wainer1980colormaps.md) · [participants and design](../raw/wainer1980colormaps.md#p009-b002) · [stimuli and procedure](../raw/wainer1980colormaps.md#p010-b001) · [Experiment 1 results](../raw/wainer1980colormaps.md#p011-b001).
 
 - **Field:** Geospatial mapping. **Evidence:** Participants read color maps of the same geographic area and identified the degree of two variables at specified locations. **Exact locator:** PDF pp. 9–10, Experiment 1 methods. **Status:** Direct.
 - **Data:** R — U.S. Census maps. **Evidence:** The maps were supplied by the Census and were identical to those it used; nine variable pairs were shown with letter names during the experiment. **Exact locator:** [PDF p. 10](../raw/wainer1980colormaps.md#p010-b001). **Status:** Direct.
-- **Visualizations:** Univariate color-map pairs and bivariate two-variable color maps. **Evidence:** Every participant completed both map-type conditions. **Exact locator:** [PDF p. 9](../raw/wainer1980colormaps.md#p009-b004). **Status:** Direct.
+- **Visualizations:** Univariate color-map pairs and bivariate two-variable color maps. **Evidence:** Every participant completed both map-type conditions. **Exact locator:** [PDF p. 9](../raw/wainer1980colormaps.md#p009-b002). **Status:** Direct.
 - **Types:** PT. **Evidence:** The task required elementary reading of two variable degrees at specified map locations; PT is the project classification. **Exact locator:** PDF pp. 9–10, Experiment 1 methods. **Status:** Interpretive.
-- **Participants:** N = 16 graduate psychology students. **Evidence:** The source states this directly. The 18 mentioned in the procedure is the number of responses per trial, not the participant count. **Exact locator:** [PDF p. 9](../raw/wainer1980colormaps.md#p009-b004); [PDF p. 10](../raw/wainer1980colormaps.md#p010-b001). **Status:** Direct.
+- **Participants:** N = 16 graduate psychology students. **Evidence:** The source states this directly. The 18 mentioned in the procedure is the number of responses per trial, not the participant count. **Exact locator:** [PDF p. 9](../raw/wainer1980colormaps.md#p009-b002); [PDF p. 10](../raw/wainer1980colormaps.md#p010-b001). **Status:** Direct.
 - **Measures:** Error rate and response time. **Evidence:** The analysis used transformed time and error outcomes. **Exact locator:** [PDF p. 11](../raw/wainer1980colormaps.md#p011-b001). **Status:** Direct.
-- **Result:** Error rates differed most strongly by map type (bivariate = .24; univariate = .08). Bivariate maps were answered slightly more quickly but produced substantially more errors. **Exact locator:** [PDF p. 11](../raw/wainer1980colormaps.md#p011-b001). **Status:** Direct, author-reported Experiment 1 result.
+- **Result:** Error rates differed most strongly by map type (bivariate = .24; univariate = .08; these are means of arcsine-transformed values, the raw rates are 8.6% and 3.0%). Bivariate maps were answered slightly more quickly but produced substantially more errors. **Exact locator:** [PDF p. 11](../raw/wainer1980colormaps.md#p011-b001). **Status:** Direct, author-reported Experiment 1 result.
 
 ## 2. Sanyal et al. (2009) — A user study to compare four uncertainty visualization methods for 1D and 2D datasets
 
 **Typst:** `@sanyal2009user`  **DOI:** https://doi.org/10.1109/TVCG.2009.114
 
-**Project evidence:** [record](../evidence/sanyal2009user.md) · [index](../index/sanyal2009user.md) · [raw abstract](../raw/sanyal2009user.md#p001-b003). **Source caveat:** the archived PDF's font map is broken; verify detailed methods and results in the rendered PDF.
+**Project evidence:** [record](../evidence/sanyal2009user.md) · [index](../index/sanyal2009user.md) · [raw abstract](../raw/sanyal2009user.md#p001-b004). The raw text comes from a proofread transcript, because the font map of the PDF is broken.
 
 - **Field:** General; 1D and 2D data. **Evidence:** The abstract explicitly describes one-dimensional and two-dimensional datasets, with no application domain required. **Exact locator:** P1, Abstract. **Status:** Direct.
 - **Data:** S — generated. **Evidence:** The paper states the datasets were generated to include systematic and random uncertainty. **Exact locator:** P1, Abstract. **Status:** Direct.

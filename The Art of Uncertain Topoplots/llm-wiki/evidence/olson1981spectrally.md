@@ -31,7 +31,7 @@ topics: ["bivariate color", "integrated versus separate views", "map reading", "
 | Conditions | Nine- and sixteen-color composite schemes; separate versus composite maps; different map subjects and participant groups; and explanatory notes versus no notes. |
 | Measurements | Color arrangements and preferences, absolute error in correlation judgments, above-guessing performance, substantive statements extracted, and semantic-differential attitude ratings. |
 | Analysis | Descriptive comparisons and significance tests, including a standardized comparison of correlation errors and tests against chance or neutral ratings. |
-| Evidence | [PDF p. 7](../raw/olson1981spectrally.md#p007-b002) (passage); [PDF p. 10](../raw/olson1981spectrally.md#p010-b005) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b003) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b004) (passage) |
+| Evidence | [PDF p. 7](../raw/olson1981spectrally.md#p007-b002) (passage); [PDF p. 9](../raw/olson1981spectrally.md#p009-b005) (passage); [PDF p. 10](../raw/olson1981spectrally.md#p010-b007) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b003) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b008) (passage) |
 
 ## Claim-level evidence
 
@@ -50,7 +50,7 @@ topics: ["bivariate color", "integrated versus separate views", "map reading", "
 **Type:** `empirical_finding`  
 **Claim:** Composite maps produced greater spatial-correlation judgment error overall and fewer above-guessing responses than separate maps, although participants who successfully interpreted the composite map could perform competitively.  
 **Quantitative detail:** Mean error 9 percentage points higher for composite maps (Z=6.10, p<.001); above guessing: 58% composite versus 86% separate; among successful composite readers, 58% did better with the composite, not significantly different from 50% at .05.  
-**Evidence:** [PDF p. 10](../raw/olson1981spectrally.md#p010-b005) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage)
+**Evidence:** [PDF p. 10](../raw/olson1981spectrally.md#p010-b009) (passage); [PDF p. 10](../raw/olson1981spectrally.md#p010-b010) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage)
 <a id="claim-olson-information-attitude"></a>
 
 ### olson-information-attitude
@@ -75,8 +75,8 @@ topics: ["bivariate color", "integrated versus separate views", "map reading", "
 
 ## Limitations
 
-- Composite maps impose an initial color-order and interpretation hurdle, and the historical map designs, populations, and tasks limit transfer to contemporary interactive or uncertainty displays. **Provenance:** `wiki_scope_note`. **Evidence:** [PDF p. 9](../raw/olson1981spectrally.md#p009-b002) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage)
-- The stated overall sample of 466 conflicts with the detailed experiment counts, which sum to 465 (27 + 295 + 143). **Provenance:** `source_quality_note`. **Evidence:** [PDF p. 7](../raw/olson1981spectrally.md#p007-b002) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b003) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b004) (passage)
+- Composite maps impose an initial color-order and interpretation hurdle, and the historical map designs, populations, and tasks limit transfer to contemporary interactive or uncertainty displays. **Provenance:** `wiki_scope_note`. **Evidence:** [PDF p. 9](../raw/olson1981spectrally.md#p009-b003) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage)
+- The stated overall sample of 466 conflicts with the detailed experiment counts, which sum to 465 (27 + 295 + 143). **Provenance:** `source_quality_note`. **Evidence:** [PDF p. 7](../raw/olson1981spectrally.md#p007-b002) (passage); [PDF p. 12](../raw/olson1981spectrally.md#p012-b005) (passage); [PDF p. 13](../raw/olson1981spectrally.md#p013-b003) (passage)
 
 ## Citation discipline
 

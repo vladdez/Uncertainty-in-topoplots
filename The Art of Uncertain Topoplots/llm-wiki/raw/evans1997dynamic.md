@@ -8,7 +8,7 @@ extraction_format: 1
 
 # evans1997dynamic — extracted text
 
-> Machine-extracted from the archived PDF. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
+> Text of 10 of 14 pages from the proofread transcript `transcripts/evans1997dynamic.md`, because the PDF has no usable text layer. Quotation marks are straight and line-end hyphens are resolved; text in square brackets describes images. Page and passage anchors are stable for this exact source hash. Check the PDF when layout, equations, tables, or OCR matter.
 
 <a id="page-001"></a>
 
@@ -121,236 +121,62 @@ analysis. The problems created by less than perfect
 <a id="p002-b001"></a>
 
 <!-- p002-b001 -->
-410                                      B. J. Evans
+410 B. J. Evans
 
 <a id="p002-b002"></a>
 
 <!-- p002-b002 -->
-in cartography. When a GIS incorporates infor-         l Is graphically depicted reliability information
-                                                          equally useful (in map reading and decision
-mation from numerous maps, it also incorporates           making) for novices and experts?
+in cartography. When a GIS incorporates information from numerous maps, it also incorporates the hidden uncertainty within those maps. The uncertainty is compounded within the subsequent GIS product, as data layers are merged.
 
 <a id="p002-b003"></a>
 
 <!-- p002-b003 -->
-the hidden uncertainty within those maps. The
+To highlight potentially hidden reliability problems in GIS, the U.S. Spatial Data Transfer Standard (SDTS) (NIST, 1992), calls for the inclusion of data quality reports within digital geographic databases (Moellering, 1988) when these databases are transferred between persons other than the map producer. Whereas quality assessments may be contained with the actual data, the most that is required to be transferred with the data is a reference to the quality reports, and how to obtain them. Yet in daily use, electronic maps are soon separated from the accompanying verbal or statistical quality information (van der Wel, Hootsman, and Ormeling, 1994).
 
 <a id="p002-b004"></a>
 
 <!-- p002-b004 -->
-uncertainty is compounded within the subsequent
+In an attempt to prevent the separation of mapped data and reliability information (and to make that reliability information more useful) the National Center for Geographic Information and Analysis (NCGIA) issued an initiative, in 1991, on the "Visualization of Data Quality" (Beard, Buttenfield, and Clapham, 1991). This initiative was an appeal to develop methods for graphically incorporating reliability information directly into cartographic materials used in GIS-facilitated decision-making, as well as to create linkages between spatial data quality components and visualization methods (Goodchild, Buttenfield, and Wood, 1994a). Numerous cartographers and others responded to the NCGIA concern by suggesting methods for depicting the reliability of point, line, and area data (MacEachren, 1992; MacEachren and others, 1993; Beard and Mackaness, 1993; McGranahan, 1993; Goodchild, Chih-Chang, and Leung, 1994b).
 
 <a id="p002-b005"></a>
 
 <!-- p002-b005 -->
-GIS product, as data layers are merged.                Defining reliability
+A practical issue, however, had yet to be dealt with substantively: would the map user be able, and/or willing, to apply the graphically depicted reliability information provided? The goal of my research was to answer this question, as well as several specific sub-questions:
 
 <a id="p002-b006"></a>
 
 <!-- p002-b006 -->
-To highlight potentially hidden reliability pro-       Data reliability can be defined as the level of con-
+• Will map users access and comprehend reliability information in graphic form when it is provided?
 
 <a id="p002-b007"></a>
 
 <!-- p002-b007 -->
-blems in GIS, the U.S. Spatial Data Transfer           fidence one has that the data are correct. Numerous
+• Which of four versions of graphically depicted reliability information will the map user prefer?: "flickering" of the mapped data and a subset of highly reliable information, a "static" composite of the mapped data and the high reliability information, a map depicting only "95% reliable" information, or an interactive toggling between the mapped data and highly reliable information.
 
 <a id="p002-b008"></a>
 
 <!-- p002-b008 -->
-Standard (SDTS) (NIST, 1992), calls for the in-        characteristics of the data together affect the re-
-clusion of data quality reports within digital geo-
-                                                       liability of the data. The cartographic literature is
+• Is graphically depicted reliability information equally useful (in map reading and decision making) for novices and experts?
 
 <a id="p002-b009"></a>
 
 <!-- p002-b009 -->
-graphic databases (Moellering, 1988) when these        replete with discussions about data “error’‘-the
+Defining reliability
 
 <a id="p002-b010"></a>
 
 <!-- p002-b010 -->
-databases are transferred between persons other        difference between the observed or determined value
+Data reliability can be defined as the level of confidence one has that the data are correct. Numerous characteristics of the data together affect the reliability of the data. The cartographic literature is replete with discussions about data "error"—the difference between the observed or determined value and the "true" value—(see Buttenfield, 1993; Buttenfield and Beard, 1994), "quality"—"An essential or distinguishing characteristic necessary for cartographic data to be fit for use" (NIST, 1992)—(see NIST, 1992; Buttenfield, 1993), "accuracy"—the freedom from error, or deviation from a model within acceptable limits including positional accuracy, attribute accuracy, and temporal accuracy (also referred to as "currency")—(see Buttenfield, 1993; Moellering, 1988; NIST, 1992; Beard and Mackaness, 1993; MacEachren and others, 1993), "precision"—the exactness with which a measurement or classification is made—(see MacEachren, 1992), "lineage"—the level of history of the data or metadata—(see NIST, 1992; Buttenfield, 1993; Beard and Mackaness, 1993), "logical consistency"—the fidelity of relationships between points, lines, and areas—(see NIST, 1992; Beard and Mackaness, 1993; Buttenfield, 1993), "completeness" (see Beard and Mackaness, 1993; MacEachren, 1992; Buttenfield, 1993), "resolution"—the fineness of detail that can be distinguished—(see NIST, 1992; Buttenfield, 1993), and "uncertainty"—the potential variance from the "truth" or the condition of being variable or questionable—(see MacEachren, 1992). Each of the aforementioned aspects of data: method of collection, resolution of collection points, classification, etc., affect the confidence we have in mapped data.
 
 <a id="p002-b011"></a>
 
 <!-- p002-b011 -->
-than the map producer. Whereas quality assess-         and the “true” value-(see Buttenfield, 1993;
+METHODOLOGY
 
 <a id="p002-b012"></a>
 
 <!-- p002-b012 -->
-ments may be contained with the actual data, the       Buttenfield and Beard, 1994), “quality”-“An
-
-<a id="p002-b013"></a>
-
-<!-- p002-b013 -->
-most that is required to be transferred with the data  essential or distinguishing characteristic necessary
-
-<a id="p002-b014"></a>
-
-<!-- p002-b014 -->
-is a reference to the quality reports, and how to      for cartographic data to be fit for use” (NIST,
-
-<a id="p002-b015"></a>
-
-<!-- p002-b015 -->
-obtain them. Yet in daily use, electronic maps are     1992)-(see NIST, 1992; Buttenfield, 1993),
-
-<a id="p002-b016"></a>
-
-<!-- p002-b016 -->
-soon separated from the accompanying verbal or         “accuracy’‘-the       freedom from error, or
-
-<a id="p002-b017"></a>
-
-<!-- p002-b017 -->
-statistical quality information (van der Wel,          deviation from a model within acceptable limits
-
-<a id="p002-b018"></a>
-
-<!-- p002-b018 -->
-Hootsman, and Ormeling, 1994).                         including positional accuracy, attribute accuracy,
-
-<a id="p002-b019"></a>
-
-<!-- p002-b019 -->
-In an attempt to prevent the separation of             and temporal accuracy (also referred to as
-
-<a id="p002-b020"></a>
-
-<!-- p002-b020 -->
-mapped data and reliability information (and to        “currency”)-(see Buttenfield, 1993; Moellering,
-
-<a id="p002-b021"></a>
-
-<!-- p002-b021 -->
-make that reliability information more useful) the     1988; NIST, 1992; Beard and Mackaness, 1993;
-
-<a id="p002-b022"></a>
-
-<!-- p002-b022 -->
-National Center for Geographic Information and         MacEachren and others, 1993), “precision’‘-the
-
-<a id="p002-b023"></a>
-
-<!-- p002-b023 -->
-Analysis (NCGIA) issued an initiative, in 1991, on     exactness with which a measurement or classification
-
-<a id="p002-b024"></a>
-
-<!-- p002-b024 -->
-is made-(see MacEachren, 1992), “lineage’‘-the
-
-<a id="p002-b025"></a>
-
-<!-- p002-b025 -->
-the “Visualization of Data Quality” (Beard,            level of history of the data or metadata-(see
-
-<a id="p002-b026"></a>
-
-<!-- p002-b026 -->
-Buttenfield, and Clapham, 1991). This initiative was   NIST, 1992; Buttenfield, 1993; Beard and
-
-<a id="p002-b027"></a>
-
-<!-- p002-b027 -->
-an appeal to develop methods for graphically incor-    Mackaness, 1993), “logical consistency”-the
-
-<a id="p002-b028"></a>
-
-<!-- p002-b028 -->
-porating reliability information directly into carto-  fidelity of relationships between points, lines, and
-
-<a id="p002-b029"></a>
-
-<!-- p002-b029 -->
-graphic materials used in GIS-facilitated decision-    areas-(see NIST, 1992; Beard and Mackaness,
-
-<a id="p002-b030"></a>
-
-<!-- p002-b030 -->
-making, as well as to create linkages between          1993; Buttenfield, 1993) “completeness” (see Beard
-
-<a id="p002-b031"></a>
-
-<!-- p002-b031 -->
-spatial data quality components and visualization      and Mackaness, 1993; MacEachren, 1992;
-
-<a id="p002-b032"></a>
-
-<!-- p002-b032 -->
-methods (Goodchild, Buttenfield, and Wood,             Buttenfield, 1993), “resolution’‘-the fineness of
-
-<a id="p002-b033"></a>
-
-<!-- p002-b033 -->
-1994a). Numerous cartographers           and others    detail that can be distinguished-(see NIST, 1992;
-
-<a id="p002-b034"></a>
-
-<!-- p002-b034 -->
-responded to the NCGIA concern by suggesting           Buttenfield, 1993), and “uncertainty”-the potential
-
-<a id="p002-b035"></a>
-
-<!-- p002-b035 -->
-methods for depicting the reliability of point, line,  variance from the “truth” or the condition of being
-
-<a id="p002-b036"></a>
-
-<!-- p002-b036 -->
-and area data (MacEachren, 1992; MacEachren            variable or questionable-(see MacEachren, 1992).
-
-<a id="p002-b037"></a>
-
-<!-- p002-b037 -->
-and others, 1993; Beard and Mackaness, 1993;           Each of the aforementioned aspects of data:
-
-<a id="p002-b038"></a>
-
-<!-- p002-b038 -->
-McGranahan, 1993; Goodchild, Chih-Chang, and           method of collection, resolution of collection
-
-<a id="p002-b039"></a>
-
-<!-- p002-b039 -->
-Leung, 1994b).                                         points, classification, etc., affect the confidence we
-
-<a id="p002-b040"></a>
-
-<!-- p002-b040 -->
-A practical issue, however, had yet to be dealt        have in mapped data.
-
-<a id="p002-b041"></a>
-
-<!-- p002-b041 -->
-with substantively: would the map user be able,
-
-<a id="p002-b042"></a>
-
-<!-- p002-b042 -->
-and/or willing, to apply the graphically depicted re-                         METHODOLOGY
-
-<a id="p002-b043"></a>
-
-<!-- p002-b043 -->
-liability information provided? The goal of my            Reliability of cartographic products is particu-
-                                                       larly important in disciplines such as resource man-
-research was to answer this question, as well as       agement and environmental planning. The
-                                                       potentially long-lasting and financially devastating
-several specific sub-questions:                        effects of decisions based on land use/land cover
-                                                       data, combined with the restrictions on aspects of
-Will map users access and comprehend reliability       reliability that can change with raster based satellite
-information in graphic form when it is provided?       imagery, make land use/land cover maps derived
-Which of four versions of graphically depicted re-     from satellite imagery suitable for a study of map-
-liability information will the map user prefer?:       user access and use of graphically depicted re-
-“flickering” of the mapped data and a subset of        liability information. A land use/land cover based
-highly reliable information, a “static” composite      study is made feasible and timely when we consider
-of the mapped data and the high reliability infor-     two additional factors. First, reliability estimates
-mation, a map depicting only “95% reliable” in-        can be statistically calculated for raster format data
-formation, or an interactive toggling between the      derived from satellite imagery (a common source of
-mapped data and highly reliable information.
+Reliability of cartographic products is particularly important in disciplines such as resource management and environmental planning. The potentially long-lasting and financially devastating effects of decisions based on land use/land cover data, combined with the restrictions on aspects of reliability that can change with raster based satellite imagery, make land use/land cover maps derived from satellite imagery suitable for a study of map-user access and use of graphically depicted reliability information. A land use/land cover based study is made feasible and timely when we consider two additional factors. First, reliability estimates can be statistically calculated for raster format data derived from satellite imagery (a common source of
 
 <a id="page-003"></a>
 
@@ -454,30 +280,37 @@ Subjects were chosen who fulfilled the dichoto-
 <a id="p004-b001"></a>
 
 <!-- p004-b001 -->
-9. J.      “Static” Combination
+412 B. J. Evans
 
 <a id="p004-b002"></a>
 
 <!-- p004-b002 -->
-Map Type
+[Figure 1: a matrix of 13 square maps. The maps are printed almost black in this scan, so their content cannot be seen. Labels:]
 
 <a id="p004-b003"></a>
 
 <!-- p004-b003 -->
-95% Reliable
+Map Type: Landuse; 95% Reliable; "Static" Combination
 
 <a id="p004-b004"></a>
 
 <!-- p004-b004 -->
-For segments 2 - 5, half the subjects were provided
-                                     with “Static,” while the other half were provided
-                                     with a “Flickering” of “Landuse” and “Static.”
+Segments: 5; 4; 3; 2; 1 & 6
 
 <a id="p004-b005"></a>
 
 <!-- p004-b005 -->
-Figure I. Matrix shows all maps produced for this study by type and by test segments in which map
-                                               was used. Segments are described below.
+[Segments 5, 4, 3 and 2 each have three maps, one per map type. The row for segments 1 & 6 has only the Landuse map; next to it is this note:]
+
+<a id="p004-b006"></a>
+
+<!-- p004-b006 -->
+For segments 2 - 5, half the subjects were provided with "Static," while the other half were provided with a "Flickering" of "Landuse" and "Static."
+
+<a id="p004-b007"></a>
+
+<!-- p004-b007 -->
+Figure 1. Matrix shows all maps produced for this study by type and by test segments in which map was used. Segments are described below.
 
 <a id="page-005"></a>
 
@@ -486,104 +319,92 @@ Figure I. Matrix shows all maps produced for this study by type and by test segm
 <a id="p005-b001"></a>
 
 <!-- p005-b001 -->
-Dynamic display of spatial data-reliability                                      413
+Dynamic display of spatial data-reliability 413
 
 <a id="p005-b002"></a>
 
 <!-- p005-b002 -->
-they had not taken cartography or map related                  Combination ‘Qpe               Type of
-courses, and were computer literate. Experts are                                             Question
-defined as professionals and students experienced in            ‘Flickering” Static”
-basing decisions on mapped data. Of the experts,                             I               Gmfidence
-all were trained in map interpretation, all but two
-of the experts chosen had taken or taught remote               AQuestjon2:    QWstion3
-sensing and/or GIS, and all but one, a landscape
-architect, had been trained in cartography. In total,           e QueBtion4;      Qumticns   Pqortion
-results from 66 subjects were analyzed (see Fig. 2).                          I
-                                                               :              I
-   The study was divided into six modules, or seg-                 B _~;_;_
-ments. Two of the segments provided the subject                               _!T%           1_ -9_**_Ce_
-with a single “land use” map. For the remaining
-four segments the subjects were provided with the                             , Question4    Pqortion
-“land use” map, a “95% reliable” map, and one of
-two methods of combining data and reliability in-              Figure 3. Group/combination  type matrix. Subjects m
-formation: “flickering” or “static”. During these
-four segments, the subject could interactively access          groups A and B each view segments two through five.
-any of the maps for any amount of time and in any
-order.                                                         However, each group sees alternate combination type for
+they had not taken cartography or map related courses, and were computer literate. Experts are defined as professionals and students experienced in basing decisions on mapped data. Of the experts, all were trained in map interpretation, all but two of the experts chosen had taken or taught remote sensing and/or GIS, and all but one, a landscape architect, had been trained in cartography. In total, results from 66 subjects were analyzed (see Fig. 2).
 
 <a id="p005-b003"></a>
 
 <!-- p005-b003 -->
-Subjects were asked to perform decision tasks                              each segment.
-that tested for both confidence in land use infor-
-mation and ability to judge proportions of the land               During a tutorial the subject, seated at a compu-
-use data that were reliable. Meanwhile, subjects               ter terminal, was initially given an explanation of
-tested both of the methods of combining data and               what could be expected, and how to access the
-reliability information, “flickering” and “static”. As         maps by clicking on interactive “buttons”. The
-only one method of combined data and reliability               tutorial also defined and gave examples of the
-information could be presented at any one time,                different kinds of maps used in the study. A sample
-each group was provided with “flickering” for one              test module gave the subject the opportunity to ac-
-confidence question and one proportion question,               climatize to the test environment.
-and used the “static” version for the alternative of
-each (see Fig. 3).                                             The study
+The study was divided into six modules, or segments. Two of the segments provided the subject with a single "land use" map. For the remaining four segments the subjects were provided with the "land use" map, a "95% reliable" map, and one of two methods of combining data and reliability information: "flickering" or "static". During these four segments, the subject could interactively access any of the maps for any amount of time and in any order.
 
 <a id="p005-b004"></a>
 
 <!-- p005-b004 -->
-The study procedure                                               In the first and sixth study segments, the subjects
-                                                               were asked to rate the reliability of a land use map
-   The evaluation of reliability representation                (see Fig. 4). To simulate the current situation in
-methods was undertaken in the context of a simu-               most electronic mapping, no direct depiction of re-
-lated map use environment. Of the six test seg-                liability was provided for these questions. The goal
-ments, segments one and six were concerned with                of the first question was to obtain the subject’s
-the map user’s definition of map reliability, seg-             baseline rating of elect.ronically derived, raster for-
-ments two and three tested the subjects’ ability to            mat land use/land cover maps. To determine if the
-determine confidence levels for mapped data, and               subjects had changed their personal definitions of
-segments four and five tested the subjects’ ability to         reliability for computer-generated maps (after hav-
-determine proportions of mapped areas which had                ing worked with the reliability depictions provided
-highly reliable data. Each segment provided the                in segments two through five), segment six asked
-subject with the necessary map(s), legend(s), and              the same question using the same map.
-interactive “button(s)” to answer a question related
-to the mapped data and reliability information.                   For segments two through five, the goal was not
-                                                               solely to determine if subjects could obtain the
-                                                               “correct” answer, but equally important to ascer-
-                                                               tain whether the subjects would take the opportu-
-                                                               nity to view the alternative maps, which maps were
-                                                               viewed and for how long (via a hypermedia viewing
-                                                               record), and whether there is a correspondence
-                                                               between the viewing times and patterns. and the
-                                                               answers recorded on the subject’s response forms.
+Subjects were asked to perform decision tasks that tested for both confidence in land use information and ability to judge proportions of the land use data that were reliable. Meanwhile, subjects tested both of the methods of combining data and reliability information, "flickering" and "static". As only one method of combined data and reliability information could be presented at any one time, each group was provided with "flickering" for one confidence question and one proportion question, and used the "static" version for the alternative of each (see Fig. 3).
 
 <a id="p005-b005"></a>
 
 <!-- p005-b005 -->
-GROUP                                                    ANALYSIS AND RESULTS
+The study procedure
 
 <a id="p005-b006"></a>
 
 <!-- p005-b006 -->
-A  B                                       Answers for each of the original study questions
-                                                               were sought through graphical and statistical analy-
-                MALE   17 17                                   sis of the data collected during this study. Data col-
-BxF@lXT                                                        lected included the following: responses to twelve
-                       5  5                                    test questions (six analytical, six opinion) along
-               EEMALE                                          with the record of map access and viewing times
-                                                               recorded in the subject viewing records. Figure 5
-         MALE          5  6                                    gives a brief summary of the initial results to the
-        EEMALE                                                 test questions. (Fig. 4 displays the question asked
-NOVICE
+The evaluation of reliability representation methods was undertaken in the context of a simulated map use environment. Of the six test segments, segments one and six were concerned with the map user's definition of map reliability, segments two and three tested the subjects' ability to determine confidence levels for mapped data, and segments four and five tested the subjects' ability to determine proportions of mapped areas which had highly reliable data. Each segment provided the subject with the necessary map(s), legend(s), and interactive "button(s)" to answer a question related to the mapped data and reliability information.
 
 <a id="p005-b007"></a>
 
 <!-- p005-b007 -->
-6  5
+| | | GROUP A | GROUP B |
+| --- | --- | --- | --- |
+| EXPERT | MALE | 17 | 17 |
+| EXPERT | FEMALE | 5 | 5 |
+| NOVICE | MALE | 5 | 6 |
+| NOVICE | FEMALE | 6 | 5 |
 
 <a id="p005-b008"></a>
 
 <!-- p005-b008 -->
-Figure 2. Subject/subgroup breakdown: numbers         signify
-                number of subjects in each subgroup.
+Figure 2. Subject/subgroup breakdown: numbers signify number of subjects in each subgroup.
+
+<a id="p005-b009"></a>
+
+<!-- p005-b009 -->
+| Group | Combination Type: "Flickering" | Combination Type: "Static" | Type of Question |
+| --- | --- | --- | --- |
+| A | Question 2 | Question 3 | Confidence |
+| A | Question 4 | Question 5 | Proportion |
+| B | Question 3 | Question 2 | Confidence |
+| B | Question 5 | Question 4 | Proportion |
+
+<a id="p005-b010"></a>
+
+<!-- p005-b010 -->
+Figure 3. Group/combination type matrix. Subjects in groups A and B each view segments two through five. However, each group sees alternate combination type for each segment.
+
+<a id="p005-b011"></a>
+
+<!-- p005-b011 -->
+During a tutorial the subject, seated at a computer terminal, was initially given an explanation of what could be expected, and how to access the maps by clicking on interactive "buttons". The tutorial also defined and gave examples of the different kinds of maps used in the study. A sample test module gave the subject the opportunity to acclimatize to the test environment.
+
+<a id="p005-b012"></a>
+
+<!-- p005-b012 -->
+The study
+
+<a id="p005-b013"></a>
+
+<!-- p005-b013 -->
+In the first and sixth study segments, the subjects were asked to rate the reliability of a land use map (see Fig. 4). To simulate the current situation in most electronic mapping, no direct depiction of reliability was provided for these questions. The goal of the first question was to obtain the subject's baseline rating of electronically derived, raster format land use/land cover maps. To determine if the subjects had changed their personal definitions of reliability for computer-generated maps (after having worked with the reliability depictions provided in segments two through five), segment six asked the same question using the same map.
+
+<a id="p005-b014"></a>
+
+<!-- p005-b014 -->
+For segments two through five, the goal was not solely to determine if subjects could obtain the "correct" answer, but equally important to ascertain whether the subjects would take the opportunity to view the alternative maps, which maps were viewed and for how long (via a hypermedia viewing record), and whether there is a correspondence between the viewing times and patterns, and the answers recorded on the subject's response forms.
+
+<a id="p005-b015"></a>
+
+<!-- p005-b015 -->
+ANALYSIS AND RESULTS
+
+<a id="p005-b016"></a>
+
+<!-- p005-b016 -->
+Answers for each of the original study questions were sought through graphical and statistical analysis of the data collected during this study. Data collected included the following: responses to twelve test questions (six analytical, six opinion) along with the record of map access and viewing times recorded in the subject viewing records. Figure 5 gives a brief summary of the initial results to the test questions. (Fig. 4 displays the question asked
 
 <a id="page-006"></a>
 
@@ -592,21 +413,17 @@ Figure 2. Subject/subgroup breakdown: numbers         signify
 <a id="p006-b001"></a>
 
 <!-- p006-b001 -->
-414                    B. J. Evans
+414 B. J. Evans
 
 <a id="p006-b002"></a>
 
 <!-- p006-b002 -->
-Landuse Classes
+[Figure 4: screen with a land use map (scale bar 0, 1, 2 miles), a legend, the question and a button "Done". Text on the screen:]
 
 <a id="p006-b003"></a>
 
 <!-- p006-b003 -->
-Deciduous
-                                                                     Agriculture
-                                                                     Built-up Areas
-                                                                     Water
-                                                                     Disturbed Areas
+Landuse Classes: Deciduous; Agriculture; Built-up Areas; Water; Disturbed Areas
 
 <a id="p006-b004"></a>
 
@@ -621,60 +438,87 @@ Deciduous
 <a id="p006-b006"></a>
 
 <!-- p006-b006 -->
-very reliable                                                                      very unreliable
+very reliable 1 2 3 4 5 6 7 very unreliable
 
 <a id="p006-b007"></a>
 
 <!-- p006-b007 -->
-1              2  4                                                         6      7
+Figure 4. Screen seen for questions one and six.
 
 <a id="p006-b008"></a>
 
 <!-- p006-b008 -->
-Figure 4. Screen seen for questions one and six
+for segments one and six and the environment in which it was asked, whereas Figs 6, 7, 8 and 9 display questions two–five.) Responses by subgroup were compared to learn if a pattern of variation could be found between responses of novices and experts or users of "flickering" and "static". Prior to answering the original study questions, it was statistically determined that subgroups "A" and "B" are from the same population.
 
 <a id="p006-b009"></a>
 
 <!-- p006-b009 -->
-for segments one and six and the environment in               mation was compared to time spent viewing the
-which it was asked, whereas Figs 6, 7, 8 and 9 dis-           data map. Responses to test questions two, three,
-play questions two-five.) Responses by subgroup               four, and five, from the analytical portion of the
-were compared to learn if a pattern of variation              study, were examined for indications of comprehen-
-could be found between responses of novices and
-experts or users of “flickering” and “static”. Prior          Question:, ,,$ts          Significant Difference
-to answering the original study questions, it was
-statistically determined that subgroups “A” and                                     Nowe vs Expert         Retween;eszrps for
-“B” are from the same population.
-                                                              e          loo        NO  NO                                    YES
-   This study was not designed initially to test gen-                                                      NO Combinamnmap
-der variation in map use, however, the opportunity
-to collect data by gender was presented and steps             a 18 NO NO                                   NO   NO
-were taken to include subjects of both genders hav-
-ing similar ranges of expertise. Based on this study,         Question:  All responses within range of
-there is no significant variation in responses                    7
-between male map users and female map users. The                         l--to-                         7       Once vs Expert
-lack of significant variation between male and
-female subjects concurs with results from studies by             8
-Gilmartin (1986) and Gilmartin and Patton (1984).
-Although there may be gender variation in spatial             ii
-abilities, in practice this variation does not carry          .p’ 9
-over to how maps are used or the results of                   .g
-decisions based on maps.                                      O 10
+This study was not designed initially to test gender variation in map use, however, the opportunity to collect data by gender was presented and steps were taken to include subjects of both genders having similar ranges of expertise. Based on this study, there is no significant variation in responses between male map users and female map users. The lack of significant variation between male and female subjects concurs with results from studies by Gilmartin (1986) and Gilmartin and Patton (1984). Although there may be gender variation in spatial abilities, in practice this variation does not carry over to how maps are used or the results of decisions based on maps.
 
 <a id="p006-b010"></a>
 
 <!-- p006-b010 -->
-The study questions                                              11
+The study questions
 
 <a id="p006-b011"></a>
 
 <!-- p006-b011 -->
-Study 1. Will map users access and comprehend reliability  12
-   information in graphic form when it is provided?
-                                                              Figure 5. Initial results of analysis of test questions
-   Three types of information accrued during the
-study were examined to answer this question. The
-viewing time for maps containing reliability infor-
+Study 1. Will map users access and comprehend reliability information in graphic form when it is provided?
+
+<a id="p006-b012"></a>
+
+<!-- p006-b012 -->
+Three types of information accrued during the study were examined to answer this question. The viewing time for maps containing reliability information was compared to time spent viewing the data map. Responses to test questions two, three, four, and five, from the analytical portion of the study, were examined for indications of comprehen-
+
+<a id="p006-b013"></a>
+
+<!-- p006-b013 -->
+[Figure 5: three tables, one under the other. First table, labeled "Reliability Ratings":]
+
+<a id="p006-b014"></a>
+
+<!-- p006-b014 -->
+| Question | Mean Response | Significant Difference: Novice vs Expert | Significant Difference: Between responses for 1 & 6 |
+| --- | --- | --- | --- |
+| 1 | 4.121 | NO | Yes (p=0.03, Fratio=5.26) |
+| 6 | 4.470 | NO | [one cell for both questions] |
+
+<a id="p006-b015"></a>
+
+<!-- p006-b015 -->
+[Second table; questions 2 and 3 are labeled "Confidence", questions 4 and 5 "Proportion":]
+
+<a id="p006-b016"></a>
+
+<!-- p006-b016 -->
+| Question | Correct Responses: Percent Correct | Correct Responses: Significant Difference, Flicker vs Static | Correct Responses: Significant Difference, Novice vs Expert | Viewing Time: Significant Difference, Flicker vs Static | Viewing Time: Significant Difference, Novice vs Expert |
+| --- | --- | --- | --- | --- | --- |
+| 2 | No correct response determined | N/A | N/A | N/A | N/A |
+| 3 | 86 | NO | NO | NO | YES total viewing time & Combination map |
+| 4 | 100 | NO | NO | NO | YES Combination map |
+| 5 | 18 | NO | NO | NO | NO |
+
+<a id="p006-b017"></a>
+
+<!-- p006-b017 -->
+[Third table, labeled "Opinions"; for questions 11 and 12 one note stands in place of the last two columns:]
+
+<a id="p006-b018"></a>
+
+<!-- p006-b018 -->
+| Question | All responses within range of 1 to 7 | Mean Response | Significant Difference: Novice vs Expert |
+| --- | --- | --- | --- |
+| 7 | Did you find that having the reliability information was: very helpful / not helpful at all | 1.5 | NO |
+| 8 | If you had the option to access a graphic representation of the reliability of any mapped data you were working with, would you access it: always / never | 1.4 | NO |
+| 9 | Rate the helpfulness of "Flickering": very helpful / not helpful at all | 2.4 | NO |
+| 10 | Rate the helpfulness of "Static": very helpful / not helpful at all | 2.3 | NO |
+| 11 | Did you feel that "flickering" would work better for some types of questions and "static" would work better for others? yes / no | Question ambiguous No analysis made | |
+| 12 | When working with maps of this type, would you prefer to have the reliability information presented in a different form, such as verbal? yes / no | Question ambiguous No analysis made | |
+
+<a id="p006-b019"></a>
+
+<!-- p006-b019 -->
+Figure 5. Initial results of analysis of test questions.
 
 <a id="page-007"></a>
 
@@ -899,111 +743,67 @@ access it in a similar situations in the future.
 <a id="p009-b001"></a>
 
 <!-- p009-b001 -->
-Dynamic display of spatial data-reliabilit>
+Dynamic display of spatial data-reliability 417
 
 <a id="p009-b002"></a>
 
 <!-- p009-b002 -->
-Landuse Classes
+[Figure 8: screen with the "static" map (scale bar 0, 1, 2 miles), a legend with two color columns, the question and four buttons. Text on the screen:]
 
 <a id="p009-b003"></a>
 
 <!-- p009-b003 -->
-Unknown         95% Reliable
-                                                                       Reliability
+Landuse Classes: Coniferous; Deciduous; Agriculture; Water; Built-up Areas. Columns: Unknown Reliability; 95% Reliable
 
 <a id="p009-b004"></a>
 
 <!-- p009-b004 -->
-Coniferous
+[Buttons:] Landuse Map; 95% Reliable; Combination Map; Done
 
 <a id="p009-b005"></a>
 
 <!-- p009-b005 -->
-Deciduous
+Question Four: Which of the labeled plots of land contains the greatest proportion of reliably classed coniferous forest, compared to the total amount of coniferous forest within that plot? A B C
 
 <a id="p009-b006"></a>
 
 <!-- p009-b006 -->
-Agriculture     I-              L-$ ):“.i
+Figure 8. Screen seen for question four with "static" map displayed.
 
 <a id="p009-b007"></a>
 
 <!-- p009-b007 -->
-W ater
+one to seven), indicating that these methods were more than a little helpful, but not "very" helpful.
 
 <a id="p009-b008"></a>
 
 <!-- p009-b008 -->
-Built-up Areas
+"95% reliable"
 
 <a id="p009-b009"></a>
 
 <!-- p009-b009 -->
-Landuse Map          ; [--Gq
-                                                               95% R&k&2
+The "95% reliable" map depicts only those pixels classified with 95% reliability. This map appears to be disconnected bits of color on a gray background. The lack of continuity between classed pixels potentially decreases the map user's ability to geographically reference a given point on the map. Thus it would be difficult to answer most geographically related questions using only this map.
 
 <a id="p009-b010"></a>
 
 <!-- p009-b010 -->
-Question Four:
+Subjects seemed to recognize the limited usefulness of the "95% reliable" map, viewing it for less time than either "flickering" or "static". Although there was no significant difference in viewing time of "95% reliable" between experts and novices, graphing the variation in viewing times for users of "flickering" and "static" produced an interesting picture (see Fig. 13). There was no difference in viewing time of "95% reliable" between users of "flickering" and "static" for segments two and four, but there was a significant difference for segments three and five (p = 0.02, F ratio = 5.922 and p = 0.05, F ratio = 3.845 respectively). Remembering that the groups using "flickering" and "static" alternate from "A" to "B", it appears that members of group "B", who were provided with "static" prior to using "flickering", spent considerably more time using "95% reliable" when they were not provided with "static" (segments three and five). Possibly, they found "static" to be a useful tool, and felt that "95% reliable" was a better substitute for "static" than was "flickering".
 
 <a id="p009-b011"></a>
 
 <!-- p009-b011 -->
-Which of the labeled plots of land contains the greatest proportion of reliably
-classed coniferous forest, compared to the tcItal amount of coniferous forest wIthIn
+Interactive toggling of data and reliability information
 
 <a id="p009-b012"></a>
 
 <!-- p009-b012 -->
-that plot?      A                                      R                            c
+As stated earlier, this study was not designed to collect data about all possible methods of interacting with the data and reliability information. The first clue that subjects were exploring the information provided in ways that had not been anticipated was a comment by one of the subjects, after his session. He said that he liked "flickering". But when he was provided with "static" instead, he produced flickering by repeated "toggling" between the "land use" map and the reliability information. A significant number of the subjects in this study did employ "toggling" between maps in their attempts to discover the answers to questions posed. Temporally, "toggling" is a relatively "quick" alternation of two maps, each map appearing several times within a sequence. Viewing time for individual maps in the succession was approximately 3 sec. At the extreme, views lasting as long as 7 or 8 sec were included as an instance of toggling if a well defined alternating pattern occurred.
 
 <a id="p009-b013"></a>
 
 <!-- p009-b013 -->
-Figure 8. Screen seen for question four with “static” map displayed
-
-<a id="p009-b014"></a>
-
-<!-- p009-b014 -->
-one to seven). indicating that these methods were      a useful tool, and felt that “95”L1 reliable” was a
-more than a little helpful, but not “very” helpful.    better substitute for “static” than was “flickering”.
-
-<a id="p009-b015"></a>
-
-<!-- p009-b015 -->
-“95% reliable”                                            As stated earlier. this study was not designed to
-                                                       collect data about a// possible methods of interact-
-   The “95% reliable” map depicts only those pixels    ing with the data and reliability information. The
-classified with 95% reliability. This map appears to   first clue that subjects were exploring the infor-
-be disconnected bits of color on a gray background.    mation provided in ways that had not been antici-
-The lack of continuity between classed pixels poten-   pated was a comment by one of the subjects, after
-tially decreases the map user’s ability to geographi-  his session. He said that he liked “flickering”. But
-cally reference a given point on the map. Thus it      when he was provided with “static” instead. he pro-
-would be difficult to answer most geographically re-   duced flickering by repeated “toggling” between the
-lated questions using only this map.                   “land use” map and the reliability information. A
-                                                       significant number of the subjects in this stud!, did
-   Subjects seemed to recognize the limited useful-    employ “toggling” between maps in their attcmpta
-ness of the “95% reliable” map, viewing it for less    to discover the answers to questions posed.
-time than either “flickering” or “static”. Although    Temporally. “toggling” is a relatively “quick” alter-
-there was no significant difference in viewing time    nation of two tnaps, each map appearing several
-of “95% reliable” between experts and novices,         times within a sequence. Viewing time for indikid-
-graphing the variation in viewing times for users of   ual maps in the succession was approximately 3 SW.
-“flickering” and “static” produced an interesting      At the extreme, views lasting as long as 7 or X SW
-picture (see Fig. 13). There was no difference in      were included as an instance of toggling if a well
-viewing time of “95% reliable” between users of        defined alternating pattern occurred.
-“flickering” and “static” for segments two and
-four, but there was a significant difference for          A total of 51 instances of “toggling” appeared in
-segments three and five (p = 0.02, F ratio = 5.922     the subject viewing records (see Fig. 14). The mt)st
-and p = 0.05, F ratio = 3.845 respectively).           frequent map pair that subjects toggled between
-Remembering that the groups using “flickering”         was the “land use” map and the “95”/;, reliable”
-and “static” alternate from “A” to “B”, it appears     map, 41 (80%) of the 51 episodes (29 of the 33 sub-
-that members of group “B”, who were provided           jects who attempted “toggling”). Six episodes (each
-with “static” prior to using “flickering”, spent con-  episode performed by a different subject) consisted
-siderably more time using “95% reliable” when          of the “land use” map and “static”. the CW-
-they were not provided with “static” (segments
-three and five). Possibly, they found “static” to be
+A total of 51 instances of "toggling" appeared in the subject viewing records (see Fig. 14). The most frequent map pair that subjects toggled between was the "land use" map and the "95% reliable" map, 41 (80%) of the 51 episodes (29 of the 33 subjects who attempted "toggling"). Six episodes (each episode performed by a different subject) consisted of the "land use" map and "static", the com-
 
 <a id="page-010"></a>
 
@@ -1012,157 +812,82 @@ three and five). Possibly, they found “static” to be
 <a id="p010-b001"></a>
 
 <!-- p010-b001 -->
-418                          9. J. Evans
+418 B. J. Evans
 
 <a id="p010-b002"></a>
 
 <!-- p010-b002 -->
-Landuse Classes
+[Figure 9: screen with the "static" map (scale bar 0, 1, 2 miles), a legend with two color columns, the question and four buttons. Text on the screen:]
 
 <a id="p010-b003"></a>
 
 <!-- p010-b003 -->
-Unknown Reliability 9 5% Reliable
-                                                             Coniferous
+Landuse Classes: Coniferous; Deciduous; Agriculture; Water; Built-up Areas. Columns: Unknown Reliability; 95% Reliable
 
 <a id="p010-b004"></a>
 
 <!-- p010-b004 -->
-Deciduous
+[Buttons:] Landuse Map; 95% Reliable; [unreadable, printed too dark]; Done
 
 <a id="p010-b005"></a>
 
 <!-- p010-b005 -->
-Agriculture    I          I
+Question Five: What percentage of the property labeled "B" that is classed as agriculture is classed with high reliability? Less than 20%; 20 to 40%; 41 to 60%; 61 to 80%; greater than 80%
 
 <a id="p010-b006"></a>
 
 <!-- p010-b006 -->
-Water
+Figure 9. Screen seen for question five with "static" map displayed.
 
 <a id="p010-b007"></a>
 
 <!-- p010-b007 -->
-Built-upAreas
+ponents of "flickering". And four of the episodes of "toggling" were viewings of "95% reliable" and "static" (again, each of these episodes was performed by a different subject). Interestingly, both maps in the last version of "toggling" contained reliability information.
 
 <a id="p010-b008"></a>
 
 <!-- p010-b008 -->
-Question Five:
+Toggling, although not attempted by all subjects was attempted by half of them and at least one subject from every subgroup. It is not clear if "toggling" is helpful, but an absence of repeated uses of "toggling" by individual subjects suggests that they did not determine it to be an extremely useful tool, or that it did not occur to them to try "toggling" more often. The higher accuracy rate, for "togglers" versus "non togglers", could result if "toggling" reflects greater inquisitiveness which, in turn, reflects greater intelligence, a hypothesis which I am not prepared to test. Or, subjects who had developed greater "eye/mouse" coordination could possibly obtain higher accuracy rates via "toggling".
 
 <a id="p010-b009"></a>
 
 <!-- p010-b009 -->
-What ercenta e of the property labeled ‘3” that is classed as
-     agricu Yture I3S c assed wtth high reliability?
+Study 3. Is graphically depicted reliability information equally useful (in map reading and decision making) for novices as well as experts?
 
 <a id="p010-b010"></a>
 
 <!-- p010-b010 -->
-Lessthan 20% 20 to 40%  41 to 6Oyh 61 to #OyJ, greater than 80%
+Novice and expert subjects were acquired for this study to determine whether knowledge level and/or experience influenced the way subjects interact with graphically depicted data reliability. Equal numbers of novices and experts were not included. Analysis of the following factors were used to determine if there is variation between the two levels of expertise: viewing times of the different maps for segments two through five; accuracy of subject responses; comparison of before and after reliability ratings from questions one and six; and subject opinions about the graphic depiction of reliability information.
 
 <a id="p010-b011"></a>
 
 <!-- p010-b011 -->
-Figure 9. Screen seen for question five with “static” map displayed
+Viewing times for novices versus experts
 
 <a id="p010-b012"></a>
 
 <!-- p010-b012 -->
-ponents of “flickering”. And four of the episodes of         tise: viewing times of the different maps for seg-
-“toggling” were viewings of “95% reliable” and               ments two through five; accuracy of subject
-“static” (again, each of these episodes was per-             responses; comparison of before and after reliability
-formed by a different subject). Interestingly, both          ratings from questions one and six; and subject
-maps in the last version of “toggling” contained re-         opinions about the graphic depiction of reliability
-liability information.                                       information.
+The viewing record was analyzed for temporal variation in map use by novices and experts. The general temporal pattern of map use can be seen in Figure 15. Experts tended to spend more time looking at the maps than novices, except for the "95% reliable" map in segments four and five.
 
 <a id="p010-b013"></a>
 
 <!-- p010-b013 -->
-Toggling, although not attempted by all subjects          Viewing times ,for novices versus eqerts
-was attempted by half of them and at least one sub-
-ject from every subgroup. It is not clear if                 The viewing record was analyzed for temporal
-“toggling” is helpful, but an absence OC repeated
-uses of “toggling” by individual subjects suggests           variation in map use by novices and experts. The
-that they did not determine it to be an extremely
-useful tool, or that it did not occur to them to try         general temporal pattern of map use can be seen
-“toggling” more often. The higher accuracy rate.
-for “togglers” versus “non togglers”, could result if        in Figure 15. Experts tended to spend more time
-“toggling” reflects greater inquisitiveness which, in
-turn, reflects greater intelligence, a hypothesis which      looking at the maps than novices, except for the
-I am not prepared to test. Or, subjects who had
-developed greater “eye/mouse” coordination could             “95% reliable” map in segments four and five.
-possibly obtain higher accuracy rates via
-“toggling”.                                                  ANOVAs indicate significant variation in the
+ANOVAs indicate significant variation in the amount of time experts and novices spent viewing the combination maps for segments three and four (p = 0.05, F ratio = 4.020 and p = 0.01, F ratio = 6.412 respectively) and for the total time spent viewing maps for segment three (p = 0.02, F ratio = 5.989); (expert mean = 74.89 sec; novice mean = 53.73 sec). A significant difference (p = 0.04, Fratio = 4.288) between experts and novices was also found in the total amount of time spent viewing all maps).
 
 <a id="p010-b014"></a>
 
 <!-- p010-b014 -->
-Study 3. Is graphically depicted reliability information  amount of time experts and novices spent viewing
-   equally useful (in map reading and decision making) for
-   novices as well as experts?                               the combination maps for segments three and four
+In general, novices and experts seem to use the three map forms for the same proportions of time, but experts tended to spend more time viewing the maps before making a decision.
 
 <a id="p010-b015"></a>
 
 <!-- p010-b015 -->
-Novice and expert subjects were acquired for this         (p = 0.05, F ratio = 4.020 and p = 0.01. F
-study to determine whether knowledge level and/or
-experience influenced the way subjects interact with         ratio = 6.412 respectively) and for the total time
-graphically depicted data reliability. Equal numbers
-of novices and experts were not included. Analysis           spent viewing maps for segment three (p = 0.02, F
-of the following factors were used to determine if
-there is variation between the two levels of exper-          ratio = 5.989); (expert mean = 74.89 set; novice
+Accuracy
 
 <a id="p010-b016"></a>
 
 <!-- p010-b016 -->
-mean = 53.73 set). A significant          difference
-
-<a id="p010-b017"></a>
-
-<!-- p010-b017 -->
-(p = 0.04, Fratio = 4.288) between experts and
-
-<a id="p010-b018"></a>
-
-<!-- p010-b018 -->
-novices was also found in the total amount of time
-
-<a id="p010-b019"></a>
-
-<!-- p010-b019 -->
-spent viewing all maps).
-
-<a id="p010-b020"></a>
-
-<!-- p010-b020 -->
-In general, novices and experts seem to use the
-
-<a id="p010-b021"></a>
-
-<!-- p010-b021 -->
-three map forms for the same proportions of time.
-
-<a id="p010-b022"></a>
-
-<!-- p010-b022 -->
-but experts tended to spend more time viewing the
-
-<a id="p010-b023"></a>
-
-<!-- p010-b023 -->
-maps before making a decision.
-
-<a id="p010-b024"></a>
-
-<!-- p010-b024 -->
-Accuracy
-
-<a id="p010-b025"></a>
-
-<!-- p010-b025 -->
-Both novices and experts performed well on ques-
-                                                             tions three and four. Although it may seem surpris-
+Both novices and experts performed well on questions three and four. Although it may seem surpris-
 
 <a id="page-011"></a>
 
@@ -1171,106 +896,123 @@ Both novices and experts performed well on ques-
 <a id="p011-b001"></a>
 
 <!-- p011-b001 -->
-Dynamic display of spatial data-reliability                               419
+Dynamic display of spatial data-reliability 419
 
 <a id="p011-b002"></a>
 
 <!-- p011-b002 -->
-Landuse Map 95%Reliable Map Combination Map              Segment 3
-        p-o.00                                             p=o.36
-                            p=O.OO      p=o.oo
-                                                         Segment 4
-                      N                 TZZe
-                                        in seconds       no variation
-p=o.cO 1
-                                             76.21       Segment 5
-      CJ?                                                  p = 0.81
+[Figure 10: horizontal bar chart. Horizontal axis "Percent of total map viewing time", 0 to 60. Three bars for each segment: Landuse Map, 95% Reliable Map, Combination Map; the bars carry no numbers. Printed in the legend:]
 
 <a id="p011-b003"></a>
 
 <!-- p011-b003 -->
-p=o.oo                                                                       0   20 40 60 80                  loo
-p=o.oo                                                                                                         correct
-                                                         Figure  12. Proportion of subjects obtaining
-                                                                  answers using “dickering” or “static.“.
+Landuse Map p=0.00; 95% Reliable Map p=0.00; Combination Map p=0.00
 
 <a id="p011-b004"></a>
 
 <!-- p011-b004 -->
-p=o.oo                                               land use/land cover map, similar to those used
-                                                         throughout the study. Variation in ratings between
-           1I I I I I 1                                  novices and experts for questions one and six were
-                                                         not significant (p = 0.69, F ratio = 0.165). Within-
-                  0 10 20 30 40 50 60                    subjects variation was similarly insignificant
-               Percent of total map viewing time         (p = 0.58, F ratio = 0.315) (see Fig. 17).
+| Segment | p | Average Total time in seconds |
+| --- | --- | --- |
+| Segment 2 | p = 0.00 | 76.21 |
+| Segment 3 | p = 0.00 | 67.83 |
+| Segment 4 | p = 0.00 | 54.44 |
+| Segment 5 | p = 0.00 | 59.94 |
 
 <a id="p011-b005"></a>
 
 <!-- p011-b005 -->
-Figure 10. Proportion of time each map was viewed.       The lack of significant variation between subject
-                                                         groups having considerably different levels of exper-
-ing that novices performed better on question three,     tise and experience is surprising, as many of the
-the difference was not significant. One expert, and      novices had never encountered maps of this type
-potentially others, wanted more information (e.g.        before. Possibly the “high tech” experiences, of the
-proximity of roads). Apparently knowledge of real-       generation from which the majority of this group
-world complexity made the question more difficult        are derived, cause them to judge computer-gener-
-than it was intended to be. Results of ANOVAs            ated maps and animations as less reliable than
-performed on the data show no significant variation      expected. It is also possible that these results were
-in responses, by novices and experts, for questions      biased by information about the concept of re-
-three (p = 0.13, F ratio = 2.327) and five               liability, that subjects received during the tutorial
-(p = 0.83, F ratio = 0.046). and question four had       presented at the start of the test session. If this ex-
-no variation to measure (see Fig. 16).                   periment were to be repeated, question one would
-                                                         be asked prior to any discussion of reliability.
+Figure 10. Proportion of time each map was viewed.
 
 <a id="p011-b006"></a>
 
 <!-- p011-b006 -->
-Reliability rating                                       Opinions
+ing that novices performed better on question three, the difference was not significant. One expert, and potentially others, wanted more information (e.g. proximity of roads). Apparently knowledge of real-world complexity made the question more difficult than it was intended to be. Results of ANOVAs performed on the data show no significant variation in responses, by novices and experts, for questions three (p = 0.13, F ratio = 2.327) and five (p = 0.83, F ratio = 0.046), and question four had no variation to measure (see Fig. 16).
 
 <a id="p011-b007"></a>
 
 <!-- p011-b007 -->
-Questions one and six ask the subject to rate the        The remaining six questions on the subject re-
-reliability of a computer-generated raster-format        sponse form concern the subjects’ opinions about
+Reliability rating
 
 <a id="p011-b008"></a>
 
 <!-- p011-b008 -->
-p = 0.00 Segments
+Questions one and six ask the subject to rate the reliability of a computer-generated raster-format land use/land cover map, similar to those used throughout the study. Variation in ratings between novices and experts for questions one and six were not significant (p = 0.69, F ratio = 0.165). Within-subjects variation was similarly insignificant (p = 0.58, F ratio = 0.315) (see Fig. 17).
 
 <a id="p011-b009"></a>
 
 <!-- p011-b009 -->
-p=o.m 2
+The lack of significant variation between subject groups having considerably different levels of expertise and experience is surprising, as many of the novices had never encountered maps of this type before. Possibly the "high tech" experiences, of the generation from which the majority of this group are derived, cause them to judge computer-generated maps and animations as less reliable than expected. It is also possible that these results were biased by information about the concept of reliability, that subjects received during the tutorial presented at the start of the test session. If this experiment were to be repeated, question one would be asked prior to any discussion of reliability.
 
 <a id="p011-b010"></a>
 
 <!-- p011-b010 -->
-p = 0.02 3
+Opinions
 
 <a id="p011-b011"></a>
 
 <!-- p011-b011 -->
-p = 0.99 4
+The remaining six questions on the subject response form concern the subjects' opinions about
 
 <a id="p011-b012"></a>
 
 <!-- p011-b012 -->
-p=o.os 5
+[Figure 11: horizontal bar chart. Horizontal axis "Seconds", 0 to 30. Two bars for each segment, a light one labeled "Flickering" and a dark one; the label of the dark one is printed too dark to read. The bars carry no numbers. Printed p values:]
 
 <a id="p011-b013"></a>
 
 <!-- p011-b013 -->
-0          20          30               Overall 0       4         12                 16
-                                                                  p = 0.09                                    for users of
-                                                                                    SeLds
+| Segment | p |
+| --- | --- |
+| Seg 2 | p = 0.23 |
+| Seg 3 | p = 0.49 |
+| Seg 4 | p = 0.80 |
+| Seg 5 | p = 0.65 |
 
 <a id="p011-b014"></a>
 
 <!-- p011-b014 -->
-Figure  1 I. Average time subjects viewed “combination”  Figure 13. Viewing times for “95% reliable”
-                                                                                  “flickering” and “static”.
-            maps using “flickering” and “static”.
+Figure 11. Average time subjects viewed "combination" maps using "flickering" and "static".
+
+<a id="p011-b015"></a>
+
+<!-- p011-b015 -->
+[Figure 12: horizontal bar chart, axis 0 to 100. Two bars for each segment, a light one labeled "Flickering" and a dark one; the label of the dark one is printed too dark to read. The bars carry no numbers. Printed p values:]
+
+<a id="p011-b016"></a>
+
+<!-- p011-b016 -->
+| Segment | p |
+| --- | --- |
+| Segment 3 | p = 0.36 |
+| Segment 4 | no variation |
+| Segment 5 | p = 0.81 |
+
+<a id="p011-b017"></a>
+
+<!-- p011-b017 -->
+Figure 12. Proportion of subjects obtaining correct answers using "flickering" or "static.".
+
+<a id="p011-b018"></a>
+
+<!-- p011-b018 -->
+[Figure 13: horizontal bar chart. Horizontal axis "Seconds", marks at 0, 4, 8, 12 and 16. Two bars for each segment, a light one labeled 'Subjects using "Flickering"' and a black one; the label of the black one is printed too dark to read. The bars carry no numbers. Printed p values:]
+
+<a id="p011-b019"></a>
+
+<!-- p011-b019 -->
+| Segments | p |
+| --- | --- |
+| [next to the word "Segments"] | p = 0.00 |
+| 2 | p = 0.97 |
+| 3 | p = 0.02 |
+| 4 | p = 0.99 |
+| 5 | p = 0.05 |
+| Overall | p = 0.09 |
+
+<a id="p011-b020"></a>
+
+<!-- p011-b020 -->
+Figure 13. Viewing times for "95% reliable" for users of "flickering" and "static".
 
 <a id="page-012"></a>
 
@@ -1279,93 +1021,91 @@ Figure  1 I. Average time subjects viewed “combination”  Figure 13. Viewing 
 <a id="p012-b001"></a>
 
 <!-- p012-b001 -->
-420                                                     B. J. Evans
+420 B. J. Evans
 
 <a id="p012-b002"></a>
 
 <!-- p012-b002 -->
-40 17 20 24 17 0 1 40 53 Scbm-t                        maps. If the increased time that experts spent look-
-                                                               ing at the maps did not increase the accuracy of
-        20 0 0 18 17 0 20 18 Segment                           their response, then just what were they doing? A
-                                                               comment by one of the experts may hold the
-        0 0 0 24 17 20 20 6 Sqv-t                              answer. This subject, who has been working with
-                                                               GIS and related software for a number of years
-        40 17 0 12 331 20 20 35 seg=*t                         found the experiment “so interesting” that she
-        I  I  I           t  I         I  I  I                 spent some extra time “just looking around”.
+[Figure 14: table. The letters N, E, F and M are printed without explanation.]
 
 <a id="p012-b003"></a>
 
 <!-- p012-b003 -->
-40 33 20 47 50 17 60 76 &z                                                  BROADER IMPLICATIONS
+| | Group B, N, F | Group B, N, M | Group B, E, F | Group B, E, M | Group A, N, F | Group A, N, M | Group A, E, F | Group A, E, M |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Segment 2 | 40 | 17 | 20 | 24 | 17 | 0 | 40 | 53 |
+| Segment 3 | 20 | 0 | 0 | 18 | 17 | 0 | 20 | 18 |
+| Segment 4 | 0 | 0 | 0 | 24 | 17 | 20 | 20 | 6 |
+| Segment 5 | 40 | 17 | 0 | 12 | 33 | 20 | 20 | 35 |
+| Entire Study | 40 | 33 | 20 | 47 | 50 | 17 | 60 | 76 |
 
 <a id="p012-b004"></a>
 
 <!-- p012-b004 -->
-Figure  14. Proportion       of subjects     who employed      Was ‘fflickering” really o~ensive?
+Figure 14. Proportion of subjects who employed "toggling".
 
 <a id="p012-b005"></a>
 
 <!-- p012-b005 -->
-“toggling”.                             Monmonier and Gluck (1994) reported that
-                                                               members of a focus group found the flashing
-the benefits of graphically depicted reliability infor-        objects in one of their animations (a technique they
-mation. Both subgroups changed their opinion                   used to highlight subsets of states on a U.S. map)
-about the definition of reliability from segment one           to be “really offensive”. I too had a few subjects
-to segment six, becoming a bit more conservative in            comment that they found “flickering” to be annoy-
-their judgement. And, both subgroups rated both                ing. However, the aggregate “helpfulness” rating
-“flickering” and “static” as being helpful. No                 seems to indicate that the majority of subjects did
-significant differences in responses was determined            not share this opinion. Another possibility is that
-between novices and experts for any of the opinion             subjects found “flickering” to be helpful yet, at the
-questions.                                                     same time, annoying.
+the benefits of graphically depicted reliability information. Both subgroups changed their opinion about the definition of reliability from segment one to segment six, becoming a bit more conservative in their judgement. And, both subgroups rated both "flickering" and "static" as being helpful. No significant differences in responses was determined between novices and experts for any of the opinion questions.
 
 <a id="p012-b006"></a>
 
 <!-- p012-b006 -->
-Summary                                                           There may be some critical differences between
-                                                               Monmonier and Gluck’s “flashing objects” (using a
-   Differences in responses between the novices and            technique that they labeled “blinking”) and my
-experts tested were not significant, except for the            “flickering” that lead subjects to react much less
-variation in amount of time spent looking at the               negatively to “flickering”. Their use of high color
-                                                               hue contrast may be more objectionable than keep-
-                                                               ing the hue constant while changing saturation and,
-                                                               to a small degree. value, the method used here to
+Summary
 
 <a id="p012-b007"></a>
 
 <!-- p012-b007 -->
-Segment 2:                                                         Segment 3: Novice    Expert
-                                                                     LO_
+Differences in responses between the novices and experts tested were not significant, except for the variation in amount of time spent looking at the maps. If the increased time that experts spent looking at the maps did not increase the accuracy of their response, then just what were they doing? A comment by one of the experts may hold the answer. This subject, who has been working with GIS and related software for a number of years found the experiment "so interesting" that she spent some extra time "just looking around".
 
 <a id="p012-b008"></a>
 
 <!-- p012-b008 -->
-13% 15%            20% 24%
+BROADER IMPLICATIONS
 
 <a id="p012-b009"></a>
 
 <!-- p012-b009 -->
-4
+Was "flickering" really offensive?
 
 <a id="p012-b010"></a>
 
 <!-- p012-b010 -->
-Landuse Map       95% Reliable Map Combination Map        L.an~~~$ap                           _______~~
-                p = 0.12                        p10.46                           95% I$$abF Map Coml$~$n Map
+Monmonier and Gluck (1994) reported that members of a focus group found the flashing objects in one of their animations (a technique they used to highlight subsets of states on a U.S. map) to be "really offensive". I too had a few subjects comment that they found "flickering" to be annoying. However, the aggregate "helpfulness" rating seems to indicate that the majority of subjects did not share this opinion. Another possibility is that subjects found "flickering" to be helpful yet, at the same time, annoying.
 
 <a id="p012-b011"></a>
 
 <!-- p012-b011 -->
-p = 0.43
+There may be some critical differences between Monmonier and Gluck's "flashing objects" (using a technique that they labeled "blinking") and my "flickering" that lead subjects to react much less negatively to "flickering". Their use of high color hue contrast may be more objectionable than keeping the hue constant while changing saturation and, to a small degree, value, the method used here to
 
 <a id="p012-b012"></a>
 
 <!-- p012-b012 -->
-a - Segment 4:                                               Segment 5:
+[Figure 15: four bar charts, one for each segment. Vertical axis "Seconds", 0 to 40. For each map type a light bar "Novice" and a dark or patterned bar "Expert". The numbers at the bars are printed with a percent sign, but they match the height of the bars in seconds.]
 
 <a id="p012-b013"></a>
 
 <!-- p012-b013 -->
-Figure 15. Average time subjects viewed each map by level of expertise and map type
+| Segment | Map | Novice | Expert | p |
+| --- | --- | --- | --- | --- |
+| Segment 2 | Landuse Map | 35% | [no number visible on the black bar] | p = 0.12 |
+| Segment 2 | 95% Reliable Map | 13% | 15% | p = 0.43 |
+| Segment 2 | Combination Map | 20% | 24% | p = 0.46 |
+| Segment 3 | Landuse Map | 28% | [no number visible on the black bar] | p = 0.07 |
+| Segment 3 | 95% Reliable Map | 12% | 16% | p = 0.33 |
+| Segment 3 | Combination Map | 13% | 22% | p = 0.05 |
+| Segment 4 | Landuse Map | 30% | [no number visible on the black bar] | p = 0.57 |
+| Segment 4 | 95% Reliable Map | 10% | 8% | p = 0.23 |
+| Segment 4 | Combination Map | 10% | 17% | p = 0.01 |
+| Segment 5 | Landuse Map | 24% | 27% | p = 0.23 |
+| Segment 5 | 95% Reliable Map | 12% | 8% | p = 0.19 |
+| Segment 5 | Combination Map | 20% | 25% | p = 0.34 |
+
+<a id="p012-b014"></a>
+
+<!-- p012-b014 -->
+Figure 15. Average time subjects viewed each map by level of expertise and map type.
 
 <a id="page-013"></a>
 
@@ -1374,267 +1114,84 @@ Figure 15. Average time subjects viewed each map by level of expertise and map t
 <a id="p013-b001"></a>
 
 <!-- p013-b001 -->
-Dynamic display of spatial data-reliability                                      421
+Dynamic display of spatial data-reliability 421
 
 <a id="p013-b002"></a>
 
 <!-- p013-b002 -->
-ing they must see. It is          that being
+[Figure 16: horizontal bar chart, axis 0 to 100. Two bars for each segment, a light one labeled "Novice" and a dark one; the label of the dark one is printed too dark to read. The bars carry no numbers. Printed p values:]
 
 <a id="p013-b003"></a>
 
 <!-- p013-b003 -->
-was the “really offensive” part of
+| Segment | p |
+| --- | --- |
+| Segment 3 | p = 0.13 |
+| Segment 4 | no variation |
+| Segment 5 | p = 0.83 |
 
 <a id="p013-b004"></a>
 
 <!-- p013-b004 -->
-Segment 3 F-------?                                       Monmonier’s animations. Some of their strongest
+Figure 16. Proportions of novice and expert subjects obtaining correct answers.
 
 <a id="p013-b005"></a>
 
 <!-- p013-b005 -->
-p = 0.13                                               negative           were, in fact, to the lack of inter-
+produce "flickering". Rate of flashing, the number, size and distribution of flashing objects, and the number and types of information being flashed may all affect user opinion on the helpfulness/offensiveness of flashing objects. The number and size of flashing objects in Monmonier and Gluck's animations tend to use a combination of large objects; the flashing pixels, though greater in number, were relatively small and of one size.
 
 <a id="p013-b006"></a>
 
 <!-- p013-b006 -->
-Segment 4 i                                               action.
+The number and type of information flashed may be the most important difference between Monmonier and Gluck's animations and the dynamic representations used in this study. The "flickering" pixels used here were depicting only one type of information, reliability, which can virtually be translated into good or bad data. By comparison, in Monmonier and Gluck's "voters versus elected officials" movie two types of objects/information were flashing simultaneously, which may have required a more difficult mental correlation of the pieces of information.
 
 <a id="p013-b007"></a>
 
 <!-- p013-b007 -->
-no variation
+Another variation between Monmonier and Gluck's animations and this study which might explain the higher user rating of "flickering" than Monmonier and Gluck's "blinking" is interactivity. In Monmonier and Gluck's initial animations, users have no opportunity to control the rate of speed at which the script operates. By giving the subject the control to turn off or on the flashing information, subjects can adjust how much or little of the flashing they must see. It is possible that being "out-of-control" was the "really offensive" part of Monmonier's animations. Some of their strongest negative reactions were, in fact, to the lack of interaction.
 
 <a id="p013-b008"></a>
 
 <!-- p013-b008 -->
-DISCUSSION
+| | Q 1 | Q 6 |
+| --- | --- | --- |
+| Experts | 4.14 | 4.55 |
+| Novices | 4.09 | 4.32 |
 
 <a id="p013-b009"></a>
 
 <!-- p013-b009 -->
-It is hoped that the results from this            will
+[Printed to the right of the column heads: p = 0.69. Printed below the row names: p = 0.58.]
 
 <a id="p013-b010"></a>
 
 <!-- p013-b010 -->
-be beneficial to future studies involving
+Figure 17. Between and within subject probabilities for responses by novices and experts for questions one and six.
 
 <a id="p013-b011"></a>
 
 <!-- p013-b011 -->
-0  20 40 60          80 loo                                                      analysis and
-                                                 expert subjects
-Figure  16. Proportions        of novice and                                 making. or those                to interactive
-                    obtaining  correct answers.
-                                                                  cartography more generally. There are a number of
+DISCUSSION
 
 <a id="p013-b012"></a>
 
 <!-- p013-b012 -->
-factors about the study that could be             if it
+It is hoped that the results from this research will be beneficial to future studies involving hypermedia tools for geographic information analysis and decision making, or those directed to interactive cartography more generally. There are a number of factors about the study that could be modified if it were to be repeated. The addition of several more test segments would allow: more opportunity for potential changes in the pattern of map use, testing of more types of decisions (e.g., logic and application of reliability estimates), and realistic scenarios in which more true-to-life decisions could be made. An "exit" interview should be administered, to take advantage of the knowledge and perceptions of subjects from various backgrounds. And the hypermedia document should be programmed to record subject responses directly. The addition of a slider bar, allowing the subject to adjust the rate at which the reliability information flickered would allow them to select a rate of alternation that was comfortable (i.e. "flickering"), stop the flickering completely (i.e. "land use"), or have the reliability information on constantly (i.e., "static"). More precise controls could allow the subject to choose the level of reliability to be displayed, or variation in levels of color saturation to compensate for visual acuity (see Rheingans and Tebbs, 1990).
 
 <a id="p013-b013"></a>
 
 <!-- p013-b013 -->
-were to be repeated.         addition of several more
+Extensions of this study should include the depiction of reliability information for other map symbolization types and means of depicting greater specificity of reliability levels. After experiencing accessible reliability information via this study, several experts commented that more detailed information would be useful, suggesting a range of saturation/value levels to represent a range in reliability levels. Future studies of this type should incorporate additional lineage data and provide geographic referencing data (e.g. stream and road networks would provide information on access to a given area) to allow for more informed decisions.
 
 <a id="p013-b014"></a>
 
 <!-- p013-b014 -->
-test              would allow: more opportunity
+The incorporation of the graphic display of reliability information within GIS applications, should be feasible at this time. Technologically there is no reason why the option to view reliability information for raster format data, as an interactive continuum of display from "no reliability information" through "flickering" to the continuous "static" display, cannot be incorporated into GIS systems. With the implementation of graphically depicted data reliability estimates, accuracy of data
 
 <a id="p013-b015"></a>
 
 <!-- p013-b015 -->
-produce “flickering”. Rate of flashing, the number,               potential changes in the pattern of map use, testing
-
-<a id="p013-b016"></a>
-
-<!-- p013-b016 -->
-size and distribution of flashing objects, and the                of more types of decisions
-
-<a id="p013-b017"></a>
-
-<!-- p013-b017 -->
-number and types of information being flashed may                                                            realistic scen-
-
-<a id="p013-b018"></a>
-
-<!-- p013-b018 -->
-all affect user opinion on the helpfulness/offensive-             arios in which more true-to-life decisions could be
-
-<a id="p013-b019"></a>
-
-<!-- p013-b019 -->
-ness of flashing objects. The number and size of                  made. An “exit” interview
-
-<a id="p013-b020"></a>
-
-<!-- p013-b020 -->
-flashing objects in Monmonier and Cluck’s anima-                             advantage of the knowledge
-
-<a id="p013-b021"></a>
-
-<!-- p013-b021 -->
-tions tend to use a combination of large objects; the                        subjects from various backgrounds.
-
-<a id="p013-b022"></a>
-
-<!-- p013-b022 -->
-flashing pixels, though greater in number, were rela-                               document should be programmed
-
-<a id="p013-b023"></a>
-
-<!-- p013-b023 -->
-tively small and of one size.                                     to record subject responses directly. The              of
-
-<a id="p013-b024"></a>
-
-<!-- p013-b024 -->
-The number and type of information flashed may                    a slider bar,                the subject to adjust the rate
-
-<a id="p013-b025"></a>
-
-<!-- p013-b025 -->
-be the most important              difference between             at which the reliability information flickered would
-
-<a id="p013-b026"></a>
-
-<!-- p013-b026 -->
-Monmonier and Gluck’s animations and the                          allow them to select a rate of alternation
-
-<a id="p013-b027"></a>
-
-<!-- p013-b027 -->
-dynamic representations used in this study. The
-
-<a id="p013-b028"></a>
-
-<!-- p013-b028 -->
-“flickering” pixels used here were depicting only
-
-<a id="p013-b029"></a>
-
-<!-- p013-b029 -->
-one type of information, reliability, which can vir-
-
-<a id="p013-b030"></a>
-
-<!-- p013-b030 -->
-tually be translated into good or had data. By com-                     controls could allow   the subject to choose the
-                                                                  level of reliability                             variation in
-parison, in Monmonier and Gluck’s “voters versus                  levels of color saturation
-                                                                  acuity (see Rheingans        to compensate for visual
-elected officials” movie two types of objects/infor-
-
-<a id="p013-b031"></a>
-
-<!-- p013-b031 -->
-mation were flashing simultaneously, which may
-
-<a id="p013-b032"></a>
-
-<!-- p013-b032 -->
-have required a more difficult mental correlation of
-
-<a id="p013-b033"></a>
-
-<!-- p013-b033 -->
-the pieces of information.                                        lization types and means of depicting
-
-<a id="p013-b034"></a>
-
-<!-- p013-b034 -->
-Another variation between Monmonier and
-
-<a id="p013-b035"></a>
-
-<!-- p013-b035 -->
-Gluck’s animations and this study which might
-
-<a id="p013-b036"></a>
-
-<!-- p013-b036 -->
-explain the higher user rating of “flickering” than                                 commented that more            infor-
-
-<a id="p013-b037"></a>
-
-<!-- p013-b037 -->
-Monmonier and Gluck’s “blinking” is interactivity.                mation would be useful, suggesting a range of
-
-<a id="p013-b038"></a>
-
-<!-- p013-b038 -->
-In Monmonier and Gluck’s initial animations, users                saturation/value             represent a range in re-
-
-<a id="p013-b039"></a>
-
-<!-- p013-b039 -->
-have no opportunity to control the rate of speed at               liability
-
-<a id="p013-b040"></a>
-
-<!-- p013-b040 -->
-which the script operates. By giving the subject the              corporate additional lineage data and provide
-
-<a id="p013-b041"></a>
-
-<!-- p013-b041 -->
-control to turn off or on the flashing information,               geographic referencing
-
-<a id="p013-b042"></a>
-
-<!-- p013-b042 -->
-subjects can adjust how much or little of the flash-              networks would provide information
-
-<a id="p013-b043"></a>
-
-<!-- p013-b043 -->
-informed decisions.
-
-<a id="p013-b044"></a>
-
-<!-- p013-b044 -->
-The incorporation
-
-<a id="p013-b045"></a>
-
-<!-- p013-b045 -->
-Ql  Q 6 p=O.69                     liability information
-
-<a id="p013-b046"></a>
-
-<!-- p013-b046 -->
-feasible at this time. Technologically
-
-<a id="p013-b047"></a>
-
-<!-- p013-b047 -->
-Experts
-
-<a id="p013-b048"></a>
-
-<!-- p013-b048 -->
-continuum of display from “no reliability
-
-<a id="p013-b049"></a>
-
-<!-- p013-b049 -->
-“static”          cannot be incorporated
-                                                                  systems.
-                                                                  depicted   With the implementation
-
-<a id="p013-b050"></a>
-
-<!-- p013-b050 -->
-questions one and six.                    data reliability            accuracy  of data
-
-<a id="p013-b051"></a>
-
-<!-- p013-b051 -->
-CAGE0 23 4-D
+CAGEO 23/4—D
 
 <a id="page-014"></a>
 
@@ -1643,67 +1200,134 @@ CAGE0 23 4-D
 <a id="p014-b001"></a>
 
 <!-- p014-b001 -->
-422              B. J. Evans
+422 B. J. Evans
 
 <a id="p014-b002"></a>
 
 <!-- p014-b002 -->
-interpretations  should increase and better decisions             Information Systems: John Wiley & Sons, New York,
-should result.                                                    p. 158-167.
-                                                              MacEachren. A. M.. 1992. Visualizine uncertain infor-
-                            REFERENCES                            mation: Cartographic Perspectives, VT13, p. 10-19.
-                                                              MacEachren, A. M., 1994, Time as a cartographic vari-
-Beard, M. K., Buttenfield, B. P., and Clapham, S. B.,             able, in Hearnshaw, H. M. and Unwin, D. J., eds.,
-    1991, Visualization of spatial data quality: Scientific       Visualization in Geographical Information Systems:
-    Report for the Specialist Meeting, Santa Barbara,             John Wiley & Sons, New-York, p. 115-130. _
-    California, NCGIA Technical Paper, 91-26, ACSM-           MacEachren, A. M., Howard, D., Von Wyss, M., Askov,
-    ASPRS Annual Convention, v.6, Auto-Carto, v. 10,              D., and Taormino, T., 1993, Visualizing the health of
-    p. 423-427.                                                   Chesapeake Bay: an uncertain endeavor: GIS-LIS
-                                                                  Proc. v. 1, American Society for Photogrammetry and
-Beard, K., and Mackaness, W., 1993, Visual access to              Remote Sensing/American Congress on Surveying and
-    data quality in geographic information systems:               Mapping, Bethesda, Maryland, p. 449-458.
-    Cartographica, v. 30, no. 2-3, p. 37-44.                  McGranahan, M., 1993, A cartographic view of spatial
-                                                                  data quality: Cartographica, v. 30, no. 2-3, p. 8-19.
-Brewer, C., 1994a, Color use guidelines for mapping and       McGuinness, C., van Wersch, A., and Stringer, P., 1993,
-    visualization, in MacEachren, A. M. and Taylor, D. R.         User differences in a GIS environment: a protocol
-    F., eds., Visualization in Modern Cartography:                study: Proc. Intern. Cartographic Conference,
-    Elsevier, New York, p. 123-147.                               Cologne, Germany, p. 4788485.
-                                                              Moellering, H., 1988, The proposed standard for digital
-Brewer, C., 1994b, Guidelines for use of the perceptual           cartographic data: American Cartographer, v. 15,
-    dimensions of color for mapping and visualization:            no. 1, p. 9-142ed.
-    Proc. Intern. Sot. Optical Engineering (SPIE), v. 2171,   Monmonier, M., 1992, Authoring graphic scripts: experi-
-    p. 5463.                                                      ences and principles: Cartography and GIS, v. 19,
-                                                                  no. 4, p. 247-260.
-Buttenfield, B., 1993, Representing data quality:             Monmonier, M., and Gluck, M., 1994, Focus groups for
-    Cartographica, v. 30, no. 2-3, p. l-6.                        design improvement in dynamic cartography:
-                                                                  Cartography and Geographic Information Systems,
-Buttenfield, B., and Beard, M. K., 1994, Graphical and            v. 21, no. 1, p. 3747.
-    geographical components of data quality, in               NIST (National Institute of Standards and Technology),
-    Hearnshaw, H. M., and Unwin, D. J., eds.,                      1992, Federal Information Processing Standard,
-    Visualization in Geographical Information Systems:            Publication 173 (Spatial Data Transfer Standard): U.S.
-    John Wiley & Sons, New York, p. 150-157.                      Department of Commerce, Washington, D.C., var-
-                                                                  iously paged.
-Fisher, P. F., 1993, Visualizing uncertainty in soil maps by  Potash, L. M., 1977, Design of maps and map-related
-    animation: Cartographica, v. 30, no. 2-3, p. 20-27.           research: Human Factors, v. 19, no. 2, p. 139-150.
-                                                              Rheingans, P., and Tebbs, B., 1990, A tool for dynamic
-Gilmartin, P. P., 1986, Maps, mental imagery, and gender          explorations of color mappings: Computer Graphics,
-    in the recall of geographical information: American           v. 24, no. 2, p. 145-146.
-    Cartographer, v. 13, no. 4, p. 3355344.                   van der Wel, F. J. M., Hootsman, R. M., and Ormeling,
-                                                                  F. J., 1994, Visualization of data quality, in
-Gilmartin, P. P., and Patton, J. C., 1984, Comparing the          MacEachren, A. M. and Taylor, D. R. F., eds.,
-    sexes on spatial abilities: map-use skills: Ann.              Visualization in Modern Cartography: Elsevier, New
-    Association of American Geographers, v. 74, no. 4,            York, p. 313-331.
-    p. 605-619.                                               Wright, J. K., 1942, Map makers are human: American
-                                                                  Cartographic Society of New York, reprinted in
-Goodchild, M., Buttenfield, B., and Wood, J., 1994a,              Cartographica, Monograph 19, 1977, p. 8-25.
-    Introduction to visualizing data validity, in
-    Hearnshaw, H. M. and Unwin, D. J., eds.,
-    Visualization in Geographical Information Systems:
-    John Wiley & Sons, New York, p. 141-149.
+interpretations should increase and better decisions should result.
 
 <a id="p014-b003"></a>
 
 <!-- p014-b003 -->
-Goodchild, M., Chih-Chang, L., and Leung, Y., 1994b,
-    Visualizing fuzzy maps, in Hearnshaw, H. M. and
-    Unwin, D. J., eds.. Visualization in Geographical
+REFERENCES
+
+<a id="p014-b004"></a>
+
+<!-- p014-b004 -->
+Beard, M. K., Buttenfield, B. P., and Clapham, S. B., 1991, Visualization of spatial data quality: Scientific Report for the Specialist Meeting, Santa Barbara, California, NCGIA Technical Paper, 91-26, ACSM-ASPRS Annual Convention, v.6, Auto-Carto, v. 10, p. 423–427.
+
+<a id="p014-b005"></a>
+
+<!-- p014-b005 -->
+Beard, K., and Mackaness, W., 1993, Visual access to data quality in geographic information systems: Cartographica, v. 30, no. 2-3, p. 37–44.
+
+<a id="p014-b006"></a>
+
+<!-- p014-b006 -->
+Brewer, C., 1994a, Color use guidelines for mapping and visualization, in MacEachren, A. M. and Taylor, D. R. F., eds., Visualization in Modern Cartography: Elsevier, New York, p. 123–147.
+
+<a id="p014-b007"></a>
+
+<!-- p014-b007 -->
+Brewer, C., 1994b, Guidelines for use of the perceptual dimensions of color for mapping and visualization: Proc. Intern. Soc. Optical Engineering (SPIE), v. 2171, p. 54–63.
+
+<a id="p014-b008"></a>
+
+<!-- p014-b008 -->
+Buttenfield, B., 1993, Representing data quality: Cartographica, v. 30, no. 2-3, p. 1–6.
+
+<a id="p014-b009"></a>
+
+<!-- p014-b009 -->
+Buttenfield, B., and Beard, M. K., 1994, Graphical and geographical components of data quality, in Hearnshaw, H. M., and Unwin, D. J., eds., Visualization in Geographical Information Systems: John Wiley & Sons, New York, p. 150–157.
+
+<a id="p014-b010"></a>
+
+<!-- p014-b010 -->
+Fisher, P. F., 1993, Visualizing uncertainty in soil maps by animation: Cartographica, v. 30, no. 2-3, p. 20–27.
+
+<a id="p014-b011"></a>
+
+<!-- p014-b011 -->
+Gilmartin, P. P., 1986, Maps, mental imagery, and gender in the recall of geographical information: American Cartographer, v. 13, no. 4, p. 335–344.
+
+<a id="p014-b012"></a>
+
+<!-- p014-b012 -->
+Gilmartin, P. P., and Patton, J. C., 1984, Comparing the sexes on spatial abilities: map-use skills: Ann. Association of American Geographers, v. 74, no. 4, p. 605–619.
+
+<a id="p014-b013"></a>
+
+<!-- p014-b013 -->
+Goodchild, M., Buttenfield, B., and Wood, J., 1994a, Introduction to visualizing data validity, in Hearnshaw, H. M. and Unwin, D. J., eds., Visualization in Geographical Information Systems: John Wiley & Sons, New York, p. 141–149.
+
+<a id="p014-b014"></a>
+
+<!-- p014-b014 -->
+Goodchild, M., Chih-Chang, L., and Leung, Y., 1994b, Visualizing fuzzy maps, in Hearnshaw, H. M. and Unwin, D. J., eds., Visualization in Geographical Information Systems: John Wiley & Sons, New York, p. 158–167.
+
+<a id="p014-b015"></a>
+
+<!-- p014-b015 -->
+MacEachren, A. M., 1992, Visualizing uncertain information: Cartographic Perspectives, v. 13, p. 10–19.
+
+<a id="p014-b016"></a>
+
+<!-- p014-b016 -->
+MacEachren, A. M., 1994, Time as a cartographic variable, in Hearnshaw, H. M. and Unwin, D. J., eds., Visualization in Geographical Information Systems: John Wiley & Sons, New York, p. 115–130.
+
+<a id="p014-b017"></a>
+
+<!-- p014-b017 -->
+MacEachren, A. M., Howard, D., Von Wyss, M., Askov, D., and Taormino, T., 1993, Visualizing the health of Chesapeake Bay: an uncertain endeavor: GIS-LIS Proc. v. 1, American Society for Photogrammetry and Remote Sensing/American Congress on Surveying and Mapping, Bethesda, Maryland, p. 449–458.
+
+<a id="p014-b018"></a>
+
+<!-- p014-b018 -->
+McGranahan, M., 1993, A cartographic view of spatial data quality: Cartographica, v. 30, no. 2-3, p. 8–19.
+
+<a id="p014-b019"></a>
+
+<!-- p014-b019 -->
+McGuinness, C., van Wersch, A., and Stringer, P., 1993, User differences in a GIS environment: a protocol study: Proc. Intern. Cartographic Conference, Cologne, Germany, p. 478–485.
+
+<a id="p014-b020"></a>
+
+<!-- p014-b020 -->
+Moellering, H., 1988, The proposed standard for digital cartographic data: American Cartographer, v. 15, no. 1, p. 9–142ed.
+
+<a id="p014-b021"></a>
+
+<!-- p014-b021 -->
+Monmonier, M., 1992, Authoring graphic scripts: experiences and principles: Cartography and GIS, v. 19, no. 4, p. 247–260.
+
+<a id="p014-b022"></a>
+
+<!-- p014-b022 -->
+Monmonier, M., and Gluck, M., 1994, Focus groups for design improvement in dynamic cartography: Cartography and Geographic Information Systems, v. 21, no. 1, p. 37–47.
+
+<a id="p014-b023"></a>
+
+<!-- p014-b023 -->
+NIST (National Institute of Standards and Technology), 1992, Federal Information Processing Standard, Publication 173 (Spatial Data Transfer Standard): U.S. Department of Commerce, Washington, D.C., variously paged.
+
+<a id="p014-b024"></a>
+
+<!-- p014-b024 -->
+Potash, L. M., 1977, Design of maps and map-related research: Human Factors, v. 19, no. 2, p. 139–150.
+
+<a id="p014-b025"></a>
+
+<!-- p014-b025 -->
+Rheingans, P., and Tebbs, B., 1990, A tool for dynamic explorations of color mappings: Computer Graphics, v. 24, no. 2, p. 145–146.
+
+<a id="p014-b026"></a>
+
+<!-- p014-b026 -->
+van der Wel, F. J. M., Hootsman, R. M., and Ormeling, F. J., 1994, Visualization of data quality, in MacEachren, A. M. and Taylor, D. R. F., eds., Visualization in Modern Cartography: Elsevier, New York, p. 313–331.
+
+<a id="p014-b027"></a>
+
+<!-- p014-b027 -->
+Wright, J. K., 1942, Map makers are human: American Cartographic Society of New York, reprinted in Cartographica, Monograph 19, 1977, p. 8–25.

@@ -25,5 +25,4 @@ Compares four uncertainty encodings (error bars, uncertainty-scaled glyph size, 
 
 ## Scope and cautions
 
-- The archived annotated PDF has a broken font encoding, making extracted text largely unreadable; verify all details in the rendered PDF.
 - Synthetic, normally distributed data only; small pilot (4 usable participants) fixed glyph and error-bar sizes; response times were not tested statistically.

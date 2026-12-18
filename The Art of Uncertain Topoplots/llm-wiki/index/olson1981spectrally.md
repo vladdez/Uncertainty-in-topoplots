@@ -37,7 +37,7 @@ topics: ["bivariate color maps", "geospatial visualization", "empirical evaluati
 
 - **Study overview** — Questions and four-experiment program. ([raw](../raw/olson1981spectrally.md#p002-b003))
 - **Color ordering** — Participants and spontaneous ordering task. ([raw](../raw/olson1981spectrally.md#p007-b002))
-- **Correlation judgment** — Comparison of separate and composite maps. ([raw](../raw/olson1981spectrally.md#p010-b005))
+- **Correlation judgment** — Comparison of separate and composite maps. ([raw](../raw/olson1981spectrally.md#p010-b009))
 - **Conclusions and guidance** — Information extraction, attitudes, and design recommendations. ([raw](../raw/olson1981spectrally.md#p018-b002))
 
 ## Related papers

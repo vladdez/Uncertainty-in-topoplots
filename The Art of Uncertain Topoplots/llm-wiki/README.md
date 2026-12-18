@@ -40,9 +40,11 @@ Before relying on curated prose, check [curation status](catalog/status.md). See
 | `topics/<slug>.md`                            | Cross-paper synthesis by literature-review question                               | Yes, from synthesis metadata |
 | `matrices/<slug>.md`                          | Side-by-side evidence, samples, results, and limitations                          | Yes, from synthesis metadata |
 | `claim-audits/<table>.md`                     | Authored manuscript-table claim audit linked to project evidence and raw passages | No; edit this                |
+| `claim-audits/` literature notes | `center-bias`, `uncertainty-reviews`, `structured-review`, `layout-related-papers`: literature for a claim or a planned review. Files marked "Not verified" are leads, not evidence | No; edit this |
 | `index/wilke2019fundamentals/`                | Hub plus 29 detailed chapter indexes                                              | Yes, from dedicated metadata |
 | `index/gelman2020regression/`                 | Chapter-level statistical-methods retrieval index                                 | Yes, from dedicated metadata |
 | `raw/<id>.md`                                 | Full extracted text with `page-NNN` and `pNNN-bNNN` anchors                       | Yes, from source files       |
+| `transcripts/<id>.md`                         | Text of a scan or of its damaged pages, proofread once against the page images; feeds `raw/<id>.md` | No; edit this                |
 | `raw/README.md`                               | Line-addressable preservation of the source collection README                     | Yes                          |
 | `metadata/papers.json`                        | Human-curated claims, topics, keywords, and relations                             | No; edit this                |
 | `metadata/evidence.json`                      | Human-curated study details, claim types, numbers, and exact source references    | No; edit this                |
@@ -58,7 +60,7 @@ Before relying on curated prose, check [curation status](catalog/status.md). See
 
 Raw PDFs are split on PDF page boundaries. `#page-007` identifies the seventh PDF page; `#p007-b003` identifies the third extracted text block on that page. Anchors remain stable while the source SHA-256 and extraction format remain unchanged. Printed page numbers may differ from PDF page numbers.
 
-PDF extraction can reorder multi-column text and cannot reliably preserve equations, tables, figures, or typography. Use the archived PDF whenever these details matter. `sanyal2009user.pdf` has a broken font map and its text extraction is largely garbled; its index explicitly warns about this. `gwdgVoiceAI.pdf` is a whole newsletter issue, with the relevant article localized in its index.
+PDF extraction can reorder multi-column text and cannot reliably preserve equations, tables, figures, or typography. Use the archived PDF whenever these details matter. A PDF without usable text is transcribed once: `transcripts/<id>.md` holds the text, proofread against the page images, and its pages replace the empty ones in `raw/`. Whole papers: `maceachren1998reliability` (a scan) and `sanyal2009user` (broken font map). Damaged pages only: `wainer1980colormaps`, `olson1981spectrally`, `meyer1975census` and `evans1997dynamic`. Passage numbers depend on the version of `pdftotext` (Git Bash and MiKTeX have different ones), so a page that is extracted again can get new numbers; check its links after a build. `gwdgVoiceAI.pdf` is a whole newsletter issue, with the relevant article localized in its index.
 
 ## Incremental updates
 
@@ -69,7 +71,7 @@ python "The Art of Uncertain Topoplots/llm-wiki/tools/build_wiki.py" build
 python "The Art of Uncertain Topoplots/llm-wiki/tools/build_wiki.py" validate
 ```
 
-The builder hashes every source and re-extracts only files whose hash or extraction-format version changed. A changed PDF retains `review_required` status until its curated metadata has been checked. After reviewing and updating `metadata/papers.json`, `metadata/evidence.json`, and any affected synthesis rows, acknowledge that exact source version with:
+The builder hashes every source and re-extracts only files whose hash, transcript or extraction-format version changed. A transcript names the hash of its PDF; the build stops if the PDF is another version. A changed PDF retains `review_required` status until its curated metadata has been checked. After reviewing and updating `metadata/papers.json`, `metadata/evidence.json`, and any affected synthesis rows, acknowledge that exact source version with:
 
 ```powershell
 python "The Art of Uncertain Topoplots/llm-wiki/tools/build_wiki.py" mark-reviewed PAPER_ID
