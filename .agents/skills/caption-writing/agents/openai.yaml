@@ -1,0 +1,4 @@
+interface:
+  display_name: "Caption Writing"
+  short_description: "Write concise IEEE VIS figure and table captions"
+  default_prompt: "Use $caption-writing to shorten this caption and keep only what readers need to interpret the display."
