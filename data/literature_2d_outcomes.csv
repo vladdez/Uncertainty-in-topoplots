@@ -54,3 +54,8 @@ islam2024visualizing,S1,PT,Find a target cell,chromatic;vsup,chromatic,chromatic
 islam2024visualizing,S1,SR,Usability (SUS),chromatic;vsup,,,60.1 vs 61.1; H = 0.146; not significant (p. 13),p. 13
 courteille2025best,S1,SR,Better for a planning decision,juxtaposed;symbol_color,juxtaposed,juxtaposed,Elo scores from paired choices; ANOVA and Tukey; separate map preferred (p. 7),p. 7 Fig. 7
 zhao2026evaluating,S1,PT,Mark a correlated region,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays
+ristovski2019uncertainty,S1,PT,Order points by probability,glyph;juxtaposed;dist_plot;none,,,no leader: all correct; no error difference between glyphs and any alternative (p. 10),p. 10 T1; only pairs with the glyphs tested
+ristovski2019uncertainty,S1,PT,Order points by uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,lower error than juxtaposed maps (p = .03) and single runs (p = .0005); no error difference from plots (p. 10),p. 10 T2; normalized Kendall tau
+ristovski2019uncertainty,S1,PT,Read the probability,glyph;juxtaposed;dist_plot;none,dist_plot,dist_plot,plots lower error than glyphs (p = .0002); glyphs lower than juxtaposed maps (p = .0004); glyphs vs single runs n.s. (pp. 10-11),pp. 10-11 T3; plots vs juxtaposed maps not tested
+ristovski2019uncertainty,S1,PT,Read the uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,"lower error than plots (p = .006), juxtaposed maps (p printed as 0) and single runs (p = .0006; also given as p = .7 on the same page) (pp. 10-11)",pp. 10-11 T3
+ristovski2019uncertainty,S1,SR,Preference,glyph;juxtaposed;dist_plot;none,glyph,,"ranking points 46 glyphs, 35 juxtaposed maps, 27 plots, 12 single runs; not tested (p. 11)",p. 11; descriptive

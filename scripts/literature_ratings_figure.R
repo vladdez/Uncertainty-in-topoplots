@@ -32,12 +32,14 @@ ratings <- c("easy to read" = "Easy to read",
              "interesting method" = "Interesting method",
              "unusual method" = "Unusual method",
              "would use this method" = "Would use this method",
-             "better for the decision" = "Better for a planning decision")
+             "better for the decision" = "Better for a planning decision",
+             "preferred" = "Preferred (ranking of designs)")
 two <- c("map pair" = "Two maps, one smaller", "two maps" = "Two maps", "two one-variable maps" = "Two maps",
          "separate map" = "Two maps")
 one <- c("texture overlay" = "Texture", "color merger" = "Mixed color",
          "contour overlay" = "Contours",
          "grey dots on the map" = "Grey dots",
+         "ring glyphs" = "Ring glyphs",
          "bivariate color, no note" = "Bivariate color",
          "bivariate color, 3×3" = "Bivariate color")
 stopifnot(setequal(res$rating, names(ratings)), res$juxtaposed %in% names(two),

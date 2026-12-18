@@ -68,6 +68,8 @@ uncertainty,overlay,,2 other patterns,Rank seven regions,L52,L26,
 uncertainty,color,,2 color styles,Rank seven regions,L23,L25,
 uncertainty,color,,3 other color styles,Rank seven regions,L51,L25,
 uncertainty,color,Two maps,Bivariate color,Locate given data,,,L27
+uncertainty,symbol,Two maps,Ring glyphs,Rank five points,L70,L71,
+uncertainty,symbol,,,Report data for given point,L72,L73,
 uncertainty,color,Two maps,Transparency,Report data for given point,L28,L29,
 uncertainty,color,,,Locate given data,,,L30
 uncertainty,color,,,Compare two points,,,L31

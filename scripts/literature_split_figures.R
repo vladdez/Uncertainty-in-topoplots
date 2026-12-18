@@ -178,6 +178,7 @@ Intervals,upper,Upper-bound map
 Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars
 Distributions,box_plot,Box plot
+Distributions,dist_plot,Distribution plot
 Text,legend,Legend statement
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
@@ -205,6 +206,10 @@ draw_outcome <- function(ratings, filename) {
   heads$author_font <- info$author_font
   heads$sub <- if (ratings) heads$question else info$study
   if (ratings) {
+    # Keep compound surnames intact. Wrap long names over their paired questions.
+    surname <- sub(" (et al[.]|& .*)$", "", info$paper)
+    wrap <- nchar(surname) > 11 & (duplicated(heads$id) | duplicated(heads$id, fromLast = TRUE))
+    heads$label <- paste0(surname, ifelse(wrap, "\n", " "), info$year)
     multi <- info$key %in% studies$key[duplicated(studies$key)]
     heads$label[multi] <- paste(heads$label[multi], info$study[multi])
   }
@@ -227,11 +232,16 @@ draw_outcome <- function(ratings, filename) {
                 "Best, but not significant or not tested",
               "Also compared", "Used in our study")
   legend_y <- -2.2 - 1.4 * rev(seq_along(legend) - 1)
-  top <- if (ratings) 11 else 10
-  # Keep the diagonal paper labels, row groups and study shading of the
-  # original matrix. Rating columns also identify the question.
+  top <- if (ratings) 12 else 10
+  # Center a single author heading over each study's rating questions.
   if (ratings) {
-    heads$label <- paste(heads$label, heads$sub, sep = "\n")
+    first <- !duplicated(heads$id)
+    authors <- heads[first, ]
+    authors$left <- edges[first]
+    authors$right <- c(authors$left[-1], right)
+    authors$x <- (authors$left + authors$right) / 2
+    heads$sub[heads$sub == "Usability (SUS)"] <- "Usability"
+    heads$label <- ifelse(heads$sub == "Better for a planning decision", "Preference", heads$sub)
   }
   fig <- ggplot() +
     annotate("rect", xmin = 65, xmax = 496, ymin = shaded - 0.5, ymax = shaded + 0.5,
@@ -264,7 +274,22 @@ draw_outcome <- function(ratings, filename) {
     scale_x_continuous(limits = c(0, 504), expand = c(0, 0)) +
     scale_y_reverse(limits = c(m + 0.5, -top), expand = c(0, 0)) +
     coord_cartesian(clip = "off") + theme_void(base_family = "Lato")
-  if (!ratings) {
+  if (ratings) {
+    # Follow the slant of the question labels up to the shared study heading.
+    # Each vertical row is 10 pt. The horizontal axis is already in points.
+    rule_y <- -5.75
+    shift <- (-0.75 - rule_y) * 10 / tan(65 * pi / 180)
+    boundaries <- authors$left[-1]
+    fig <- fig +
+      annotate("segment", x = boundaries, xend = boundaries + shift,
+               y = -0.75, yend = rule_y, colour = "grey84", linewidth = 0.25) +
+      geom_segment(data = authors, aes(x = left + shift + 2, xend = right + shift - 2,
+                                       y = rule_y, yend = rule_y),
+                   colour = "grey55", linewidth = 0.25) +
+      geom_text(data = authors, aes(x + shift, rule_y - 0.35, label = label,
+                                    family = I(author_font)),
+                angle = 65, size = txt, hjust = 0, vjust = 0.5)
+  } else {
     fig <- fig + geom_text(data = heads, aes(x, -0.1, label = sub),
                            size = txt, family = "Lato", colour = "grey35")
   }
