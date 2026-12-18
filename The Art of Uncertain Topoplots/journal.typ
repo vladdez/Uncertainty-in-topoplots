@@ -226,9 +226,9 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
-applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 33
+applied the criteria in #sref("tab:lit-criteria") to a nonsystematic selection of 34
 publications.
-#sref("fig:lit-tasks") summarizes the 20 studies from the 18 eligible publications. Following
+#sref("fig:lit-tasks") summarizes the 21 studies from the 19 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
 #sref("fig:lit-preferences") shows how participants rated the visualizations.
@@ -287,9 +287,9 @@ To our knowledge, no controlled study has compared uncertainty visualizations on
 and no convention guides the choice. Results from other settings may not transfer
 (@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or
 symbols) or tested lay people or students. Studies that tested continuous 2D data with
-people trained in the field of the data (domain-trained) used maps of wind speed
-@nadavgreenberg2008uncertainty, reservoir pressure @viard2011adjacent, and air pollution
-@senaratne2012usability, not EEG. These studies did not test bivariate color maps or
+people trained in the field of the data (domain-trained) used geographic maps
+@nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability
+@courteille2025best, not EEG. These studies did not test bivariate color maps or
 hypothetical outcome plots. We therefore test whether each design keeps the voltage pattern
 readable and helps participants use uncertainty, and ask which designs they prefer.
 
@@ -317,7 +317,7 @@ readable and helps participants use uncertainty, and ask which designs they pref
     [@sanyal2009user @nadavgreenberg2008uncertainty @viard2011adjacent
       @kubicek2011thematic],
     table.cell(fill: luma(225))[@nadavgreenberg2008uncertainty @viard2011adjacent
-      @senaratne2012usability \ *Our study*],
+      @senaratne2012usability @courteille2025best \ *Our study*],
     [2D discrete], [@correll2018task],
     [@evans1997dynamic @maceachren1998reliability
       @blenkinsop200alternative @edwards2001visualizing @maceachren2012semiotics
@@ -329,8 +329,8 @@ readable and helps participants use uncertainty, and ask which designs they pref
   )
   },
   kind: table,
-  caption: [Data and participants in 23 publications across data types, including
-    15 of the 18 publications in #sref("fig:lit-tasks"). A publication can appear in
+  caption: [Data and participants in 24 publications across data types, including
+    16 of the 19 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>

@@ -222,14 +222,15 @@
   <sanyal2009user>, <kubicek2011thematic>, <viard2011adjacent>,
   <senaratne2012usability>, <scholz2014uncertainty>, <retchless2016guide>,
   <correll2018task>, <gebauer2019uni>, <schneider2022effective>,
-  <srabanti2022comparative>, <islam2024visualizing>, <zhao2026evaluating>,
+  <srabanti2022comparative>, <islam2024visualizing>, <courteille2025best>,
+  <zhao2026evaluating>,
 ) { cite(paper, form: none) }
 #figure(
   kind: table,
   placement: top,
   scope: "parent",
   caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-    Of 33 publications screened, 18 met all six criteria. @fig:lit-tasks summarizes
+    Of 34 publications screened, 19 met all six criteria. @fig:lit-tasks summarizes
     tasks and sample sizes, @fig:lit-visualizations task performance, and
     @fig:lit-preferences subjective ratings.],
   {
@@ -256,7 +257,7 @@
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 20 studies of uncertainty visualization in 2D
+  caption: [Tasks and sample sizes in 21 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
     columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
@@ -266,7 +267,7 @@
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 18 studies that measured task performance, out of the 20
+  caption: [Comparison of the 18 studies that measured task performance, out of the 21
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
@@ -281,9 +282,9 @@
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the nine studies that collected subjective ratings of the
+  caption: [Comparison of the ten studies that collected subjective ratings of the
     visualizations, out
-    of the 20 selected according to @tab:lit-criteria. Each column is one question. "Top
+    of the 21 selected according to @tab:lit-criteria. Each column is one question. "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
@@ -305,16 +306,16 @@
 #for paper in (
   <maceachren1998reliability>, <edwards2001visualizing>, <kubicek2011thematic>,
   <viard2011adjacent>, <senaratne2012usability>, <retchless2016guide>, <correll2018task>,
-  <schneider2022effective>, <wainer1980colormaps>, <olson1981spectrally>,
-  <leonowicz2006two>,
+  <schneider2022effective>, <courteille2025best>, <wainer1980colormaps>,
+  <olson1981spectrally>, <leonowicz2006two>,
 ) { cite(paper, form: none) }
 #figure(
   kind: table,
   placement: top,
   scope: "parent",
   caption: [Selection criteria for studies comparing juxtaposed and superimposed maps.
-    @fig:lit-layout shows task performance in 11 publications, and @fig:lit-ratings shows
-    subjective ratings from four of them.],
+    @fig:lit-layout shows task performance in 11 of the 12 publications, and @fig:lit-ratings
+    shows subjective ratings from five of them.],
   {
     set text(size: 8pt)
     set par(justify: false)
@@ -340,7 +341,7 @@
   // Print PDF at the full page width (scripts/literature_layout_figure.R).
   image("figures/literature_layout_figure.pdf", width: 100%),
   caption: [Comparison of task performance with juxtaposed maps (two maps side by side) and
-    superimposed maps (both variables in one map) in the 11 publications selected
+    superimposed maps (both variables in one map) in 11 of the 12 publications selected
     according to @tab:layout-criteria. Each row is one task; the position of the dot shows
     which layout was better. A filled dot (#grey-dot) means that the difference between the two layouts
     was tested; an open dot (#grey-ring) means that it was not tested directly. The sums count wins of each
@@ -360,15 +361,15 @@
 #let part-lit-ratings = [
 // Keep the sources named in the figure in the supplement bibliography.
 #for paper in (
-  <maceachren1998reliability>, <senaratne2012usability>, <olson1981spectrally>,
-  <leonowicz2006two>,
+  <maceachren1998reliability>, <senaratne2012usability>, <courteille2025best>,
+  <olson1981spectrally>, <leonowicz2006two>,
 ) { cite(paper, form: none) }
 #figure(
   // Print PDF at the full page width (scripts/literature_ratings_figure.R).
   image("figures/literature_ratings_figure.pdf", width: 100%),
   caption: [Comparison of subjective ratings of juxtaposed maps (two maps side by side)
-    and superimposed maps (both variables in one map) in the four publications with such
-    ratings among the 11 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
+    and superimposed maps (both variables in one map) in the five publications with such
+    ratings among the 12 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
     the dot shows which layout was rated higher. A filled dot (#grey-dot) means that the difference between the two
     layouts was tested; an open dot (#grey-ring) means that it was not tested. The sums count how often
     each layout was rated higher; only significant differences (#grey-dot) are counted. One

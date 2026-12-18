@@ -52,4 +52,5 @@ srabanti2022comparative,S1,PJ,Compare two regions,dot_map;hops;probability_map,p
 srabanti2022comparative,S1,PT,Estimate the mean,dot_map;hops;probability_map,hops,hops,lower error than both others; p <= .01 (pp. 13 and 16),pp. 13 and 16
 islam2024visualizing,S1,PT,Find a target cell,chromatic;vsup,chromatic,chromatic,5.94 vs 5.42 of 8; paired t(31) = 3.61; the authors' one-sided test (pp. 10-11),pp. 10-11 grid and circle chart combined
 islam2024visualizing,S1,SR,Usability (SUS),chromatic;vsup,,,60.1 vs 61.1; H = 0.146; not significant (p. 13),p. 13
+courteille2025best,S1,SR,Better for a planning decision,juxtaposed;symbol_color,juxtaposed,juxtaposed,Elo scores from paired choices; ANOVA and Tukey; separate map preferred (p. 7),p. 7 Fig. 7
 zhao2026evaluating,S1,PT,Mark a correlated region,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays
