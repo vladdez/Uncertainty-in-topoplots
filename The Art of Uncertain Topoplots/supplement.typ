@@ -223,54 +223,53 @@
   <senaratne2012usability>, <scholz2014uncertainty>, <retchless2016guide>,
   <correll2018task>, <gebauer2019uni>, <schneider2022effective>,
   <srabanti2022comparative>, <islam2024visualizing>, <courteille2025best>,
-  <zhao2026evaluating>,
+  <zhao2026evaluating>, <leitner2000guidelines>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
-#figure(
-  kind: table,
-  placement: top,
-  scope: "parent",
-  caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-    Of 36 publications read in full, 19 met all six criteria. @fig:lit-flow shows how the
-    publications were found and screened. @fig:lit-tasks summarizes
-    tasks and sample sizes, @fig:lit-visualizations task performance, and
-    @fig:lit-preferences subjective ratings.],
-  {
-    set text(size: 8pt)
-    set par(justify: false)
-    table(
-      columns: (auto, auto),
-      align: left,
-      inset: (x: 6pt, y: 4pt),
-      stroke: none,
-      table.hline(),
-      table.header([*Rule*], [*Selection criterion*]),
-      table.hline(stroke: 0.5pt),
-      [R1], [Peer-reviewed publication with full text in English],
-      [R2], [User study measuring task performance, subjective ratings of the visualization, or both],
-      [R3], [At least two visual encodings from which a value and its uncertainty can be read separately],
-      [R4], [Comparing encodings as a main study aim],
-      [R5], [At least one eligible outcome],
-      [R6], [2D data],
-      table.hline(),
-    )
-  },
-) <tab:lit-criteria>
+// Criteria and flow chart in one float, so they share a page (18 Dec 2026).
+#place(top, scope: "parent", float: true, block(width: 100%)[
+  #figure(
+    kind: table,
+    caption: [Selection criteria for studies of uncertainty visualization in 2D data.
+      Of 67 publications read in full, 21 met all six criteria. @fig:lit-flow shows how the
+      publications were found and screened. @fig:lit-tasks summarizes
+      tasks and sample sizes, @fig:lit-visualizations task performance, and
+      @fig:lit-preferences subjective ratings.],
+    {
+      set text(size: 8pt)
+      set par(justify: false)
+      table(
+        columns: (auto, auto),
+        align: left,
+        inset: (x: 6pt, y: 4pt),
+        stroke: none,
+        table.hline(),
+        table.header([*Rule*], [*Selection criterion*]),
+        table.hline(stroke: 0.5pt),
+        [R1], [Peer-reviewed publication with full text in English],
+        [R2], [User study measuring task performance, subjective ratings of the visualization, or both],
+        [R3], [At least two visual encodings from which a value and its uncertainty can be read separately],
+        [R4], [Comparing encodings as a main study aim],
+        [R5], [At least one eligible outcome],
+        [R6], [2D data],
+        table.hline(),
+      )
+    },
+  ) <tab:lit-criteria>
 
-#figure(
-  // Print PDF at the full page width (scripts/literature_2d_flow_figure.R); counts come
-  // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
-  image("figures/literature_2d_flow_figure.pdf", width: 100%),
-  caption: [Search and screening of studies of uncertainty visualization in 2D data,
-    with the rules of @tab:lit-criteria. Publications came from the reference lists of three
-    reviews @hullman2019pursuit @kinkeldey2014assess @tennant2025human, from papers citing
-    Hullman et al. @hullman2019pursuit, and from other searches.],
-  placement: top,
-  scope: "parent",
-) <fig:lit-flow>
+  #figure(
+    // Print PDF at the full page width (scripts/literature_2d_flow_figure.R); counts come
+    // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
+    image("figures/literature_2d_flow_figure.pdf", width: 100%),
+    caption: [Search and screening of studies of uncertainty visualization in 2D data,
+      with the rules of @tab:lit-criteria. Publications came from the reference lists of three
+      reviews @hullman2019pursuit @kinkeldey2014assess @tennant2025human, from papers citing
+      Hullman et al. @hullman2019pursuit, and from web searches.],
+  ) <fig:lit-flow>
+])
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 21 studies of uncertainty visualization in 2D
+  caption: [Tasks and sample sizes in 23 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
     columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
@@ -280,7 +279,7 @@
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 18 studies that measured task performance, out of the 21
+  caption: [Comparison of the 20 studies that measured task performance, out of the 23
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
@@ -295,9 +294,9 @@
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the ten studies that collected subjective ratings of the
+  caption: [Comparison of the 11 studies that collected subjective ratings of the
     visualizations, out
-    of the 21 selected according to @tab:lit-criteria. Each column represents one
+    of the 23 selected according to @tab:lit-criteria. Each column represents one
     rating question or scale. The usability column reflects the overall score on the
     ten-item System Usability Scale (SUS). "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that

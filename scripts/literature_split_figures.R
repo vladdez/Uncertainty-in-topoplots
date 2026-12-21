@@ -12,6 +12,8 @@ read_review <- function(name) {
 screen <- read_review("screening")
 results <- read_review("outcomes")
 studies <- subset(screen, selection == "include")
+# Chronological; ties keep the log's order (studies added later are appended to the log).
+studies <- studies[order(as.integer(studies$year), seq_len(nrow(studies))), ]
 # The downloaded Latin subset of Lato lacks the caron in Kubicek's name.
 studies$author_font <- ifelse(grepl("\u010d", studies$paper, fixed = TRUE), "Arial", "Lato")
 studies$n <- as.integer(studies$n)
@@ -153,6 +155,7 @@ Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
 Maps,probability_map,Interactive probability map
 Color,lightness,Lightness
+Color,saturation,Saturation
 Color,symbol_color,Symbol color
 Color,surface_color,Surface color
 Symbols,symbol_size,Symbol size
@@ -202,7 +205,8 @@ draw_outcome <- function(ratings, filename) {
   heads <- d[!duplicated(d$col), c("id", "col", "question")]
   heads <- heads[order(match(heads$id, studies$id)), ]
   info <- studies[match(heads$id, studies$id), ]
-  heads$label <- paste0(info$paper, " (", info$year, ")")
+  # Without "et al." (18 Dec): the year and, if needed, the study tell the papers apart.
+  heads$label <- paste0(sub(" et al[.]$", "", info$paper), " (", info$year, ")")
   heads$author_font <- info$author_font
   heads$sub <- if (ratings) heads$question else info$study
   if (ratings) {

@@ -226,12 +226,11 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
-collected 411 publications from the reference lists of three reviews @hullman2019pursuit
+collected 412 publications from the reference lists of three reviews @hullman2019pursuit
 @kinkeldey2014assess @tennant2025human, from papers citing Hullman et al.
-@hullman2019pursuit, and from other searches (#sref("fig:lit-flow")). After screening titles
-and abstracts, we read 36 in full and applied the criteria in #sref("tab:lit-criteria").
-Another 40 still await full-text screening.
-#sref("fig:lit-tasks") summarizes the 21 studies from the 19 eligible publications. Following
+@hullman2019pursuit, and from web searches (#sref("fig:lit-flow")). After screening titles
+and abstracts, we read 67 in full and applied the criteria in #sref("tab:lit-criteria").
+#sref("fig:lit-tasks") summarizes the 23 studies from the 21 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
 #sref("fig:lit-preferences") shows how participants rated the visualizations.
