@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "empirical eva
 | Venue | The Cartographic Journal |
 | DOI | [10.1179/1743277414Y.0000000099](https://doi.org/10.1179/1743277414Y.0000000099) |
 | Source key | kinkeldey2014assess |
-| Source file | [archived PDF](../../papers/kinkeldey2014assess.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/kinkeldey2014assess.pdf) |
 
 ## Search terms
 

@@ -1,7 +1,7 @@
 ---
 id: "padilla2017binning"
 title: "Evaluating the Impact of Binning 2D Scalar Fields"
-source_file: "The Art of Uncertain Topoplots/papers/padilla2017binning.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/padilla2017binning.pdf"
 source_sha256: "532000b04e5b00e170273ec2fea56a131ee5db6a4bdf392dc19c8cca66e08b96"
 extraction_format: 1
 ---

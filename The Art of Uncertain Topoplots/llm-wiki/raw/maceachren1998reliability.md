@@ -1,7 +1,7 @@
 ---
 id: "maceachren1998reliability"
 title: "Visualizing Georeferenced Data: Representing Reliability of Health Statistics"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/maceachren1998reliability.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/maceachren1998reliability.pdf"
 source_sha256: "41b436a5ba62e2b8b7d5de8ff3e3d7e72be65a29f79ae80d1e46928fe775bfc8"
 extraction_format: 1
 ---

@@ -1,7 +1,7 @@
 ---
 id: "allen2012data"
 title: "Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality"
-source_file: "The Art of Uncertain Topoplots/papers/allen2012data.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/allen2012data.pdf"
 source_sha256: "e545e35740ae9103c4395f08c38123a5c4f092dd9da6ddd7c2f546c6628d0bdd"
 extraction_format: 1
 ---

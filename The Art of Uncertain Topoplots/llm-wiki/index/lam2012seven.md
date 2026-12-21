@@ -20,7 +20,7 @@ topics: ["visualization methodology", "empirical evaluation"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2011.279](https://doi.org/10.1109/TVCG.2011.279) |
 | Source key | lam2012seven |
-| Source file | [archived PDF](../../papers/lam2012seven.pdf) |
+| Source file | [archived PDF](../../papers/design-methods/lam2012seven.pdf) |
 
 ## Search terms
 

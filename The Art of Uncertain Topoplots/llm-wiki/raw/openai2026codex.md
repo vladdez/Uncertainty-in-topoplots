@@ -1,7 +1,7 @@
 ---
 id: "openai2026codex"
 title: "Codex"
-source_file: "The Art of Uncertain Topoplots/papers/openai2026codex.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncited/openai2026codex.pdf"
 source_sha256: "c058188264ac79fee5adb2eaf9c2e0064f1a1a93073e90c2683c85c5f3b3dbe2"
 extraction_format: 1
 ---

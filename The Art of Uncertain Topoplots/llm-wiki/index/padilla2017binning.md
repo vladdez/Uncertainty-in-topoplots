@@ -20,7 +20,7 @@ topics: ["visualization design", "empirical evaluation", "geospatial visualizati
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2016.2599106](https://doi.org/10.1109/TVCG.2016.2599106) |
 | Source key | padilla2017binning |
-| Source file | [archived PDF](../../papers/padilla2017binning.pdf) |
+| Source file | [archived PDF](../../papers/studies/padilla2017binning.pdf) |
 
 ## Search terms
 

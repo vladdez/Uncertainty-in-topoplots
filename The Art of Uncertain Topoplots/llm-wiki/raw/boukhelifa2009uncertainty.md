@@ -1,7 +1,7 @@
 ---
 id: "boukhelifa2009uncertainty"
 title: "Uncertainty Visualization: Why Might It Fail?"
-source_file: "The Art of Uncertain Topoplots/papers/boukhelifa2009uncertainty.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/boukhelifa2009uncertainty.pdf"
 source_sha256: "ac7c588f3f9814e48bf5f99b27fa9db8fa9f7b8bc6e95e3e08af9c855a8a1c30"
 extraction_format: 1
 ---

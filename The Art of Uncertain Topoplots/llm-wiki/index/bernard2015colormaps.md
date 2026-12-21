@@ -20,7 +20,7 @@ topics: ["multivariate color maps", "visualization design", "computational evalu
 | Venue | Visualization and Data Analysis 2015 |
 | DOI | [10.1117/12.2079841](https://doi.org/10.1117/12.2079841) |
 | Source key | bernard2015colormaps |
-| Source file | [archived PDF](../../papers/bernard2015colormaps.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/bernard2015colormaps.pdf) |
 
 ## Search terms
 

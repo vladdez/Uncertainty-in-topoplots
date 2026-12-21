@@ -1,7 +1,7 @@
 ---
 id: "gschwandtner2016visual"
 title: "Visual Encodings of Temporal Uncertainty: A Comparative User Study"
-source_file: "The Art of Uncertain Topoplots/papers/gschwandtner2016visual.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/gschwandtner2016visual.pdf"
 source_sha256: "182274795897879c73573dcd23f20fb0c610e95e0ad6a3bf8f8e55dd82200f83"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "sample-based visualization", "animation",
 | Venue | Computers \& Geosciences |
 | DOI | [10.1016/S0098-3004(97)00005-8](https://doi.org/10.1016/S0098-3004(97)00005-8) |
 | Source key | ehlschlaeger1997visualizing |
-| Source file | [archived PDF](../../papers/ehlschlaeger1997visualizing.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/ehlschlaeger1997visualizing.pdf) |
 
 ## Search terms
 

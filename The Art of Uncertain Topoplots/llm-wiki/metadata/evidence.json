@@ -353,6 +353,17 @@
       "topics": ["evaluation design", "research methods", "claim-evidence alignment"]
     },
     {
+      "id": "luck2014introduction",
+      "source_type": "textbook",
+      "research_questions": [{"text": "How are ERPs generated, recorded and analyzed, and what limits the conclusions that can be drawn from them?", "refs": ["p005-b001", "p040-b001"]}],
+      "contributions": [{"text": "Explains volume conduction and why ERP scalp distributions are broad.", "refs": ["p017-b006", "p048-b003"]}, {"text": "Explains re-referencing to the average of all sites and its side effects.", "refs": ["p183-b008", "p184-b011", "p185-b003", "p185-b004"]}],
+      "methods": {"design": "Textbook; conceptual explanations with artificial and example data.", "sample": "Not applicable.", "conditions": "Not applicable.", "measurements": "Not applicable.", "analysis": "Not applicable.", "refs": ["p005-b001"]},
+      "claims": [{"id": "luck-volume-conduction", "type": "theoretical_argument", "text": "Current from a dipole does not run only between its poles but spreads out across the conductive head; ERPs are therefore picked up by electrodes all over the head, the high resistance of the skull spreads the voltage further, and the scalp distribution of an ERP component is usually very broad.", "quantitative": "Not reported. Book p. 43 (PDF p. 48).", "refs": [{"anchor": "p048-b003", "kind": "passage"}, {"anchor": "p048-b002", "kind": "passage"}]}, {"id": "luck-spatial-blurring", "type": "theoretical_argument", "text": "The voltage field of a dipole spreads through the brain, and the high resistance of the skull and the low resistance of the scalp blur it further; a single dipole's voltage is fairly broadly distributed over the scalp, especially for deep generators.", "quantitative": "Not reported. Book p. 13 (PDF p. 17).", "refs": [{"anchor": "p017-b006", "kind": "passage"}]}, {"id": "luck-no-zero-site", "type": "theoretical_argument", "text": "Each dipole gives a positive and a negative side of the scalp separated by a narrow zero band at a different place per dipole, so no place on the head consistently has zero voltage.", "quantitative": "Not applicable. Book p. 43.", "refs": [{"anchor": "p048-b004", "kind": "passage"}]}, {"id": "luck-average-reference", "type": "methodological_claim", "text": "Re-referencing to the average of all sites subtracts the same value from every electrode, keeping the differences between electrodes. It is convenient, unbiased between hemispheres and tends to minimize noise, but it only approximates absolute voltage, and waveforms and scalp distributions depend on which sites were recorded.", "quantitative": "Artificial example (Figure 5.2): 11 midline sites, average 3.27 uV subtracted. Book pp. 156-158 (PDF pp. 183-185).", "refs": [{"anchor": "p183-b008", "kind": "passage"}, {"anchor": "p184-b011", "kind": "passage"}, {"anchor": "p185-b002", "kind": "passage"}, {"anchor": "p185-b003", "kind": "passage"}, {"anchor": "p185-b004", "kind": "passage"}]}],
+      "conclusions": [{"text": "ERP scalp distributions are inherently broad because of volume conduction and the skull.", "refs": ["p048-b003"]}, {"text": "The average reference has side effects that can lead to misinterpretation if not understood.", "refs": ["p184-b012", "p185-b003"]}],
+      "limitations": [{"text": "General principles; the book does not quantify how strongly neighboring electrodes correlate. That neighboring electrodes are correlated follows from the broad spread but is not stated in these words.", "source": "wiki_scope_note", "refs": ["p048-b003"]}, {"text": "PDF page numbers differ from book page numbers by a varying offset (PDF 48 = p. 43; PDF 184 = p. 157). The PDF contains the online chapters 11-16 (PDF pp. 413-575). Figures are not reproduced in the extraction.", "source": "source_quality_note", "refs": ["p048-b001", "p184-b001"]}],
+      "topics": ["volume conduction", "scalp distribution", "average reference"]
+    },
+    {
       "id": "maceachren1992visualizing",
       "source_type": "foundational conceptual paper",
       "research_questions": [{"text": "How should GIS and cartographic systems conceptualize and visually represent uncertain information?", "refs": ["p001-b003", "p001-b004"]}, {"text": "Does the spatial character of uncertainty mimic that of the phenomenon, do symbolization methods communicate the spatial characteristics cartographers associate with them, and how should multiple kinds of uncertainty with different spatial characteristics be handled?", "refs": ["p006-b002"]}],
@@ -1373,6 +1384,2481 @@
       "conclusions": [{"text": "The package aims to make Bayesian models easy to use in a tidy data and ggplot workflow.", "refs": ["p003-b006"]}],
       "limitations": [{"text": "A manual describes functions; it does not test whether the charts are understood.", "source": "wiki_scope_note", "refs": ["p001-b004"]}],
       "topics": ["statistical software", "uncertainty charts", "implementation context"]
+    },
+    {
+      "id": "courteille2025best",
+      "source_type": "web-based user survey with paired preference choices (within-subjects), plus thematic analysis of comments",
+      "research_questions": [
+        {
+          "text": "What are end-users' preferences regarding the visualization of soil-map uncertainty (a separate map versus a coincident dot pattern), and where do their preferences lie along the trade-off between uncertainty and spatial resolution (aggregation level)?",
+          "refs": [
+            "p001-b009",
+            "p002-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "The authors describe the study as the first in digital soil mapping to involve a large number of end-users (263) in evaluating uncertainty representations. It compares a separate uncertainty map with a dot-pattern coincident display at four aggregation levels, ranks 120 maps with Elo scores from paired choices, and relates preferences to an information-minus-uncertainty trade-off metric.",
+          "refs": [
+            "p001-b009",
+            "p003-b005",
+            "p005-b004",
+            "p006-b010",
+            "p008-b010"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Online survey (LimeSurvey) in four parts: (1) socio-demographics and experience with soil maps; (2) tutorial with map reading (12 questions in total, used to detect reading errors) and two practice decisions, each followed by corrections; (3) ten land-planning decisions on outlined plots, in one of two randomly assigned variants (convert plots to artificial land, or conserve them; options Yes/No/I am unable to decide); (4) ten paired choices between two representations of the same spatial context. Each respondent saw both uncertainty displays (within-subjects). How the ten pairs were drawn for each respondent is not reported. Open comments were collected at the end.",
+        "sample": "Distributed March-July 2024 through French professional networks (mailing lists, forums, workshops, snowball via network coordinators; Table A.1) targeting geomaticians, urban planners, consultants and researchers. 1738 clicked the link, 280 completed the decision stage, 17 were excluded (14 for reading errors with an Isolation Forest, 3 for taking under 15 min), leaving 263. 237 from France, 25 from 11 other countries. Workplaces (Fig. 6): research institute or university 66 (25%), ministry or decentralized state service 30, parapublic sector 24, other categories smaller, unknown 57 (19 of them students). The sample slightly over-represents male and highly educated respondents, as do the AFES and GeoRezo networks it was compared with (Fig. 5).",
+        "conditions": "Soil quality index Agri-SPMI (score 15-20 in the study area) for about 2500 km2 around Nîmes, France. Four aggregation levels selected from 14 (Ward agglomerative clustering): 0 raster, 1 slightly, 2 moderately, 3 heavily aggregated; aggregated maps show the proportion of high-quality soils (0-100%). Soil quality in the BrBG diverging palette (11 intervals per the methods). Uncertainty (prediction error) in a 4-level greyscale. Two static uncertainty displays: S, a separate uncertainty map shown alongside the soil quality map (adjacent view); D, dot glyphs on the soil quality map whose grey level varies with uncertainty (coincident view), chosen to use the same visual variable (colour value) as S. Map sections at 1:12 000, about 1400 x 1800 m, with outlined plots, no real location. 15 spatial contexts sampled by Latin Hypercube Sampling on mean and heterogeneity of soil quality and of uncertainty; 15 x 4 x 2 = 120 maps. In the survey, S maps took the full screen width and D maps half of it. Thumbnails above the legend indicated each map's visualization and aggregation level.",
+        "measurements": "Paired choice of the option 'more adapted for making land planning decisions in the frame of the directive [they] had previously applied', or one of two no-preference answers (both suitable, neither suitable). 263 x 10 = 2630 choices; time per choice. Elo score per map. Map descriptors (mean spatial resolution, mean and variance of uncertainty and of soil quality) and per-map information content I and total uncertainty U. Self-reported understanding, expertise, confidence and ease. Open comments (98).",
+        "analysis": "Elo rating from pairwise matches (win 1, loss 0, tie 0.5; k = 32), computed in 15 round-robin tournaments (one per spatial context), with the match sequence shuffled 100 times and the Elo scores averaged. One-way ANOVAs of map Elo scores by uncertainty visualization and by aggregation level, Tukey post-hoc tests; p-values printed in Fig. 7 only. Descriptive analysis (scatter plots, boxplots) of Elo scores against map descriptors and respondent groups. Per-context ranking of aggregation levels using only choices between S-maps, compared with the standardized I - U metric. Thematic analysis (Clarke and Braun) of comments, discussed among three authors. 240 choices made in under 1 s were kept; the authors state results did not change without them. Effect sizes, Elo start value and the number of S-versus-D pairs or no-preference answers are not reported.",
+        "refs": [
+          "p002-b002",
+          "p003-b002",
+          "p003-b004",
+          "p003-b005",
+          "p004-b003",
+          "p004-b004",
+          "p005-b003",
+          "p005-b004",
+          "p006-b003",
+          "p006-b004",
+          "p006-b005",
+          "p006-b007",
+          "p007-b004",
+          "p008-b006"
+        ]
+      },
+      "claims": [
+        {
+          "id": "courteille-separate-vs-dot-displays",
+          "type": "descriptive_documentation",
+          "text": "Two static uncertainty displays were compared. S placed a separate greyscale uncertainty map alongside the soil quality map (an adjacent view, the usual display in digital soil mapping). D placed dot glyphs on the soil quality map whose grey level varies with uncertainty (a coincident view), chosen so that both displays use the same visual variable, colour value. In the survey, S maps took the full screen width and D maps half of it.",
+          "quantitative": "Uncertainty in a 4-level greyscale in both displays; soil quality in the BrBG palette.",
+          "refs": [
+            {
+              "anchor": "p003-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "figure",
+              "label": "Fig. 1"
+            },
+            {
+              "anchor": "p004-b002",
+              "kind": "figure",
+              "label": "Fig. 3"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "figure",
+              "label": "Fig. 4"
+            }
+          ]
+        },
+        {
+          "id": "courteille-paired-choice-design",
+          "type": "descriptive_documentation",
+          "text": "Each of 15 spatial contexts was shown in 8 versions (4 aggregation levels x 2 uncertainty displays), giving 120 maps. Respondents made ten choices, each between two maps of the same spatial context, of the one more adapted for a land-planning decision; two no-preference answers were allowed. Before this, they completed a tutorial and ten land-planning decisions in a convert or conserve variant.",
+          "quantitative": "15 x 4 x 2 = 120 maps; 10 choices per respondent; 2630 choices in total. Number of S-versus-D pairs not reported.",
+          "refs": [
+            {
+              "anchor": "p004-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-elo-ranking-method",
+          "type": "methodological_claim",
+          "text": "Choices were converted into an Elo score per map: the chosen map wins, a no-preference answer is a tie. Because Elo scores depend on match order, the sequence was shuffled 100 times and the scores averaged. Only maps of the same spatial context met, so scores came from 15 round-robin tournaments. Mean Elo scores were compared between displays and between aggregation levels with one-way ANOVAs and Tukey post-hoc tests.",
+          "quantitative": "k = 32; win 1, loss 0, tie 0.5; 100 shuffles. The unit of the ANOVA is the map (120 maps), not the respondent.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-end-user-sample",
+          "type": "descriptive_documentation",
+          "text": "The final sample was 263 end-users recruited through professional networks of geomaticians, urban planners, consultants and researchers. Researchers were over-represented, and some respondents who gave no workplace were students. The sample slightly over-represents male and highly educated respondents, a bias also seen in two professional networks used for comparison.",
+          "quantitative": "1738 clicked the link; 280 completed the decision stage; 17 excluded (14 reading errors, 3 under 15 min); 263 analysed. 237 from France, 25 from 11 other countries. Research institute or university 66 (25%); workplace unknown 57, of whom 19 (33%) students. Median survey time 31 min 4 s.",
+          "refs": [
+            {
+              "anchor": "p006-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b002",
+              "kind": "figure",
+              "label": "Fig. 5"
+            },
+            {
+              "anchor": "p007-b003",
+              "kind": "figure",
+              "label": "Fig. 6"
+            }
+          ]
+        },
+        {
+          "id": "courteille-separate-map-preferred",
+          "type": "empirical_finding",
+          "text": "Maps with the separate uncertainty map (S) had significantly higher Elo scores than maps with the dot pattern (D): end-users preferred the separate map as more adapted for the land-planning decision. This is a stated preference; accuracy or time of reading each display was not measured in this comparison.",
+          "quantitative": "One-way ANOVA, p = 1.6e-13 (printed in Fig. 7, not in the text); Tukey letters a (D) and b (S). Medians read from Fig. 7 (approximate): D about 1235, S about 1325. 60 maps per display by design. F statistic, degrees of freedom and effect size not reported.",
+          "refs": [
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b006",
+              "kind": "figure",
+              "label": "Fig. 7"
+            },
+            {
+              "anchor": "p001-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-moderate-aggregation-preferred",
+          "type": "empirical_finding",
+          "text": "End-users preferred moderately aggregated maps (level 2) over raster (level 0) and heavily aggregated maps (level 3). According to the text, slightly aggregated maps (level 1) did not have significantly higher or lower Elo scores than the other levels.",
+          "quantitative": "One-way ANOVA, p = 0.00079 (printed in Fig. 7). Tukey letters in Fig. 7: level 0 a, level 1 ab, level 2 b, level 3 c. Exact pairwise p-values not reported.",
+          "refs": [
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b006",
+              "kind": "figure",
+              "label": "Fig. 7"
+            }
+          ]
+        },
+        {
+          "id": "courteille-no-group-or-scenario-differences",
+          "type": "empirical_finding",
+          "text": "The authors found no difference in preferences across end-user groups, including researchers versus practitioners, and no significant effect of expertise in producing or using soil maps and uncertainty, confidence or ease. Preference patterns were consistent between the convert and conserve scenarios. None of the map descriptors had a clear link with Elo scores.",
+          "quantitative": "Tests, statistics and group sizes not reported.",
+          "refs": [
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-preferences-by-spatial-context",
+          "type": "empirical_finding",
+          "text": "Using only choices between S-maps, the preferred aggregation level was among the two best on the information-minus-uncertainty (I - U) trade-off in 10 of the 15 spatial contexts. In three contexts (B, L, O) a more aggregated map was preferred, and in two (D, E) a higher-resolution one. The raster map was preferred only in context D, which had very low uncertainty. The authors consider preferences unexplained in 3 of 15 contexts.",
+          "quantitative": "10/15 contexts matched the trade-off; 3 more aggregated, 2 less aggregated. The test behind 'significantly preferred' per context is not described.",
+          "refs": [
+            {
+              "anchor": "p008-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b002",
+              "kind": "figure",
+              "label": "Fig. 10"
+            }
+          ]
+        },
+        {
+          "id": "courteille-comments-on-dot-pattern",
+          "type": "empirical_finding",
+          "text": "In the thematic analysis, comments on the dot-pattern display were mostly negative. The authors report that these comments indicate S-maps were preferred over D-maps because of readability problems. A few respondents liked seeing both variables on one map without switching between two maps.",
+          "quantitative": "98 comments, 178 snippets, 9 labels, 3 themes. Table 1, respondents contributing: D visualization positive 4, negative 18; aggregated maps positive 6, negative 6. The discussion text says three respondents found the coincident display convenient.",
+          "refs": [
+            {
+              "anchor": "p008-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "table",
+              "label": "Table 1"
+            },
+            {
+              "anchor": "p011-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-dot-readability-explanation",
+          "type": "author_interpretation",
+          "text": "The authors attribute the preference for the separate map to difficulties in reading the dot pattern: the maps were too small to read point values comfortably (map size was constrained by LimeSurvey), and the background and dot colours interacted. They add that the coincident display was unfamiliar to end-users used to separate soil quality and uncertainty maps.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p011-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-aggregation-caution",
+          "type": "author_interpretation",
+          "text": "The authors read the results as support for their hypothesis that end-users prefer intermediate aggregation with much lower uncertainty but enough spatial detail. Because aggregated maps were sometimes chosen although too coarse for plot-level decisions, they caution against using aggregation to make decisions artificially easier, and suggest facing uncertainty instead.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-no-single-representation",
+          "type": "author_interpretation",
+          "text": "The authors conclude that the study found overall trends (a separate uncertainty map, intermediate aggregation) but that much of the preference pattern is unexplained and no single map representation works for everyone. They therefore suggest interactive maps that let users choose a representation, with education to avoid misuse.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "courteille-preference-not-performance",
+          "type": "methodological_claim",
+          "text": "The authors state that their results rely on stated preferences, which are not a good indicator of task performance, and that accuracy is hard to evaluate for environmental map decisions because there is rarely a right answer. They call for revealed-preference studies of whether displays lead to different conclusions in real decision tasks.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "End-users prefer uncertainty shown on a separate map rather than as a dot pattern on the soil map, and prefer moderately aggregated maps over raster and heavily aggregated ones. Precise design guidance is not possible because much of the preference pattern is unexplained; interactive maps that let users choose, with training in cartographic uncertainty, are suggested.",
+          "refs": [
+            "p001-b009",
+            "p011-b005",
+            "p013-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Only one alternative uncertainty visualization (the dot pattern) was evaluated; more options would need more comparisons, participants and tutorial time. The dot maps were too small to read comfortably because map size was constrained by LimeSurvey.",
+          "source": "authors",
+          "refs": [
+            "p011-b005"
+          ]
+        },
+        {
+          "text": "Results rely on stated preferences, which are not a good indicator of task performance; revealed-preference studies of real decisions are needed.",
+          "source": "authors",
+          "refs": [
+            "p013-b002"
+          ]
+        },
+        {
+          "text": "Preferences could only be compared between broad respondent groups, because Elo scores need many choices; personal factors may also shape preferences.",
+          "source": "authors",
+          "refs": [
+            "p012-b002"
+          ]
+        },
+        {
+          "text": "The S versus D comparison is confounded with display size and number of panels: S showed two maps side by side across the full screen width, D one map in half of it. Only one adjacent and one coincident design were tested, both with the same greyscale. The ANOVA compares Elo scores of 120 maps (60 per display), not respondents, with no model of respondent or spatial-context effects; the number of S-versus-D pairs, no-preference answers, Elo start value, effect sizes and exact Tukey p-values are not reported. No accuracy or response-time comparison of the two displays is reported. The per-context 'significantly preferred' statements have no described test.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p003-b002",
+            "p003-b005",
+            "p006-b007",
+            "p007-b004",
+            "p008-b004"
+          ]
+        },
+        {
+          "text": "Internal inconsistencies: Fig. 7 gives level 3 its own Tukey letter (c), which would imply it differs from level 1 (ab), but the text says level 1 does not differ from any level. The methods describe an 11-interval soil quality palette, the discussion a 7-colour palette. Table 1 lists 4 respondents with positive comments on the dot pattern, the discussion three. The text names a 'General comments' theme, Table 1 'Relevance of the study'.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p007-b004",
+            "p008-b006",
+            "p003-b004",
+            "p011-b005",
+            "p011-b002"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two columns on most pages (e.g. pp. 1-2, 4-6, 8, 11-12) and splits the Elo formulas across several blocks. Table 1 (thematic analysis) is scrambled and Table A.1 (continued) mixes its columns. The ANOVA p-values and Tukey letters of Fig. 7 and the values of Figs. 5 and 6 appear only in the images. Pages 3, 5, 7, 8 and 11 were checked against the rendered PDF.",
+          "source": "source_quality_note",
+          "refs": [
+            "p005-b004",
+            "p006-b003",
+            "p008-b006",
+            "p011-b003",
+            "p014-b001"
+          ]
+        }
+      ],
+      "topics": [
+        "juxtaposition versus superposition",
+        "separate versus combined display",
+        "geospatial uncertainty",
+        "preference",
+        "expertise",
+        "spatial aggregation"
+      ]
+    },
+    {
+      "id": "gebauer2019uni",
+      "source_type": "visualization technique paper with two within-subject user experiments (uni-modal and multi-modal ensemble uncertainty in 2D scalar fields)",
+      "research_questions": [
+        {
+          "text": "How do circular 2D glyphs compare with colored heightfields for reading the mean and standard deviation of a 2D scalar-field ensemble, and how do multi-modal extensions of both (an animated heightfield and two glyph designs) compare in error, completion time and confidence?",
+          "refs": [
+            "p001-b005",
+            "p001-b007",
+            "p002-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Re-implements the colored heightfield of Sanyal et al. (2009) and the circular 2D glyphs of Ristovski et al. (2019) and compares them in a user study; extends both to multi-modal distributions fitted by a Gaussian mixture model (animated heightfield; pie-chart glyph; isotropic concentric-ring glyph) and compares the three in a second user study.",
+          "refs": [
+            "p001-b005",
+            "p001-b007",
+            "p004-b002",
+            "p004-b003"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Two within-subject experiments with the same participants, data sets, set-up and protocol. Experiment 1 (uni-modal): two displays, order counterbalanced; no task performed on the same data twice. Six tasks: (1/2) localize the largest mean/standard deviation, (3/4) read mean/standard deviation at a selected position, (5/6) choose the larger mean/standard deviation of two selected positions. Experiment 2 (multi-modal): three displays; tasks adjusted to modes: (7/8) localize the smallest/largest mean among all modes in a region of interest, (9/10/11) read all means/largest mode/standard deviation of first and last mode at a selected position, (12) choose the largest mean among all modes of two selected positions. Participants could familiarize themselves with the visualizations and tasks and ask questions; they were told errors and times were recorded and that correctness was the primary goal. Number of trials per task: not reported.",
+        "sample": "15 participants (4 female; age 22-26 with 2 outliers at age 57; normal or corrected vision), with no experience in uncertainty or ensemble visualization; 7 had experience navigating 2D/3D environments. Recruitment, occupation and compensation: not reported. The same 15 did both experiments.",
+        "conditions": "Data: two climate simulation data sets; multiple time steps of a climate simulation ensemble with n = 10 runs; land shown white (no data). Uni-modal: (a) colored heightfield after Sanyal et al., mean as height and standard deviation as color (color map following Kovesi), needing multiple views because of occlusion and depth perception (Figure 1); (b) circular 2D glyphs after Ristovski et al., inner circle mean minus SD, ring mean, outside mean plus SD, in a perceptually uniform color map; zoomed out the colors mix into the mean color, zoomed in the glyphs become visible (Figure 2). Scales for height and a color legend were provided. Multi-modal (Gaussian mixture per location, expectation maximization, number of modes chosen by AIC): (a) animated colored heightfield cycling through modes, each shown for its weight times the cycle duration, no animation where one mode; (b) pie-chart glyph, slices sized by mode weight, each filled with that mode's mean minus SD, mean and mean plus SD colors; (c) isotropic glyph with concentric rings of mode means, ring width proportional to weight, center mean minus SD of the first mode and outside mean plus SD of the last mode, so not all modes' SDs are shown (Figure 3). Juxtaposed heightfields and transparent overlaid heightfields were considered and rejected for the multi-modal case; no juxtaposed condition was tested.",
+        "measurements": "Task completion error: absolute difference between correct and chosen mean or standard deviation (tasks 1-4) or binary correctness (tasks 5-6); error definitions for tasks 7-12 not stated separately. Task completion time. Confidence in the reported results on a 5-step Likert scale, in a questionnaire after the tasks; analysed as an average over all tasks.",
+        "analysis": "Shapiro-Wilk normality test; one-way ANOVA if normal, otherwise Wilcoxon signed rank test, alpha 0.05 (experiment 1). Experiment 2: Friedman test when not normal, Bonferroni-Dunn post hoc test when significant. Which test was used for each outcome, test statistics, means, spreads and effect sizes: not reported. No correction across tasks reported.",
+        "refs": [
+          "p002-b003",
+          "p002-b004",
+          "p003-b002",
+          "p003-b003",
+          "p003-b004",
+          "p004-b002",
+          "p004-b003",
+          "p004-b005"
+        ]
+      },
+      "claims": [
+        {
+          "id": "gebauer-uni-modal-displays",
+          "type": "descriptive_documentation",
+          "text": "The uni-modal experiment compared two displays that both show mean and standard deviation in one view. The colored heightfield encodes the mean as height and the standard deviation as color and needs several views because of occlusion and depth perception. The circular 2D glyph encodes mean minus SD, mean and mean plus SD as inner circle, ring and outside in one color map; zoomed out the colors blend into the mean, zoomed in the glyphs become visible.",
+          "quantitative": "Glyph examples shown for mean 0.75 and 0.25 with SD 0, 0.1 and 0.2.",
+          "refs": [
+            {
+              "anchor": "p002-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "figure",
+              "label": "Figure 1"
+            },
+            {
+              "anchor": "p003-b003",
+              "kind": "figure",
+              "label": "Figure 2"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-design-and-sample",
+          "type": "descriptive_documentation",
+          "text": "Fifteen participants with no uncertainty or ensemble visualization experience did all six tasks on both displays in a within-subject design with counterbalanced display order. Data were climate simulation ensembles of 10 runs. Error was the absolute difference from the correct value (tasks 1-4) or binary correctness (tasks 5-6); time and 5-step Likert confidence were also recorded.",
+          "quantitative": "N = 15 (4 female; age 22-26, 2 aged 57); 7 with 2D/3D navigation experience. 6 tasks x 2 displays. Trials per task not reported.",
+          "refs": [
+            {
+              "anchor": "p002-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-hypotheses",
+          "type": "descriptive_documentation",
+          "text": "For the uni-modal case the authors hypothesized that means would be read more precisely from heights than from colors, that standard-deviation errors would not differ, and that the heightfield's interactions would take more time and lower confidence. For the multi-modal case they hypothesized that animation would raise errors and time and lower confidence, and that the two glyph designs would not differ.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p002-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-uni-mean-errors",
+          "type": "empirical_finding",
+          "text": "For the mean tasks, errors did not differ significantly between heightfield and glyphs for localizing the largest mean or reading the mean at a position. Only for choosing the larger of two means was the heightfield error significantly lower. The authors note that the hypothesis that heights are easier to read than colors was otherwise not supported.",
+          "quantitative": "Task 1 p = 0.76; task 3 p = 0.40; task 5 p = 0.0016 (heightfield lower). Error means, test statistics and effect sizes not reported.",
+          "refs": [
+            {
+              "anchor": "p003-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-uni-sd-errors",
+          "type": "empirical_finding",
+          "text": "For all three standard-deviation tasks, errors were significantly higher with the 2D glyphs than with the colored heightfield, so the authors reject their hypothesis that both would perform equally for standard deviation.",
+          "quantitative": "Task 2 (localize largest SD) p = 0.019; task 4 (read SD) p = 0.000005; task 6 (compare SDs) p = 0.0016. Error means and effect sizes not reported.",
+          "refs": [
+            {
+              "anchor": "p003-b006",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-uni-confidence-time",
+          "type": "empirical_finding",
+          "text": "Averaged over all tasks, confidence was significantly higher with the 2D glyphs than with the heightfield. Task completion time did not differ significantly, contrary to the hypothesis that the heightfield would take longer.",
+          "quantitative": "Confidence p = 0.009; time p = 0.71. Mean ratings and times not reported.",
+          "refs": [
+            {
+              "anchor": "p003-b006",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-glyph-sd-implicit",
+          "type": "author_interpretation",
+          "text": "The authors attribute the higher glyph errors for standard deviation to the glyph not encoding SD explicitly: SD must be estimated as the difference between two colors, which they consider much harder than reading one color. In the conclusion they call this something that 'can be considered a task formulation issue'. They attribute lower heightfield confidence to the necessary interactions, and the absence of a time difference to zooming and color-difference estimation taking extra time with the glyphs.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p003-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-multi-modal-displays",
+          "type": "descriptive_documentation",
+          "text": "For multi-modal distributions (Gaussian mixture per location), the heightfield was animated, showing each mode for a time proportional to its weight. Two glyphs were designed: a pie-chart glyph whose slices are sized by mode weight and colored by each mode's mean minus SD, mean and mean plus SD, and an isotropic glyph of concentric rings colored by the mode means, which does not show every mode's SD. Juxtaposed heightfields were rejected because corresponding locations are hard to find, and transparent overlaid heightfields because blended colors could not be read.",
+          "quantitative": "Number of modes chosen per location by AIC; examples shown for k = 2.",
+          "refs": [
+            {
+              "anchor": "p004-b002",
+              "kind": "figure",
+              "label": "Figure 3"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-multi-modal-results",
+          "type": "empirical_finding",
+          "text": "With the same participants, errors for the animated heightfield, pie-chart glyph and ring glyph were approximately equal on all six multi-modal tasks, with no significant difference. Average confidence and average completion time differed strongly in favor of the glyphs. Post hoc, the animated heightfield differed significantly from each glyph design, while the two glyph designs did not differ.",
+          "quantitative": "Errors: p between 0.19 and 0.95. Confidence p = 0.00000003; time p = 0.00002. Post hoc p-values, means and effect sizes not reported.",
+          "refs": [
+            {
+              "anchor": "p004-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-juxtaposition-argument",
+          "type": "theoretical_argument",
+          "text": "The authors argue that juxtaposed views make it difficult to investigate corresponding locations in both views, citing this as an issue with the juxtaposed mean and SD maps that Ristovski et al. compared against, and as the reason for rejecting juxtaposed heightfields for multi-modal data. This argument is not tested in this paper.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p001-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "gebauer-conclusion-generally-equal",
+          "type": "author_interpretation",
+          "text": "The authors conclude that heightfields and glyphs perform generally equal for uni-modal data, with the glyph disadvantaged for standard deviation and the heightfield giving lower confidence and, as they state, higher completion times. For multi-modal data the animated heightfield gave even lower confidence and higher times without an error difference, and the choice between the two glyphs depends on whether isotropy or showing all standard deviations matters more.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that heightfields and 2D glyphs perform generally equal for uni-modal ensemble uncertainty, with glyphs weaker for standard deviation (which they partly call a task formulation issue) and heightfields lowering confidence; for multi-modal data the glyphs match the animated heightfield in error and are faster and give higher confidence, and the choice between pie-chart and ring glyphs depends on the application.",
+          "refs": [
+            "p004-b003",
+            "p004-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The authors chose a within-subject design because of the relatively low number of participants. They note that the heightfield needs several views because of occlusion and depth perception, that the uni-modal glyph does not encode standard deviation explicitly, and that the isotropic multi-modal glyph does not show the standard deviations of all modes.",
+          "source": "authors",
+          "refs": [
+            "p002-b003",
+            "p003-b006",
+            "p004-b003"
+          ]
+        },
+        {
+          "text": "Small sample (N = 15) who did both experiments, so experience from the first may carry into the second; order effects across experiments are not discussed. No means, spreads, effect sizes, test statistics, trial counts or per-outcome test choice are reported, only p-values; the six uni-modal error tests are not corrected for multiplicity, and a 'one-way ANOVA' is named for paired data without saying whether repeated measures were modelled. Task 5 and task 6 are both reported with p = 0.0016. Confidence and time are averaged over tasks. Tasks 9-11 are described only briefly.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p002-b003",
+            "p003-b004",
+            "p003-b005",
+            "p003-b006",
+            "p004-b002",
+            "p004-b005"
+          ]
+        },
+        {
+          "text": "Both uni-modal displays show mean and SD in a single view; no juxtaposed condition was tested, so the paper gives no evidence on juxtaposition. The heightfield differs from the glyphs in the channel for the mean (height vs color), in needing 3D interaction and in SD being read directly as a color rather than as a color difference, so encoding and interaction are confounded. The conclusion that the uni-modal displays perform 'generally equal' sits uneasily with four of six error tests favouring the heightfield, and it states higher heightfield completion times although the reported time difference was not significant (p = 0.71). Climate ensemble data only; participants without uncertainty-visualization experience, occupation not reported.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p002-b003",
+            "p003-b005",
+            "p003-b006",
+            "p004-b003"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two-column layout on PDF pages 1-4: the uni-modal Results paragraphs (p003-b005, p003-b006) are mixed line by line with Section 5 text, the Gaussian mixture formula is split across p003-b006 to p003-b008, and p004-b002 mixes the animated-heightfield text with the Figure 3 caption, task 12 and the multi-modal results. The mean and SD formulas in p002-b003 are garbled. The text was checked against rendered PDF pages 3-4 and matches.",
+          "source": "source_quality_note",
+          "refs": [
+            "p002-b003",
+            "p003-b005",
+            "p003-b006",
+            "p004-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "scalar fields",
+        "joint value-uncertainty display",
+        "animated uncertainty",
+        "animation versus static displays",
+        "uncertainty encoding comparison",
+        "task dependence",
+        "perceptual evaluation"
+      ]
+    },
+    {
+      "id": "islam2024visualizing",
+      "source_type": "new technique (simulated chromatic aberration) plus online within-subject user study comparing it with VSUP",
+      "research_questions": [
+        {
+          "text": "Does simulated chromatic aberration, with value in colour and uncertainty in the spatial separation of RGB channels, let users find cells with a given value and uncertainty more accurately and faster than VSUP, and do users rate it differently (SUS, NASA-TLX)?",
+          "refs": [
+            "p001-b005",
+            "p002-b002",
+            "p006-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Introduces simulated chromatic aberration as an encoding for a value and its uncertainty on circles and squares, implementable with standard web graphics (for example D3), and compares it with VSUP on circle and grid charts in a within-subject study with accuracy, time, SUS and NASA-TLX.",
+          "refs": [
+            "p001-b005",
+            "p005-b003",
+            "p006-b002",
+            "p015-b002"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Online within-subject study (MS Teams session with a researcher, Firefox or Edge). Four components: CA + Circle, CA + Grid, VSUP + Circle, VSUP + Grid, ordered by a balanced Latin square so that each component came first for 8 of 32 participants. Each component started with one example question and then eight questions in random order, shown one at a time. Each question asked the participant to click the cell (bubble or square) matching a given value and uncertainty (CA) level. After the four components: SUS and then NASA-TLX, each answered once for CA (both chart types shown together) and once for VSUP. Screen video, audio and timing were recorded.",
+        "sample": "32 participants; 97% undergraduate or graduate students with a background in computer science or information and communication technology, a few working professionals. Colour vision tested with Ishihara plates; those who failed were asked to withdraw (number not reported). Background questions (education, profession, computer, mathematics, visualization, gaming and measurement knowledge) were asked; their results, and age and gender, are not reported.",
+        "conditions": "Data: values and uncertainties derived from MLP forecasts of COVID-19 new cases (WHO data, 100 most affected countries, 200 days); uncertainty from the range of predictions, averaged per country and normalized to the maximum, then mapped to a radial displacement of 0-9 px. For the study, values were rescaled to the eight colours of the VSUP palette and CA uncertainty was quantized to four equidistant levels (33, 52, 71, 90) to match VSUP's four uncertainty levels. CA: three copies of each mark in (R,255,255), (255,G,255) and (255,255,B), shifted in three directions by the displacement and blended with a darken mode; centre colour = value, colour fringes = uncertainty; legend = VSUP value arc plus four CA sample marks. VSUP: value and uncertainty both in colour, with fewer value colours at higher uncertainty; pie-shaped legend. Chart types: a circle (bubble) chart and a grid chart of squares; the number of cells is not stated in the text (about 25 in Figures 7-10).",
+        "measurements": "Accuracy: 1 point per correct answer, 0-8 per component. Response time per component (Figure 14 in minutes). SUS (ten items, 1-5, converted to 0-100). NASA-TLX six subscales (1-21, converted by (rating - 1) x 5). Volunteered verbal comments.",
+        "analysis": "One-way ANOVA of accuracy over the four components (df 3 and 124). Then CA (CA + Circle and CA + Grid) vs VSUP (VSUP + Circle and VSUP + Grid) with one-sided paired t-tests at alpha = 0.05 (critical t = -1.696 for accuracy, 1.696 for time); in both the null hypothesis was the direction favouring CA and was not rejected. Shapiro-Wilk tests, then Kruskal-Wallis tests (df = 1) for SUS and each NASA-TLX subscale. Exact p-values for the t-tests, effect sizes, confidence intervals and multiple-comparison correction are not reported; chart type was not analysed separately.",
+        "refs": [
+          "p004-b003",
+          "p004-b004",
+          "p005-b003",
+          "p006-b002",
+          "p006-b003",
+          "p007-b003",
+          "p008-b004",
+          "p009-b004",
+          "p010-b004",
+          "p011-b003",
+          "p012-b003",
+          "p013-b003",
+          "p014-b003",
+          "p014-b004",
+          "p014-b006"
+        ]
+      },
+      "claims": [
+        {
+          "id": "islam-ca-encoding",
+          "type": "descriptive_documentation",
+          "text": "CA represents a value and its uncertainty in one mark. Three copies of the circle or square, one per colour channel, are shifted outward from the centre by a radial offset that grows with uncertainty and blended together. The centre colour shows the predicted value and the colour-separated edges show the uncertainty.",
+          "quantitative": "Radial displacement 0-9 px in the design; four quantized levels (33, 52, 71, 90) in the study.",
+          "refs": [
+            {
+              "anchor": "p004-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "figure",
+              "label": "Figure 3"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "figure",
+              "label": "Figure 4"
+            },
+            {
+              "anchor": "p007-b002",
+              "kind": "figure",
+              "label": "Figure 6"
+            }
+          ]
+        },
+        {
+          "id": "islam-uncertainty-data",
+          "type": "descriptive_documentation",
+          "text": "The values and uncertainties came from MLP forecasts of daily COVID-19 new cases (WHO data) for the 100 most affected countries over 200 days. Uncertainty was the range of predicted values, averaged per country and divided by the maximum country average. For the study, values were rescaled to VSUP's eight colour levels; the authors favoured fairness to VSUP over showing absolute numbers.",
+          "quantitative": "100 countries, 200 forecast days; eight value colours.",
+          "refs": [
+            {
+              "anchor": "p003-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-four-components",
+          "type": "descriptive_documentation",
+          "text": "The study crossed encoding (CA, VSUP) with chart type (circle chart, grid chart) in four components. To match VSUP, CA uncertainty was quantized to four levels and CA marks were filled with VSUP's eight value colours. CA used a composite legend (value colours plus four CA sample marks); VSUP used its pie-shaped legend. The value colours were the same in both.",
+          "quantitative": "2 encodings x 2 chart types; four uncertainty levels (33, 52, 71, 90); eight value colours.",
+          "refs": [
+            {
+              "anchor": "p006-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b002",
+              "kind": "figure",
+              "label": "Figure 7"
+            },
+            {
+              "anchor": "p008-b003",
+              "kind": "figure",
+              "label": "Figure 8"
+            },
+            {
+              "anchor": "p009-b002",
+              "kind": "figure",
+              "label": "Figure 9"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "figure",
+              "label": "Figure 10"
+            }
+          ]
+        },
+        {
+          "id": "islam-task-procedure",
+          "type": "descriptive_documentation",
+          "text": "Each participant did all four components in a balanced Latin square order. A component had one example question and then eight questions in random order; each asked the participant to click the cell with a given value and uncertainty level. A correct answer scored 1 point, with no penalty for errors. SUS and NASA-TLX followed the four components and were answered once per encoding, with both chart types shown together.",
+          "quantitative": "8 questions per component, maximum 8 points; each component first for 8 of 32 participants.",
+          "refs": [
+            {
+              "anchor": "p006-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b002",
+              "kind": "figure",
+              "label": "Figure 5"
+            },
+            {
+              "anchor": "p010-b002",
+              "kind": "figure",
+              "label": "Figure 11"
+            },
+            {
+              "anchor": "p010-b003",
+              "kind": "figure",
+              "label": "Figure 12"
+            }
+          ]
+        },
+        {
+          "id": "islam-sample",
+          "type": "descriptive_documentation",
+          "text": "32 participants took part online. Most (97%) were undergraduate or graduate students with a background in computer science or information and communication technology. Participants who failed an Ishihara colour vision test were asked to withdraw.",
+          "quantitative": "N = 32; 97% students. Number excluded by the colour test, age and gender not reported.",
+          "refs": [
+            {
+              "anchor": "p006-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-accuracy-anova",
+          "type": "empirical_finding",
+          "text": "A one-way ANOVA found that accuracy was not equal across the four components. Means per component and post hoc comparisons are not reported.",
+          "quantitative": "F(3, 124) = 3.850, p = 0.0113; between-groups SS 19.588, within-groups SS 210.285.",
+          "refs": [
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b004",
+              "kind": "table",
+              "label": "Table I"
+            }
+          ]
+        },
+        {
+          "id": "islam-accuracy-ca-vs-vsup",
+          "type": "empirical_finding",
+          "text": "With the two chart types combined, participants answered more questions correctly with CA than with VSUP. The authors set up a left-tailed paired t-test with the null hypothesis that CA performs at least as well as VSUP; t = 3.61 did not fall in the rejection region, and they conclude that CA's accuracy surpassed VSUP's. They describe the gain as about 10% and note that some participants did better with VSUP.",
+          "quantitative": "CA mean 5.938 (SD 1.105, SEM 0.195) vs VSUP 5.422 (SD 1.078, SEM 0.191) of 8, N = 32 each; t = 3.61, critical t = -1.696; p-value not reported.",
+          "refs": [
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "figure",
+              "label": "Figure 13"
+            }
+          ]
+        },
+        {
+          "id": "islam-time-ca-vs-vsup",
+          "type": "empirical_finding",
+          "text": "Response times were shorter with CA than with VSUP. The right-tailed paired t-test had the null hypothesis that CA was equal or faster; t = -2.656 did not fall in the rejection region, and the authors conclude CA was faster, by about 11%. Some participants were faster with VSUP, and some had markedly longer VSUP times.",
+          "quantitative": "CA mean 8.675 (SD 2.320) vs VSUP 9.647 (SD 3.123), N = 32 each; t = -2.656, critical t = 1.696; p-value not reported. Units of the combined means not stated; Figure 14 plots per-chart times in minutes.",
+          "refs": [
+            {
+              "anchor": "p011-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "figure",
+              "label": "Figure 14"
+            }
+          ]
+        },
+        {
+          "id": "islam-sus",
+          "type": "empirical_finding",
+          "text": "SUS scores were similar for the two encodings and did not differ significantly. Because both distributions failed the Shapiro-Wilk test, a Kruskal-Wallis test was used.",
+          "quantitative": "CA 60.078 (SD 16.307) vs VSUP 61.094 (SD 14.227), N = 32 each; Shapiro-Wilk CA W = 0.913, p = 0.013, VSUP W = 0.889, p = 0.003; H = 0.146, df = 1, critical chi-square 3.841.",
+          "refs": [
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "figure",
+              "label": "Figure 15"
+            }
+          ]
+        },
+        {
+          "id": "islam-nasa-tlx",
+          "type": "empirical_finding",
+          "text": "No NASA-TLX subscale differed significantly between CA and VSUP (Kruskal-Wallis, alpha = 0.05). Performance came closest; the other subscales had p > 0.66. Only temporal demand passed the normality check in both encodings.",
+          "quantitative": "Mental demand H = 0.190, p = 0.6626; temporal demand H = 0.018, p = 0.8932; performance H = 3.610, p = 0.0574; effort H = 0.062, p = 0.8038; mental frustration H = 0.173, p = 0.6772; the second row (labelled 'Within groups') H = 0.062, p = 0.8038.",
+          "refs": [
+            {
+              "anchor": "p014-b002",
+              "kind": "table",
+              "label": "Table II"
+            },
+            {
+              "anchor": "p014-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "figure",
+              "label": "Figure 15"
+            }
+          ]
+        },
+        {
+          "id": "islam-volunteered-comments",
+          "type": "empirical_finding",
+          "text": "Few verbal comments were offered. Two participants called the CA representation 'deterministically difficult' although they performed better with CA; two said it is complex but gives more confidence to find the target; three said VSUP colours are very close, which puzzled them when selecting the target.",
+          "quantitative": "Participants 4 and 21; 19 and 24; 14, 25 and 31 (of 32).",
+          "refs": [
+            {
+              "anchor": "p014-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-vsup-critique",
+          "type": "theoretical_argument",
+          "text": "The authors argue that VSUP suppresses values at high uncertainty by grouping them, and that putting value and uncertainty both in colour strains a limited budget of distinguishable hues, which forces quantization. CA instead keeps value in colour and shows uncertainty by spatial separation.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p002-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-colour-vision-speculation",
+          "type": "author_interpretation",
+          "text": "The authors speculate that CA may adapt better than VSUP to limited colour vision, because uncertainty is encoded by spatial separation and colour could be left to the value. They did not design or test CA for colour-blind users, who were excluded, and say this needs further study.",
+          "quantitative": "Not tested.",
+          "refs": [
+            {
+              "anchor": "p014-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-spatial-requirements",
+          "type": "author_interpretation",
+          "text": "CA needs space around each mark: chromatic copies must not overlap neighbouring objects, zooming needs extra care, and interaction with other glyph shapes is open. For choropleth maps the authors suggest a buffer between regions or shrinking the channel copies inside each region's boundary; lines, curves and silhouette-based charts would need CA applied locally.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p014-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "islam-conclusion",
+          "type": "author_interpretation",
+          "text": "The authors conclude that CA is statistically more accurate (10%) and faster (11%) than VSUP, while subjective assessments do not differ significantly. They propose further work on task-specific uses, more uncertainty levels, the scaling of displacement to uncertainty, and more realistic, continuous aberration.",
+          "quantitative": "About 10% more accurate, 11% faster.",
+          "refs": [
+            {
+              "anchor": "p001-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that simulated chromatic aberration lets users identify targets defined by value and uncertainty more accurately and faster than VSUP, with no significant difference in SUS or NASA-TLX, and present it as a basic visual element that may extend to other charts and maps.",
+          "refs": [
+            "p001-b005",
+            "p015-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Most participants were university students, so results may not generalize to younger or older groups. Colour-blind people were excluded and CA was not designed or tested for them; other visual impairments (myopia, presbyopia, astigmatism) may matter. Chromatic copies must not overlap adjacent objects, zooming needs care, other glyph shapes are untested, and the simplified CA differs from real, continuous aberration.",
+          "source": "authors",
+          "refs": [
+            "p014-b003",
+            "p014-b004",
+            "p015-b002"
+          ]
+        },
+        {
+          "text": "Statistics: both one-sided t-tests were specified with the null hypothesis in the direction of the conclusion (CA at least as accurate; CA at least as fast) and were not rejected, so the reported superiority is not a formal rejection of a null hypothesis; the t values point in CA's favour, but p-values, effect sizes and confidence intervals are not reported. The ANOVA (df 3, 124) and the Kruskal-Wallis tests treat the within-subject scores as independent groups. Chart type was not analysed separately, and SUS and NASA-TLX were asked once per encoding for both chart types together.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b004",
+            "p010-b004",
+            "p011-b003",
+            "p012-b003",
+            "p013-b003",
+            "p014-b004",
+            "p008-b004"
+          ]
+        },
+        {
+          "text": "Scope: a single lookup task (click the cell matching a given value and uncertainty with a legend), eight questions per component, four uncertainty levels and eight value colours on discrete circle and grid charts of about 25 cells; no decision task and no continuous field. How VSUP questions were scored where VSUP merges value colours at higher uncertainty is not reported. N = 32, mostly computer-science students; age, gender and the number excluded by the colour vision test are not reported.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p006-b003",
+            "p007-b003",
+            "p008-b004",
+            "p009-b004",
+            "p003-b003"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two columns line by line and scrambles Table I and Table II; both were checked against the rendered PDF. In the PDF itself: Table II labels its second row 'Within groups' where physical demand is expected; Section 5.5 refers to 'Figs. 3 and 4' for the component questions shown in Figures 7 and 8; the example displacements (0.8 maps to 6.4 px) do not match the stated 9 px scaling; Figure 15 plots NASA-TLX on a 0-20 axis although the text converts ratings to 0-100; and some in-text reference numbers point to unrelated entries ([6] for SUS is Brodlie et al.; [21] for tidybayes is Wickham's 'Tidy data'; [24] for image distortion is Hullman et al.). Figure 14 is in minutes, but the units of the combined timing means are not stated.",
+          "source": "source_quality_note",
+          "refs": [
+            "p010-b004",
+            "p014-b002",
+            "p007-b003",
+            "p005-b003",
+            "p013-b002",
+            "p012-b003",
+            "p003-b003",
+            "p002-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "bivariate uncertainty encoding",
+        "value-suppressing palettes",
+        "joint value-uncertainty display",
+        "perceptual evaluation",
+        "preference"
+      ]
+    },
+    {
+      "id": "leitner2000guidelines",
+      "source_type": "user study (repeated-trials experiment with hypermedia siting tasks on CRT maps)",
+      "research_questions": [
+        {
+          "text": "Does adding attribute classes without certainty (one versus three wetland classes) change the correctness, time and confidence of siting decisions? Does adding attribute certainty change them? And which symbolization of certainty (value, saturation or texture, in either direction) gives the most correct, fastest and most confident decisions? A further goal was whether task difficulty (easy park versus difficult airport decision) affects the decision.",
+          "refs": [
+            "p002-b003",
+            "p002-b004",
+            "p004-b001"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "An empirical test of three visual variables for attribute certainty on screen maps (colour value, saturation, texture), each in both directions, against maps without certainty, in two siting tasks of different difficulty, measuring correctness, response time and confidence; it derives recommended GIS defaults for symbolizing attribute certainty.",
+          "refs": [
+            "p002-b003",
+            "p004-b001",
+            "p005-b028",
+            "p012-b021",
+            "p013-b001"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Repeated-trials experiment in a hypermedia document (MacroMind Director 3.0) on Power Macintosh 7100/80 computers (CRT). Each participant made the same two siting decisions in four trials, on four test maps drawn from a set of eight, in randomized order. Each map showed three park locations (correct: meets all planning criteria; ambiguous: all but one; incorrect: all but two) and, after a park was chosen, three airport locations associated with it, graded the same way. Park task ('easy'): choose the best park site meeting planning criteria shown next to the map. Airport task ('difficult'): mentally reverse the criteria and find the worst location for the airport. Locations and criteria came from a pre-test. How the four maps per participant were selected is not reported here (details in Leitner 1997).",
+        "sample": "68 undergraduate and graduate students at SUNY Buffalo, most from the Department of Geography (undergraduates from two Physical Geography sections and one Maps and Mapping section). Paid $5; undergraduates also received course credit; participation among undergraduates 14-54%. Sessions lasted at most 10 minutes. Each participant responded to four of the eight maps, so each map was tested 34 times. Gender, age and colour-vision screening: not reported.",
+        "conditions": "Eight maps of the same study area, base map and scale (1:575,000), differing only in the wetland areas. Map1: three WCMC wetland classes (fresh water marsh, lake, lagoon) merged into one class, no certainty. Map3: the three wetland classes in perceptually equivalent hues (brown, blue, green; set in a colour-matching pre-test), no certainty. Six certainty maps: DCW wetland data overlaid on Map1, giving two classes; wetland shown by both sources was more certain, by one source less certain. Certainty encodings: Map V darker value, Map S more saturated, Map T finer texture for more certain; reversed maps Map Vi lighter value, Map Si more pastel, Map Ti coarser texture for more certain. Colours differed only in value or in saturation, not both. Certainty maps were rotated horizontally and/or vertically to reduce bias. Certainty was always embedded in the one map; no separate certainty map was used.",
+        "measurements": "For each park and airport decision: correctness (correct, ambiguous, incorrect location), response time in seconds, and self-reported confidence (scale not reported). Experimental controls included subject id and the map's position in the sequence.",
+        "analysis": "Correctness: Friedman tests (SPSS 6.1) with the test maps as samples and correctness as an ordinal response, comparing Map1 with Map3 (Test 1), Map1 with all six certainty maps and with each (Test 2), and the six certainty maps together and in all 15 pairs (Test 3). Park analyses used all decisions; airport analyses used only airport choices following a correct park choice. Confidence: frequency analyses and Friedman tests set up the same way. Response time: two-way ANOVA with map and sequence position (SPSS 6.1, 'unique' method for the unbalanced design) for the same comparisons. Only significant results are reported in Tables 1 and 2; correction for multiple tests is not reported. Per-map response-time means are shown only graphically (Figure 4).",
+        "refs": [
+          "p004-b001",
+          "p005-b001",
+          "p005-b003",
+          "p005-b009",
+          "p005-b028",
+          "p006-b012",
+          "p007-b001",
+          "p008-b023",
+          "p008-b024",
+          "p009-b006",
+          "p011-b001",
+          "p012-b019",
+          "p012-b025"
+        ]
+      },
+      "claims": [
+        {
+          "id": "leitner-test-maps-embedded-certainty",
+          "type": "descriptive_documentation",
+          "text": "Eight test maps differed only in how wetlands were shown: one merged wetland class without certainty (Map1), three wetland classes without certainty (Map3), and three pairs of certainty maps. In the certainty maps, wetland mapped by two independent sources (DCW and WCMC) was the more certain class and wetland mapped by only one source the less certain class. Certainty was coded by colour value, saturation or texture, each in both directions: darker value, more saturated or finer texture for more certain, or the reverse (lighter value, more pastel, coarser texture). Certainty was embedded in the one map; no separate certainty map was tested.",
+          "quantitative": "8 maps: 2 without certainty, 6 with two-class certainty (3 variables x 2 directions). Scale 1:575,000.",
+          "refs": [
+            {
+              "anchor": "p005-b009",
+              "kind": "figure",
+              "label": "Figure 1"
+            },
+            {
+              "anchor": "p005-b028",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b032",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b033",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b035",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b036",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b037",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-siting-tasks",
+          "type": "descriptive_documentation",
+          "text": "In each of four trials participants chose the best of three park sites against planning criteria shown next to the map, then, by mentally reversing the criteria, the worst location among three airport sites associated with the chosen park. The park task was termed easy and the airport task difficult. Each set of three sites held one correct, one ambiguous (fails one criterion) and one incorrect (fails two criteria) location.",
+          "quantitative": "3 park and 9 airport locations; 4 trials per participant.",
+          "refs": [
+            {
+              "anchor": "p005-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b011",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b014",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b015",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b012",
+              "kind": "figure",
+              "label": "Figure 2"
+            }
+          ]
+        },
+        {
+          "id": "leitner-sample",
+          "type": "descriptive_documentation",
+          "text": "68 students from undergraduate and graduate classes at SUNY Buffalo, most from geography, completed the experiment. Each responded to four of the eight maps, so each map was tested 34 times. Sessions lasted no longer than 10 minutes.",
+          "quantitative": "N = 68; 4 maps per participant; 34 trials per map. Payment $5 (plus course credit for undergraduates). Demographics not reported.",
+          "refs": [
+            {
+              "anchor": "p007-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-overall-correctness",
+          "type": "empirical_finding",
+          "text": "Across responses, most participants chose the correct park, while airport choices split between the correct and the ambiguous site, with a sizeable share choosing the incorrect site.",
+          "quantitative": "Park: 84% correct, 13% ambiguous, 3% incorrect. Airport: 42% correct, 40% ambiguous, 18% incorrect.",
+          "refs": [
+            {
+              "anchor": "p007-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b022",
+              "kind": "figure",
+              "label": "Figure 3"
+            }
+          ]
+        },
+        {
+          "id": "leitner-correctness-by-encoding",
+          "type": "empirical_finding",
+          "text": "Among the certainty maps, the park was chosen correctly most often with lighter value for more certain information, then finer texture and more pastel; darker value and coarser texture gave the fewest correct park choices. For the airport, darker value, more saturated and finer texture gave the most correct choices and lighter value the fewest. Percentages for the remaining maps (park: more saturated; airport: more pastel, coarser texture) and for the maps without certainty are shown only in Figure 3.",
+          "quantitative": "Park correct: lighter value 97%, finer texture 91%, more pastel 88%, coarser texture 79%, darker value 71% (34 trials per map). Airport correct: darker value, more saturated, finer texture 50% each; lighter value 38%.",
+          "refs": [
+            {
+              "anchor": "p007-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b022",
+              "kind": "figure",
+              "label": "Figure 3"
+            }
+          ]
+        },
+        {
+          "id": "leitner-attribute-classes-correctness",
+          "type": "empirical_finding",
+          "text": "Three wetland classes instead of one (both without certainty) gave a slightly better mean rank for the park and fewer correct airport choices, but neither difference was statistically significant.",
+          "quantitative": "Friedman test, Map1 vs Map3; statistics not reported (non-significant results are not tabulated).",
+          "refs": [
+            {
+              "anchor": "p009-b015",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b006",
+              "kind": "table",
+              "label": "Table 1"
+            }
+          ]
+        },
+        {
+          "id": "leitner-certainty-vs-none-correctness",
+          "type": "empirical_finding",
+          "text": "For the easy park decision, the certainty maps as a group gave significantly more correct choices than the one-class map without certainty, and so did the lighter-value map on its own. No other single certainty map is listed as differing from the one-class map. For the difficult airport decision, adding certainty did not significantly change the number of correct responses.",
+          "quantitative": "Park, Friedman (lower mean rank = more correct): Map1 vs all certainty maps 1.54/1.46, chi-square 5.5862, df 1, p = .0181; Map1 vs Map Vi 1.60/1.40, chi-square 5.4444, df 1, p = .0196. Airport (only choices after a correct park): not significant, statistics not reported.",
+          "refs": [
+            {
+              "anchor": "p009-b006",
+              "kind": "table",
+              "label": "Table 1"
+            },
+            {
+              "anchor": "p009-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b011",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b015",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-symbolization-correctness",
+          "type": "empirical_finding",
+          "text": "For the park decision the six certainty maps differed in correctness overall, with lighter value best and darker value worst by mean rank. In pairwise tests the lighter-value map beat the darker-value map; Table 1 also lists more saturated over darker value, finer texture over darker value, and lighter value over coarser texture, but with p between .05 and .06. The text states that five of fifteen pairs were significant. For the airport decision no significant differences between certainty maps were found.",
+          "quantitative": "Park, all six maps: chi-square 12.5893, df 5, p = .0275; mean ranks Map Vi 3.16, Map T 3.32, Map Si 3.46, Map S 3.50, Map Ti 3.60, Map V 3.96. Pairs (mean ranks, chi-square, df 1, p): V/Vi 1.63/1.37, 7.3636, .0067; S/V 1.43/1.57, 3.5714, .0588; V/T 1.60/1.40, 3.7692, .0522; Vi/Ti 1.43/1.57, 3.5714, .0588. Airport: not significant, statistics not reported.",
+          "refs": [
+            {
+              "anchor": "p009-b006",
+              "kind": "table",
+              "label": "Table 1"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b015",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-response-time",
+          "type": "empirical_finding",
+          "text": "Park decisions on the three-class map took significantly longer than on the one-class map; for the airport this difference was not significant. Response times did not differ significantly between the one-class map and the certainty maps for either decision, nor among the six certainty maps taken together. In pairwise tests, the more pastel map was faster than the more saturated map for the park; for the airport, two pairs differed (more pastel vs darker value, finer texture vs darker value), which the authors read as favouring pastel and finer texture. Mean response times per map are shown only in Figure 4.",
+          "quantitative": "Two-way ANOVA (map x sequence), df 1 and 60 for map: park Map1/Map3 F = 4.638, p = .035; park Map S/Map Si F = 5.012, p = .029; airport Map Si/Map V F = 4.903, p = .031; airport Map T/Map V F = 6.414, p = .014. Map x sequence interactions not significant (p = .266-.991). Non-significant comparisons not tabulated.",
+          "refs": [
+            {
+              "anchor": "p011-b001",
+              "kind": "figure",
+              "label": "Figure 4"
+            },
+            {
+              "anchor": "p012-b019",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b014",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b020",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-learning-effect",
+          "type": "empirical_finding",
+          "text": "Response times fell over the four trials, most sharply from the first to the second; trial sequence was significant in every tabulated ANOVA. The authors call this a learning bias and note that trial positions were unbalanced across maps.",
+          "quantitative": "Second park selection on average 20 s faster than the first. Sequence F = 7.804-16.167, df 3 and 60, printed p = .000.",
+          "refs": [
+            {
+              "anchor": "p011-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b019",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-confidence",
+          "type": "empirical_finding",
+          "text": "Self-reported confidence was uniformly high, somewhat higher for the park than for the airport choice, and the Friedman test found no significant differences between any of the test maps.",
+          "quantitative": "Confidence values and test statistics not reported; confidence scale not reported.",
+          "refs": [
+            {
+              "anchor": "p012-b025",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b031",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b033",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b034",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-lighter-value-recommendation",
+          "type": "author_interpretation",
+          "text": "The authors recommend showing more certain information with lighter value and less certain with darker value, as this gave correct responses more often than saturation or texture; finer texture if value is already used, and higher saturation only if neither is available. They call the lighter-value result unexpected and attribute it to colours on a CRT being seen by emitted rather than reflected light; print was not tested. They suggest saturation ranks third because it is not a readily distinguishable colour dimension.",
+          "quantitative": "",
+          "refs": [
+            {
+              "anchor": "p009-b015",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b021",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b022",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b030",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-pastel-for-speed",
+          "type": "author_interpretation",
+          "text": "From the response-time pairs the authors conclude that, when decisions must be made quickly, more pastel should depict more certain information if the choice is between saturation and value, and finer texture if it is between texture and value. They call the speed advantage of pastel surprising.",
+          "quantitative": "",
+          "refs": [
+            {
+              "anchor": "p012-b020",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-certainty-as-clarification",
+          "type": "author_interpretation",
+          "text": "The authors conclude that map readers do not treat added certainty as added map detail: more attribute classes lengthened park response times, while adding certainty left them the same or shorter, so certainty seems to be understood as clarification. They note this held only for the easy decision; for the difficult one response times did not change.",
+          "quantitative": "",
+          "refs": [
+            {
+              "anchor": "p013-b001",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "leitner-hypotheses-and-background",
+          "type": "descriptive_documentation",
+          "text": "The authors expected more map detail, with or without certainty, to give more correct, slower and more confident decisions, and expected more certainty shown by finer texture, higher saturation or darker value to give more correct, faster and more confident decisions. They note that darker value or finer texture for higher quality had been proposed in the literature, and that only value in bivariate choropleths (Schweizer and Goodchild 1992) had been tested before.",
+          "quantitative": "",
+          "refs": [
+            {
+              "anchor": "p003-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b001",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that adding attribute certainty increases correct responses for an easy siting decision when more certain information is shown by lighter value (or, they state, finer texture); recommend lighter value, then finer texture, then higher saturation as GIS defaults for screen maps, and pastel when speed matters; and find that certainty is read as clarification rather than added complexity, with confidence the most stable outcome. Future experiments should control map complexity and learning bias.",
+          "refs": [
+            "p012-b020",
+            "p012-b021",
+            "p012-b030",
+            "p013-b001",
+            "p013-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Response times showed a learning bias that practice trials before the main experiment could have avoided. Trial positions were not balanced across the eight maps, so more trials in the slow first position could raise a map's mean time and variance. Future work should control map complexity and learning bias. The 1:575,000 scale suits only preliminary planning decisions.",
+          "source": "authors",
+          "refs": [
+            "p013-b002",
+            "p011-b001",
+            "p005-b031",
+            "p005-b032"
+          ]
+        },
+        {
+          "text": "Only significant tests are tabulated and no correction for multiple tests is reported, over many Friedman and ANOVA comparisons (including all 15 pairs of certainty maps for each outcome). Each participant saw only four of the eight maps; how the related-samples Friedman test handled this incomplete design, the map assignment, and the number of airport decisions after a correct park choice are not reported. The confidence scale is not reported. Certainty was binary (agreement of two sources), shown only embedded in the same map on CRTs, with a student sample and one study area; no separate (side-by-side) certainty map was tested, so the paper says nothing about juxtaposed versus superimposed layouts.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p005-b001",
+            "p007-b001",
+            "p008-b023",
+            "p009-b006",
+            "p011-b001",
+            "p012-b025"
+          ]
+        },
+        {
+          "text": "The text and summary go beyond the tables. The text says five of fifteen certainty-map pairs differed significantly in park correctness, but Table 1 lists four pairs, three with p = .0522-.0588. The summary says finer texture significantly increases correct park responses over maps without certainty, but Table 1 lists only lighter value against the one-class map; the summary also says the number of correct sites 'seems to be unaffected' by the graphical treatments. The summary says finer texture conveyed significantly higher confidence than either value direction, while the confidence section reports no significant differences between any maps. The recommendation that lighter value beats saturation and texture rests on percentages and mean ranks, not on significant pairwise tests.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b006",
+            "p009-b015",
+            "p012-b020",
+            "p012-b034",
+            "p013-b001",
+            "p013-b002"
+          ]
+        },
+        {
+          "text": "PDF page 1 is a publisher cover; PDF page N is journal page N+1. The raw extraction interleaves the two columns on pages 5, 9 and 12 and scrambles Figure 1, the Figure 3 legends, Table 1 and Table 2; these were checked against the rendered PDF. Figure 4 (PDF page 10) is printed rotated and its extraction is unreadable, including the caption; it is cited through the text on PDF page 11. Map subscripts are OCR-damaged (e.g. 'Mapl', 'Mapi', 'MapV;', 'Mlll'T').",
+          "source": "source_quality_note",
+          "refs": [
+            "p005-b009",
+            "p008-b022",
+            "p009-b006",
+            "p010-b001",
+            "p011-b001",
+            "p012-b019"
+          ]
+        }
+      ],
+      "topics": [
+        "geospatial uncertainty",
+        "attribute uncertainty",
+        "cartographic variables",
+        "decision quality",
+        "uncertainty omission",
+        "task dependence",
+        "confidence",
+        "learning effects"
+      ]
+    },
+    {
+      "id": "ristovski2019uncertainty",
+      "source_type": "visualization system paper with a controlled within-subjects user study, a task with simulation experts, and an informal session with medical experts",
+      "research_questions": [
+        {
+          "text": "Do ring glyphs that show the mean and standard deviation of per-voxel ablation probability in one perceptually uniform colour map convey the most likely outcome and its uncertainty better than single simulation runs, per-voxel distribution plots, or two separate (juxtaposed) mean and SD images? The authors hoped for no loss on the probability task (T1) and gains on the uncertainty tasks (T2, T3).",
+          "refs": [
+            "p002-b003",
+            "p009-b002",
+            "p010-b003"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Derives per-voxel ablation probability distributions from a stochastic RF ablation simulation (C1), designs perceptually uniform ring glyphs with detail on demand that show the ablation mean and variation (C2), and provides an interactive tool for analysing the effect of simulation parameters (C3). The glyphs are evaluated against three alternatives in a controlled user study.",
+          "refs": [
+            "p002-b003",
+            "p004-b002",
+            "p005-b019",
+            "p009-b002"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Controlled within-subjects study: every participant did each task with each of four designs, each design on a different data set 'to avoid a learning effect'. Training on a sample data set first. Order of designs and assignment of data sets to designs: not reported. Tasks: T1 click any 5 voxels so that ablation probability increases; T2 click any 5 voxels so that uncertainty increases; T3 give exact ablation probability and uncertainty for 3 voxels with and 3 voxels without the glyphs; T4 (simulation experts only, same session) sort three parameters by their effect on the output for one voxel with and one without the parameter visualization. A third investigation was an informal workshop with medical experts.",
+        "sample": "Controlled study: 12 participants with a computer science or mathematics background (3 female, 9 male, 20-35 years, no colour vision deficiency); 4 simulation experts, 8 without such expertise. T4: the 4 simulation experts. Informal session: 4 medical experts (3 male, 1 female; physician to chief physician, 2-11 years in the field; oncology, interventional radiology, diagnostic radiology, clinical cardiology; Germany, Italy, UK).",
+        "conditions": "Data: per-voxel ablation probability mean and SD on axis-aligned 2D slices of a 3D RF ablation simulation of a liver (97 x 97 x 97 voxel cube). Designs: (1) ring glyphs: per voxel, inner circle coloured by mean minus SD, ring by mean, outside by mean plus SD, perceptually uniform CIELAB red-yellow-green map with increasing luminance; (2) single runs: no aggregated uncertainty, users change control parameters and compare individual simulation outcomes ('common practice'); (3) per-voxel probability distribution plots (Fig. 1 right), with zoom; (4) mean and SD split into two separate images (Fig. 11b, shown side by side); the text says users had to switch between them. The colour map of the SD image is not described in the text. The authors had decided against designs 3 and 4 before the study (plots do not scale; relating two plots is more demanding).",
+        "measurements": "Task error: for numbers, difference from ground truth in percent; for orders, normalized Kendall tau distance (pairwise disagreements divided by the maximum). Completion time. Confidence on a 5-step Likert scale. Ranking of the four designs by preference, and informal feedback. Medical experts: short questionnaire (intuitiveness, glyph effectiveness, simplicity of interaction, desirability for clinical use) and comments; answers reported only as a narrative.",
+        "analysis": "Pairwise comparisons of the glyphs with each alternative only (no omnibus test). Shapiro-Wilk test for normality; if non-normal, 'the Friedman test on two related samples'; if normal, Student's t-test for related samples; alpha 0.05. No correction for multiple comparisons is reported. Comparisons among the alternatives were not tested. Means are reported only for some comparisons; box plots and p-values for each comparison are in a supplementary appendix (not archived). Simulation experts and non-experts were compared for T1-T3 (test not specified).",
+        "refs": [
+          "p009-b002",
+          "p009-b003",
+          "p010-b002",
+          "p010-b003",
+          "p011-b002",
+          "p007-b007"
+        ]
+      },
+      "claims": [
+        {
+          "id": "ristovski-ring-glyph-design",
+          "type": "descriptive_documentation",
+          "text": "Each voxel of a slice is drawn as an isotropic glyph of two concentric circles. The inner circle shows the colour for mean minus SD, the ring the colour for the mean, and the area outside the ring the colour for mean plus SD of the ablation probability. All three use one colour map interpolated in CIELAB from red (probability 0) through yellow to green (probability 1) with increasing luminance. When zoomed out, the colours mix and the glyph is perceived as the mean colour; when zoomed in, the SD shows as colour differences within the glyph.",
+          "quantitative": "Endpoints R = (55, 75, 67) and G = (90, -67, 85) in CIELAB. Fig. 3 shows glyphs for SD 0, 0.1 and 0.2.",
+          "refs": [
+            {
+              "anchor": "p005-b017",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b019",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b011",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b002",
+              "kind": "figure",
+              "label": "Fig. 3"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-one-glyph-over-two-views",
+          "type": "author_interpretation",
+          "text": "The authors chose to map mean and SD to one glyph rather than to two views of a slice, because switching between two views 'seems cumbersome and distracting'. They state they validate this choice by comparing with two colour-coded views (mean and SD) in the evaluation. Medical experts interviewed beforehand agreed that excessive interaction is not desired and that still images should convey all relevant information.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p005-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b010",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-four-designs-tested",
+          "type": "descriptive_documentation",
+          "text": "The controlled study compared the glyphs with three alternatives: single simulation runs explored by changing control parameters (described as common practice), per-voxel probability distribution plots, and the mean and SD split into two separate images. Fig. 11 shows the glyphs and the two images side by side. The authors had decided against the plots (do not scale) and the two images (relating two plots is more demanding) before the study.",
+          "quantitative": "4 designs, each used by all 12 participants on a different data set.",
+          "refs": [
+            {
+              "anchor": "p009-b002",
+              "kind": "figure",
+              "label": "Fig. 11"
+            },
+            {
+              "anchor": "p002-b002",
+              "kind": "figure",
+              "label": "Fig. 1"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-sample-and-measures",
+          "type": "descriptive_documentation",
+          "text": "Twelve participants with a computer science or mathematics background took part; four were simulation experts and eight had no such expertise. Error was the percent difference from ground truth for numbers and the normalized Kendall tau distance for orders. Time and 5-step Likert confidence were also recorded, and participants ranked the four designs by preference.",
+          "quantitative": "N = 12 (3 female, 9 male, 20-35 years, no colour vision deficiency); 4 simulation experts.",
+          "refs": [
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-pairwise-tests",
+          "type": "methodological_claim",
+          "text": "Each alternative was compared only with the glyphs. Normality was checked with Shapiro-Wilk; non-normal data were tested with 'the Friedman test on two related samples' and normal data with a paired t-test, at alpha 0.05. The authors say an ANOVA-type test for more than two conditions was not wanted. No multiple-comparison correction is reported. Box plots and p-values for each comparison are given in a supplementary appendix.",
+          "quantitative": "Alpha 0.05; number of tests per task: up to 3 designs x 3 measures.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-t1-probability-order",
+          "type": "empirical_finding",
+          "text": "Task T1 (click 5 voxels in order of increasing ablation probability) was answered correctly by all participants. Against single runs, glyph confidence was slightly lower and time slightly longer, both not significant. Against the two separate images there was no statistical difference. Against distribution plots, glyphs took significantly less time.",
+          "quantitative": "Glyphs vs single runs: confidence 4.6 vs 5, time 19.75 vs 14.6 s, n.s. (p not reported). Glyphs vs separate images: no significant difference (values not reported). Glyphs vs plots: time p = 0.0001 (means not reported).",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-t2-uncertainty-order",
+          "type": "empirical_finding",
+          "text": "In Task T2 (click 5 voxels in order of increasing uncertainty), glyphs beat single runs on error, time and confidence; some users gave up or clicked randomly with single runs. Against distribution plots, glyphs were faster, with no significant difference in error or confidence. Against the two separate images, the separate images had significantly higher error; time and confidence for this pair are not reported.",
+          "quantitative": "Glyphs vs single runs: time 29.1 vs 190.5 s (p = 0.0004), confidence 3.92 vs 1.54 (p = 0.0005), error p = 0.0005 (error values not reported; described as near-perfect vs very bad). Glyphs vs plots: time p = 0.01. Glyphs vs separate images: error p = 0.03.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-t3-reading-values",
+          "type": "empirical_finding",
+          "text": "In Task T3 (give exact probability and uncertainty for single voxels), glyphs had lower uncertainty error than single runs; the time difference was not significant. Distribution plots gave lower probability error than glyphs but higher uncertainty error, because participants grossly overestimated the SD from the plots; confidence and time did not differ. The two separate images gave more error than glyphs for both probability and uncertainty, and took longer.",
+          "quantitative": "Glyphs vs single runs: uncertainty error p = 0.0006; a second error comparison p = 0.7 (the sentence names uncertainty, the summary says the probability error was not significant); time 41.53 vs 138.5 s, p = 0.07; confidence 'significantly better' (p not reported). Glyphs vs plots: probability error p = 0.0002 (favouring plots), uncertainty error p = 0.006 (favouring glyphs). Glyphs vs separate images: probability error p = 0.0004, uncertainty error p printed as 0, time p = 0.0002. Means for the separate-images condition not reported.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-juxtaposed-vs-glyph-by-task",
+          "type": "empirical_finding",
+          "text": "Comparing the two separate (juxtaposed) mean and SD images with the glyphs on one map: ordering by probability showed no difference; ordering by uncertainty had higher error with the separate images; reading exact probability and uncertainty values had higher error and longer time with the separate images. The authors attribute the longer time to users switching between two images. Every tested difference favoured the glyphs.",
+          "quantitative": "T1: n.s. T2 error: p = 0.03. T3 probability error: p = 0.0004; T3 uncertainty error: p printed as 0; T3 time: p = 0.0002. N = 12, within-subjects. Effect sizes and condition means not reported.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b002",
+              "kind": "figure",
+              "label": "Fig. 11"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-preference-points",
+          "type": "empirical_finding",
+          "text": "When participants ranked the four designs by preference, the glyphs scored highest, ahead of the separate images, the distribution plots and manual parameter analysis. The authors describe the glyphs as 'by far above' the others; no test is reported.",
+          "quantitative": "46, 35, 27 and 12 points. Scoring rule not described (the totals sum to 120, which equals 12 participants x 10 points, consistent with 4-3-2-1 points per ranking).",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-experts-vs-nonexperts",
+          "type": "empirical_finding",
+          "text": "The authors tested whether simulation experts and non-experts differed in performance on Tasks T1-T3 and report that this was never the case.",
+          "quantitative": "4 experts vs 8 non-experts; test and statistics not reported.",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-t4-parameter-analysis",
+          "type": "empirical_finding",
+          "text": "In Task T4, the four simulation experts sorted three parameters by their effect on one voxel. With the interactive parameter visualization they answered flawlessly; with manual parameter changes none answered completely correctly. Time was longer and confidence lower with manual changes. The authors note that significance testing with four participants may not be meaningful.",
+          "quantitative": "Time 90.5 vs 201.5 (units not stated), p = 0.009; confidence 4.25 vs 2.125, p = 0.046; n = 4.",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-informal-feedback",
+          "type": "empirical_finding",
+          "text": "In informal feedback, the simulation experts praised the glyphs for subtlety and quick learning and liked the three-colour blending from far away and the added detail up close. In a separate workshop, four medical experts had never considered uncertainty in practice, all judged the system intuitive, liked the colour encoding and said they could immediately find regions of high uncertainty. One suggested that voxel-level detail may be unnecessary clinically and a more aggregated encoding may help.",
+          "quantitative": "4 simulation experts; 4 medical experts. Questionnaire answers not reported item by item.",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ristovski-authors-conclusion",
+          "type": "author_interpretation",
+          "text": "The authors conclude that the null hypothesis was confirmed for T1 for all alternatives, so the glyphs' added complexity did not hinder reading the most likely case, and rejected for T2 and T3, so the glyphs improve uncertainty analysis in error, time or confidence. They call the comparison with distribution plots in T3 a tie, and state that the glyph-based approach 'proved to be effective and intuitive'.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that their ring glyphs convey the most likely ablation outcome as well as the alternatives and convey uncertainty better (T2, T3), that simulation experts analyse parameters more efficiently and reliably with the interactive system than with individual deterministic runs, and that medical experts' feedback suggests the glyphs could be used clinically once simulations reach clinical routine.",
+          "refs": [
+            "p011-b002",
+            "p012-b002",
+            "p012-b003"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "With only four simulation experts in T4, the authors say statistical significance 'is maybe not so meaningful'. Colours may change in print-outs. Future work should add segmentation and needle-position uncertainty and study probe placement; one medical expert questioned whether voxel-level detail is needed clinically.",
+          "source": "authors",
+          "refs": [
+            "p011-b002",
+            "p006-b003",
+            "p012-b003",
+            "p012-b002"
+          ]
+        },
+        {
+          "text": "Small sample (12, all with computer science or mathematics background) and pairwise tests of the glyphs against each alternative only, with no reported multiple-comparison correction; alternatives (e.g. distribution plots vs separate images) were not compared. Means are missing for many comparisons, including all separate-image results; the box plots and p-values are in a supplementary appendix that is not archived. Order of designs and data-set assignment are not reported. 'Friedman test on two related samples' is unusual wording for a paired nonparametric test.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b003",
+            "p010-b002",
+            "p010-b003"
+          ]
+        },
+        {
+          "text": "As a layout comparison, the separate-images condition differs from the glyphs in both layout and encoding (two colour-coded images vs one map of per-voxel ring glyphs), and the colour map of the SD image is not described. Fig. 11 shows the images side by side, but the text says users had to switch between them, so whether both were visible at once is unclear. In T1 and T2 participants chose their own 5 voxels.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b002",
+            "p010-b003",
+            "p011-b002"
+          ]
+        },
+        {
+          "text": "Internal inconsistencies: the summary says the T1 null hypothesis was confirmed 'for all alternatives', although T1 glyphs vs plots differed in time (p = 0.0001) and H012 was rejected. In T3 vs single runs, two consecutive sentences give uncertainty-error p = 0.0006 and p = 0.7; the summary implies the n.s. result was for probability. One p-value is printed as '0'; T2's rejection of H023 is said to favour 'H122'. T4 time units are not stated.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p010-b003",
+            "p011-b002"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two text columns inside single blocks (e.g. p009-b002, p009-b003, p010-b003, p011-b002) and fragments page 5 into many small blocks, so sentences run across columns and phrase searches can fail. The text was checked against a reading-order extraction of the PDF and rendered pages 2, 9 and 11. Figures 1 and 11 (the compared displays) need the PDF.",
+          "source": "source_quality_note",
+          "refs": [
+            "p009-b002",
+            "p010-b003",
+            "p011-b002",
+            "p005-b019"
+          ]
+        }
+      ],
+      "topics": [
+        "juxtaposition versus superposition",
+        "separate versus combined display",
+        "joint value-uncertainty display",
+        "medical imaging uncertainty",
+        "scalar fields",
+        "simulation",
+        "expertise",
+        "preference",
+        "task dependence",
+        "linked views"
+      ]
+    },
+    {
+      "id": "srabanti2022comparative",
+      "source_type": "technique adaptation plus in-person between-subjects user study (probability quantification tasks on maps)",
+      "research_questions": [
+        {
+          "text": "How well do three map adaptations of distribution displays (distribution dot map, hypothetical outcome maps, distribution interaction map) support probability quantification tasks on geographical regions, in accuracy, completion time and confidence, and how do distance, size and variance of the compared regions affect the comparison task?",
+          "refs": [
+            "p001-b007",
+            "p002-b003",
+            "p011-b004",
+            "p012-b003"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Defines four probabilistic analytical tasks for regional data (retrieve value, find extremes, compare distributions, estimate mean), adapts quantile-dot-plot, HOP and interactive-annotation ideas to choropleth-style maps (DDM, HOM, DIM), and compares them in a user study.",
+          "refs": [
+            "p002-b003",
+            "p007-b003",
+            "p007-b009",
+            "p008-b008"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "In-person between-subjects study; each participant was randomly assigned to one technique. Four parts: demographics questionnaire; tutorial ending with a comprehension question comparing two regions; main questionnaire of 26 questions in random order (13 per data set: 3 retrieve value, 2 find extremes, 7 compare distributions, 1 estimate mean); final comments. Think-aloud comments were recorded during sessions. Comparison questions were chosen manually to contrast near vs far regions, small vs large regions and low vs high variance (two questions per factor plus one without these factors per data set). A pilot study set HOM speed and the number of DDM dots.",
+        "sample": "78 participants (52 male, 26 female), 26 per technique. All had at least a bachelor's degree (46 a graduate degree) and had attended at least one undergraduate statistics course. Experience in statistics: 49 (DDM 12, HOM 20, DIM 17); in visualization: 54 (16, 17, 21). None colour-blind or familiar with the techniques. Recruitment source, age and payment: not reported.",
+        "conditions": "Distribution Dot Map: dots on a grid inside each region, positioned at random, each coloured by one sampled value; dot count proportional to region area. Hypothetical Outcome Maps: animated choropleth maps, each frame a sample of the regional distributions (joint samples by month for the taxi data), fixed colour map, 660 ms per frame. Distribution Interaction Map: a slider sets an interval and the map shows P(c1 <= X <= c2) per region (retrieve value, find extremes); double-clicking a region colours the others by P(X_A <= X_i) (compare); no dedicated interaction for the mean. All three show a colour scale at the bottom right; web application built with D3, Leaflet and Turf. Data: monthly rainfall 2016-2018 for 184 cities in Pernambuco, Brazil (36 values per city), and 7,991,059 taxi trips in 29 Midtown Manhattan regions aggregated by month (12 values per region).",
+        "measurements": "Answer (typed probability 0-100, or a region chosen from an alphabetical drop-down for find extremes), completion time, and confidence on a five-point scale from 'completely uncertain' to 'completely certain', for every question. Accuracy as relative estimation error; for find extremes, |t_X - t_R| / t_R between the chosen and the true extreme region's probability. Qualitative comments at the end and by think-aloud.",
+        "analysis": "Kolmogorov-Smirnov tests rejected normality; Kruskal-Wallis tests across the three groups, followed by pairwise Mann-Whitney-Wilcoxon tests; significance at p <= 0.01 after Bonferroni correction. Test statistics, exact p-values, effect sizes and numeric medians are not reported. Whether repeated responses of one participant were treated as independent observations is not reported.",
+        "refs": [
+          "p009-b006",
+          "p009-b007",
+          "p009-b009",
+          "p010-b014",
+          "p010-b017",
+          "p010-b018",
+          "p008-b002",
+          "p008-b003",
+          "p008-b006",
+          "p008-b008",
+          "p009-b003",
+          "p009-b004",
+          "p012-b006",
+          "p012-b011",
+          "p015-b008"
+        ]
+      },
+      "claims": [
+        {
+          "id": "srabanti-three-techniques",
+          "type": "descriptive_documentation",
+          "text": "The study compared three choropleth-based techniques for regional probability distributions. DDM draws randomly placed, non-overlapping dots on a grid inside each region, each coloured by a sampled value, so tasks become estimating the share of dots of a colour. HOM animates choropleth maps whose frames are samples of the distributions. DIM provides interactions that compute the asked probability and show it as a choropleth; it has no dedicated interaction for the mean.",
+          "quantitative": "HOM frame time 660 ms (400 ms suggested by Hullman et al. was too fast in a pilot). Number of dots per DDM region proportional to region area; exact number not reported.",
+          "refs": [
+            {
+              "anchor": "p002-b007",
+              "kind": "figure",
+              "label": "Figure 1"
+            },
+            {
+              "anchor": "p008-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-tasks-and-data",
+          "type": "descriptive_documentation",
+          "text": "Participants answered probability questions about highlighted regions: probability of a value in an interval (retrieve value), the region with the highest or lowest such probability (find extremes), the probability that one region's value is smaller than another's (compare distributions), and the mean of a region (estimate mean). The data were monthly rainfall in Pernambuco cities and monthly taxi trips in Midtown Manhattan regions.",
+          "quantitative": "26 questions: per data set 3 retrieve value, 2 find extremes, 7 compare, 1 estimate mean. 184 rainfall regions (36 values each); 29 taxi regions (12 values each).",
+          "refs": [
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b015",
+              "kind": "table",
+              "label": "Table 1"
+            },
+            {
+              "anchor": "p010-b013",
+              "kind": "figure",
+              "label": "Figure 3"
+            },
+            {
+              "anchor": "p010-b017",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-design-sample",
+          "type": "descriptive_documentation",
+          "text": "The study was run in person and between subjects: each of 78 participants used one technique after a tutorial and a comprehension question. All participants had at least a bachelor's degree and had attended an undergraduate statistics course. Answer, completion time and five-point confidence were recorded for every question.",
+          "quantitative": "N = 78 (52 male, 26 female), 26 per technique; 46 with a graduate degree; statistics experience 49 (DDM 12, HOM 20, DIM 17); visualization experience 54 (16, 17, 21). Recruitment source not reported.",
+          "refs": [
+            {
+              "anchor": "p009-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b014",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b018",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-analysis",
+          "type": "methodological_claim",
+          "text": "Because the data were not normal by Kolmogorov-Smirnov tests, the authors used Kruskal-Wallis tests across groups and pairwise Mann-Whitney-Wilcoxon tests, with significance at p <= 0.01 after Bonferroni correction. Accuracy is reported as relative estimation error so that it does not depend on the data set.",
+          "quantitative": "Alpha 0.01 after Bonferroni correction. Test statistics, exact p-values and effect sizes not reported.",
+          "refs": [
+            {
+              "anchor": "p012-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b011",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-hypotheses",
+          "type": "descriptive_documentation",
+          "text": "The authors hypothesized that DIM would be most accurate (H1), equally fast or faster (H2) and give higher confidence (H3) for retrieve value, find extremes and compare; that HOM would best support estimating the mean (H4); and that distance, size and variance of regions would reduce comparison accuracy for DDM and HOM (H5). They describe DIM as a baseline for the ideal case and expected DDM and HOM to perform similarly.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p011-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b011",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-retrieve-value",
+          "type": "empirical_finding",
+          "text": "In the retrieve value task, DIM had the smallest relative errors, significantly lower than DDM and HOM. Completion time was 'on the whole' shorter with DIM, and DDM and HOM had significantly higher outliers. DIM had significantly higher confidence. In the Discussion the authors report median relative errors above 0.25 for both DDM and HOM in this task.",
+          "quantitative": "Confidence rating 5 (read from Figure 4, responses): DIM 116/156, HOM 40/156, DDM 32/156; the text says more than two-thirds of DIM participants versus less than one-third in the other groups. Numeric error and time medians not reported; no pairwise time test reported for HOM versus DDM.",
+          "refs": [
+            {
+              "anchor": "p012-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b010",
+              "kind": "figure",
+              "label": "Figure 4"
+            },
+            {
+              "anchor": "p016-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-find-extremes",
+          "type": "empirical_finding",
+          "text": "In the find extremes task, DIM had the lowest relative error, significantly lower than HOM and DDM, and significantly higher confidence. In the rainfall data DDM and HOM had similar errors; in the taxi data HOM had a smaller error than DDM, which the authors attribute to the small, rectangular Manhattan regions leaving little space for dots and to low variation in the taxi data. No test is reported for the data-set difference, and completion-time results for this task are not reported in the text.",
+          "quantitative": "Confidence rating 5 (read from Figure 5): DIM 64/104, DDM 37/104, HOM 28/104. Numeric medians not reported.",
+          "refs": [
+            {
+              "anchor": "p012-b012",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b005",
+              "kind": "figure",
+              "label": "Figure 5"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-compare",
+          "type": "empirical_finding",
+          "text": "In the compare distributions task, DIM had significantly lower relative error and the lowest completion time; time differed significantly for all pairs except DDM and HOM. Confidence differed significantly across groups and between pairs, with DIM highest.",
+          "quantitative": "Ratings 4 or 5 (read from Figure 6): DIM 243/312, DDM 143/312, HOM 113/312; the text says over two-thirds for DIM. Each technique's bar sums to 312 responses (12 per participant), although the design lists 14 comparison questions per participant; not explained. Pairwise error tests not detailed.",
+          "refs": [
+            {
+              "anchor": "p013-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b011",
+              "kind": "figure",
+              "label": "Figure 6"
+            },
+            {
+              "anchor": "p009-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-estimate-mean",
+          "type": "empirical_finding",
+          "text": "In the estimate mean task, DIM, which had no dedicated interaction for it, had the largest relative error, the longest completion time and the lowest confidence. Error differed significantly between all pairs except DIM and DDM, so HOM was significantly more accurate than both. Time and confidence differed significantly between all pairs except DDM and HOM.",
+          "quantitative": "Confidence (read from Figure 7, responses): DIM rating 1 in 20/52; ratings 4 or 5: HOM 22/52, DDM 25/52, DIM 13/52. Numeric medians not reported.",
+          "refs": [
+            {
+              "anchor": "p013-b012",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b017",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b016",
+              "kind": "figure",
+              "label": "Figure 7"
+            },
+            {
+              "anchor": "p016-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-distance-effect",
+          "type": "empirical_finding",
+          "text": "In comparison questions, a greater distance between the two regions significantly increased relative error for DDM (the far-distance median exceeded the upper quartile of the near-distance condition) and similarly for HOM. Distance did not affect DIM error (median 0 in both conditions). No technique showed a significant distance effect on completion time or confidence.",
+          "quantitative": "MWW tests; statistics and p-values not reported.",
+          "refs": [
+            {
+              "anchor": "p014-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b011",
+              "kind": "figure",
+              "label": "Figure 8"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-size-variance-effects",
+          "type": "empirical_finding",
+          "text": "Over both data sets, region size and data variance had no significant effect on relative error or completion time for any technique. In the taxi data alone, DDM errors were significantly smaller for large regions and for large-variance regions.",
+          "quantitative": "MWW tests; statistics and p-values not reported.",
+          "refs": [
+            {
+              "anchor": "p014-b012",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p014-b018",
+              "kind": "figure",
+              "label": "Figure 9"
+            },
+            {
+              "anchor": "p014-b019",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b006",
+              "kind": "figure",
+              "label": "Figure 10"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-participant-comments",
+          "type": "empirical_finding",
+          "text": "DIM users were mostly positive but some distrusted answers that felt too easy and double-checked them, and several mentioned doubt with the mean. DDM users found estimating dot proportions hard, began counting and needed to zoom and pan, and found distant regions harder. HOM users found the many changing regions tiring and distracting, reported low confidence, and found distant or similar regions hard to compare.",
+          "quantitative": "Qualitative; numbers of participants making each comment not reported.",
+          "refs": [
+            {
+              "anchor": "p015-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b010",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p015-b011",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-justified-confidence",
+          "type": "author_interpretation",
+          "text": "The authors conclude that DIM combined high confidence with good performance ('justified confidence') for retrieve value, find extremes and compare, because the interaction quantifies the probability exactly while DDM and HOM rely on counting or memory. They judge the DDM and HOM errors likely unsuitable for real applications, and say spatial distance limits DDM and HOM for comparisons.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p016-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p016-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b008",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-technique-tradeoffs",
+          "type": "author_interpretation",
+          "text": "The authors argue each technique has strengths: HOM is read naturally as an uncertain display and may suit non-experts (not tested), and it is the only one that can show correlation between regions; DIM may suit expert exploration; DDM alone supports visual aggregation over several regions but may lead users to read dot positions as real locations. DDM generally had the worst results in the study.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p016-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p016-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p017-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "srabanti-background-quantification",
+          "type": "theoretical_argument",
+          "text": "The authors argue that summary-based displays, including geographical ones (transparency, texture, bivariate colour, glyphs, flicker), show whether uncertainty is present but do not let users quantify probabilities, whereas frequency-based displays (HOPs, quantile dot plots) and task-specific interactions do. They state that prior geographical evaluations used tasks of finding and ranking uncertainty levels rather than probability quantification.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p001-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p002-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b005",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "Interactive quantification (DIM) gave the most accurate, fastest and most confident answers for the tasks it supported, and was unaffected by region distance; HOM was most accurate for estimating the mean, where DIM did worst. Frequency-based maps (DDM, HOM) produced large errors and were hurt by distance in comparisons, but the authors see uses for each: HOM for natural uncertainty reading and correlation, DDM for spatial aggregation.",
+          "refs": [
+            "p016-b003",
+            "p016-b004",
+            "p016-b005",
+            "p016-b008",
+            "p016-b009",
+            "p017-b003"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The authors note that the influence of the number of regions was unclear, that DDM sampling, dot size and dot ordering were not varied, that only a limited set of geographical regions and data sets was used, and that size and variance effects need studies with more levels of these factors. Other displays (bivariate maps, cartograms, dasymetric maps) and decision-making outcomes were not tested.",
+          "source": "authors",
+          "refs": [
+            "p016-b005",
+            "p017-b004",
+            "p017-b005"
+          ]
+        },
+        {
+          "text": "DIM computed the answer for three of the four tasks, so its advantage there compares automated quantification with visual estimation, as the authors acknowledge by calling DIM a baseline. Results are reported only as significant or not at alpha 0.01, with box plots; test statistics, exact p-values, effect sizes and numeric medians are missing, and it is not stated whether the tests used participant-level or response-level data (the confidence counts are response-level, e.g. 156 = 26 x 6 per technique for retrieve value). The Discussion states DIM had lower completion time for find extremes, but no time result for that task is given; for retrieve value only 'on the whole shorter' times and significantly higher outliers for DDM and HOM are reported. The Discussion also says HOM had lower completion time for the mean, but the HOM-DDM time difference was not significant. Participants were all graduates with statistics coursework; recruitment source, age and payment are not reported. One between-subjects sample of 26 per technique.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p011-b006",
+            "p012-b006",
+            "p012-b007",
+            "p013-b012",
+            "p016-b003",
+            "p016-b004",
+            "p010-b018"
+          ]
+        },
+        {
+          "text": "The confidence bars of Figure 6 (compare distributions) sum to 312 responses per technique (12 per participant), whereas the design lists 7 comparison questions per data set (14 per participant). The paper does not explain the difference.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b009",
+            "p013-b007"
+          ]
+        },
+        {
+          "text": "The raw extraction of Figures 4-10 splits the box plots and the counts in the stacked confidence bars into many small blocks with run-together numbers (e.g. '62 13 19 116' for DIM 6, 2, 13, 19, 116 in Figure 4); counts and row order (HOM, DDM, DIM from the top) were read from the rendered PDF. Figure 3 map labels are extracted as font-encoded garbage on PDF page 10. The first-page citation box is interleaved with the Introduction text.",
+          "source": "source_quality_note",
+          "refs": [
+            "p012-b008",
+            "p010-b001",
+            "p001-b009"
+          ]
+        }
+      ],
+      "topics": [
+        "geospatial uncertainty",
+        "distribution visualization",
+        "sample-based uncertainty",
+        "hypothetical outcome plots",
+        "quantile dotplots",
+        "interactive graphics",
+        "animated uncertainty",
+        "animation versus static displays",
+        "confidence",
+        "task dependence"
+      ]
     }
   ]
 }

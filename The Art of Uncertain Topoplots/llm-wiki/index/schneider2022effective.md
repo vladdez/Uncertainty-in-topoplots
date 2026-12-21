@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Natural Hazards and Earth System Sciences, 22, 1499–1518 |
 | DOI | [10.5194/nhess-22-1499-2022](https://doi.org/10.5194/nhess-22-1499-2022) |
 | Source key | schneider2022effective |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/schneider2022effective.pdf) |
+| Source file | [archived PDF](../../papers/studies/schneider2022effective.pdf) |
 
 ## Search terms
 

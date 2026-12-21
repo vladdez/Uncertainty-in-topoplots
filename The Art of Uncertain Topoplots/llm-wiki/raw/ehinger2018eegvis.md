@@ -1,7 +1,7 @@
 ---
 id: "ehinger2018eegvis"
 title: "EEGVIS Toolbox"
-source_file: "The Art of Uncertain Topoplots/papers/ehinger2018eegvis.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/ehinger2018eegvis.pdf"
 source_sha256: "21dc2a8519365ee42ac63ef0b8ea8558faea499775be14912275d3bf07d2cb75"
 extraction_format: 1
 ---

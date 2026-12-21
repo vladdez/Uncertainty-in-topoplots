@@ -1,7 +1,7 @@
 ---
 id: "hullman2019pursuit"
 title: "In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation"
-source_file: "The Art of Uncertain Topoplots/papers/hullman2019pursuit.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/hullman2019pursuit.pdf"
 source_sha256: "3fc3dc8eafbe4739eaf064fce8d9fdf7a1aa8de84d5e31607d02e5efd6dd6001"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["software tools", "statistical methods"]
 | Venue | Journal of Statistical Software |
 | DOI | [10.18637/jss.v067.i01](https://doi.org/10.18637/jss.v067.i01) |
 | Source key | bates2015lme4 |
-| Source file | [archived PDF](../../papers/bates2015lme4.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/bates2015lme4.pdf) |
 
 ## Search terms
 

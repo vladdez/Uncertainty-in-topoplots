@@ -20,7 +20,7 @@ topics: ["visualization design", "statistical graphics"]
 | Venue | arXiv preprint arXiv:1509.03700 |
 | DOI | [10.48550/arXiv.1509.03700](https://doi.org/10.48550/arXiv.1509.03700) |
 | Source key | kovesi2015good |
-| Source file | [archived PDF](../../papers/kovesi2015good.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/kovesi2015good.pdf) |
 
 ## Search terms
 

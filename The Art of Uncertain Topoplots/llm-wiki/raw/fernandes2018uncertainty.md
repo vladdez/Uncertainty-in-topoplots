@@ -1,7 +1,7 @@
 ---
 id: "fernandes2018uncertainty"
 title: "Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making"
-source_file: "The Art of Uncertain Topoplots/papers/fernandes2018uncertainty.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/fernandes2018uncertainty.pdf"
 source_sha256: "0be51a40d07f04b6779e0f821fd53481000e669ca8cf37f86ed35c38e7276a03"
 extraction_format: 1
 ---

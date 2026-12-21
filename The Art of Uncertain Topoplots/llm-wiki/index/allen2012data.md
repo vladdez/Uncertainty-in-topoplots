@@ -20,7 +20,7 @@ topics: ["neuroscience and EEG", "visualization design", "scientific reporting"]
 | Venue | Neuron |
 | DOI | [10.1016/j.neuron.2012.05.001](https://doi.org/10.1016/j.neuron.2012.05.001) |
 | Source key | allen2012data |
-| Source file | [archived PDF](../../papers/allen2012data.pdf) |
+| Source file | [archived PDF](../../papers/eeg/allen2012data.pdf) |
 
 ## Search terms
 

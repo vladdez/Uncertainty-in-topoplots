@@ -1,7 +1,7 @@
 ---
 id: "gillmann2021uncertainty"
 title: "Uncertainty-aware Visualization in Medical Imaging: A Survey"
-source_file: "The Art of Uncertain Topoplots/papers/gillmann2021uncertainty.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/gillmann2021uncertainty.pdf"
 source_sha256: "bd5df223fa68b404c47702f8af7a1f6fe23428b22eebfc79c051606c82dd47b2"
 extraction_format: 1
 ---

@@ -1,7 +1,7 @@
 ---
 id: "wilke2019fundamentals"
 title: "Fundamentals of Data Visualization"
-source_file: "The Art of Uncertain Topoplots/papers/wilke2019fundamentals.pdf"
+source_file: "The Art of Uncertain Topoplots/llm-wiki/handbooks/wilke2019fundamentals.pdf"
 source_sha256: "5f53476327a291241d81be5e505aab20c079bb891c3c657e0aa11c58668e5200"
 extraction_format: 1
 ---

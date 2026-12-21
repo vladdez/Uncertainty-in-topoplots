@@ -20,7 +20,7 @@ topics: ["software tools", "neuroscience and EEG"]
 | Venue | Not specified in refs.bib |
 | DOI | Not available |
 | Source key | ehinger2018eegvis_zenodo |
-| Source file | [archived PDF](../../papers/ehinger2018eegvis_zenodo.pdf) |
+| Source file | [archived PDF](../../papers/uncited/ehinger2018eegvis_zenodo.pdf) |
 
 ## Search terms
 

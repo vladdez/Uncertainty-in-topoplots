@@ -1,7 +1,7 @@
 ---
 id: "petek2026general"
 title: "A General Approach to Visualizing Uncertainty in Statistical Graphics"
-source_file: "The Art of Uncertain Topoplots/papers/petek2026general.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/petek2026general.pdf"
 source_sha256: "83da5539b44112aa2863d11cecf719bcc9869ae3512ea38d202a77723877b6f8"
 extraction_format: 1
 ---

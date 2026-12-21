@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "decision making",
 | Venue | Journal of Cognitive Engineering and Decision Making, 2(1), 24-47 |
 | DOI | [10.1518/155534308X284354](https://doi.org/10.1518/155534308X284354) |
 | Source key | nadavgreenberg2008uncertainty |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/nadavgreenberg2008uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/studies/nadavgreenberg2008uncertainty.pdf) |
 
 ## Search terms
 

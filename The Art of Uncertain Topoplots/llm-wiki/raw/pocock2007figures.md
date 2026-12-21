@@ -1,7 +1,7 @@
 ---
 id: "pocock2007figures"
 title: "Figures in Clinical Trial Reports: Current Practice \\& Scope for Improvement"
-source_file: "The Art of Uncertain Topoplots/papers/pocock2007figures.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncited/pocock2007figures.pdf"
 source_sha256: "9347bd95f4534823b12f1f4415286c59881ed2c1a2ca2f7491b765a1f1e376fc"
 extraction_format: 1
 ---

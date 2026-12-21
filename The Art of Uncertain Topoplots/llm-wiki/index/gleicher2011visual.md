@@ -20,7 +20,7 @@ topics: ["visualization design", "visualization methodology", "literature review
 | Venue | Not specified in refs.bib |
 | DOI | Not available |
 | Source key | gleicher2011visual |
-| Source file | [archived PDF](../../papers/gleicher2011visual.pdf) |
+| Source file | [archived PDF](../../papers/uncited/gleicher2011visual.pdf) |
 
 ## Search terms
 

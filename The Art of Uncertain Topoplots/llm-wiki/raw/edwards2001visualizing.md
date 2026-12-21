@@ -1,7 +1,7 @@
 ---
 id: "edwards2001visualizing"
 title: "edwards2001visualizing"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/edwards2001visualizing.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/edwards2001visualizing.pdf"
 source_sha256: "54e33c5e51abee8c2155ce7113633587eb59cd74da1a076b1c8bf65b79bb983a"
 extraction_format: 1
 ---

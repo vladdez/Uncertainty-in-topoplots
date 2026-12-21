@@ -321,41 +321,55 @@
   <maceachren1998reliability>, <edwards2001visualizing>, <kubicek2011thematic>,
   <viard2011adjacent>, <senaratne2012usability>, <retchless2016guide>, <correll2018task>,
   <schneider2022effective>, <courteille2025best>, <wainer1980colormaps>,
-  <olson1981spectrally>, <leonowicz2006two>,
+  <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
-#figure(
-  kind: table,
-  placement: top,
-  scope: "parent",
-  caption: [Selection criteria for studies comparing juxtaposed and superimposed maps.
-    @fig:lit-layout shows task performance in 11 of the 12 publications, and @fig:lit-ratings
-    shows subjective ratings from five of them.],
-  {
-    set text(size: 8pt)
-    set par(justify: false)
-    table(
-      columns: (auto, auto),
-      align: left,
-      inset: (x: 6pt, y: 4pt),
-      stroke: none,
-      table.hline(),
-      table.header([*Rule*], [*Selection criterion*]),
-      table.hline(stroke: 0.5pt),
-      [C1], [Peer-reviewed publication with full text in English],
-      [C2], [User study measuring task performance, subjective ratings of the maps, or both],
-      [C3], [The same data shown in juxtaposed maps and in a superimposed map],
-      [C4], [Results comparing the two layouts for at least one task or rating, other than response time],
-      [C5], [2D data showing a value and its uncertainty, or two variables without uncertainty (precedents)],
-      table.hline(),
-    )
-  },
-) <tab:layout-criteria>
+// Criteria and flow chart in one float, so they share a page (18 Dec 2026).
+#place(top, scope: "parent", float: true, block(width: 100%)[
+  #figure(
+    kind: table,
+    caption: [Selection criteria for studies comparing juxtaposed and superimposed maps.
+      @fig:lit-layout-flow shows how the publications were found and screened.
+      @fig:lit-layout shows task performance in 12 of the 13 publications, and @fig:lit-ratings
+      shows subjective ratings from six of them.],
+    {
+      set text(size: 8pt)
+      set par(justify: false)
+      table(
+        columns: (auto, auto),
+        align: left,
+        inset: (x: 6pt, y: 4pt),
+        stroke: none,
+        table.hline(),
+        table.header([*Rule*], [*Selection criterion*]),
+        table.hline(stroke: 0.5pt),
+        [C1], [Peer-reviewed publication with full text in English],
+        [C2], [User study measuring task performance, subjective ratings of the maps, or both],
+        [C3], [The same kind of data shown in juxtaposed maps and in a superimposed
+          map#footnote[Ristovski et al. showed each layout with a different data set, to avoid a
+          learning effect.]],
+        [C4], [Results comparing the two layouts for at least one task or rating, other than response time],
+        [C5], [2D data showing a value and its uncertainty, or two variables without uncertainty (precedents)],
+        table.hline(),
+      )
+    },
+  ) <tab:layout-criteria>
+
+  #figure(
+    // Print PDF at the full page width (scripts/literature_layout_flow_figure.R); counts come
+    // from data/literature_layout_candidates.csv.
+    image("figures/literature_layout_flow_figure.pdf", width: 100%),
+    caption: [Search and screening of studies comparing juxtaposed and superimposed maps, with
+      the rules of @tab:layout-criteria. Publications came from a web search, from those already
+      cited in the paper, and from the review of studies of uncertainty visualization in 2D data
+      (@tab:lit-criteria).],
+  ) <fig:lit-layout-flow>
+])
 
 #figure(
   // Print PDF at the full page width (scripts/literature_layout_figure.R).
   image("figures/literature_layout_figure.pdf", width: 100%),
   caption: [Comparison of task performance with juxtaposed maps (two maps side by side) and
-    superimposed maps (both variables in one map) in 11 of the 12 publications selected
+    superimposed maps (both variables in one map) in 12 of the 13 publications selected
     according to @tab:layout-criteria. Each row is one task; the position of the dot shows
     which layout was better. A filled dot (#grey-dot) means that the difference between the two layouts
     was tested; an open dot (#grey-ring) means that it was not tested directly. The sums count wins of each
@@ -376,14 +390,14 @@
 // Keep the sources named in the figure in the supplement bibliography.
 #for paper in (
   <maceachren1998reliability>, <senaratne2012usability>, <courteille2025best>,
-  <olson1981spectrally>, <leonowicz2006two>,
+  <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
 #figure(
   // Print PDF at the full page width (scripts/literature_ratings_figure.R).
   image("figures/literature_ratings_figure.pdf", width: 100%),
   caption: [Comparison of subjective ratings of juxtaposed maps (two maps side by side)
-    and superimposed maps (both variables in one map) in the five publications with such
-    ratings among the 12 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
+    and superimposed maps (both variables in one map) in the six publications with such
+    ratings among the 13 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
     the dot shows which layout was rated higher. A filled dot (#grey-dot) means that the difference between the two
     layouts was tested; an open dot (#grey-ring) means that it was not tested. The sums count how often
     each layout was rated higher; only significant differences (#grey-dot) are counted. One
@@ -1035,7 +1049,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (labels: ("fig:interview-codes",), body: part-interview-codes),
   (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
     "fig:lit-preferences"), body: part-lit-evaluations),
-  (labels: ("tab:layout-criteria", "fig:lit-layout"), body: part-lit-layout),
+  (labels: ("tab:layout-criteria", "fig:lit-layout-flow", "fig:lit-layout"), body: part-lit-layout),
   (labels: ("fig:lit-ratings",), body: part-lit-ratings),
   (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
   (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),

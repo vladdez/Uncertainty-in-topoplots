@@ -20,7 +20,7 @@ topics: ["empirical evaluation", "visualization design", "statistical graphics"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics 25(1) (InfoVis 2018) |
 | DOI | [10.1109/TVCG.2018.2864884](https://doi.org/10.1109/TVCG.2018.2864884) |
 | Source key | ondov2019face |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/ondov2019face.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/ondov2019face.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["software tools", "AI assistance"]
 | Venue | OpenAI API Documentation |
 | DOI | Not available |
 | Source key | openai2026gpt56sol |
-| Source file | [archived PDF](../../papers/openai2026gpt56sol.pdf) |
+| Source file | [archived PDF](../../papers/ai-tools/openai2026gpt56sol.pdf) |
 
 ## Search terms
 

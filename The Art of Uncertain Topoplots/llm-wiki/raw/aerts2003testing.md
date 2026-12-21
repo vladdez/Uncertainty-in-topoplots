@@ -1,7 +1,7 @@
 ---
 id: "aerts2003testing"
 title: "aerts2003testing"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/aerts2003testing.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/aerts2003testing.pdf"
 source_sha256: "915f8e8f6ebb9b8126c50e870ec5e4a151602921ef9a2f83cda9c7d39698f73d"
 extraction_format: 1
 ---

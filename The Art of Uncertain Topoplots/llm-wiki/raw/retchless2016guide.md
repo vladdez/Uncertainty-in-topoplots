@@ -1,7 +1,7 @@
 ---
 id: "retchless2016guide"
 title: "retchless2016guide"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/retchless2016guide.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/retchless2016guide.pdf"
 source_sha256: "7af706e31e92768f566ecd1e5874d2176d3bab11fc7976a20f343e41c3676937"
 extraction_format: 1
 ---

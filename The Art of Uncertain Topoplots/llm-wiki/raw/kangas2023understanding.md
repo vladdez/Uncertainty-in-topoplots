@@ -1,7 +1,7 @@
 ---
 id: "kangas2023understanding"
 title: "Understanding Uncertainty in Forest Resources Maps"
-source_file: "The Art of Uncertain Topoplots/papers/kangas2023understanding.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncited/kangas2023understanding.pdf"
 source_sha256: "02091e3a199e8bbfac9bca7cd0c139fb974a035f0069fac22c9d9e40f028da26"
 extraction_format: 1
 ---

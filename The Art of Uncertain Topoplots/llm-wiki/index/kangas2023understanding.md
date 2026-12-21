@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "climate and e
 | Venue | Silva Fennica |
 | DOI | [10.14214/sf.22026](https://doi.org/10.14214/sf.22026) |
 | Source key | kangas2023understanding |
-| Source file | [archived PDF](../../papers/kangas2023understanding.pdf) |
+| Source file | [archived PDF](../../papers/uncited/kangas2023understanding.pdf) |
 
 ## Search terms
 

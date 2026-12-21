@@ -1,7 +1,7 @@
 ---
 id: "correll2018task"
 title: "Value-Suppressing Uncertainty Palettes"
-source_file: "The Art of Uncertain Topoplots/papers/correll2018task.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/correll2018task.pdf"
 source_sha256: "cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817"
 extraction_format: 1
 ---

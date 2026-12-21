@@ -20,7 +20,7 @@ topics: ["empirical evaluation", "visualization design"]
 | Venue | Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems (CHI '20), Honolulu, HI, USA |
 | DOI | [10.1145/3313831.3376675](https://doi.org/10.1145/3313831.3376675) |
 | Source key | kraus2020assessing |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/kraus2020assessing.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/kraus2020assessing.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["software tools", "statistical methods"]
 | Venue | Not specified in refs.bib |
 | DOI | Not available |
 | Source key | christensen2026ordinal |
-| Source file | [archived PDF](../../papers/christensen2026ordinal.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/christensen2026ordinal.pdf) |
 
 ## Search terms
 

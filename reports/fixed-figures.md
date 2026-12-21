@@ -8,6 +8,8 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V42. Figure S6: C3 reads “the same kind of data”](#v42) | Supplement Figure S6, Table S5 | 21 Dec 2026 |
+| [Low]{.badge .sev-low} | [V41. Figure S3 (2D review): Islam & Brooks accuracy dot wrongly filled](#v41) | Supplement Figure S3 | 21 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V40. Figure S3: two results missing, six dots wrongly filled](#v40) | Supplement Figure S3 | 17 Dec 2026 |
 | [Low]{.badge .sev-low} | [V39. Figures S1–S3: no sums in S1, footnote marks inside the figures](#v39) | Supplement Figures S1–S3 | 17 Dec 2026 |
 | [Low]{.badge .sev-low} | [V38. Interview bar chart: category label cut off](#v38) | Interviews | 16 Dec 2026 |
@@ -59,6 +61,47 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V42. Figure S6: C3 reads “the same kind of data” {#v42}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figure S6 (layout flow chart), Table S5 · **Fixed:** 21 Dec 2026
+:::
+
+**Problem.** Ristovski et al. (2019) showed each design with a different data set, to avoid a learning
+effect, so their two layouts never showed the same data, as C3 required.
+
+**Fix.** C3 now reads “The same kind of data shown in juxtaposed maps and in a superimposed map” (you,
+21 Dec 2026), with a footnote on Ristovski in Table S5; Section 4 says “on the same kind of data”. The
+exclusion boxes of Figure S6 use the new wording. No count changes: all 19 papers excluded under C3 lacked
+one of the two layouts.
+
+::: {layout-ncol=2}
+![Before](img/figure-s6-c3-label-before.png){fig-alt="Figure S6 before: C3 labelled not the same data"}
+
+![After](img/figure-s6-c3-label-after.png){fig-alt="Figure S6 after: C3 labelled not the same kind of data, same counts"}
+:::
+
+## V41. Figure S3 (2D review): Islam & Brooks accuracy dot wrongly filled {#v41}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figure S3 (task performance by visualization) · **Fixed:** 21 Dec 2026
+:::
+
+**Problem.** The check of the six cited 2D-review papers against their new wiki records found that Islam &
+Brooks (2024) count as a significant win for chromatic aberration over VSUP. Their accuracy was higher
+(5.94 vs 5.42 of 8, t = 3.61), but their own left-tailed test (H0: chromatic aberration at least as
+accurate as VSUP) was not rejected, and they give no p-value. Our rule counts a dot as filled only when
+the authors' own test shows the difference.
+
+**Fix.** The dot is open; Chromatic aberration now has 0 of 1 winners. Data:
+`data/literature_2d_outcomes.csv`; evidence: `llm-wiki/evidence/islam2024visualizing.md`.
+
+::: {layout-ncol=2}
+![Before](img/figure-s3-islam-accuracy-before.png){fig-alt="Figure S3 before: filled dot for chromatic aberration, 1 of 1 winners"}
+
+![After](img/figure-s3-islam-accuracy-after.png){fig-alt="Figure S3 after: open dot for chromatic aberration, 0 of 1 winners"}
+:::
 
 ## V40. Figure S3: two results missing, six dots wrongly filled {#v40}
 

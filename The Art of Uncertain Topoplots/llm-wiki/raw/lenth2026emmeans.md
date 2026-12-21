@@ -1,7 +1,7 @@
 ---
 id: "lenth2026emmeans"
 title: "emmeans: Estimated Marginal Means, aka Least-Squares Means"
-source_file: "The Art of Uncertain Topoplots/papers/lenth2026emmeans.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/lenth2026emmeans.pdf"
 source_sha256: "f80101251de6207ec69f97c15d5938e2228ee9497a0e6fac32334bee6b1f57c5"
 extraction_format: 1
 ---

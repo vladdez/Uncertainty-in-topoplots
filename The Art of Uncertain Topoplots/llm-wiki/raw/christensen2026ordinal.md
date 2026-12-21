@@ -1,7 +1,7 @@
 ---
 id: "christensen2026ordinal"
 title: "ordinal: Regression Models for Ordinal Data"
-source_file: "The Art of Uncertain Topoplots/papers/christensen2026ordinal.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/christensen2026ordinal.pdf"
 source_sha256: "afdf1605d62cfa57bac1715f66fa6ef52222a884c87a135b1ae4246ac4775b85"
 extraction_format: 1
 ---

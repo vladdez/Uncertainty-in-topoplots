@@ -20,7 +20,7 @@ topics: ["software tools", "neuroscience and EEG"]
 | Venue | R package, version 0.3.1 |
 | DOI | Not available |
 | Source key | gerslova2026diegr |
-| Source file | [archived PDF](../../papers/gerslova2026diegr.pdf) |
+| Source file | [archived PDF](../../papers/eeg/gerslova2026diegr.pdf) |
 
 ## Search terms
 

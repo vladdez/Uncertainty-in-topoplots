@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "geospatial visualization", "empirical eva
 | Venue | Cartographica: The International Journal for Geographic Information and Geovisualization |
 | DOI | [10.3138/3645-4V22-0M23-3T52](https://doi.org/10.3138/3645-4V22-0M23-3T52) |
 | Source key | blenkinsop200alternative |
-| Source file | [archived PDF](../../papers/blenkinsop200alternative.pdf) |
+| Source file | [archived PDF](../../papers/studies/blenkinsop200alternative.pdf) |
 
 ## Search terms
 

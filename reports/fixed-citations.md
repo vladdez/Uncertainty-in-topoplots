@@ -62,7 +62,7 @@ snapshots). The ranking was right.
 
 **Evidence.** Figure 6 of Mikheev et al. (2024), PDF p. 9
 ([caption anchor](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/mikheev2024art.md#p009-b002),
-[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/mikheev2024art.pdf)):
+[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/eeg/mikheev2024art.pdf)):
 175 of 213 respondents had plotted a topoplot (82%) and 187 of 213 an ERP plot (88%).
 These counts exist only as bar labels in the chart, so they are not in the extracted
 text, which is why text-based checks could not catch the error.
@@ -98,7 +98,7 @@ the user to quantify. The 13/18 (72%) count was correct. This error appeared aft
 
 **Evidence.** Petek et al. (2026), Table 3 and its legend, PDF p. 18
 ([raw passage](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/petek2026general.md#p018-b002),
-[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/petek2026general.pdf)):
+[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-methods/petek2026general.pdf)):
 ✓ rows are confidence interval for mean, point-wise confidence band around a regression
 line, and bar chart with confidence interval for mean; ◦-only rows are uncertain binary
 heat map and uncertain bivariate means; the other 13 rows are × for all five tools.
@@ -170,7 +170,7 @@ to the two approaches just described.
 
 **Was.** "_1D_ least: glyph colour ≈ surface colour > error bars"
 
-**Evidence.** [`papers/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/sanyal2009user.pdf) p. 7 Table 1, 1D SLU: glyph size beats glyph colour, surface colour and error bars, and **error bars beat surface colour** (p ≤ .0083). The paper gives no per-task means (Figs. 10–11 pool tasks), so the cell reverses the only reported lower-order contrast.
+**Evidence.** [`papers/studies/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/sanyal2009user.pdf) p. 7 Table 1, 1D SLU: glyph size beats glyph colour, surface colour and error bars, and **error bars beat surface colour** (p ≤ .0083). The paper gives no per-task means (Figs. 10–11 pool tasks), so the cell reverses the only reported lower-order contrast.
 
 **Fix.** → `_1D_ least: error bars > surface colour; glyph colour ≈ both`
 
@@ -182,7 +182,7 @@ to the two approaches just described.
 
 **Was.** "_1D_ highest: glyph size > error bars"
 
-**Evidence.** [`papers/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/sanyal2009user.pdf) p. 7 Table 1, 1D SHU: only glyph colour and surface colour beat glyph size and error bars. No glyph size vs error bars difference is reported, and the table lists significant results only (p. 7 text).
+**Evidence.** [`papers/studies/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/sanyal2009user.pdf) p. 7 Table 1, 1D SHU: only glyph colour and surface colour beat glyph size and error bars. No glyph size vs error bars difference is reported, and the table lists significant results only (p. 7 text).
 
 **Fix.** → `_1D_ most: glyph size ≈ error bars`
 
@@ -242,7 +242,7 @@ to the two approaches just described.
 
 **Was.** 2D best for most uncertain: "glyph colour and surface colour"; others "_2D_ highest: glyph size > error bars"
 
-**Evidence.** [`papers/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/sanyal2009user.pdf) p. 7 Table 1, 2D SHU: surface colour beats glyph size* and error bars**; glyph size** and glyph colour** beat error bars. Glyph colour is **not** reported better than glyph size, so it is not a co-winner.
+**Evidence.** [`papers/studies/sanyal2009user.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/sanyal2009user.pdf) p. 7 Table 1, 2D SHU: surface colour beats glyph size* and error bars**; glyph size** and glyph colour** beat error bars. Glyph colour is **not** reported better than glyph size, so it is not a co-winner.
 
 **Fix.** Best → `surface colour (≈ glyph colour) for locating the most uncertain value`; others → `_2D_ most: glyph colour ≈ glyph size > error bars; surface colour > glyph size`
 
@@ -290,7 +290,7 @@ to the two approaches just described.
 
 **Was.** "*E3b:* centred error bars ≈ error bars ≈ ambiguation."
 
-**Evidence.** [`raw/gschwandtner2016visual.md#p008-b003`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/gschwandtner2016visual.md#p008-b003) (H4): only centred EB is reported significantly better than gradient, acc. prob. and violin. [`papers/gschwandtner2016visual.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/gschwandtner2016visual.pdf) p. 9 Fig. 8: centred EB median error is near 0, well below EB and ambiguation (≈ 2 h). The "≈" contradicts the point estimates the caption says rankings follow.
+**Evidence.** [`raw/gschwandtner2016visual.md#p008-b003`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/gschwandtner2016visual.md#p008-b003) (H4): only centred EB is reported significantly better than gradient, acc. prob. and violin. [`papers/studies/gschwandtner2016visual.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/gschwandtner2016visual.pdf) p. 9 Fig. 8: centred EB median error is near 0, well below EB and ambiguation (≈ 2 h). The "≈" contradicts the point estimates the caption says rankings follow.
 
 **Fix.** Best → `*E3c:* centred error bars (significantly lower error than gradient, accumulated probability, and violin); error bars ≈ ambiguation next.`; others → `*E3c:* gradient, accumulated probability, and violin.`
 
@@ -314,7 +314,7 @@ to the two approaches just described.
 
 **Was.** "*E2* approximate partial order: texture > colour ≈ waves ≈ contours > hulls > ensemble ≈ clouds > sausages."
 
-**Evidence.** [`raw/sterzik2025.md#p009-b002`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/sterzik2025.md#p009-b002): "texture, waves, contours, color, and hulls were similar, with accuracies of approximately 0.7"; ensemble, clouds and sausages ≈ 0.5. [`papers/sterzik2025.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/sterzik2025.pdf) p. 9 Fig. 5 (filtered, the set the 90% comes from): colour ≈ 0.76 is the highest of the middle group, with texture ≈ 0.73 and hulls ≈ 0.66, all with overlapping CIs. Sausages are lowest (< 0.5).
+**Evidence.** [`raw/sterzik2025.md#p009-b002`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/sterzik2025.md#p009-b002): "texture, waves, contours, color, and hulls were similar, with accuracies of approximately 0.7"; ensemble, clouds and sausages ≈ 0.5. [`papers/studies/sterzik2025.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/sterzik2025.pdf) p. 9 Fig. 5 (filtered, the set the 90% comes from): colour ≈ 0.76 is the highest of the middle group, with texture ≈ 0.73 and hulls ≈ 0.66, all with overlapping CIs. Sausages are lowest (< 0.5).
 
 **Fix.** → `*E2* (filtered): texture ≈ colour ≈ waves ≈ contours ≈ hulls (≈ 70%) > ensemble ≈ clouds ≈ sausages (≈ 50%; sausages lowest).`
 
@@ -434,7 +434,7 @@ to the two approaches just described.
 
 **Was.** "arrangement, size, and transparency > saturation, hue, orientation, and shape"
 
-**Evidence.** [`raw/maceachren2012semiotics.md#p004-b002`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/maceachren2012semiotics.md#p004-b002) classifies only 10 of the 11 variables, leaving grain out. [`papers/maceachren2012semiotics.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/maceachren2012semiotics.pdf) p. 5 Fig. 4: grain (intuitive direction) has a mean of roughly 3.8 by visual reading, i.e. in the "< 4" group.
+**Evidence.** [`raw/maceachren2012semiotics.md#p004-b002`](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/maceachren2012semiotics.md#p004-b002) classifies only 10 of the 11 variables, leaving grain out. [`papers/studies/maceachren2012semiotics.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/studies/maceachren2012semiotics.pdf) p. 5 Fig. 4: grain (intuitive direction) has a mean of roughly 3.8 by visual reading, i.e. in the "< 4" group.
 
 **Fix.** Append: `(grain, not classified in the text, also had a mean below 4 in Fig. 4)`
 
@@ -582,7 +582,7 @@ Journal compiled through `scripts/compile-journal.ps1`.
 toolbox. No EEGVIS documentation was archived, so the claim could not be checked; the
 only archived mention (Mikheev et al. 2024) links EEGVIS to 2D colour maps.
 
-**Evidence.** [`papers/ehinger2018eegvis.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/ehinger2018eegvis.pdf)
+**Evidence.** [`papers/eeg/ehinger2018eegvis.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/eeg/ehinger2018eegvis.pdf)
 (GitHub README, archived 26 November 2026), PDF p. 2: the "Butterfly + Topoplots" figure
 shows a butterfly plot above three adjacent rows of topoplot series, one row per quantity,
 each with its own colour scale. The README text does not name the quantities in the

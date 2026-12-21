@@ -1,7 +1,7 @@
 ---
 id: "bates2015lme4"
 title: "Fitting Linear Mixed-Effects Models Using lme4"
-source_file: "The Art of Uncertain Topoplots/papers/bates2015lme4.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/bates2015lme4.pdf"
 source_sha256: "a9ae8934fbe46ac4c3a6d333a75c2c815f9d2ed7725d7613ddce1d5a5244bbff"
 extraction_format: 1
 ---

@@ -1,7 +1,7 @@
 ---
 id: "sterzik2025"
 title: "Uncertainty Visualization for Biomolecular Structures: An Empirical Evaluation"
-source_file: "The Art of Uncertain Topoplots/papers/sterzik2025.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/sterzik2025.pdf"
 source_sha256: "9c0da12bc0def45a798fcfcd626fc46d62587420050b24b6bdfc68a38fb672a9"
 extraction_format: 1
 ---

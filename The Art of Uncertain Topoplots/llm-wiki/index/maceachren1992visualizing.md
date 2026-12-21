@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "visualization
 | Venue | Cartographic Perspectives |
 | DOI | [10.14714/CP13.1000](https://doi.org/10.14714/CP13.1000) |
 | Source key | maceachren1992visualizing |
-| Source file | [archived PDF](../../papers/maceachren1992visualizing.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/maceachren1992visualizing.pdf) |
 
 ## Search terms
 

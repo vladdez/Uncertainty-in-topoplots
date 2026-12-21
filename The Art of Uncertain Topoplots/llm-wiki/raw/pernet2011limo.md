@@ -1,7 +1,7 @@
 ---
 id: "pernet2011limo"
 title: "LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data"
-source_file: "The Art of Uncertain Topoplots/papers/pernet2011limo.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/pernet2011limo.pdf"
 source_sha256: "2e518cf5609009086464610191f9fc820114c7e5182180d25e2350c8895bead6"
 extraction_format: 1
 ---

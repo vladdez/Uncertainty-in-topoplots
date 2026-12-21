@@ -20,7 +20,7 @@ topics: ["software tools", "visualization design"]
 | Venue | Journal of Open Source Software |
 | DOI | [10.21105/joss.03349](https://doi.org/10.21105/joss.03349) |
 | Source key | danisch2021makie |
-| Source file | [archived PDF](../../papers/danisch2021makie.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/danisch2021makie.pdf) |
 
 ## Search terms
 

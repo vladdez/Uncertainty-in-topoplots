@@ -1,7 +1,7 @@
 ---
 id: "koo2018geovisualizing"
 title: "Geovisualizing Attribute Uncertainty of Interval and Ratio Variables: A Framework and an Implementation for Vector Data"
-source_file: "The Art of Uncertain Topoplots/papers/koo2018geovisualizing.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/koo2018geovisualizing.pdf"
 source_sha256: "b1199064405d3a331b60219053659033033977ab1e0267737828de90a40d78c4"
 extraction_format: 1
 ---

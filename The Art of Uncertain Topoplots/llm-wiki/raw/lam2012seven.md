@@ -1,7 +1,7 @@
 ---
 id: "lam2012seven"
 title: "Empirical Studies in Information Visualization: Seven Scenarios"
-source_file: "The Art of Uncertain Topoplots/papers/lam2012seven.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/design-methods/lam2012seven.pdf"
 source_sha256: "117c2915a5f8721830cef146fdfd8f4b3a7e1018a63495168df139fc5d511c0e"
 extraction_format: 1
 ---

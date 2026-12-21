@@ -20,7 +20,7 @@ topics: ["software tools", "neuroscience and EEG"]
 | Venue | Journal of Neuroscience Methods |
 | DOI | [10.1016/j.jneumeth.2003.10.009](https://doi.org/10.1016/j.jneumeth.2003.10.009) |
 | Source key | delorme2004eeglab |
-| Source file | [archived PDF](../../papers/delorme2004eeglab.pdf) |
+| Source file | [archived PDF](../../papers/eeg/delorme2004eeglab.pdf) |
 
 ## Search terms
 

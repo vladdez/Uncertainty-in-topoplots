@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "geospatial visualization", "climate and ecolog
 | Venue | International Journal of Climatology |
 | DOI | [10.1002/joc.2153](https://doi.org/10.1002/joc.2153) |
 | Source key | teuling2011bivariate |
-| Source file | [archived PDF](../../papers/teuling2011bivariate.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/teuling2011bivariate.pdf) |
 
 ## Search terms
 

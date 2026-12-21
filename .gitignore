@@ -42,3 +42,6 @@ pages/*_files/
 
 # Participant raffle (local only)
 /raffle/
+
+# Python bytecode (wiki tools)
+__pycache__/

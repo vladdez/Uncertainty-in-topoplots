@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "scientific re
 | Venue | PLOS Climate |
 | DOI | [10.1371/journal.pclm.0000707](https://doi.org/10.1371/journal.pclm.0000707) |
 | Source key | jain2026communicating |
-| Source file | [archived PDF](../../papers/jain2026communicating.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/jain2026communicating.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["software tools", "neuroscience and EEG", "visualization design"]
 | Venue | GitHub repository |
 | DOI | [10.5281/zenodo.1312813](https://doi.org/10.5281/zenodo.1312813) |
 | Source key | ehinger2018eegvis |
-| Source file | [archived PDF](../../papers/ehinger2018eegvis.pdf) |
+| Source file | [archived PDF](../../papers/eeg/ehinger2018eegvis.pdf) |
 
 ## Search terms
 

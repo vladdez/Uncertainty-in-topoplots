@@ -1,7 +1,7 @@
 ---
 id: "senaratne2012usability"
 title: "senaratne2012usability"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/senaratne2012usability.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/senaratne2012usability.pdf"
 source_sha256: "62b68de2210e68cf6f32747c4dae9b42a7ed5f2150c7d2a8137dfd8e16d0f9d9"
 extraction_format: 1
 ---

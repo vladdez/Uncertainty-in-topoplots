@@ -20,7 +20,7 @@ topics: ["neuroscience and EEG", "scientific reporting", "visualization design"]
 | Venue | Aperture Neuro |
 | DOI | [10.52294/001c.116386](https://doi.org/10.52294/001c.116386) |
 | Source key | mikheev2024art |
-| Source file | [archived PDF](../../papers/mikheev2024art.pdf) |
+| Source file | [archived PDF](../../papers/eeg/mikheev2024art.pdf) |
 
 ## Search terms
 

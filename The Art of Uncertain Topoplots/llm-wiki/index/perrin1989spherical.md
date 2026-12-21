@@ -20,7 +20,7 @@ topics: ["neuroscience and EEG", "statistical graphics"]
 | Venue | Electroencephalography and Clinical Neurophysiology |
 | DOI | [10.1016/0013-4694(89)90180-6](https://doi.org/10.1016/0013-4694(89)90180-6) |
 | Source key | perrin1989spherical |
-| Source file | [archived PDF](../../papers/perrin1989spherical.pdf) |
+| Source file | [archived PDF](../../papers/uncited/perrin1989spherical.pdf) |
 
 ## Search terms
 

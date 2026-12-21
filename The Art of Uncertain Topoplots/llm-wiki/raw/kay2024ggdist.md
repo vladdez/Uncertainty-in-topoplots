@@ -1,7 +1,7 @@
 ---
 id: "kay2024ggdist"
 title: "ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics"
-source_file: "The Art of Uncertain Topoplots/papers/kay2024ggdist.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/kay2024ggdist.pdf"
 source_sha256: "9120101bd416a4f7a6ece08bec8eb94e914e83c6e2c0e5b36932e3c6e1ae8ae2"
 extraction_format: 1
 ---

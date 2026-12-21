@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "empirical evaluation", "geospatial visualizati
 | Venue | The American Statistician |
 | DOI | [10.1080/00031305.1980.10483006](https://doi.org/10.1080/00031305.1980.10483006) |
 | Source key | wainer1980colormaps |
-| Source file | [archived PDF](../../papers/wainer1980colormaps.pdf) |
+| Source file | [archived PDF](../../papers/studies/wainer1980colormaps.pdf) |
 
 ## Search terms
 

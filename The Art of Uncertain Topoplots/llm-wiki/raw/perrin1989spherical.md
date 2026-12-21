@@ -1,7 +1,7 @@
 ---
 id: "perrin1989spherical"
 title: "Spherical Splines for Scalp Potential and Current Density Mapping"
-source_file: "The Art of Uncertain Topoplots/papers/perrin1989spherical.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncited/perrin1989spherical.pdf"
 source_sha256: "5d8e647db4c9c6338cf57b314ce6315c681c79d6585f345ea00c639688e75295"
 extraction_format: 1
 ---

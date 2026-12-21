@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "bivariate integration", "learning"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2022.3173889](https://doi.org/10.1109/TVCG.2022.3173889) |
 | Source key | kusumastuti2023practice |
-| Source file | [archived PDF](../../papers/kusumastuti2023practice.pdf) |
+| Source file | [archived PDF](../../papers/uncited/kusumastuti2023practice.pdf) |
 
 ## Search terms
 

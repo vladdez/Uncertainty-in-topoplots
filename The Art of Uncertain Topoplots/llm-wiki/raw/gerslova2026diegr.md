@@ -1,7 +1,7 @@
 ---
 id: "gerslova2026diegr"
 title: "diegr: Dynamic and Interactive EEG Graphics"
-source_file: "The Art of Uncertain Topoplots/papers/gerslova2026diegr.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/gerslova2026diegr.pdf"
 source_sha256: "7d0c002b1163d248657e92630fdf54e46f35cb32a7cd9a6a129f3666f4511943"
 extraction_format: 1
 ---

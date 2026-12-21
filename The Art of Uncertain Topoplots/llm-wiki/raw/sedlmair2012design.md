@@ -1,7 +1,7 @@
 ---
 id: "sedlmair2012design"
 title: "Design Study Methodology: Reflections from the Trenches and the Stacks"
-source_file: "The Art of Uncertain Topoplots/papers/sedlmair2012design.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/design-methods/sedlmair2012design.pdf"
 source_sha256: "9a52296dac31671ee1b837ebf8ac5524dc3d9313ea35b27568ff0bcf2a83d5a8"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["medical visualization", "uncertainty visualization"]
 | Venue | Computer Graphics Forum |
 | DOI | [10.1111/cgf.14333](https://doi.org/10.1111/cgf.14333) |
 | Source key | gillmann2021uncertainty |
-| Source file | [archived PDF](../../papers/gillmann2021uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/gillmann2021uncertainty.pdf) |
 
 ## Search terms
 

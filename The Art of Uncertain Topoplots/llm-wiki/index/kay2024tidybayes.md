@@ -20,7 +20,7 @@ topics: ["software tools", "statistical graphics"]
 | Venue | Not specified in refs.bib |
 | DOI | [10.5281/zenodo.1308151](https://doi.org/10.5281/zenodo.1308151) |
 | Source key | kay2024tidybayes |
-| Source file | [archived PDF](../../papers/kay2024tidybayes.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/kay2024tidybayes.pdf) |
 
 ## Search terms
 

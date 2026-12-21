@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "decision making", "empirical evaluation"]
 | Venue | Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems |
 | DOI | [10.1145/3173574.3173718](https://doi.org/10.1145/3173574.3173718) |
 | Source key | fernandes2018uncertainty |
-| Source file | [archived PDF](../../papers/fernandes2018uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/studies/fernandes2018uncertainty.pdf) |
 
 ## Search terms
 

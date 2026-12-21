@@ -1,7 +1,7 @@
 ---
 id: "kay2024tidybayes"
 title: "tidybayes: Tidy Data and Geoms for Bayesian Models"
-source_file: "The Art of Uncertain Topoplots/papers/kay2024tidybayes.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/kay2024tidybayes.pdf"
 source_sha256: "5c8a4bfccfe83663786336daed8649784fb1b0fe78b4955d768290a7315c706b"
 extraction_format: 1
 ---

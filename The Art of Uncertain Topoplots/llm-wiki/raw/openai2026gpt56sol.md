@@ -1,7 +1,7 @@
 ---
 id: "openai2026gpt56sol"
 title: "GPT-5.6 Sol Model"
-source_file: "The Art of Uncertain Topoplots/papers/openai2026gpt56sol.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/ai-tools/openai2026gpt56sol.pdf"
 source_sha256: "10c31a531ae32c6bab116164d531cf94b9d7d3a49fd0660202ef7fad615a1825"
 extraction_format: 1
 ---

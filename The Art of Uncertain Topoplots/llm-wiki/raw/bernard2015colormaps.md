@@ -1,7 +1,7 @@
 ---
 id: "bernard2015colormaps"
 title: "A Survey and Task-Based Quality Assessment of Static 2D Colormaps"
-source_file: "The Art of Uncertain Topoplots/papers/bernard2015colormaps.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/bernard2015colormaps.pdf"
 source_sha256: "e481497c01f56c8671888d901289eeb38dca9f87b8b09c6821d025193a8aa35b"
 extraction_format: 1
 ---

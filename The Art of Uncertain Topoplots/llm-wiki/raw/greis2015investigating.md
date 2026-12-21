@@ -1,7 +1,7 @@
 ---
 id: "greis2015investigating"
 title: "Investigating Representation Alternatives for Communicating Uncertainty to Non-experts"
-source_file: "The Art of Uncertain Topoplots/papers/greis2015investigating.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/greis2015investigating.pdf"
 source_sha256: "25abab9d9f5022fb528b6a9ada10c34bed2c1c966ae61617391e4b7a11cf8c83"
 extraction_format: 1
 ---

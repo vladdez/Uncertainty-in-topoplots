@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | In J. Gensel et al. (eds.), Bridging the Geographic Information Sciences, Lecture Notes in Geoinformation and Cartography, Springer, pp. 3-23 |
 | DOI | [10.1007/978-3-642-29063-3_1](https://doi.org/10.1007/978-3-642-29063-3_1) |
 | Source key | senaratne2012usability |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/senaratne2012usability.pdf) |
+| Source file | [archived PDF](../../papers/studies/senaratne2012usability.pdf) |
 
 ## Search terms
 

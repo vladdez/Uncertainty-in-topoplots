@@ -1,7 +1,7 @@
 ---
 id: "kubicek2011thematic"
 title: "Thematic Uncertainty Visualization Usability: Comparison of Basic Methods"
-source_file: "The Art of Uncertain Topoplots/papers/kubicek2011thematic.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/kubicek2011thematic.pdf"
 source_sha256: "9c493f5131ef3586668cf98909a8dd808d3f55ecf423c597f45166c7546a0b88"
 extraction_format: 1
 ---

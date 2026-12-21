@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "geospatial visualization", "visualization hist
 | Venue | The American Cartographer |
 | DOI | [10.1559/152304075784313250](https://doi.org/10.1559/152304075784313250) |
 | Source key | meyer1975census |
-| Source file | [archived PDF](../../papers/meyer1975census.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/meyer1975census.pdf) |
 
 ## Search terms
 

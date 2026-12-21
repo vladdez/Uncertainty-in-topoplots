@@ -1,7 +1,7 @@
 ---
 id: "brooks2017glmmtmb"
 title: "glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling"
-source_file: "The Art of Uncertain Topoplots/papers/brooks2017glmmtmb.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/brooks2017glmmtmb.pdf"
 source_sha256: "7708f39ef6548c89fa0012e2d2e527bd7e5a14dc331ec2a3584ef00697b5d681"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["statistical methods", "empirical evaluation"]
 | Venue | Survey Research Methods |
 | DOI | [10.18148/srm/2019.v13i3.7403](https://doi.org/10.18148/srm/2019.v13i3.7403) |
 | Source key | leiner2019too |
-| Source file | [archived PDF](../../papers/leiner2019too.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/leiner2019too.pdf) |
 
 ## Search terms
 

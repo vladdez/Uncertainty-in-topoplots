@@ -20,7 +20,7 @@ topics: ["biomolecular visualization", "uncertainty visualization", "empirical e
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2025.3596385](https://doi.org/10.1109/TVCG.2025.3596385) |
 | Source key | sterzik2025 |
-| Source file | [archived PDF](../../papers/sterzik2025.pdf) |
+| Source file | [archived PDF](../../papers/studies/sterzik2025.pdf) |
 
 ## Search terms
 

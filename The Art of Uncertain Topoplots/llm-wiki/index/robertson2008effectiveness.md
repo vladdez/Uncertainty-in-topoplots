@@ -20,7 +20,7 @@ topics: ["empirical evaluation", "temporal visualization", "visualization design
 | Venue | IEEE Transactions on Visualization and Computer Graphics, 14(6), 1325-1332 (IEEE InfoVis 2008) |
 | DOI | [10.1109/TVCG.2008.125](https://doi.org/10.1109/TVCG.2008.125) |
 | Source key | robertson2008effectiveness |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/robertson2008effectiveness.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/robertson2008effectiveness.pdf) |
 
 ## Search terms
 

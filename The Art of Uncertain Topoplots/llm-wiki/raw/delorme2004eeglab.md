@@ -1,7 +1,7 @@
 ---
 id: "delorme2004eeglab"
 title: "EEGLAB: An Open Source Toolbox for Analysis of Single-Trial EEG Dynamics Including Independent Component Analysis"
-source_file: "The Art of Uncertain Topoplots/papers/delorme2004eeglab.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/delorme2004eeglab.pdf"
 source_sha256: "81b14a865f7f2d7037da8cb0e8b5087a2304f7993eb1489106db2b3f48afad26"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["software tools", "AI assistance"]
 | Venue | OpenAI Developer Documentation |
 | DOI | Not available |
 | Source key | openai2026codex |
-| Source file | [archived PDF](../../papers/openai2026codex.pdf) |
+| Source file | [archived PDF](../../papers/uncited/openai2026codex.pdf) |
 
 ## Search terms
 

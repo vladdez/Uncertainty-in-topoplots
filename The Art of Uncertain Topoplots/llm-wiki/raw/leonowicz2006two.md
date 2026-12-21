@@ -1,7 +1,7 @@
 ---
 id: "leonowicz2006two"
 title: "leonowicz2006two"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/leonowicz2006two.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/leonowicz2006two.pdf"
 source_sha256: "c40685668b37f8ab82c4d694206e30fec700dc827bcb0f7a9960fe25b313a225"
 extraction_format: 1
 ---

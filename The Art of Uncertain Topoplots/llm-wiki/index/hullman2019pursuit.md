@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "evaluation methodology", "literature revi
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2018.2864889](https://doi.org/10.1109/TVCG.2018.2864889) |
 | Source key | hullman2019pursuit |
-| Source file | [archived PDF](../../papers/hullman2019pursuit.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/hullman2019pursuit.pdf) |
 
 ## Search terms
 

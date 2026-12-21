@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "non-expert communication", "decision maki
 | Venue | Human-Computer Interaction -- INTERACT 2015 |
 | DOI | [10.1007/978-3-319-22723-8_21](https://doi.org/10.1007/978-3-319-22723-8_21) |
 | Source key | greis2015investigating |
-| Source file | [archived PDF](../../papers/greis2015investigating.pdf) |
+| Source file | [archived PDF](../../papers/studies/greis2015investigating.pdf) |
 
 ## Search terms
 

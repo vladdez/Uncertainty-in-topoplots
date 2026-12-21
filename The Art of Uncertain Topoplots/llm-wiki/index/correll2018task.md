@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "bivariate color maps", "empirical evaluat
 | Venue | Proceedings of the 2018 CHI Conference on Human Factors in Computing Systems |
 | DOI | [10.1145/3173574.3174216](https://doi.org/10.1145/3173574.3174216) |
 | Source key | correll2018task |
-| Source file | [archived PDF](../../papers/correll2018task.pdf) |
+| Source file | [archived PDF](../../papers/studies/correll2018task.pdf) |
 
 ## Search terms
 

@@ -1,7 +1,7 @@
 ---
 id: "engel2013confidence"
 title: "Confidence Intervals for fMRI Activation Maps"
-source_file: "The Art of Uncertain Topoplots/papers/engel2013confidence.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/engel2013confidence.pdf"
 source_sha256: "a9887f453e5e3d936b9a4cb69c48be1ad47978e336a6a7a83226d1baf087554f"
 extraction_format: 1
 ---

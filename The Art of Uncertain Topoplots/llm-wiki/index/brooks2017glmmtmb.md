@@ -20,7 +20,7 @@ topics: ["software tools", "statistical methods"]
 | Venue | The R Journal |
 | DOI | [10.32614/RJ-2017-066](https://doi.org/10.32614/RJ-2017-066) |
 | Source key | brooks2017glmmtmb |
-| Source file | [archived PDF](../../papers/brooks2017glmmtmb.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/brooks2017glmmtmb.pdf) |
 
 ## Search terms
 

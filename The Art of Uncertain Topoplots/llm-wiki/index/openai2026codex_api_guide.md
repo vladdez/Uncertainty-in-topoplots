@@ -20,7 +20,7 @@ topics: ["software tools", "AI assistance"]
 | Venue | Not specified in refs.bib |
 | DOI | Not available |
 | Source key | openai2026codex_api_guide |
-| Source file | [archived PDF](../../papers/openai2026codex_api_guide.pdf) |
+| Source file | [archived PDF](../../papers/uncited/openai2026codex_api_guide.pdf) |
 
 ## Search terms
 

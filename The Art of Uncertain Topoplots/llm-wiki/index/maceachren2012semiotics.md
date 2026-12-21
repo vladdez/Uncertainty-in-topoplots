@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "geospatial visualization", "empirical eva
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2012.279](https://doi.org/10.1109/TVCG.2012.279) |
 | Source key | maceachren2012semiotics |
-| Source file | [archived PDF](../../papers/maceachren2012semiotics.pdf) |
+| Source file | [archived PDF](../../papers/studies/maceachren2012semiotics.pdf) |
 
 ## Search terms
 

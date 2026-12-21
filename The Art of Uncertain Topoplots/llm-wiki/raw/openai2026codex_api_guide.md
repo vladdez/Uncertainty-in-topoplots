@@ -1,7 +1,7 @@
 ---
 id: "openai2026codex_api_guide"
 title: "openai2026codex_api_guide"
-source_file: "The Art of Uncertain Topoplots/papers/openai2026codex_api_guide.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncited/openai2026codex_api_guide.pdf"
 source_sha256: "64a8421c773f934101da891f059d3f342dd4d7f1d916bd14bb77218f4a1530a7"
 extraction_format: 1
 ---

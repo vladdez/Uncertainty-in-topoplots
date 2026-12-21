@@ -1,7 +1,7 @@
 ---
 id: "viard2011adjacent"
 title: "viard2011adjacent"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/viard2011adjacent.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/viard2011adjacent.pdf"
 source_sha256: "d09b02672c0ac5dee8067c95246f7329049326f0bc80d63c34e4e654e6e0db60"
 extraction_format: 1
 ---

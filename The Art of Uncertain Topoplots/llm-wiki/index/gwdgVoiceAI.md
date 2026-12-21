@@ -20,7 +20,7 @@ topics: ["accessibility and transcription", "software tools"]
 | Venue | GWDG-Nachrichten |
 | DOI | Not available |
 | Source key | gwdgVoiceAI |
-| Source file | [archived PDF](../../papers/gwdgVoiceAI.pdf) |
+| Source file | [archived PDF](../../papers/ai-tools/gwdgVoiceAI.pdf) |
 
 ## Search terms
 

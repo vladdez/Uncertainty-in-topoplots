@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "visualization methodology", "scientific r
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2019.2934287](https://doi.org/10.1109/TVCG.2019.2934287) |
 | Source key | hullman2020why |
-| Source file | [archived PDF](../../papers/hullman2020why.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/hullman2020why.pdf) |
 
 ## Search terms
 

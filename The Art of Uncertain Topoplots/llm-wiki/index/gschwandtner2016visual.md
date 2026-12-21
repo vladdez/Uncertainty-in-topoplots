@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "temporal visualization", "empirical evalu
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2015.2467752](https://doi.org/10.1109/TVCG.2015.2467752) |
 | Source key | gschwandtner2016visual |
-| Source file | [archived PDF](../../papers/gschwandtner2016visual.pdf) |
+| Source file | [archived PDF](../../papers/studies/gschwandtner2016visual.pdf) |
 
 ## Search terms
 

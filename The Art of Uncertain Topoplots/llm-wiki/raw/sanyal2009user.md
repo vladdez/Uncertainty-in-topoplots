@@ -1,7 +1,7 @@
 ---
 id: "sanyal2009user"
 title: "A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets"
-source_file: "The Art of Uncertain Topoplots/papers/sanyal2009user.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/sanyal2009user.pdf"
 source_sha256: "8150ed9c832a7424c8d2003ffe0958020da18c9feb86716cfe248e479ed30096"
 extraction_format: 1
 ---

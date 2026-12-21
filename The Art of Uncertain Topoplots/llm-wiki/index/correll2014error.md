@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "statistical graph
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2014.2346298](https://doi.org/10.1109/TVCG.2014.2346298) |
 | Source key | correll2014error |
-| Source file | [archived PDF](../../papers/correll2014error.pdf) |
+| Source file | [archived PDF](../../papers/studies/correll2014error.pdf) |
 
 ## Search terms
 

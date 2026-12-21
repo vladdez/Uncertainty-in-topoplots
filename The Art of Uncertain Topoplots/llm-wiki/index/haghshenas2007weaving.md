@@ -20,7 +20,7 @@ topics: ["multivariate color maps", "empirical evaluation", "visualization desig
 | Venue | IEEE Transactions on Visualization and Computer Graphics, 13(6), 1270-1277 |
 | DOI | [10.1109/TVCG.2007.70623](https://doi.org/10.1109/TVCG.2007.70623) |
 | Source key | haghshenas2007weaving |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/haghshenas2007weaving.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/haghshenas2007weaving.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "geospatial visualization", "visualization desi
 | Venue | Cartographic Perspectives |
 | DOI | [10.14714/CP94.1538](https://doi.org/10.14714/CP94.1538) |
 | Source key | strode2019operationalizing |
-| Source file | [archived PDF](../../papers/strode2019operationalizing.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/strode2019operationalizing.pdf) |
 
 ## Search terms
 

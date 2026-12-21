@@ -20,7 +20,7 @@ topics: ["visualization methodology", "empirical evaluation"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2012.213](https://doi.org/10.1109/TVCG.2012.213) |
 | Source key | sedlmair2012design |
-| Source file | [archived PDF](../../papers/sedlmair2012design.pdf) |
+| Source file | [archived PDF](../../papers/design-methods/sedlmair2012design.pdf) |
 
 ## Search terms
 

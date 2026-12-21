@@ -1,7 +1,7 @@
 ---
 id: "evans1997dynamic"
 title: "evans1997dynamic"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/evans1997dynamic.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/evans1997dynamic.pdf"
 source_sha256: "194c887771f20f8d02c3a03768bbd0f71a0d5181ef01e8f1fc75aacc0b2e60e6"
 extraction_format: 1
 ---

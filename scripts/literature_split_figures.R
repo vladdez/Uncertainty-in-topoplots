@@ -20,7 +20,8 @@ studies$n <- as.integer(studies$n)
 studies$n_label <- as.character(studies$n)
 studies$id <- paste(studies$key, studies$study)
 results$id <- paste(results$key, results$study)
-stopifnot(all(screen$selection %in% c("include", paste0("R", 1:6))),
+# "report": a further report of an included study (Silva 2020; 21 Dec 2026), not drawn.
+stopifnot(all(screen$selection %in% c("include", "report", paste0("R", 1:6))),
           !anyDuplicated(screen[c("key", "study")]),
           all(nzchar(screen$reason)), all(nzchar(screen$source)),
           all(studies$n > 0), setequal(studies$id, results$id),

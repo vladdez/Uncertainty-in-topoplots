@@ -1,7 +1,7 @@
 ---
 id: "yanai2021current"
 title: "The Current State of Uncertainty Reporting in Ecosystem Studies: A Systematic Evaluation of Peer-Reviewed Literature"
-source_file: "The Art of Uncertain Topoplots/papers/yanai2021current.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/yanai2021current.pdf"
 source_sha256: "abd7189df77abc223dc8012a8d0a8996abb20eef38bbcc09fc2409307b03bc5f"
 extraction_format: 1
 ---

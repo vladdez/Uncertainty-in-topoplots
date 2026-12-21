@@ -15,6 +15,8 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## animation
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
+- [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 
 ## biomolecular visualization
@@ -31,6 +33,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Spectrally Encoded Two-Variable Maps](../summaries/olson1981spectrally.md) (1981) — Four experiments on how readers interpret and evaluate spectrally encoded two-variable maps.
 - [Two-variable choropleth maps as a useful tool for visualization of geographical relationship](../summaries/leonowicz2006two.md) (2006) — One-variable vs two-variable choropleths: distribution vs relationship reading by 128 students.
 - [Value-Suppressing Uncertainty Palettes](../summaries/correll2018task.md) (2018) — Uncertainty-aware bivariate palettes that suppress value resolution when uncertainty is high.
+- [Visualizing Uncertainty with Simulated Chromatic Aberration](../summaries/islam2024visualizing.md) (2024) — Simulated chromatic aberration vs VSUP for value plus uncertainty on circle and grid charts, cell lookup, 32 mostly students: CA more accurate and faster, SUS and NASA-TLX no difference.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
 
 ## bivariate integration
@@ -48,6 +51,8 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Guidance for representing uncertainty on global temperature change maps](../summaries/retchless2016guide.md) (2016) — Eight coincident colour/pattern bivariate maps vs an adjacent control and a temperature-only control, region ranking, MTurk (N = 274): adjacent most accurate.
 - [The Current State of Uncertainty Reporting in Ecosystem Studies: A Systematic Evaluation of Peer-Reviewed Literature](../summaries/yanai2021current.md) (2021) — Systematic audit of incomplete uncertainty reporting in ecosystem science.
 - [Understanding Uncertainty in Forest Resources Maps](../summaries/kangas2023understanding.md) (2023) — Methods and visualization gaps for uncertainty in forest-resource maps.
+- [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
+- [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 
 ## clinical visualization
 
@@ -59,16 +64,20 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## decision making
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Adjacent versus coincident representations of geospatial uncertainty: Which promote better decisions?](../summaries/viard2011adjacent.md) (2011) — Adjacent vs coincident (pattern transparency) vs no-uncertainty pressure maps for well decisions, paper-based (N = 123).
 - [Effective uncertainty visualization for aftershock forecast maps](../summaries/schneider2022effective.md) (2022) — Adjacent vs transparency vs bounds maps for aftershock forecast uncertainty (N = 884): task-dependent winner.
+- [Guidelines for the Display of Attribute Certainty](../summaries/leitner2000guidelines.md) (2000) — Wetland siting maps with binary attribute certainty embedded by value, saturation or texture (both directions) vs no certainty; park and airport choice, students (N = 68): lighter value for more certain best on the easy task.
 - [Investigating Representation Alternatives for Communicating Uncertainty to Non-experts](../summaries/greis2015investigating.md) (2015) — Survey and small experiment on uncertainty communication to non-experts.
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
 - [The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting](../summaries/nadavgreenberg2008uncertainty.md) (2008) — Median map plus a juxtaposed upper-bound map, margin-of-error map or box plots for wind forecasts; students (N = 26) and forecasters (N = 9).
 - [Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making](../summaries/fernandes2018uncertainty.md) (2018) — Large incentivized study of uncertainty displays for transit decisions.
 - [Uncertainty in Geographic Data on Bivariate Maps: An Examination of Visualization Preference and Decision Making](../summaries/scholz2014uncertainty.md) (2014) — Preference and decision evidence for four bivariate uncertainty-map encodings.
+- [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 
 ## empirical evaluation
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study: uncertainty-encoding performance is task-dependent; error bars underperformed.
 - [Adjacent versus coincident representations of geospatial uncertainty: Which promote better decisions?](../summaries/viard2011adjacent.md) (2011) — Adjacent vs coincident (pattern transparency) vs no-uncertainty pressure maps for well decisions, paper-based (N = 123).
 - [An Empirical Inquiry Concerning Human Understanding of Two-Variable Color Maps](../summaries/wainer1980colormaps.md) (1980) — Early experimental study of how readers understand two-variable color maps.
@@ -84,6 +93,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Evaluating the Perception of Uncertainty in Alternative Visualization Strategies](../summaries/blenkinsop200alternative.md) (2000) — Expert-novice study of static, animated, and linked uncertainty displays for fuzzy land-cover maps.
 - [Face to Face: Evaluating Visual Comparison](../summaries/ondov2019face.md) (2019) — Staircase experiments: overlaid vs juxtaposed vs mirrored vs animated layouts for two-series comparison; results depend on task and chart type.
 - [Guidance for representing uncertainty on global temperature change maps](../summaries/retchless2016guide.md) (2016) — Eight coincident colour/pattern bivariate maps vs an adjacent control and a temperature-only control, region ranking, MTurk (N = 274): adjacent most accurate.
+- [Guidelines for the Display of Attribute Certainty](../summaries/leitner2000guidelines.md) (2000) — Wetland siting maps with binary attribute certainty embedded by value, saturation or texture (both directions) vs no certainty; park and airport choice, students (N = 68): lighter value for more certain best on the easy task.
 - [How to Assess Visual Communication of Uncertainty? A Systematic Review of Geospatial Uncertainty Visualisation User Studies](../summaries/kinkeldey2014assess.md) (2014) — Systematic review and evaluation guidance for geospatial uncertainty user studies.
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
@@ -96,14 +106,18 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making](../summaries/fernandes2018uncertainty.md) (2018) — Large incentivized study of uncertainty displays for transit decisions.
 - [Uncertainty Visualization for Biomolecular Structures: An Empirical Evaluation](../summaries/sterzik2025.md) (2025) — Expert and large-scale perceptual evaluation of uncertainty metaphors for proteins.
 - [Uncertainty Visualization in Medical Volume Rendering Using Probabilistic Animation](../summaries/lundstrom2007uncertainty.md) (2007) — Probabilistic animation of volume-rendering classification (material sync, grouped random) vs static rendering for stenosis grading by 12 physicians.
+- [Uncertainty-aware visual analysis of radiofrequency ablation simulations](../summaries/ristovski2019uncertainty.md) (2019) — Ring glyphs (mean +/- SD colours) vs juxtaposed mean/SD images, distribution plots and single runs on 2D slices of an ablation simulation; N = 12 (4 simulation experts).
+- [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Usability of Spatio-Temporal Uncertainty Visualisation Methods](../summaries/senaratne2012usability.md) (2012) — Adjacent maps vs contour/symbol overlays vs video-shown interactive tools; web survey by user domain (N = 81), descriptive only.
 - [Usability of Uncertainty Visualisation Methods: A Comparison between Different User Groups](../summaries/senaratne2013usability.md) (2013) — Short abstract (N = 48): adjacent maps performed well and were often preferred across user domains; no statistics.
 - [Value-Suppressing Uncertainty Palettes](../summaries/correll2018task.md) (2018) — Uncertainty-aware bivariate palettes that suppress value resolution when uncertainty is high.
 - [Visual Encodings of Temporal Uncertainty: A Comparative User Study](../summaries/gschwandtner2016visual.md) (2016) — Task-dependent comparison of six temporal-uncertainty encodings.
 - [Visual Semiotics & Uncertainty Visualization: An Empirical Study](../summaries/maceachren2012semiotics.md) (2012) — Two experiments on intuitive and effective map uncertainty symbols.
 - [Visualizing Data Certainty: A Case Study Using Graduated Circle Maps](../summaries/edwards2001visualizing.md) (2001) — Printed graduated-circle maps (N = 80): legend statement worst for certainty; bivariate symbols nominally best; values unaffected.
+- [Visualizing Uncertainty with Simulated Chromatic Aberration](../summaries/islam2024visualizing.md) (2024) — Simulated chromatic aberration vs VSUP for value plus uncertainty on circle and grid charts, cell lookup, 32 mostly students: CA more accurate and faster, SUS and NASA-TLX no difference.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
 - [Weaving Versus Blending: A Quantitative Assessment of the Information Carrying Capacities of Two Alternative Methods for Conveying Multivariate Data with Color](../summaries/haghshenas2007weaving.md) (2007) — Blended vs pixel-woven colors for reading 2-6 co-located variables on census maps (N = 9, 18, 4); weaving more accurate.
+- [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 
 ## evaluation methodology
 
@@ -111,10 +125,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## geospatial uncertainty
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 
 ## geospatial visualization
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Adjacent versus coincident representations of geospatial uncertainty: Which promote better decisions?](../summaries/viard2011adjacent.md) (2011) — Adjacent vs coincident (pattern transparency) vs no-uncertainty pressure maps for well decisions, paper-based (N = 123).
 - [An Empirical Inquiry Concerning Human Understanding of Two-Variable Color Maps](../summaries/wainer1980colormaps.md) (1980) — Early experimental study of how readers understand two-variable color maps.
 - [Bivariate Colour Maps for Visualizing Climate Data](../summaries/teuling2011bivariate.md) (2011) — Constructing bivariate color legends for multivariate climate maps.
@@ -126,6 +142,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Evaluating the Perception of Uncertainty in Alternative Visualization Strategies](../summaries/blenkinsop200alternative.md) (2000) — Expert-novice study of static, animated, and linked uncertainty displays for fuzzy land-cover maps.
 - [Geovisualizing Attribute Uncertainty of Interval and Ratio Variables: A Framework and an Implementation for Vector Data](../summaries/koo2018geovisualizing.md) (2018) — Bivariate GIS framework and ArcGIS tools for vector attribute uncertainty.
 - [Guidance for representing uncertainty on global temperature change maps](../summaries/retchless2016guide.md) (2016) — Eight coincident colour/pattern bivariate maps vs an adjacent control and a temperature-only control, region ranking, MTurk (N = 274): adjacent most accurate.
+- [Guidelines for the Display of Attribute Certainty](../summaries/leitner2000guidelines.md) (2000) — Wetland siting maps with binary attribute certainty embedded by value, saturation or texture (both directions) vs no certainty; park and airport choice, students (N = 68): lighter value for more certain best on the easy task.
 - [How to Assess Visual Communication of Uncertainty? A Systematic Review of Geospatial Uncertainty Visualisation User Studies](../summaries/kinkeldey2014assess.md) (2014) — Systematic review and evaluation guidance for geospatial uncertainty user studies.
 - [Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review](../summaries/tennant2025human.md) (2025) — Recent scoping review of human evidence for geospatial uncertainty displays.
 - [Operationalizing Trumbo's Principles of Bivariate Choropleth Map Design](../summaries/strode2019operationalizing.md) (2020) — Purpose-driven focal models and palettes for bivariate choropleth maps.
@@ -142,6 +159,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Visualizing Data Certainty: A Case Study Using Graduated Circle Maps](../summaries/edwards2001visualizing.md) (2001) — Printed graduated-circle maps (N = 80): legend statement worst for certainty; bivariate symbols nominally best; values unaffected.
 - [Visualizing Uncertain Information](../summaries/maceachren1992visualizing.md) (1992) — Foundational framework for representing and interacting with uncertainty in GIS.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
+- [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 
 ## learning
 
@@ -158,6 +176,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
 - [Uncertainty Visualization in Medical Volume Rendering Using Probabilistic Animation](../summaries/lundstrom2007uncertainty.md) (2007) — Probabilistic animation of volume-rendering classification (material sync, grouped random) vs static rendering for stenosis grading by 12 physicians.
 - [Uncertainty-aware Visualization in Medical Imaging: A Survey](../summaries/gillmann2021uncertainty.md) (2021) — Pipeline-oriented survey of uncertainty visualization in medical imaging.
+- [Uncertainty-aware visual analysis of radiofrequency ablation simulations](../summaries/ristovski2019uncertainty.md) (2019) — Ring glyphs (mean +/- SD colours) vs juxtaposed mean/SD images, distribution plots and single runs on 2D slices of an ablation simulation; N = 12 (4 simulation experts).
 
 ## multivariate color maps
 
@@ -166,6 +185,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## neuroscience and EEG
 
+- [An Introduction to the Event-Related Potential Technique](../summaries/luck2014introduction.md) (2014) — ERP textbook; volume conduction and broad scalp distributions; average reference.
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
 - [Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality](../summaries/allen2012data.md) (2012) — Survey and practical checklist for clearer, more honest neuroscience figures.
 - [EEGLAB: An Open Source Toolbox for Analysis of Single-Trial EEG Dynamics Including Independent Component Analysis](../summaries/delorme2004eeglab.md) (2004) — Software paper for the EEGLAB toolbox in MATLAB.
@@ -185,13 +205,20 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## sample-based visualization
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Evaluating Judgment of Spatial Correlation in Visual Displays of Scalar Field Distributions](../summaries/zhao2026evaluating.md) (2026) — Small multiples vs HOP-style animation of 2D scalar-field samples for detecting and locating correlated regions (N = 88).
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
 - [Uncertainty Visualization in Medical Volume Rendering Using Probabilistic Animation](../summaries/lundstrom2007uncertainty.md) (2007) — Probabilistic animation of volume-rendering classification (material sync, grouped random) vs static rendering for stenosis grading by 12 physicians.
+- [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
+
+## scalp topography
+
+- [An Introduction to the Event-Related Potential Technique](../summaries/luck2014introduction.md) (2014) — ERP textbook; volume conduction and broad scalp distributions; average reference.
 
 ## scientific reporting
 
+- [An Introduction to the Event-Related Potential Technique](../summaries/luck2014introduction.md) (2014) — ERP textbook; volume conduction and broad scalp distributions; average reference.
 - [Communicating Uncertainty to Policy Makers in Maps: A Systematic Scoping Review of Meaningful to Misleading Current Practice](../summaries/jain2026communicating.md) (2026) — Systematic review showing widespread omission of uncertainty from policy-facing disease maps.
 - [Data Visualization in the Neurosciences: Overcoming the Curse of Dimensionality](../summaries/allen2012data.md) (2012) — Survey and practical checklist for clearer, more honest neuroscience figures.
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
@@ -263,9 +290,11 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 ## uncertainty quantification
 
 - [Regression and Other Stories](../summaries/gelman2020regression.md) (2021) — Applied regression handbook emphasizing uncertainty, simulation, graphical model checking, and careful interpretation.
+- [Uncertainty-aware visual analysis of radiofrequency ablation simulations](../summaries/ristovski2019uncertainty.md) (2019) — Ring glyphs (mean +/- SD colours) vs juxtaposed mean/SD images, distribution plots and single runs on 2D slices of an ablation simulation; N = 12 (4 simulation experts).
 
 ## uncertainty visualization
 
+- [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [A General Approach to Visualizing Uncertainty in Statistical Graphics](../summaries/petek2026general.md) (2026) — General uncertainty graphics via resampling and pixel-level image aggregation.
 - [A Review of Uncertainty in Data Visualization](../summaries/brodlie2012review.md) (2012) — Pipeline-based review of uncertainty sources and visualization methods.
 - [A User Study to Compare Four Uncertainty Visualization Methods for 1D and 2D Datasets](../summaries/sanyal2009user.md) (2009) — Four-method user study: uncertainty-encoding performance is task-dependent; error bars underperformed.
@@ -280,6 +309,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Fundamentals of Data Visualization](../summaries/wilke2019fundamentals.md) (2019) — Practical handbook with detailed chapter indexes and evidence-linked figure-design principles.
 - [Geovisualizing Attribute Uncertainty of Interval and Ratio Variables: A Framework and an Implementation for Vector Data](../summaries/koo2018geovisualizing.md) (2018) — Bivariate GIS framework and ArcGIS tools for vector attribute uncertainty.
 - [Guidance for representing uncertainty on global temperature change maps](../summaries/retchless2016guide.md) (2016) — Eight coincident colour/pattern bivariate maps vs an adjacent control and a temperature-only control, region ranking, MTurk (N = 274): adjacent most accurate.
+- [Guidelines for the Display of Attribute Certainty](../summaries/leitner2000guidelines.md) (2000) — Wetland siting maps with binary attribute certainty embedded by value, saturation or texture (both directions) vs no certainty; park and airport choice, students (N = 68): lighter value for more certain best on the easy task.
 - [How to Assess Visual Communication of Uncertainty? A Systematic Review of Geospatial Uncertainty Visualisation User Studies](../summaries/kinkeldey2014assess.md) (2014) — Systematic review and evaluation guidance for geospatial uncertainty user studies.
 - [Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review](../summaries/tennant2025human.md) (2025) — Recent scoping review of human evidence for geospatial uncertainty displays.
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
@@ -297,7 +327,9 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Uncertainty Visualization: Why Might It Fail?](../summaries/boukhelifa2009uncertainty.md) (2009) — Why uncertainty visualizations fail to transfer from research into practice.
 - [Uncertainty in Geographic Data on Bivariate Maps: An Examination of Visualization Preference and Decision Making](../summaries/scholz2014uncertainty.md) (2014) — Preference and decision evidence for four bivariate uncertainty-map encodings.
 - [Uncertainty-aware Visualization in Medical Imaging: A Survey](../summaries/gillmann2021uncertainty.md) (2021) — Pipeline-oriented survey of uncertainty visualization in medical imaging.
+- [Uncertainty-aware visual analysis of radiofrequency ablation simulations](../summaries/ristovski2019uncertainty.md) (2019) — Ring glyphs (mean +/- SD colours) vs juxtaposed mean/SD images, distribution plots and single runs on 2D slices of an ablation simulation; N = 12 (4 simulation experts).
 - [Understanding Uncertainty in Forest Resources Maps](../summaries/kangas2023understanding.md) (2023) — Methods and visualization gaps for uncertainty in forest-resource maps.
+- [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Usability of Spatio-Temporal Uncertainty Visualisation Methods](../summaries/senaratne2012usability.md) (2012) — Adjacent maps vs contour/symbol overlays vs video-shown interactive tools; web survey by user domain (N = 81), descriptive only.
 - [Usability of Uncertainty Visualisation Methods: A Comparison between Different User Groups](../summaries/senaratne2013usability.md) (2013) — Short abstract (N = 48): adjacent maps performed well and were often preferred across user domains; no statistics.
 - [Value-Suppressing Uncertainty Palettes](../summaries/correll2018task.md) (2018) — Uncertainty-aware bivariate palettes that suppress value resolution when uncertainty is high.
@@ -306,7 +338,9 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Visualizing Data Certainty: A Case Study Using Graduated Circle Maps](../summaries/edwards2001visualizing.md) (2001) — Printed graduated-circle maps (N = 80): legend statement worst for certainty; bivariate symbols nominally best; values unaffected.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 - [Visualizing Uncertain Information](../summaries/maceachren1992visualizing.md) (1992) — Foundational framework for representing and interacting with uncertainty in GIS.
+- [Visualizing Uncertainty with Simulated Chromatic Aberration](../summaries/islam2024visualizing.md) (2024) — Simulated chromatic aberration vs VSUP for value plus uncertainty on circle and grid charts, cell lookup, 32 mostly students: CA more accurate and faster, SUS and NASA-TLX no difference.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
+- [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 - [Why Authors Don't Visualize Uncertainty](../summaries/hullman2020why.md) (2020) — Practitioner evidence on the social and practical causes of uncertainty omission.
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
 
@@ -325,6 +359,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Makie.jl: Flexible High-Performance Data Visualization for Julia](../summaries/danisch2021makie.md) (2021) — Architecture and capabilities of the Makie.jl visualization ecosystem.
 - [Operationalizing Trumbo's Principles of Bivariate Choropleth Map Design](../summaries/strode2019operationalizing.md) (2020) — Purpose-driven focal models and palettes for bivariate choropleth maps.
 - [The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices](../summaries/mikheev2024art.md) (2024) — Large practitioner survey of ERP visualization tools, conventions, and problems.
+- [Uncertainty-aware visual analysis of radiofrequency ablation simulations](../summaries/ristovski2019uncertainty.md) (2019) — Ring glyphs (mean +/- SD colours) vs juxtaposed mean/SD images, distribution plots and single runs on 2D slices of an ablation simulation; N = 12 (4 simulation experts).
 - [Visual comparison for information visualization](../summaries/gleicher2011visual.md) (2011) — Juxtaposition / superposition / explicit-encoding taxonomy of comparison designs, illustrated by a survey of 111 InfoVis systems.
 - [Weaving Versus Blending: A Quantitative Assessment of the Information Carrying Capacities of Two Alternative Methods for Conveying Multivariate Data with Color](../summaries/haghshenas2007weaving.md) (2007) — Blended vs pixel-woven colors for reading 2-6 co-located variables on census maps (N = 9, 18, 4); weaving more accurate.
 

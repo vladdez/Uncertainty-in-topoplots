@@ -2,7 +2,7 @@
 id: "README"
 title: "README.md"
 source_file: "The Art of Uncertain Topoplots/papers/README.md"
-source_sha256: "8f3e849d3aae6eb54b6bb707572e07d98ea4a085921ab753f7f5101035d6f423"
+source_sha256: "dce0ded956a6fa1a0e8763863492d9ba9a79f3f20e3e63bafbde2888afd42943"
 extraction_format: 1
 ---
 
@@ -20,187 +20,187 @@ extraction_format: 1
 
 <a id="line-0003"></a>
 
-`L0003` PDF filenames match the keys in `../refs.bib`.
+`L0003` PDF filenames match the keys in `../refs.bib`. Since 21 December 2026 the cited PDFs are sorted
 
 <a id="line-0004"></a>
 
-`L0004` 
+`L0004` into topic folders (plan: `todo/PLAN-papers-restructure.md`):
 
 <a id="line-0005"></a>
 
-`L0005` ## Maintenance rule
+`L0005` 
 
 <a id="line-0006"></a>
 
-`L0006` 
+`L0006` | Folder | Holds |
 
 <a id="line-0007"></a>
 
-`L0007` Whenever `../journal.pdf` contains a new citation, find the corresponding paper
+`L0007` | --- | --- |
 
 <a id="line-0008"></a>
 
-`L0008` online and add its PDF to this directory. Name the PDF after the citation key in
+`L0008` | `studies/` | User studies of uncertainty or map displays: the papers behind Table 1 and Figures S2–S8 |
 
 <a id="line-0009"></a>
 
-`L0009` `../refs.bib`, record its download source below, and report the addition in chat.
+`L0009` | `uncertainty-methods/` | Reviews, taxonomies and techniques of uncertainty and bivariate display, no user study |
 
 <a id="line-0010"></a>
 
-`L0010` 
+`L0010` | `eeg/` | EEG, ERP and topoplot sources (`luck2014introduction.pdf` stays local, see `.git/info/exclude`) |
 
 <a id="line-0011"></a>
 
-`L0011` ## Downloaded online (6 September 2026)
+`L0011` | `statistics-software/` | Statistics, R packages, plotting software and survey method |
 
 <a id="line-0012"></a>
 
-`L0012` 
+`L0012` | `design-methods/` | Visualization design and study methodology |
 
 <a id="line-0013"></a>
 
-`L0013` | Reference | Source |
+`L0013` | `ai-tools/` | AI and transcription tools named in the disclosure |
 
 <a id="line-0014"></a>
 
-`L0014` | --- | --- |
+`L0014` | `uncited/` | PDFs kept for reference that the paper does not cite (you, 21 Dec 2026); move one to its topic folder when it is cited |
 
 <a id="line-0015"></a>
 
-`L0015` | [yanai2021current](yanai2021current.pdf) | [Download source](https://www.esf.edu/srm/yanai/documents/Yanai_et%20al_2020_Ecosphere.pdf) |
+`L0015` | `candidates/` | Full texts from the literature searches that the paper does not cite |
 
 <a id="line-0016"></a>
 
-`L0016` | [pocock2007figures](pocock2007figures.pdf) | [Download source](https://link.springer.com/content/pdf/10.1186/1745-6215-8-36.pdf) |
+`L0016` 
 
 <a id="line-0017"></a>
 
-`L0017` | [kangas2023understanding](kangas2023understanding.pdf) | [Download source](https://www.silvafennica.fi/pdf/22026) |
+`L0017` ## Maintenance rule
 
 <a id="line-0018"></a>
 
-`L0018` | [danisch2021makie](danisch2021makie.pdf) | [Download source](https://www.theoj.org/joss-papers/joss.03349/10.21105.joss.03349.pdf) |
+`L0018` 
 
 <a id="line-0019"></a>
 
-`L0019` | [mikheev2024art](mikheev2024art.pdf) | [Download source](https://apertureneuro.org/article/116386.pdf) |
+`L0019` Whenever `../journal.pdf` contains a new citation, find the corresponding paper
 
 <a id="line-0020"></a>
 
-`L0020` | [kappenman2021erp](kappenman2021erp.pdf) | [Download source](https://www.emilykappenman.org/wp-content/uploads/2021/07/Kappenman-et-al_2021_NeuroImage_ERP-CORE-An-open-resource-for-human-event-related-potential-research.pdf) |
+`L0020` online and add its PDF to the matching topic folder. Name the PDF after the citation key in
 
 <a id="line-0021"></a>
 
-`L0021` | [hullman2015hypothetical](hullman2015hypothetical.pdf) | [Download source](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0142444&type=printable) |
+`L0021` `../refs.bib`, record its download source below, and report the addition in chat.
 
 <a id="line-0022"></a>
 
-`L0022` | [maceachren1992visualizing](maceachren1992visualizing.pdf) | [Download source](https://cartographicperspectives.org/index.php/journal/article/download/cp13-maceachren/pdf) |
+`L0022` 
 
 <a id="line-0023"></a>
 
-`L0023` | [sanyal2009user](sanyal2009user.pdf) | [Download source](https://www.sci.utah.edu/~kpotter/Library/Papers/sanyal:2009:USUV/sanyal_2009_USUV.pdf) |
+`L0023` ## Downloaded online (6 September 2026)
 
 <a id="line-0024"></a>
 
-`L0024` | [teuling2011bivariate](teuling2011bivariate.pdf) | [Download source](https://www.iac.ethz.ch/doc/publications/2153_ftp.pdf) |
+`L0024` 
 
 <a id="line-0025"></a>
 
-`L0025` | [jain2026communicating](jain2026communicating.pdf) | [Download source](https://journals.plos.org/climate/article/file?id=10.1371%2Fjournal.pclm.0000707&type=printable) |
+`L0025` | Reference | Source |
 
 <a id="line-0026"></a>
 
-`L0026` | [gillmann2021uncertainty](gillmann2021uncertainty.pdf) | [Download source](https://diglib.eg.org/bitstreams/da095598-e780-4072-91dc-032f8ff4233b/download) |
+`L0026` | --- | --- |
 
 <a id="line-0027"></a>
 
-`L0027` | [hullman2020why](hullman2020why.pdf) | [Download source](https://arxiv.org/pdf/1908.01697) |
+`L0027` | [yanai2021current](uncertainty-methods/yanai2021current.pdf) | [Download source](https://www.esf.edu/srm/yanai/documents/Yanai_et%20al_2020_Ecosphere.pdf) |
 
 <a id="line-0028"></a>
 
-`L0028` | [kay2024ggdist](kay2024ggdist.pdf) | [Download source](https://mucollective.northwestern.edu/files/2023-ggdist.pdf) |
+`L0028` | [pocock2007figures](uncited/pocock2007figures.pdf) | [Download source](https://link.springer.com/content/pdf/10.1186/1745-6215-8-36.pdf) |
 
 <a id="line-0029"></a>
 
-`L0029` | [petek2026general](petek2026general.pdf) | [Download source](https://arxiv.org/pdf/2508.00937) |
+`L0029` | [kangas2023understanding](uncited/kangas2023understanding.pdf) | [Download source](https://www.silvafennica.fi/pdf/22026) |
 
 <a id="line-0030"></a>
 
-`L0030` | [gerslova2026diegr](gerslova2026diegr.pdf) | [Download source](https://stat.ethz.ch/CRAN/web/packages/diegr/diegr.pdf) |
+`L0030` | [danisch2021makie](statistics-software/danisch2021makie.pdf) | [Download source](https://www.theoj.org/joss-papers/joss.03349/10.21105.joss.03349.pdf) |
 
 <a id="line-0031"></a>
 
-`L0031` | [gwdgVoiceAI](gwdgVoiceAI.pdf) | [Download source](https://gwdg.de/en/about-us/gwdg-news/2024/GN_07-2024_www.pdf) |
+`L0031` | [mikheev2024art](eeg/mikheev2024art.pdf) | [Download source](https://apertureneuro.org/article/116386.pdf) |
 
 <a id="line-0032"></a>
 
-`L0032` 
+`L0032` | [kappenman2021erp](eeg/kappenman2021erp.pdf) | [Download source](https://www.emilykappenman.org/wp-content/uploads/2021/07/Kappenman-et-al_2021_NeuroImage_ERP-CORE-An-open-resource-for-human-event-related-potential-research.pdf) |
 
 <a id="line-0033"></a>
 
-`L0033` The Sanyal PDF is an annotated copy hosted at the University of Utah; it includes
+`L0033` | [hullman2015hypothetical](studies/hullman2015hypothetical.pdf) | [Download source](https://journals.plos.org/plosone/article/file?id=10.1371/journal.pone.0142444&type=printable) |
 
 <a id="line-0034"></a>
 
-`L0034` highlights and has imperfect text extraction, but the rendered article is readable.
+`L0034` | [maceachren1992visualizing](uncertainty-methods/maceachren1992visualizing.pdf) | [Download source](https://cartographicperspectives.org/index.php/journal/article/download/cp13-maceachren/pdf) |
 
 <a id="line-0035"></a>
 
-`L0035` 
+`L0035` | [sanyal2009user](studies/sanyal2009user.pdf) | [Download source](https://www.sci.utah.edu/~kpotter/Library/Papers/sanyal:2009:USUV/sanyal_2009_USUV.pdf) |
 
 <a id="line-0036"></a>
 
-`L0036` ## Copied from OneDrive/Literature
+`L0036` | [teuling2011bivariate](uncertainty-methods/teuling2011bivariate.pdf) | [Download source](https://www.iac.ethz.ch/doc/publications/2153_ftp.pdf) |
 
 <a id="line-0037"></a>
 
-`L0037` 
+`L0037` | [jain2026communicating](uncertainty-methods/jain2026communicating.pdf) | [Download source](https://journals.plos.org/climate/article/file?id=10.1371%2Fjournal.pclm.0000707&type=printable) |
 
 <a id="line-0038"></a>
 
-`L0038` - [allen2012data](allen2012data.pdf)
+`L0038` | [gillmann2021uncertainty](uncertainty-methods/gillmann2021uncertainty.pdf) | [Download source](https://diglib.eg.org/bitstreams/da095598-e780-4072-91dc-032f8ff4233b/download) |
 
 <a id="line-0039"></a>
 
-`L0039` - [bernard2015colormaps](bernard2015colormaps.pdf)
+`L0039` | [hullman2020why](uncertainty-methods/hullman2020why.pdf) | [Download source](https://arxiv.org/pdf/1908.01697) |
 
 <a id="line-0040"></a>
 
-`L0040` - [brodlie2012review](brodlie2012review.pdf)
+`L0040` | [kay2024ggdist](uncertainty-methods/kay2024ggdist.pdf) | [Download source](https://mucollective.northwestern.edu/files/2023-ggdist.pdf) |
 
 <a id="line-0041"></a>
 
-`L0041` - [correll2018task](correll2018task.pdf)
+`L0041` | [petek2026general](uncertainty-methods/petek2026general.pdf) | [Download source](https://arxiv.org/pdf/2508.00937) |
 
 <a id="line-0042"></a>
 
-`L0042` - [lam2012seven](lam2012seven.pdf)
+`L0042` | [gerslova2026diegr](eeg/gerslova2026diegr.pdf) | [Download source](https://stat.ethz.ch/CRAN/web/packages/diegr/diegr.pdf) |
 
 <a id="line-0043"></a>
 
-`L0043` - [padilla2017binning](padilla2017binning.pdf)
+`L0043` | [gwdgVoiceAI](ai-tools/gwdgVoiceAI.pdf) | [Download source](https://gwdg.de/en/about-us/gwdg-news/2024/GN_07-2024_www.pdf) |
 
 <a id="line-0044"></a>
 
-`L0044` - [pernet2011limo](pernet2011limo.pdf)
+`L0044` 
 
 <a id="line-0045"></a>
 
-`L0045` - [sedlmair2012design](sedlmair2012design.pdf)
+`L0045` The Sanyal PDF is an annotated copy hosted at the University of Utah; it includes
 
 <a id="line-0046"></a>
 
-`L0046` - [sterzik2025](sterzik2025.pdf)
+`L0046` highlights and has imperfect text extraction, but the rendered article is readable.
 
 <a id="line-0047"></a>
 
-`L0047` - [strode2019operationalizing](strode2019operationalizing.pdf)
+`L0047` 
 
 <a id="line-0048"></a>
 
-`L0048` - [wilke2019fundamentals](wilke2019fundamentals.pdf)
+`L0048` ## Copied from OneDrive/Literature
 
 <a id="line-0049"></a>
 
@@ -208,47 +208,47 @@ extraction_format: 1
 
 <a id="line-0050"></a>
 
-`L0050` ## Copied from Downloads
+`L0050` - [allen2012data](eeg/allen2012data.pdf)
 
 <a id="line-0051"></a>
 
-`L0051` 
+`L0051` - [bernard2015colormaps](uncertainty-methods/bernard2015colormaps.pdf)
 
 <a id="line-0052"></a>
 
-`L0052` - [boukhelifa2009uncertainty](boukhelifa2009uncertainty.pdf)
+`L0052` - [brodlie2012review](uncertainty-methods/brodlie2012review.pdf)
 
 <a id="line-0053"></a>
 
-`L0053` - [perrin1989spherical](perrin1989spherical.pdf)
+`L0053` - [correll2018task](studies/correll2018task.pdf)
 
 <a id="line-0054"></a>
 
-`L0054` - [koo2018geovisualizing](koo2018geovisualizing.pdf)
+`L0054` - [lam2012seven](design-methods/lam2012seven.pdf)
 
 <a id="line-0055"></a>
 
-`L0055` - [kubicek2011thematic](kubicek2011thematic.pdf)
+`L0055` - [padilla2017binning](studies/padilla2017binning.pdf)
 
 <a id="line-0056"></a>
 
-`L0056` 
+`L0056` - [pernet2011limo](eeg/pernet2011limo.pdf)
 
 <a id="line-0057"></a>
 
-`L0057` ## Candidate papers (not yet cited)
+`L0057` - [sedlmair2012design](design-methods/sedlmair2012design.pdf)
 
 <a id="line-0058"></a>
 
-`L0058` 
+`L0058` - [sterzik2025](studies/sterzik2025.pdf)
 
 <a id="line-0059"></a>
 
-`L0059` `candidates/` holds full texts gathered for literature searches before they are cited.
+`L0059` - [strode2019operationalizing](uncertainty-methods/strode2019operationalizing.pdf)
 
 <a id="line-0060"></a>
 
-`L0060` The wiki build skips it. See [candidates/juxtaposed-superimposed](candidates/juxtaposed-superimposed/README.md).
+`L0060` - [wilke2019fundamentals](wilke2019fundamentals.pdf)
 
 <a id="line-0061"></a>
 
@@ -256,7 +256,7 @@ extraction_format: 1
 
 <a id="line-0062"></a>
 
-`L0062` ## Papers still missing
+`L0062` ## Copied from Downloads
 
 <a id="line-0063"></a>
 
@@ -264,119 +264,119 @@ extraction_format: 1
 
 <a id="line-0064"></a>
 
-`L0064` No accessible standalone full-text PDF was found in the sources checked.
+`L0064` - [boukhelifa2009uncertainty](uncertainty-methods/boukhelifa2009uncertainty.pdf)
 
 <a id="line-0065"></a>
 
-`L0065` 
+`L0065` - [perrin1989spherical](uncited/perrin1989spherical.pdf)
 
 <a id="line-0066"></a>
 
-`L0066` - `ristovski2014uncertainty`: [Uncertainty in Medical Visualization: Towards a Taxonomy](https://doi.org/10.1016/j.cag.2013.10.015). No downloadable full text was found at the publisher, institutional records, or author publication listings. The 2017 thesis in OneDrive is a different publication.
+`L0066` - [koo2018geovisualizing](uncertainty-methods/koo2018geovisualizing.pdf)
 
 <a id="line-0067"></a>
 
-`L0067` 
+`L0067` - [kubicek2011thematic](studies/kubicek2011thematic.pdf)
 
 <a id="line-0068"></a>
 
-`L0068` ## Software and service references
+`L0068` 
 
 <a id="line-0069"></a>
 
-`L0069` 
+`L0069` ## Moved from candidates/ (21 December 2026)
 
 <a id="line-0070"></a>
 
-`L0070` These bibliography entries cite software or documentation rather than standalone papers.
+`L0070` 
 
 <a id="line-0071"></a>
 
-`L0071` 
+`L0071` Cited papers that were gathered in the literature searches; versions and sources as recorded
 
 <a id="line-0072"></a>
 
-`L0072` - `ehinger2018eegvis`: [EEGVIS repository](https://github.com/behinger/eegvis) and [archived release](https://doi.org/10.5281/zenodo.1312813). This citation identifies software; its repository provides no standalone paper.
+`L0072` in the candidate READMEs.
 
 <a id="line-0073"></a>
 
-`L0073` - `gwdgVoiceAI`: the entry cites the GWDG-Nachrichten 7/2024 article archived above (author named under "Text and Contact"); the [Voice AI documentation](https://docs.hpc.gwdg.de/services/ai-services/voice-ai/) it pointed to before 26 November 2026 is not archived.
+`L0073` 
 
 <a id="line-0074"></a>
 
-`L0074` - `gerslova2026diegr`: [plot_topo_mean documentation](https://gerslovaz.github.io/diegr/reference/plot_topo_mean.html); the matching CRAN package manual is archived above.
+`L0074` | Reference | Version | Source |
 
 <a id="line-0075"></a>
 
-`L0075` 
+`L0075` | --- | --- | --- |
 
 <a id="line-0076"></a>
 
-`L0076` ## Archived web pages (26 November 2026)
+`L0076` | [aerts2003testing](studies/aerts2003testing.pdf) | Publisher (Taylor & Francis) | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1559/152304003100011180> |
 
 <a id="line-0077"></a>
 
-`L0077` 
+`L0077` | [courteille2025best](studies/courteille2025best.pdf) | Publisher (Elsevier, CC BY 4.0), 15 pages (was `candidates/2d-review/courteille2025soil.pdf`) | In folder by 18 December 2026 · <https://doi.org/10.1016/j.geoderma.2025.117302> |
 
 <a id="line-0078"></a>
 
-`L0078` Printed to PDF with headless Edge (temporary profile, no header or footer). Web pages
+`L0078` | [edwards2001visualizing](studies/edwards2001visualizing.pdf) | Publisher (open-access journal) | <https://cartographicperspectives.org/index.php/journal/article/download/cp38-edwards-nelson/pdf> |
 
 <a id="line-0079"></a>
 
-`L0079` change; these files record what the page showed on that day.
+`L0079` | [evans1997dynamic](studies/evans1997dynamic.pdf) | Scan of the publisher pages with OCR (*Comput. Geosci.* 23(4), 409–422); figures print as black boxes | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1016/S0098-3004(97)00011-3> |
 
 <a id="line-0080"></a>
 
-`L0080` 
+`L0080` | [gebauer2019uni](studies/gebauer2019uni.pdf) | Publisher (Eurographics; TrustVis workshop 2019), 5 pages | Downloaded 17 December 2026; <https://doi.org/10.2312/trvis.20191184> |
 
 <a id="line-0081"></a>
 
-`L0081` | File | Page |
+`L0081` | [islam2024visualizing](studies/islam2024visualizing.pdf) | Publisher, 16 pages | Downloaded 17 December 2026; <https://doi.org/10.2352/J.Percept.Imaging.2024.7.000403> |
 
 <a id="line-0082"></a>
 
-`L0082` | --- | --- |
+`L0082` | [leitner2000guidelines](studies/leitner2000guidelines.pdf) | Publisher (Taylor & Francis), 13 pages including the download cover | Downloaded 18 December 2026 through the library · <https://doi.org/10.1559/152304000783548037> |
 
 <a id="line-0083"></a>
 
-`L0083` | [ehinger2018eegvis](ehinger2018eegvis.pdf) | <https://github.com/behinger/eegvis> (README figure: a butterfly plot above three adjacent rows of topoplot series, one row per quantity, each with its own colour scale) |
+`L0083` | [leonowicz2006two](studies/leonowicz2006two.pdf) | Publisher (journal archive; *Geografija* 42(1), 33–37) | <https://mokslozurnalai.lmaleidykla.lt/publ/1392-1096/2006/1/Geog_033_037_spalvotas.pdf> |
 
 <a id="line-0084"></a>
 
-`L0084` | [ehinger2018eegvis_zenodo](ehinger2018eegvis_zenodo.pdf) | <https://zenodo.org/records/1312813> (release 0.1, 16 July 2018) |
+`L0084` | [maceachren1998reliability](studies/maceachren1998reliability.pdf) | Scan of the printed journal pages (*Env. Plan. A* 30, 1547–1561); no text layer | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1068/a301547> |
 
 <a id="line-0085"></a>
 
-`L0085` | [openai2026gpt56sol](openai2026gpt56sol.pdf) | <https://developers.openai.com/api/docs/models/gpt-5.6-sol> |
+`L0085` | [nadavgreenberg2008uncertainty](studies/nadavgreenberg2008uncertainty.pdf) | Publisher (*JCEDM* 2(1), 24–47) | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1518/155534308X284354> |
 
 <a id="line-0086"></a>
 
-`L0086` | [anthropic2026opus55](anthropic2026opus55.pdf) | <https://platform.claude.com/docs/en/models/overview> (the entry's old URL, docs.anthropic.com/en/docs/about-claude/models, redirects here) |
+`L0086` | [retchless2016guide](studies/retchless2016guide.pdf) | Publisher (Wiley), CC BY-NC (*Int. J. Climatol.* 36, 1143–1159). Added 8 December 2026; not yet checked against the note | Downloaded in a browser, 8 December 2026; <https://doi.org/10.1002/joc.4408> |
 
 <a id="line-0087"></a>
 
-`L0087` | [openai2026codex](openai2026codex.pdf) | <https://developers.openai.com/codex> (the entry's URL since 26 November 2026) |
+`L0087` | [ristovski2019uncertainty](studies/ristovski2019uncertainty.pdf) | Publisher (Elsevier, Computers & Graphics 79), 12 pages | Downloaded 18 December 2026 through the library · <https://doi.org/10.1016/j.cag.2018.12.005> |
 
 <a id="line-0088"></a>
 
-`L0088` | [openai2026codex_api_guide](openai2026codex_api_guide.pdf) | <https://developers.openai.com/api/docs/guides/code-generation> (the entry's URL before 26 November 2026) |
+`L0088` | [schneider2022effective](studies/schneider2022effective.pdf) | Publisher, CC BY 4.0 | <https://nhess.copernicus.org/articles/22/1499/2022/nhess-22-1499-2022.pdf> |
 
 <a id="line-0089"></a>
 
-`L0089` 
+`L0089` | [senaratne2012usability](studies/senaratne2012usability.pdf) | Published chapter layout with Springer pagination (pp. 3–23); ResearchGate copy | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1007/978-3-642-29063-3_1> |
 
 <a id="line-0090"></a>
 
-`L0090` ## Statistical software (26 November 2026)
+`L0090` | [srabanti2022comparative](studies/srabanti2022comparative.pdf) | Publisher (MDPI, CC BY), 20 pages | Downloaded 17 December 2026; <https://doi.org/10.3390/mti6070053> |
 
 <a id="line-0091"></a>
 
-`L0091` 
+`L0091` | [viard2011adjacent](studies/viard2011adjacent.pdf) | Publisher (Elsevier) | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1016/j.cageo.2010.08.004> |
 
 <a id="line-0092"></a>
 
-`L0092` Cited in Statistical Analysis. BibTeX from R's `citation()` for the installed versions.
+`L0092` | [zhao2026evaluating](studies/zhao2026evaluating.pdf) | Publisher, CC BY 4.0 (*IEEE TVCG* 32(1), 188–198, 2026). Replaces the arXiv citation in the note; same text | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1109/TVCG.2025.3633830> |
 
 <a id="line-0093"></a>
 
@@ -384,112 +384,268 @@ extraction_format: 1
 
 <a id="line-0094"></a>
 
-`L0094` | File | Source |
+`L0094` ## Candidate papers (not yet cited)
 
 <a id="line-0095"></a>
 
-`L0095` | --- | --- |
+`L0095` 
 
 <a id="line-0096"></a>
 
-`L0096` | [rcoreteam2026r](rcoreteam2026r.pdf) | <https://www.r-project.org/> (homepage printed with headless Edge; R 4.6.1 was used) |
+`L0096` `candidates/` holds full texts gathered for literature searches that the paper does not cite,
 
 <a id="line-0097"></a>
 
-`L0097` | [bates2015lme4](bates2015lme4.pdf) | <https://www.jstatsoft.org/article/view/v067i01/v67i01.pdf> |
+`L0097` with papers excluded in the screening in each folder's `excluded/`. The wiki indexes
 
 <a id="line-0098"></a>
 
-`L0098` | [brooks2017glmmtmb](brooks2017glmmtmb.pdf) | <https://journal.r-project.org/archive/2017/RJ-2017-066/RJ-2017-066.pdf> |
+`L0098` [candidates/juxtaposed-superimposed](candidates/juxtaposed-superimposed/README.md) and skips
 
 <a id="line-0099"></a>
 
-`L0099` | [christensen2026ordinal](christensen2026ordinal.pdf) | <https://cran.r-project.org/web/packages/ordinal/ordinal.pdf> (reference manual, version 2026.7-26, the installed version) |
+`L0099` [candidates/2d-review](candidates/2d-review/README.md).
 
 <a id="line-0100"></a>
 
-`L0100` | [lenth2026emmeans](lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
+`L0100` 
 
 <a id="line-0101"></a>
 
-`L0101` 
+`L0101` ## Papers still missing
 
 <a id="line-0102"></a>
 
-`L0102` ## Added by the user (9 December 2026)
+`L0102` 
 
 <a id="line-0103"></a>
 
-`L0103` 
+`L0103` No accessible standalone full-text PDF was found in the sources checked.
 
 <a id="line-0104"></a>
 
-`L0104` Ehlschlaeger: cited in Limitations ("HOP transitions", "HOP outcomes") and in the HOP
+`L0104` 
 
 <a id="line-0105"></a>
 
-`L0105` animation table of the supplement. Luck (2014), also cited in Limitations ("HOP
+`L0105` - `ristovski2014uncertainty`: [Uncertainty in Medical Visualization: Towards a Taxonomy](https://doi.org/10.1016/j.cag.2013.10.015). No downloadable full text was found at the publisher, institutional records, or author publication listings. The 2017 thesis in OneDrive is a different publication.
 
 <a id="line-0106"></a>
 
-`L0106` outcomes"), is a textbook and is kept only locally, not in this repository.
+`L0106` 
 
 <a id="line-0107"></a>
 
-`L0107` 
+`L0107` ## Software and service references
 
 <a id="line-0108"></a>
 
-`L0108` | File | Source |
+`L0108` 
 
 <a id="line-0109"></a>
 
-`L0109` | --- | --- |
+`L0109` These bibliography entries cite software or documentation rather than standalone papers.
 
 <a id="line-0110"></a>
 
-`L0110` | [ehlschlaeger1997visualizing](ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |
+`L0110` 
 
 <a id="line-0111"></a>
 
-`L0111` 
+`L0111` - `ehinger2018eegvis`: [EEGVIS repository](https://github.com/behinger/eegvis) and [archived release](https://doi.org/10.5281/zenodo.1312813). This citation identifies software; its repository provides no standalone paper.
 
 <a id="line-0112"></a>
 
-`L0112` ## Missing papers found online (17 December 2026)
+`L0112` - `gwdgVoiceAI`: the entry cites the GWDG-Nachrichten 7/2024 article archived above (author named under "Text and Contact"); the [Voice AI documentation](https://docs.hpc.gwdg.de/services/ai-services/voice-ai/) it pointed to before 26 November 2026 is not archived.
 
 <a id="line-0113"></a>
 
-`L0113` 
+`L0113` - `gerslova2026diegr`: [plot_topo_mean documentation](https://gerslovaz.github.io/diegr/reference/plot_topo_mean.html); the matching CRAN package manual is archived above.
 
 <a id="line-0114"></a>
 
-`L0114` Cited in the manuscript, but not in this folder before.
+`L0114` 
 
 <a id="line-0115"></a>
 
-`L0115` 
+`L0115` ## Archived web pages (26 November 2026)
 
 <a id="line-0116"></a>
 
-`L0116` | File | Source |
+`L0116` 
 
 <a id="line-0117"></a>
 
-`L0117` | --- | --- |
+`L0117` Printed to PDF with headless Edge (temporary profile, no header or footer). Web pages
 
 <a id="line-0118"></a>
 
-`L0118` | [delorme2004eeglab](delorme2004eeglab.pdf) | <https://sccn.ucsd.edu/eeglab/download/eeglab_jnm03.pdf> (authors' version with the journal's volume and page numbers in the header) |
+`L0118` change; these files record what the page showed on that day.
 
 <a id="line-0119"></a>
 
-`L0119` | [leiner2019too](leiner2019too.pdf) | <https://ojs.ub.uni-konstanz.de/srm/article/download/7403/6815> |
+`L0119` 
 
 <a id="line-0120"></a>
 
-`L0120` | [kovesi2015good](kovesi2015good.pdf) | <https://arxiv.org/pdf/1509.03700> |
+`L0120` | File | Page |
 
 <a id="line-0121"></a>
 
-`L0121` | [kay2024tidybayes](kay2024tidybayes.pdf) | <https://cran.r-project.org/web/packages/tidybayes/tidybayes.pdf> (reference manual, version 3.0.7, the cited version) |
+`L0121` | --- | --- |
+
+<a id="line-0122"></a>
+
+`L0122` | [ehinger2018eegvis](eeg/ehinger2018eegvis.pdf) | <https://github.com/behinger/eegvis> (README figure: a butterfly plot above three adjacent rows of topoplot series, one row per quantity, each with its own colour scale) |
+
+<a id="line-0123"></a>
+
+`L0123` | [ehinger2018eegvis_zenodo](uncited/ehinger2018eegvis_zenodo.pdf) | <https://zenodo.org/records/1312813> (release 0.1, 16 July 2018) |
+
+<a id="line-0124"></a>
+
+`L0124` | [openai2026gpt56sol](ai-tools/openai2026gpt56sol.pdf) | <https://developers.openai.com/api/docs/models/gpt-5.6-sol> |
+
+<a id="line-0125"></a>
+
+`L0125` | [anthropic2026opus55](ai-tools/anthropic2026opus55.pdf) | <https://platform.claude.com/docs/en/models/overview> (the entry's old URL, docs.anthropic.com/en/docs/about-claude/models, redirects here) |
+
+<a id="line-0126"></a>
+
+`L0126` | [openai2026codex](uncited/openai2026codex.pdf) | <https://developers.openai.com/codex> (the entry's URL since 26 November 2026) |
+
+<a id="line-0127"></a>
+
+`L0127` | [openai2026codex_api_guide](uncited/openai2026codex_api_guide.pdf) | <https://developers.openai.com/api/docs/guides/code-generation> (the entry's URL before 26 November 2026) |
+
+<a id="line-0128"></a>
+
+`L0128` 
+
+<a id="line-0129"></a>
+
+`L0129` ## Statistical software (26 November 2026)
+
+<a id="line-0130"></a>
+
+`L0130` 
+
+<a id="line-0131"></a>
+
+`L0131` Cited in Statistical Analysis. BibTeX from R's `citation()` for the installed versions.
+
+<a id="line-0132"></a>
+
+`L0132` 
+
+<a id="line-0133"></a>
+
+`L0133` | File | Source |
+
+<a id="line-0134"></a>
+
+`L0134` | --- | --- |
+
+<a id="line-0135"></a>
+
+`L0135` | [rcoreteam2026r](statistics-software/rcoreteam2026r.pdf) | <https://www.r-project.org/> (homepage printed with headless Edge; R 4.6.1 was used) |
+
+<a id="line-0136"></a>
+
+`L0136` | [bates2015lme4](statistics-software/bates2015lme4.pdf) | <https://www.jstatsoft.org/article/view/v067i01/v67i01.pdf> |
+
+<a id="line-0137"></a>
+
+`L0137` | [brooks2017glmmtmb](statistics-software/brooks2017glmmtmb.pdf) | <https://journal.r-project.org/archive/2017/RJ-2017-066/RJ-2017-066.pdf> |
+
+<a id="line-0138"></a>
+
+`L0138` | [christensen2026ordinal](statistics-software/christensen2026ordinal.pdf) | <https://cran.r-project.org/web/packages/ordinal/ordinal.pdf> (reference manual, version 2026.7-26, the installed version) |
+
+<a id="line-0139"></a>
+
+`L0139` | [lenth2026emmeans](statistics-software/lenth2026emmeans.pdf) | <https://cran.r-project.org/web/packages/emmeans/emmeans.pdf> (reference manual, version 2.0.5; the analysis used 2.0.4, whose manual CRAN no longer serves) |
+
+<a id="line-0140"></a>
+
+`L0140` 
+
+<a id="line-0141"></a>
+
+`L0141` ## Added by the user (9 December 2026)
+
+<a id="line-0142"></a>
+
+`L0142` 
+
+<a id="line-0143"></a>
+
+`L0143` Ehlschlaeger: cited in Limitations ("HOP transitions", "HOP outcomes") and in the HOP
+
+<a id="line-0144"></a>
+
+`L0144` animation table of the supplement. Luck (2014), also cited in Limitations ("HOP
+
+<a id="line-0145"></a>
+
+`L0145` outcomes"), is a textbook and is kept only locally, not in this repository.
+
+<a id="line-0146"></a>
+
+`L0146` 
+
+<a id="line-0147"></a>
+
+`L0147` | File | Source |
+
+<a id="line-0148"></a>
+
+`L0148` | --- | --- |
+
+<a id="line-0149"></a>
+
+`L0149` | [ehlschlaeger1997visualizing](uncertainty-methods/ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |
+
+<a id="line-0150"></a>
+
+`L0150` 
+
+<a id="line-0151"></a>
+
+`L0151` ## Missing papers found online (17 December 2026)
+
+<a id="line-0152"></a>
+
+`L0152` 
+
+<a id="line-0153"></a>
+
+`L0153` Cited in the manuscript, but not in this folder before.
+
+<a id="line-0154"></a>
+
+`L0154` 
+
+<a id="line-0155"></a>
+
+`L0155` | File | Source |
+
+<a id="line-0156"></a>
+
+`L0156` | --- | --- |
+
+<a id="line-0157"></a>
+
+`L0157` | [delorme2004eeglab](eeg/delorme2004eeglab.pdf) | <https://sccn.ucsd.edu/eeglab/download/eeglab_jnm03.pdf> (authors' version with the journal's volume and page numbers in the header) |
+
+<a id="line-0158"></a>
+
+`L0158` | [leiner2019too](statistics-software/leiner2019too.pdf) | <https://ojs.ub.uni-konstanz.de/srm/article/download/7403/6815> |
+
+<a id="line-0159"></a>
+
+`L0159` | [kovesi2015good](statistics-software/kovesi2015good.pdf) | <https://arxiv.org/pdf/1509.03700> |
+
+<a id="line-0160"></a>
+
+`L0160` | [kay2024tidybayes](statistics-software/kay2024tidybayes.pdf) | <https://cran.r-project.org/web/packages/tidybayes/tidybayes.pdf> (reference manual, version 3.0.7, the cited version) |

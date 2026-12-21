@@ -20,7 +20,7 @@ topics: ["scientific reporting", "climate and ecology", "uncertainty visualizati
 | Venue | Ecosphere |
 | DOI | [10.1002/ecs2.3535](https://doi.org/10.1002/ecs2.3535) |
 | Source key | yanai2021current |
-| Source file | [archived PDF](../../papers/yanai2021current.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/yanai2021current.pdf) |
 
 ## Search terms
 

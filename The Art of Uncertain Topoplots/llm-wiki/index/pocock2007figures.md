@@ -20,7 +20,7 @@ topics: ["clinical visualization", "scientific reporting", "visualization design
 | Venue | Trials |
 | DOI | [10.1186/1745-6215-8-36](https://doi.org/10.1186/1745-6215-8-36) |
 | Source key | pocock2007figures |
-| Source file | [archived PDF](../../papers/pocock2007figures.pdf) |
+| Source file | [archived PDF](../../papers/uncited/pocock2007figures.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "statistical graphics", "software tools"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2026.3704459](https://doi.org/10.1109/TVCG.2026.3704459) |
 | Source key | petek2026general |
-| Source file | [archived PDF](../../papers/petek2026general.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/petek2026general.pdf) |
 
 ## Search terms
 

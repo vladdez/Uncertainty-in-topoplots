@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Computers & Geosciences, vol. 23, no. 4, pp. 409-422 |
 | DOI | [10.1016/S0098-3004(97)00011-3](https://doi.org/10.1016/S0098-3004(97)00011-3) |
 | Source key | evans1997dynamic |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/evans1997dynamic.pdf) |
+| Source file | [archived PDF](../../papers/studies/evans1997dynamic.pdf) |
 
 ## Search terms
 

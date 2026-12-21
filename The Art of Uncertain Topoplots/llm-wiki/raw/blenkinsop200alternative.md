@@ -1,7 +1,7 @@
 ---
 id: "blenkinsop200alternative"
 title: "Evaluating the Perception of Uncertainty in Alternative Visualization Strategies"
-source_file: "The Art of Uncertain Topoplots/papers/blenkinsop200alternative.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/blenkinsop200alternative.pdf"
 source_sha256: "7913372d8195e33e6a37bcbde160513993ebc979b5545bc3688dfbb451dec5ab"
 extraction_format: 1
 ---

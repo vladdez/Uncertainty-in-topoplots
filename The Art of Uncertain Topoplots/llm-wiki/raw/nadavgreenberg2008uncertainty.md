@@ -1,7 +1,7 @@
 ---
 id: "nadavgreenberg2008uncertainty"
 title: "nadavgreenberg2008uncertainty"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/nadavgreenberg2008uncertainty.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/nadavgreenberg2008uncertainty.pdf"
 source_sha256: "0db419b2a8c582871975260939f5f09c65100b4991f8a08b1257620e9e645452"
 extraction_format: 1
 ---

@@ -20,7 +20,7 @@ topics: ["software tools", "statistical methods"]
 | Venue | Not specified in refs.bib |
 | DOI | [10.32614/CRAN.package.emmeans](https://doi.org/10.32614/CRAN.package.emmeans) |
 | Source key | lenth2026emmeans |
-| Source file | [archived PDF](../../papers/lenth2026emmeans.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/lenth2026emmeans.pdf) |
 
 ## Search terms
 

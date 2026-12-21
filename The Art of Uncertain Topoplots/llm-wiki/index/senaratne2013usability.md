@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | GeoViz 2013 (extended abstract) |
 | DOI | Not available |
 | Source key | senaratne2013usability |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/senaratne2013usability.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/senaratne2013usability.pdf) |
 
 ## Search terms
 

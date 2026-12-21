@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "geospatial visualization", "empirical evaluati
 | Venue | Geografija, 42(1), 33-37 |
 | DOI | Not available |
 | Source key | leonowicz2006two |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/leonowicz2006two.pdf) |
+| Source file | [archived PDF](../../papers/studies/leonowicz2006two.pdf) |
 
 ## Search terms
 

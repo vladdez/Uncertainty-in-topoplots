@@ -20,7 +20,7 @@ topics: ["medical visualization", "uncertainty visualization", "neuroscience and
 | Venue | PLoS ONE |
 | DOI | [10.1371/journal.pone.0082419](https://doi.org/10.1371/journal.pone.0082419) |
 | Source key | engel2013confidence |
-| Source file | [archived PDF](../../papers/engel2013confidence.pdf) |
+| Source file | [archived PDF](../../papers/eeg/engel2013confidence.pdf) |
 
 ## Search terms
 

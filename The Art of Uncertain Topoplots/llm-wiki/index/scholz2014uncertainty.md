@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "bivariate maps", "decision making"]
 | Venue | ISPRS International Journal of Geo-Information |
 | DOI | [10.3390/ijgi3041180](https://doi.org/10.3390/ijgi3041180) |
 | Source key | scholz2014uncertainty |
-| Source file | [archived PDF](../../papers/scholz2014uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/studies/scholz2014uncertainty.pdf) |
 
 ## Search terms
 

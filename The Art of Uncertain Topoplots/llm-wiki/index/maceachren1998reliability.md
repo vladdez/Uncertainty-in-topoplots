@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Environment and Planning A, vol. 30, pp. 1547-1561 |
 | DOI | [10.1068/a301547](https://doi.org/10.1068/a301547) |
 | Source key | maceachren1998reliability |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/maceachren1998reliability.pdf) |
+| Source file | [archived PDF](../../papers/studies/maceachren1998reliability.pdf) |
 
 ## Search terms
 

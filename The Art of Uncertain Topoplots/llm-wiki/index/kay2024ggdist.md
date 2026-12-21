@@ -20,7 +20,7 @@ topics: ["software tools", "uncertainty visualization", "statistical graphics"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2023.3327195](https://doi.org/10.1109/TVCG.2023.3327195) |
 | Source key | kay2024ggdist |
-| Source file | [archived PDF](../../papers/kay2024ggdist.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/kay2024ggdist.pdf) |
 
 ## Search terms
 

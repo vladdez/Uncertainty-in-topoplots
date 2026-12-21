@@ -1,7 +1,7 @@
 ---
 id: "anthropic2026opus55"
 title: "Claude Opus 5.5 Model"
-source_file: "The Art of Uncertain Topoplots/papers/anthropic2026opus55.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/ai-tools/anthropic2026opus55.pdf"
 source_sha256: "4af144fbfcb0b8e5e9a130f2663287283bf4b79e9f79f6a1ceeff147bdad38aa"
 extraction_format: 1
 ---

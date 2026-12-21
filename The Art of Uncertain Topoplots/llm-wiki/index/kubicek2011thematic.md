@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "empirical eva
 | Venue | Annals of GIS |
 | DOI | [10.1080/19475683.2011.625978](https://doi.org/10.1080/19475683.2011.625978) |
 | Source key | kubicek2011thematic |
-| Source file | [archived PDF](../../papers/kubicek2011thematic.pdf) |
+| Source file | [archived PDF](../../papers/studies/kubicek2011thematic.pdf) |
 
 ## Search terms
 

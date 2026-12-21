@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "statistical graphics", "empirical evaluat
 | Venue | PLOS ONE |
 | DOI | [10.1371/journal.pone.0142444](https://doi.org/10.1371/journal.pone.0142444) |
 | Source key | hullman2015hypothetical |
-| Source file | [archived PDF](../../papers/hullman2015hypothetical.pdf) |
+| Source file | [archived PDF](../../papers/studies/hullman2015hypothetical.pdf) |
 
 ## Search terms
 

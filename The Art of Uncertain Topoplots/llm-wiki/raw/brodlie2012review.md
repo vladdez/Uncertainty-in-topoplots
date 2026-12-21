@@ -1,7 +1,7 @@
 ---
 id: "brodlie2012review"
 title: "A Review of Uncertainty in Data Visualization"
-source_file: "The Art of Uncertain Topoplots/papers/brodlie2012review.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/brodlie2012review.pdf"
 source_sha256: "2e8b0480888476c369d970263203d45f17db8fe1ba5c49deb93646544a52e210"
 extraction_format: 1
 ---

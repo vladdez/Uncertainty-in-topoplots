@@ -20,7 +20,7 @@ topics: ["geospatial visualization", "uncertainty visualization", "software tool
 | Venue | Journal of Visual Languages and Computing |
 | DOI | [10.1016/j.jvlc.2017.11.007](https://doi.org/10.1016/j.jvlc.2017.11.007) |
 | Source key | koo2018geovisualizing |
-| Source file | [archived PDF](../../papers/koo2018geovisualizing.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/koo2018geovisualizing.pdf) |
 
 ## Search terms
 

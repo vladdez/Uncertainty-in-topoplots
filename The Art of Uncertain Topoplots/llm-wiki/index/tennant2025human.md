@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "geospatial visualization", "literature re
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2025.3554969](https://doi.org/10.1109/TVCG.2025.3554969) |
 | Source key | tennant2025human |
-| Source file | [archived PDF](../../papers/tennant2025human.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/tennant2025human.pdf) |
 
 ## Search terms
 

@@ -1,7 +1,7 @@
 ---
 id: "hullman2020why"
 title: "Why Authors Don't Visualize Uncertainty"
-source_file: "The Art of Uncertain Topoplots/papers/hullman2020why.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/hullman2020why.pdf"
 source_sha256: "4e44678c5a0c5c8b9f46186e170c5b7193e5bfd76faba40e8efccfcc6a9505a2"
 extraction_format: 1
 ---

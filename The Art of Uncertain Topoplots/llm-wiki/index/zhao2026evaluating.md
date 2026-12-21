@@ -20,7 +20,7 @@ topics: ["sample-based visualization", "uncertainty visualization", "empirical e
 | Venue | IEEE Transactions on Visualization and Computer Graphics, 32(1), 188-198 |
 | DOI | [10.1109/TVCG.2025.3633830](https://doi.org/10.1109/TVCG.2025.3633830) |
 | Source key | zhao2026evaluating |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/zhao2026evaluating.pdf) |
+| Source file | [archived PDF](../../papers/studies/zhao2026evaluating.pdf) |
 
 ## Search terms
 

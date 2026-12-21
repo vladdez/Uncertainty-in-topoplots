@@ -1,7 +1,7 @@
 ---
 id: "meyer1975census"
 title: "Color Statistical Mapping by the U.S. Bureau of the Census"
-source_file: "The Art of Uncertain Topoplots/papers/meyer1975census.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/meyer1975census.pdf"
 source_sha256: "9f93f1340741b6f392deb992e9276f60b590bdf147fb8214b15e73db46977b63"
 extraction_format: 1
 ---

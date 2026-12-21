@@ -1,7 +1,7 @@
 ---
 id: "mikheev2024art"
 title: "The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices"
-source_file: "The Art of Uncertain Topoplots/papers/mikheev2024art.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/mikheev2024art.pdf"
 source_sha256: "fb6e0189ffb31dc5c02a572ac1ab7f0d34adcf304e073b33cbd13b4d5aacfdc7"
 extraction_format: 1
 ---

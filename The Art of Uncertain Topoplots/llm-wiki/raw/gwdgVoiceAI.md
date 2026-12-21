@@ -1,7 +1,7 @@
 ---
 id: "gwdgVoiceAI"
 title: "Voice AI"
-source_file: "The Art of Uncertain Topoplots/papers/gwdgVoiceAI.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/ai-tools/gwdgVoiceAI.pdf"
 source_sha256: "d910318d0a8c0157098bd61a0b6336b97f5a5e0a28722a46ba0e2eb34ed363bc"
 extraction_format: 1
 ---

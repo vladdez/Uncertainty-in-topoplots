@@ -38,6 +38,13 @@ SOURCE = PROJECT / "papers"
 # Uncited papers gathered for literature searches. Their PDFs are indexed like any other
 # paper; their folder READMEs are not (they would collide with papers/README.md).
 CANDIDATES = SOURCE / "candidates"
+# Full texts of the 2D review screening (papers/candidates/2d-review/README.md): read for the
+# screening log, not curated in the wiki, so the builder skips them (18 Dec 2026).
+SKIPPED_CANDIDATES = CANDIDATES / "2d-review"
+# Exceptions: open screening cases read through the wiki (21 Dec 2026).
+WIKI_2D_REVIEW_IDS = {"geshvadi2025optimizing", "clive2023visual", "zhang2008animated"}
+# A layout-search paper read only to screen it, not curated in the wiki (21 Dec 2026).
+SKIPPED_IDS = {"penaaraya2020comparison"}
 HANDBOOKS = WIKI / "handbooks"
 WILKE_SOURCE = HANDBOOKS / "wilke2019fundamentals.pdf"
 BIB = PROJECT / "refs.bib"
@@ -60,6 +67,10 @@ MANIFEST = WIKI / "manifest.json"
 def source_path_for_id(key: str) -> Path:
     """Resolve curated sources without treating unrelated handbooks as papers."""
     paper = SOURCE / f"{key}.pdf"
+    # Cited papers sit in topic folders of papers/ (studies/, eeg/, ...; 21 Dec 2026).
+    cited = next((path for path in SOURCE.glob(f"*/{key}.pdf") if path.parent != CANDIDATES), None)
+    if cited is not None:
+        return cited
     if paper.exists():
         return paper
     candidate = next(CANDIDATES.rglob(f"{key}.pdf"), None) if CANDIDATES.is_dir() else None
@@ -768,7 +779,10 @@ def build() -> None:
     source_files = sorted(
         path
         for path in SOURCE.rglob("*")
-        if path.is_file() and (CANDIDATES not in path.parents or path.suffix.lower() == ".pdf")
+        if path.is_file()
+        and (CANDIDATES not in path.parents or path.suffix.lower() == ".pdf")
+        and (SKIPPED_CANDIDATES not in path.parents or path.stem in WIKI_2D_REVIEW_IDS)
+        and path.stem not in SKIPPED_IDS
     )
     source_files.extend(sorted(path for path in HANDBOOKS.glob("*.pdf") if path.name in HANDBOOK_IDS))
     source_files.sort()

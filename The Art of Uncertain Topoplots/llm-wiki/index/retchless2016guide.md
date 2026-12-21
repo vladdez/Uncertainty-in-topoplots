@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | International Journal of Climatology, vol. 36, pp. 1143-1159 |
 | DOI | [10.1002/joc.4408](https://doi.org/10.1002/joc.4408) |
 | Source key | retchless2016guide |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/retchless2016guide.pdf) |
+| Source file | [archived PDF](../../papers/studies/retchless2016guide.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["neuroscience and EEG", "software tools", "scientific reporting"]
 | Venue | NeuroImage |
 | DOI | [10.1016/j.neuroimage.2020.117465](https://doi.org/10.1016/j.neuroimage.2020.117465) |
 | Source key | kappenman2021erp |
-| Source file | [archived PDF](../../papers/kappenman2021erp.pdf) |
+| Source file | [archived PDF](../../papers/eeg/kappenman2021erp.pdf) |
 
 ## Search terms
 

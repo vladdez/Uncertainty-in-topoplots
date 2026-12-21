@@ -20,7 +20,7 @@ topics: ["software tools", "AI assistance"]
 | Venue | Anthropic Models Documentation |
 | DOI | Not available |
 | Source key | anthropic2026opus55 |
-| Source file | [archived PDF](../../papers/anthropic2026opus55.pdf) |
+| Source file | [archived PDF](../../papers/ai-tools/anthropic2026opus55.pdf) |
 
 ## Search terms
 

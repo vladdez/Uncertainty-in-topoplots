@@ -20,7 +20,7 @@ topics: ["bivariate color maps", "geospatial visualization", "empirical evaluati
 | Venue | Annals of the Association of American Geographers |
 | DOI | [10.1111/j.1467-8306.1981.tb01352.x](https://doi.org/10.1111/j.1467-8306.1981.tb01352.x) |
 | Source key | olson1981spectrally |
-| Source file | [archived PDF](../../papers/olson1981spectrally.pdf) |
+| Source file | [archived PDF](../../papers/studies/olson1981spectrally.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Cartography and Geographic Information Science, 30(3), 249-261 |
 | DOI | [10.1559/152304003100011180](https://doi.org/10.1559/152304003100011180) |
 | Source key | aerts2003testing |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/aerts2003testing.pdf) |
+| Source file | [archived PDF](../../papers/studies/aerts2003testing.pdf) |
 
 ## Search terms
 

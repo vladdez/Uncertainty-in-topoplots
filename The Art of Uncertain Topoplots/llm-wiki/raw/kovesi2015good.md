@@ -1,7 +1,7 @@
 ---
 id: "kovesi2015good"
 title: "Good Colour Maps: How to Design Them"
-source_file: "The Art of Uncertain Topoplots/papers/kovesi2015good.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/statistics-software/kovesi2015good.pdf"
 source_sha256: "456d03eff9c497cb5495d03472e942af9348d8f842307fb2ae87e610e1172e9a"
 extraction_format: 1
 ---

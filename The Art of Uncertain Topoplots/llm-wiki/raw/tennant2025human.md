@@ -1,7 +1,7 @@
 ---
 id: "tennant2025human"
 title: "Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review"
-source_file: "The Art of Uncertain Topoplots/papers/tennant2025human.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/tennant2025human.pdf"
 source_sha256: "a193cdfe7ccdfbda479d414ebdcc3880df537c382810a67d0c0fa6798e1835a5"
 extraction_format: 1
 ---

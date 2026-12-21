@@ -1,7 +1,7 @@
 ---
 id: "maceachren2012semiotics"
 title: "Visual Semiotics \\& Uncertainty Visualization: An Empirical Study"
-source_file: "The Art of Uncertain Topoplots/papers/maceachren2012semiotics.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/maceachren2012semiotics.pdf"
 source_sha256: "91230d71dfe301ce86b24772b82aebc2ee18433e9d83413ad11590616e2629a5"
 extraction_format: 1
 ---

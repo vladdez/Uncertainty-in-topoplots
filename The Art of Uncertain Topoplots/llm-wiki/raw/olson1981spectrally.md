@@ -1,7 +1,7 @@
 ---
 id: "olson1981spectrally"
 title: "Spectrally Encoded Two-Variable Maps"
-source_file: "The Art of Uncertain Topoplots/papers/olson1981spectrally.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/olson1981spectrally.pdf"
 source_sha256: "e378c696b49d8afc657d1343547c3e69e9cb8c29c108621b903c0c9423759ff2"
 extraction_format: 1
 ---

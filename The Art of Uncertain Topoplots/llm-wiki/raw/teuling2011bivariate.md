@@ -1,7 +1,7 @@
 ---
 id: "teuling2011bivariate"
 title: "Bivariate Colour Maps for Visualizing Climate Data"
-source_file: "The Art of Uncertain Topoplots/papers/teuling2011bivariate.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/teuling2011bivariate.pdf"
 source_sha256: "309baa956f38ee87ab006d0635efaefa0ede726c6931c019b80756feadbde9be"
 extraction_format: 1
 ---

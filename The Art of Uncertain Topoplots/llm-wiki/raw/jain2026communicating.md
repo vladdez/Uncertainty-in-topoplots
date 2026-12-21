@@ -1,7 +1,7 @@
 ---
 id: "jain2026communicating"
 title: "Communicating Uncertainty to Policy Makers in Maps: A Systematic Scoping Review of Meaningful to Misleading Current Practice"
-source_file: "The Art of Uncertain Topoplots/papers/jain2026communicating.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/jain2026communicating.pdf"
 source_sha256: "d991530438e7c2f570d563239f8e0f51be160cea114c1c12c0a64b8b97b5efc0"
 extraction_format: 1
 ---

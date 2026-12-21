@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation"]
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2009.114](https://doi.org/10.1109/TVCG.2009.114) |
 | Source key | sanyal2009user |
-| Source file | [archived PDF](../../papers/sanyal2009user.pdf) |
+| Source file | [archived PDF](../../papers/studies/sanyal2009user.pdf) |
 
 ## Search terms
 

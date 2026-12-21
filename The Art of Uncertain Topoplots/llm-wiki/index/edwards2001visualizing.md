@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Cartographic Perspectives, 38, 19–36 |
 | DOI | [10.14714/CP38.793](https://doi.org/10.14714/CP38.793) |
 | Source key | edwards2001visualizing |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/edwards2001visualizing.pdf) |
+| Source file | [archived PDF](../../papers/studies/edwards2001visualizing.pdf) |
 
 ## Search terms
 

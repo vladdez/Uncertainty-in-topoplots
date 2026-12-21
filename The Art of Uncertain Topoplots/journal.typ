@@ -291,9 +291,10 @@ and no convention guides the choice. Results from other settings may not transfe
 symbols) or tested lay people or students. Studies that tested continuous 2D data with
 people trained in the field of the data (domain-trained) used geographic maps
 @nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability
-@courteille2025best, not EEG. These studies did not test bivariate color maps or
-hypothetical outcome plots. We therefore test whether each design keeps the voltage pattern
-readable and helps participants use uncertainty, and ask which designs they prefer.
+@courteille2025best or a medical simulation @ristovski2019uncertainty, not EEG. These
+studies did not test bivariate color maps or hypothetical outcome plots. We therefore test
+whether each design keeps the voltage pattern readable and helps participants use
+uncertainty, and ask which designs they prefer.
 
 #figure(
   {
@@ -314,16 +315,17 @@ readable and helps participants use uncertainty, and ask which designs they pref
       @fernandes2018uncertainty @kale2019hypothetical],
     [@sanyal2009user @gschwandtner2016visual], [–],
     [2D continuous],
-    [@kubicek2011thematic @retchless2016guide @schneider2022effective
-      @zhao2026evaluating],
+    [@kubicek2011thematic @retchless2016guide @gebauer2019uni
+      @ristovski2019uncertainty @schneider2022effective @zhao2026evaluating],
     [@sanyal2009user @nadavgreenberg2008uncertainty @viard2011adjacent
       @kubicek2011thematic],
     table.cell(fill: luma(225))[@nadavgreenberg2008uncertainty @viard2011adjacent
-      @senaratne2012usability @courteille2025best \ *Our study*],
-    [2D discrete], [@correll2018task],
+      @senaratne2012usability @ristovski2019uncertainty @courteille2025best \ *Our study*],
+    [2D discrete], [@correll2018task @srabanti2022comparative],
     [@evans1997dynamic @maceachren1998reliability
-      @blenkinsop200alternative @edwards2001visualizing @maceachren2012semiotics
-      @scholz2014uncertainty],
+      @blenkinsop200alternative @leitner2000guidelines @edwards2001visualizing
+      @maceachren2012semiotics
+      @scholz2014uncertainty @islam2024visualizing],
     [@evans1997dynamic @blenkinsop200alternative @aerts2003testing
       @maceachren2012semiotics],
     [3D], [@sterzik2025], [–], [@sterzik2025],
@@ -331,8 +333,8 @@ readable and helps participants use uncertainty, and ask which designs they pref
   )
   },
   kind: table,
-  caption: [Data and participants in 24 publications across data types, including
-    16 of the 19 publications in #sref("fig:lit-tasks"). A publication can appear in
+  caption: [Data and participants in 29 publications across data types, including
+    all 21 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>
@@ -434,7 +436,8 @@ Readers no longer need to match locations, but the visual cues for voltage and u
 may interfere with each other. Two designs encoded both quantities in color. A third used
 color for voltage and marker size for SE.
 
-Earlier studies that compared the two layouts on the same data found no general winner
+Earlier studies that compared the two layouts on the same kind of data found no general
+winner
 (#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
 better for reading the value or the uncertainty alone, superimposed maps when a task needed
 both. Ratings in the uncertainty studies favored juxtaposed maps (#sref("fig:lit-ratings")).

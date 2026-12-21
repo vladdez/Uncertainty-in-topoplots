@@ -20,7 +20,7 @@ topics: ["neuroscience and EEG", "software tools", "statistical graphics"]
 | Venue | Computational Intelligence and Neuroscience |
 | DOI | [10.1155/2011/831409](https://doi.org/10.1155/2011/831409) |
 | Source key | pernet2011limo |
-| Source file | [archived PDF](../../papers/pernet2011limo.pdf) |
+| Source file | [archived PDF](../../papers/eeg/pernet2011limo.pdf) |
 
 ## Search terms
 

@@ -1,7 +1,7 @@
 ---
 id: "ehlschlaeger1997visualizing"
 title: "Visualizing Spatial Data Uncertainty Using Animation"
-source_file: "The Art of Uncertain Topoplots/papers/ehlschlaeger1997visualizing.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/ehlschlaeger1997visualizing.pdf"
 source_sha256: "539aa91d1736ba173562b09c51029cee73852da40081e5c7c895c8c970fcbddc"
 extraction_format: 1
 ---

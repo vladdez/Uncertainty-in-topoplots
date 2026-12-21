@@ -1,7 +1,7 @@
 ---
 id: "kappenman2021erp"
 title: "ERP CORE: An Open Resource for Human Event-Related Potential Research"
-source_file: "The Art of Uncertain Topoplots/papers/kappenman2021erp.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/eeg/kappenman2021erp.pdf"
 source_sha256: "1bd34cc7718e94d205ce889f3f54dcf9850b0061200b0b25c9c82010717bc1ce"
 extraction_format: 1
 ---

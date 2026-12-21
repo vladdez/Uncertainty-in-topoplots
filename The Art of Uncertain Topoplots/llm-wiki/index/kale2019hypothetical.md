@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "sample-based visualization", "empirical e
 | Venue | IEEE Transactions on Visualization and Computer Graphics |
 | DOI | [10.1109/TVCG.2018.2864909](https://doi.org/10.1109/TVCG.2018.2864909) |
 | Source key | kale2019hypothetical |
-| Source file | [archived PDF](../../papers/kale2019hypothetical.pdf) |
+| Source file | [archived PDF](../../papers/studies/kale2019hypothetical.pdf) |
 
 ## Search terms
 

@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "geospatial visual
 | Venue | Computers & Geosciences, vol. 37, pp. 511-520 |
 | DOI | [10.1016/j.cageo.2010.08.004](https://doi.org/10.1016/j.cageo.2010.08.004) |
 | Source key | viard2011adjacent |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/viard2011adjacent.pdf) |
+| Source file | [archived PDF](../../papers/studies/viard2011adjacent.pdf) |
 
 ## Search terms
 

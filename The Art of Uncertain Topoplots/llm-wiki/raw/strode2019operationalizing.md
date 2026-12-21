@@ -1,7 +1,7 @@
 ---
 id: "strode2019operationalizing"
 title: "Operationalizing Trumbo's Principles of Bivariate Choropleth Map Design"
-source_file: "The Art of Uncertain Topoplots/papers/strode2019operationalizing.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/uncertainty-methods/strode2019operationalizing.pdf"
 source_sha256: "e4bc0ec749b616e104c78b3c86927dd783cb7b4ae5ff270a1fd39dbdce662d4e"
 extraction_format: 1
 ---

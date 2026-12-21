@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "geospatial visualization", "visualization
 | Venue | CHI '09 Extended Abstracts on Human Factors in Computing Systems |
 | DOI | [10.1145/1520340.1520616](https://doi.org/10.1145/1520340.1520616) |
 | Source key | boukhelifa2009uncertainty |
-| Source file | [archived PDF](../../papers/boukhelifa2009uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/boukhelifa2009uncertainty.pdf) |
 
 ## Search terms
 

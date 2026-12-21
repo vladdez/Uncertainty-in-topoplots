@@ -1,7 +1,7 @@
 ---
 id: "schneider2022effective"
 title: "schneider2022effective"
-source_file: "The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/schneider2022effective.pdf"
+source_file: "The Art of Uncertain Topoplots/papers/studies/schneider2022effective.pdf"
 source_sha256: "c3a7d2405ae12b0936fd1ddddb6fb93cdb5c5ffee850bef365c9a515de95c9da"
 extraction_format: 1
 ---

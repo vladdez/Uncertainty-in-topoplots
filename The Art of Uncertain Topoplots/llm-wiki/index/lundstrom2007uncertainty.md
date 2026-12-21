@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "empirical evaluation", "medical visualiza
 | Venue | IEEE Transactions on Visualization and Computer Graphics, vol. 13, no. 6, pp. 1648-1655 |
 | DOI | [10.1109/TVCG.2007.70518](https://doi.org/10.1109/TVCG.2007.70518) |
 | Source key | lundstrom2007uncertainty |
-| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/lundstrom2007uncertainty.pdf) |
+| Source file | [archived PDF](../../papers/candidates/juxtaposed-superimposed/excluded/lundstrom2007uncertainty.pdf) |
 
 ## Search terms
 

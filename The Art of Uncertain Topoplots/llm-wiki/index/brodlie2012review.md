@@ -20,7 +20,7 @@ topics: ["uncertainty visualization", "visualization methodology"]
 | Venue | Expanding the Frontiers of Visual Analytics and Visualization |
 | DOI | [10.1007/978-1-4471-2804-5_6](https://doi.org/10.1007/978-1-4471-2804-5_6) |
 | Source key | brodlie2012review |
-| Source file | [archived PDF](../../papers/brodlie2012review.pdf) |
+| Source file | [archived PDF](../../papers/uncertainty-methods/brodlie2012review.pdf) |
 
 ## Search terms
 

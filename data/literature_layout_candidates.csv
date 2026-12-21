@@ -1,0 +1,57 @@
+key,paper,year,source,basis,selection,reason
+schneider2022effective,Schneider et al.,2022,web search 3 Dec,full text,include,"Adjacent maps vs one map with transparency, lower/upper bound maps"
+maceachren1998reliability,MacEachren et al.,1998,web search 3 Dec,full text,include,Map pair vs texture overlay and color merger
+retchless2016guide,Retchless & Brewer,2016,web search 3 Dec,full text,include,Adjacent control vs eight bivariate styles; the preference task fails C4
+viard2011adjacent,Viard et al.,2011,web search 3 Dec,full text,include,Adjacent vs coincident (texture or transparency)
+gerharz2009,Gerharz & Pebesma,2009,web search 3 Dec,none,not retrieved,"Geoinformatik 2009 proceedings, pp. 223-230; no full text found (18 Dec)"
+senaratne2012usability,Senaratne et al.,2012,web search 3 Dec,full text,include,Adjacent maps vs contouring and symbols
+senaratne2013usability,Senaratne et al.,2013,web search 3 Dec,full text,C1,Extended abstract of a follow-up study
+zhao2026evaluating,Zhao & Berger,2026,web search 3 Dec,full text,C3,Small multiples vs animation of samples; no superimposed map
+evans1997dynamic,Evans,1997,web search 3 Dec,full text,C3,Static vs flickering combined map; no juxtaposed condition
+aerts2003testing,Aerts et al.,2003,web search 3 Dec,full text,C3,Side by side vs toggling between the two maps; no superimposed map
+leonowicz2006two,Leonowicz,2006,web search 3 Dec,full text,include,Precedent: one-variable maps vs a two-variable map
+edwards2001visualizing,Edwards & Nelson,2001,web search 3 Dec,full text,include,Bivariate symbols vs a small map in the legend
+haghshenas2007weaving,Hagh-Shenas et al.,2007,web search 3 Dec,full text (in part),C3,"Blended vs woven colors, both in one map"
+nadavgreenberg2008uncertainty,Nadav-Greenberg et al.,2008,web search 3 Dec,full text,C3,Every uncertainty display stood next to the value map; all juxtaposed
+besancon2020,Besançon et al.,2020,web search 3 Dec,abstract,C1,arXiv preprint
+robertson2008,Robertson et al.,2008,web search 3 Dec,full text,C5,Trends over time; no 2D map
+griffin2006,Griffin et al.,2006,web search 3 Dec,abstract,C3,Small multiples vs animation over time; no superimposed map
+ondov2019,Ondov et al.,2019,web search 3 Dec,full text (in part),C5,"Bar, slope and donut charts; no maps"
+javed2010,Javed et al.,2010,web search 3 Dec,abstract,C5,Time series charts
+penaaraya2020,Peña-Araya et al.,2020,web search 3 Dec,full text,C3,"Three designs (Dorling cartograms and circle maps as small multiples, bar charts on one map) each show both variables in one symbol; juxtaposed over time steps, not between the variables; no uncertainty (you, 21 Dec 2026)"
+brehmer2020,Brehmer et al.,2020,web search 3 Dec,abstract,C3,Small multiples vs animation over time; no superimposed map
+lundstrom2007uncertainty,Lundström et al.,2007,web search 3 Dec,full text,C3,Animation vs a picture without uncertainty
+xiong2022,Xiong et al.,2022,web search 3 Dec,full text,C5,Bar chart arrangements
+srinivasan2018,Srinivasan et al.,2018,web search 3 Dec,abstract,C5,Multi-series bar charts
+kraus2020assessing,Kraus et al.,2020,web search 3 Dec,full text (in part),C5,Juxtaposed 2D vs stacked 3D heatmaps
+kubler2020,Kübler et al.,2020,web search 3 Dec,abstract,C3,"Color value, focus or texture in one map; no adjacent condition"
+kunz2011,Kunz et al.,2011,web search 3 Dec,none,not retrieved,No full text found (15 Dec)
+slocum2003,Slocum et al.,2003,web search 3 Dec,full text,C3,Full text (18 Dec): every display draws uncertainty on the one value surface; a map next to an uncertainty map was only asked for by participants (p. 14)
+cliburn2002,Cliburn et al.,2002,web search 3 Dec,full text,C3,Full text (18 Dec): same study as Slocum 2003; preferences compare single-surface methods only (p. 14)
+cheong2016,Cheong et al.,2016,web search 3 Dec,full text,C3,Full text (18 Dec): each condition is one map of burn probability (five encodings) or text; no condition with two maps (p. 8)
+alper2013,Alper et al.,2013,web search 3 Dec,abstract,C5,Matrices vs node-link diagrams of brain connectivity; no maps
+elmer2012,Elmer,2012,web search 3 Dec,abstract,C1,MSc thesis
+viau2025,Viau et al.,2025,web search 3 Dec,abstract,C3,Five single-map hybrids
+srivastava2026,Srivastava et al.,2026,web search 3 Dec,abstract,C1,arXiv preprint
+coninx2011,Coninx et al.,2011,web search 3 Dec,abstract,C3,Psychophysics of a noise overlay; no layout comparison
+lucchesi2017,Lucchesi & Wikle,2017,web search 3 Dec,abstract,C2,Methods and guidance; no user study
+kaye2012,Kaye et al.,2012,web search 3 Dec,abstract,C2,Methods and guidance; no user study
+kause2020,Kause et al.,2020,web search 3 Dec,abstract,C2,Interviews; no task performance or ratings of layouts
+lorenz2015,Lorenz et al.,2015,web search 3 Dec,abstract,C5,Graph formats; no maps
+libertini2021,Libertini et al.,2021,web search 3 Dec,full text (layout words),C3,Compares kinds of borders
+wainer1980colormaps,Wainer & Francolini,1980,already cited,full text,include,Precedent: two maps vs one bivariate color map
+olson1981spectrally,Olson,1981,already cited,full text,include,Precedent: two maps vs one bivariate color map
+correll2018task,Correll et al.,2018,already cited,full text,include,Juxtaposed vs value-suppressing palette
+kubicek2011thematic,Kubíček & Šašinka,2011,already cited,full text,include,Map pair vs combined (whitening) map
+scholz2014uncertainty,Scholz & Lu,2014,already cited,full text (layout words),C3,No comparison of the two layouts
+blenkinsop200alternative,Blenkinsop et al.,2000,already cited,full text (layout words),C3,No comparison of the two layouts
+koo2018,Koo et al.,2018,already cited,full text (layout words),C3,No comparison of the two layouts
+maceachren1992visualizing,MacEachren,1992,already cited,full text (layout words),C2,Concept paper
+gleicher2011visual,Gleicher et al.,2011,already cited,full text (layout words),C2,Concept paper
+brodlie2012review,Brodlie et al.,2012,already cited,full text (layout words),C2,Review
+kinkeldey2014assess,Kinkeldey et al.,2014,already cited,full text (layout words),C2,Review
+strode2019operationalizing,Strode et al.,2019,already cited,full text (layout words),C2,Concept paper
+tennant2025human,Tennant & Randall,2025,already cited,full text (layout words),C2,Review
+kangas2023understanding,Kangas et al.,2023,already cited,full text (layout words),C2,Review
+courteille2025best,Courteille et al.,2025,2D review,full text,include,Adjacent maps vs grey dots on the map
+ristovski2019uncertainty,Ristovski et al.,2019,2D review,full text,include,Two images vs ring glyphs

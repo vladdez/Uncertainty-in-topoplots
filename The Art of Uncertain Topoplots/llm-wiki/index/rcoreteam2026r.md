@@ -20,7 +20,7 @@ topics: ["software tools", "statistical methods"]
 | Venue | Not specified in refs.bib |
 | DOI | [10.32614/R.manuals](https://doi.org/10.32614/R.manuals) |
 | Source key | rcoreteam2026r |
-| Source file | [archived PDF](../../papers/rcoreteam2026r.pdf) |
+| Source file | [archived PDF](../../papers/statistics-software/rcoreteam2026r.pdf) |
 
 ## Search terms
 
