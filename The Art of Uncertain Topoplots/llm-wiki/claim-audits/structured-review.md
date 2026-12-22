@@ -50,16 +50,19 @@ Open: C2 wording, "plus its uncertainty" or "plus a second quantity"? The second
 
 Code every study, then organize by design question.
 
-| Axis                | Values                                                                  | Our designs                                               |
-|---------------------|-------------------------------------------------------------------------|-----------------------------------------------------------|
-| A1 Composition      | juxtaposed · superimposed · animated                                    | adjacent, interval triad · bivariate, markers · animation |
-| A2 Uncertainty form | summary · distribution · samples · visual variable                      | interval triad · — · animation · markers, bivariate       |
-| A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             |
-| A4 Task             | read · find extreme · judge probability · decide · combine · preference | Task 1 ≈ compare; Task 2 ≈ combine; ratings               |
-| A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          |
-| A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews |
+| Axis                | Values                                                                  | Our designs                                               | Status (22 Dec 2026) |
+|---------------------|-------------------------------------------------------------------------|-----------------------------------------------------------|----------------------|
+| A1 Composition      | juxtaposed · superimposed · animated                                    | adjacent, interval triad · bivariate, markers · animation | Partly: no per-study code; follows from the encodings in Figures S3–S4 (adjacent maps = juxtaposed; Animation group and HOPs = animated; rest superimposed). Coded explicitly only in the layout review (`literature_layout.csv`, Figures S7–S8) |
+| A2 Encoding         | Maps · Color · Symbols · Blur and texture · Animation · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Animation group also carry A1 |
+| A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 22 publications (1D and 3D only outside the review, R3) |
+| A4 Task             | read · find extreme · judge probability · decide · combine · preference | Task 1 ≈ compare; Task 2 ≈ combine; ratings               | Not done: only free-text `question` in `literature_2d_outcomes.csv`; overlaps A6 (probability, decision) |
+| A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 22 publications |
+| A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews | Done: Figure S2, all 24 studies (`type` in `literature_2d_outcomes.csv`; feedback and interview columns of `literature_2d_screening.csv`) |
 
-Design questions: juxtaposed vs superimposed · summary vs samples · static vs animated ·
+Status refers to the 24 included studies (22 publications) of the 2D review. Data origin (plan, "Later")
+is coded only in the archive.
+
+Design questions: juxtaposed vs superimposed · Intervals vs Samples · static vs animated ·
 preference vs performance · lay vs domain-trained participants.
 
 A1 framework: Gleicher et al. 2011 (PDF in papers/), Javed & Elmqvist 2012.
