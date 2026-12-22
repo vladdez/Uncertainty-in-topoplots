@@ -290,7 +290,7 @@ To our knowledge, no controlled study has compared uncertainty visualizations on
 and no convention guides the choice. Results from other settings may not transfer
 (@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or
 symbols) or tested lay people or students. Studies that tested continuous 2D data with
-people trained in the field of the data (domain-trained) used geographic maps
+people trained in the field of the data (domain-trained) used geoscience maps
 @nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability
 @courteille2025best or a medical simulation @ristovski2019uncertainty, not EEG. These
 studies did not test bivariate color maps or hypothetical outcome plots. We therefore test
