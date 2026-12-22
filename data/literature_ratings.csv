@@ -30,4 +30,4 @@ L63b,Olson,1981,olson1981spectrally,E4,precedent,2d_discrete,students,45,between
 L68,Leonowicz,2006,leonowicz2006two,S1,precedent,2d_discrete,students,128,within,two one-variable maps,"bivariate color, 3×3",color,map,unusual method,,,,superimposed,test,<0.05,4
 L22,Senaratne et al.,2012,senaratne2012usability,S1,uncertainty,2d_continuous,domain,81,within,two maps,contour overlay,overlay,map,would use this method,,,,superimposed,descriptive,,14
 L69,Courteille et al.,2025,courteille2025best,S1,uncertainty,2d_continuous,domain,263,within,separate map,grey dots on the map,symbol,map,better for the decision,,,,juxtaposed,test,Tukey,7
-L75,Ristovski et al.,2019,ristovski2019uncertainty,S1,uncertainty,2d_continuous,lay;domain,12,within,two maps,ring glyphs,symbol,map,preferred,46,35,ranking points,superimposed,descriptive,,11
+L75,Ristovski et al.,2019,ristovski2019uncertainty,S1,uncertainty,2d_continuous,lay;domain,12,within,two maps,ring glyphs,symbol,map,preferred,35,46,ranking points,superimposed,descriptive,,11

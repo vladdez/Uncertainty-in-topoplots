@@ -7,9 +7,11 @@
   category: "Supplementary Material",
   title: [The Art of Uncertain Topoplots: Designing and Evaluating Uncertainty
     Visualizations for EEG/ERP Data],
-  abstract: [This supplement contains the interview guide, the literature overview, the data
-    quality checks, the model specifications, robustness analyses for both tasks, completion
-    time and ratings, and the codebook of the open-ended feedback.],
+  abstract: [This supplement has six chapters: a review of studies of uncertainty
+    visualization in 2D data, details of the expert interviews, a review of studies comparing
+    juxtaposed and superimposed maps, the data quality checks, the study materials, and the
+    task analysis (statistical models, Task~2 robustness, completion time, subjective ratings
+    and the codebook of the open-ended feedback).],
   authors: (
     (
       name: "Vladimir Mikheev",
@@ -94,14 +96,18 @@
 #let journal-numbers = json("journal-numbers.json")
 #let jref(key) = journal-numbers.at(key, default: "Figure ??")
 
-// The supplement is built from the parts below. scripts/compile-journal.ps1 writes the
-// order in which the paper first cites each label (supp-order.json); with follow-paper,
-// each part is placed by the first citation of any of its labels, so tables, figures and
-// sections are numbered in the order the paper cites them. A part the paper does not cite
+// The supplement is built from the parts below, grouped into six chapters in a fixed order
+// (chapters, near the end). scripts/compile-journal.ps1 writes the order in which the paper
+// first cites each label (supp-order.json); with follow-paper, the parts inside a chapter
+// are placed by the first citation of any of their labels. A part the paper does not cite
 // stays right after the part before it. Every label the paper may cite must be listed in
 // its part's labels (checked below).
 
 #let part-interview-participants = [
+== Participants
+
+@tab:interview-participants lists the nine experts interviewed in the formative study.
+
 #figure(
   // Coarse version of data/interviews/interview_participants.csv (you, 9 Dec 2026): broad
   // field and no continent. R7 reported a start year and unspecified breaks.
@@ -134,6 +140,10 @@
 ]
 
 #let part-interview-guide = [
+== Interview guide
+
+@tab:interview-guide gives the semi-structured guide used in the nine interviews.
+
 #figure(
   kind: table,
   placement: top,
@@ -198,6 +208,10 @@
 ]
 
 #let part-interview-codes = [
+== Interview codes
+
+@fig:interview-codes shows the codes that at least three of the nine experts mentioned.
+
 #figure(
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
@@ -224,13 +238,21 @@
   <correll2018task>, <gebauer2019uni>, <schneider2022effective>,
   <srabanti2022comparative>, <islam2024visualizing>, <courteille2025best>,
   <zhao2026evaluating>, <leitner2000guidelines>, <ristovski2019uncertainty>,
+  <clive2023visual>,
 ) { cite(paper, form: none) }
+== Search, criteria and results
+
+@tab:lit-criteria gives the selection criteria and @fig:lit-flow the search and screening.
+@fig:lit-tasks summarizes the tasks and sample sizes of the 24 included studies,
+@fig:lit-visualizations their task performance and @fig:lit-preferences their subjective
+ratings.
+
 // Criteria and flow chart in one float, so they share a page (18 Dec 2026).
 #place(top, scope: "parent", float: true, block(width: 100%)[
   #figure(
     kind: table,
     caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-      Of 67 publications read in full, 21 met all six criteria. @fig:lit-flow shows how the
+      Of 71 publications read in full, 22 met all six criteria. @fig:lit-flow shows how the
       publications were found and screened. @fig:lit-tasks summarizes
       tasks and sample sizes, @fig:lit-visualizations task performance, and
       @fig:lit-preferences subjective ratings.],
@@ -269,7 +291,7 @@
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 23 studies of uncertainty visualization in 2D
+  caption: [Tasks and sample sizes in 24 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
     columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
@@ -279,9 +301,12 @@
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 20 studies that measured task performance, out of the 23
+  caption: [Comparison of the 21 studies that measured task performance, out of the 24
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
-    one task (accuracy, score, or lowest error). A filled red dot (#red-dot) means that the difference
+    one task (accuracy, score, or lowest error).#footnote[The arrow in "Lightness ↑" marks the
+    direction: in Leitner and Buttenfield's study, lighter areas showed more certain data. With
+    the reverse direction, darker for more certain, the same study found the fewest correct
+    choices of all its maps (71% vs 97%).] A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
@@ -294,11 +319,12 @@
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the 11 studies that collected subjective ratings of the
+  caption: [Comparison of the 12 studies that collected subjective ratings of the
     visualizations, out
-    of the 23 selected according to @tab:lit-criteria. Each column represents one
+    of the 24 selected according to @tab:lit-criteria. Each column represents one
     rating question or scale. The usability column reflects the overall score on the
-    ten-item System Usability Scale (SUS). "Top
+    ten-item System Usability Scale (SUS), the workload column the six subscales of the NASA
+    Task Load Index (NASA-TLX). "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
@@ -323,6 +349,11 @@
   <schneider2022effective>, <courteille2025best>, <wainer1980colormaps>,
   <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
+== Search and criteria
+
+@tab:layout-criteria gives the selection criteria and @fig:lit-layout-flow the search and
+screening.
+
 // Criteria and flow chart in one float, so they share a page (18 Dec 2026).
 #place(top, scope: "parent", float: true, block(width: 100%)[
   #figure(
@@ -365,6 +396,11 @@
   ) <fig:lit-layout-flow>
 ])
 
+== Task performance
+
+@fig:lit-layout compares task performance with juxtaposed and superimposed maps in 12 of
+the 13 selected publications.
+
 #figure(
   // Print PDF at the full page width (scripts/literature_layout_figure.R).
   image("figures/literature_layout_figure.pdf", width: 100%),
@@ -392,6 +428,11 @@
   <maceachren1998reliability>, <senaratne2012usability>, <courteille2025best>,
   <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
+== Subjective ratings
+
+@fig:lit-ratings compares subjective ratings of juxtaposed and superimposed maps in the six
+selected publications that collected such ratings.
+
 #figure(
   // Print PDF at the full page width (scripts/literature_ratings_figure.R).
   image("figures/literature_ratings_figure.pdf", width: 100%),
@@ -410,6 +451,11 @@
 ]
 
 #let part-lit-reporting = [
+== Uncertainty reporting across domains
+
+@tab:uncertainty-reporting gives representative evidence of incomplete uncertainty reporting
+and visualization across scientific domains, and of limited software support.
+
 #figure(
   table(
     columns: (1.1fr, 1.4fr, 1.8fr, 3fr),
@@ -488,21 +534,21 @@ whose squares sum to 1, so that every in-between frame keeps the full spread.
       movie],
     [Shoreline under sea-level rise; spatially autocorrelated random fields],
     [3.9 s (29 realizations in 113 s)],
-    [2 s pause],
+    [2 s (pause)],
     [Linear interpolation],
     [No: lower variance and wrong spatial autocorrelation (authors)],
     [Video file],
     [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Optimal Route Movie"],
     [Elevation surface with route costs; spatially autocorrelated random fields],
     [1.7 s (35 realizations in 61 s)],
-    [No pause],
+    [0 s (no pause)],
     [Nonlinear interpolation (cos and sin weights), 8 in-between images],
     [Yes: each in-between image is a valid realization],
     [Video file],
     [Hullman et al. @hullman2015hypothetical],
     [Abstract measurements of one or two variables],
-    [400 ms],
-    [400 ms],
+    [0.4 s],
+    [0.4 s],
     [None described],
     [No in-between frames],
     [Pause, step back and forward, frame number],
@@ -516,7 +562,7 @@ whose squares sum to 1, so that every in-between frame keeps the full spread.
     [Kale et al. @kale2019hypothetical, Exp.~2],
     [Line charts of 12 monthly job numbers],
     [Not reported],
-    [100 ms or 400 ms],
+    [0.1 s or 0.4 s],
     [Not described],
     [Not discussed],
     [Not reported],
@@ -605,8 +651,7 @@ after artifact rejection, so its SE is itself very noisy.
 ]
 
 #let part-quality = [
-== Data quality checks <sec:quality-checks>
-
+// The chapter heading, labeled sec:quality-checks, comes from chapters below.
 The checks below were not planned in advance. The participant thresholds follow Leiner
 @leiner2019too; the item-level check was added after inspecting the data. We excluded no
 participant and no trial: every check served as a sensitivity analysis, and the primary
@@ -649,7 +694,7 @@ analyses use all data. @tab:quality-summary summarizes the checks.
   ],
 ) <tab:quality-summary>
 
-=== Participant-level checks
+== Participant-level checks
 
 *Too fast.* SoSci Survey's relative speed index (TIME_RSI) @leiner2019too divides, on each
 page, the median time of all participants by the participant's own time, caps the value at
@@ -668,7 +713,7 @@ mean scores #nq.speeders_task2_min–#nq.speeders_task2_max, random clicking
 (#nq.straight_liner_values, respectively) to all #nq.n_rating_items subjective rating
 items, a pattern known as straight-lining @leiner2019too.
 
-=== Item-level checks <sec:item-checks>
+== Item-level checks <sec:item-checks>
 
 *Answer key.* In #if nt.n_key_failures == 0 [all] else [all but #nt.n_key_failures of the]
 #nt.n_trials Task 1 trials, the correct option was the target image, its file belonged to
@@ -687,7 +732,7 @@ several N170 variations resemble the MMN template. The trials with these targets
 spread evenly over the seven visualizations (#nt.hard_trials_per_vis_min–#nt.hard_trials_per_vis_max
 per visualization), so they add noise but do not favor any visualization.
 
-=== Sensitivity analyses <sec:sensitivity>
+== Sensitivity analyses <sec:sensitivity>
 
 *Without flagged participants.* Without the #nq.n_flagged_word flagged participants, the
 subjective-rating contrasts against the basic topoplot changed by at most
@@ -831,7 +876,9 @@ participant, target and distractor only.
 ]
 
 #let part-task2-robustness = [
-== Task 2 robustness <sec:task2-robustness>
+== Task~2
+
+=== Robustness <sec:task2-robustness>
 
 *Two-part model.* The detection score mixes exact hits with the closeness of misses. A
 logistic model of exact peaks and a beta model of the misses gave these overall tests:
@@ -871,7 +918,7 @@ reproduce exact peaks, which is why the two-part model is reported.]
 ]
 
 #let part-hit-miss = [
-== Hits, neighbor hits and runner-up hits <sec:hit-miss>
+=== Hits, neighbor hits and runner-up hits <sec:hit-miss>
 
 @tab:hit-rates gives the observed rates per visualization. A runner-up region can also
 border the peak (#nh.runner_neighbour_share of runner-up regions do), so the neighbor and
@@ -1043,28 +1090,45 @@ the region labels used in the data. Participants saw the grid without labels.
 ) <fig:grid-labels>
 ]
 
-#let parts = (
-  (labels: ("tab:interview-participants",), body: part-interview-participants),
-  (labels: ("tab:interview-guide",), body: part-interview-guide),
-  (labels: ("fig:interview-codes",), body: part-interview-codes),
-  (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
-    "fig:lit-preferences"), body: part-lit-evaluations),
-  (labels: ("tab:layout-criteria", "fig:lit-layout-flow", "fig:lit-layout"), body: part-lit-layout),
-  (labels: ("fig:lit-ratings",), body: part-lit-ratings),
-  (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
-  (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
-  (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
-  (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks", "sec:sensitivity",
-    "tab:task1-hard-items"), body: part-quality),
-  (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
-  (labels: ("sec:task2-robustness", "fig:ppc"), body: part-task2-robustness),
-  (labels: ("sec:hit-miss", "tab:hit-rates"), body: part-hit-miss),
-  (labels: ("sec:time-checks",), body: part-time),
-  (labels: ("sec:rating-items", "tab:rating-items"), body: part-rating-items),
-  (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
-  (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
-  (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
+// Six chapters in a fixed order (22 Dec 2026). Inside a chapter, parts follow the paper.
+// A chapter's label, if any, sits on its heading; list it in one of its parts' labels too.
+#let chapters = (
+  (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
+    (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
+    (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
+      "fig:lit-preferences"), body: part-lit-evaluations),
+  )),
+  (title: [Expert interviews], label: none, parts: (
+    (labels: ("tab:interview-participants",), body: part-interview-participants),
+    (labels: ("tab:interview-guide",), body: part-interview-guide),
+    (labels: ("fig:interview-codes",), body: part-interview-codes),
+  )),
+  (title: [Review of juxtaposed and superimposed layouts], label: none, parts: (
+    (labels: ("tab:layout-criteria", "fig:lit-layout-flow", "fig:lit-layout"),
+      body: part-lit-layout),
+    (labels: ("fig:lit-ratings",), body: part-lit-ratings),
+  )),
+  (title: [Data quality], label: "sec:quality-checks", parts: (
+    (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks",
+      "sec:sensitivity", "tab:task1-hard-items"), body: part-quality),
+  )),
+  (title: [Study materials], label: none, parts: (
+    (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
+    (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
+    (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
+    (labels: ("sec:rating-items", "tab:rating-items"), body: part-rating-items),
+  )),
+  (title: [Task analysis], label: none, parts: (
+    (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
+    // One Task 2 section: robustness and hit rates (part-task2-robustness opens it).
+    (labels: ("sec:task2-robustness", "fig:ppc", "sec:hit-miss", "tab:hit-rates"),
+      body: [#part-task2-robustness #part-hit-miss]),
+    (labels: ("sec:time-checks",), body: part-time),
+    (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
+    (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
+  )),
 )
+#let parts = chapters.map(c => c.parts).flatten()
 
 #let follow-paper = true
 #let supp-order = json("supp-order.json")
@@ -1077,26 +1141,30 @@ the region labels used in the data. Participants saw the grid without labels.
   let found = p.labels.map(l => supp-order.position(x => x == l)).filter(i => i != none)
   if found.len() == 0 { none } else { calc.min(..found) }
 }
-#let ordered-parts = if follow-paper {
+// Order the parts of one chapter by the paper's first citations.
+#let order-parts(ps) = if follow-paper {
   let key = -1
   let keyed = ()
-  for (i, p) in parts.enumerate() {
+  for (i, p) in ps.enumerate() {
     let c = first-citation(p)
     if c != none { key = c }
     keyed.push((sort: key * 1000 + i, part: p))
   }
   keyed.sorted(key: k => k.sort).map(k => k.part)
 } else {
-  parts
+  ps
 }
-
-= Supplementary Material
 
 #set figure(numbering: n => [S#n])
 // The template's empty teaser counts as an image figure; restart at S1.
 #counter(figure.where(kind: image)).update(0)
 
-#for p in ordered-parts { p.body }
+#for c in chapters {
+  if c.label == none { heading(level: 1, c.title) } else [
+    #heading(level: 1, c.title) #label(c.label)
+  ]
+  for p in order-parts(c.parts) { p.body }
+}
 
 // Numbers of every labeled table, figure and section, for the paper (supp-numbers.json).
 #context {

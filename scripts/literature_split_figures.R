@@ -21,7 +21,10 @@ studies$n_label <- as.character(studies$n)
 studies$id <- paste(studies$key, studies$study)
 results$id <- paste(results$key, results$study)
 # "report": a further report of an included study (Silva 2020; 21 Dec 2026), not drawn.
-stopifnot(all(screen$selection %in% c("include", "report", paste0("R", 1:6))),
+# A study can fail several rules ("R3 and R5": Geshvadi, Zhang 2008; 22 Dec 2026).
+stopifnot(all(screen$selection %in% c("include", "report") |
+                vapply(strsplit(screen$selection, " and ", fixed = TRUE),
+                       function(r) all(r %in% paste0("R", 1:6)), TRUE)),
           !anyDuplicated(screen[c("key", "study")]),
           all(nzchar(screen$reason)), all(nzchar(screen$source)),
           all(studies$n > 0), setequal(studies$id, results$id),
@@ -184,6 +187,7 @@ Intervals,error_bars,Error bars
 Distributions,box_plot,Box plot
 Distributions,dist_plot,Distribution plot
 Text,legend,Legend statement
+Text,text_label,Text label
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
 stopifnot(setequal(encodings$key, marks$key), !anyDuplicated(encodings$key))
@@ -246,6 +250,7 @@ draw_outcome <- function(ratings, filename) {
     authors$right <- c(authors$left[-1], right)
     authors$x <- (authors$left + authors$right) / 2
     heads$sub[heads$sub == "Usability (SUS)"] <- "Usability"
+    heads$sub[heads$sub == "Workload (NASA-TLX)"] <- "Workload"  # 22 Dec 2026
     heads$label <- ifelse(heads$sub == "Better for a planning decision", "Preference", heads$sub)
   }
   fig <- ggplot() +
@@ -279,6 +284,21 @@ draw_outcome <- function(ratings, filename) {
     scale_x_continuous(limits = c(0, 504), expand = c(0, 0)) +
     scale_y_reverse(limits = c(m + 0.5, -top), expand = c(0, 0)) +
     coord_cartesian(clip = "off") + theme_void(base_family = "Lato")
+  # Performance only: the lightness row holds Leitner & Buttenfield, where lighter meant more certain
+  # (best); the reverse direction was worst. Arrow after the label, explained in a caption footnote
+  # (22 Dec 2026). Lato has no arrow glyph, so the arrow is set in Arial after the measured label.
+  if (!ratings) {
+    light <- rows[rows$key == "lightness", ]
+    # Width of "Lightness" in Lato, in points (at 72 dpi, pixels = points), plus about one thin
+    # space. Measured from the Lato file sysfonts downloaded; systemfonts alone falls back to Arial.
+    ttf <- list.files(tempdir(), "[.]ttf$", full.names = TRUE)
+    info <- systemfonts::font_info(path = ttf)
+    lato <- ttf[info$family == "Lato" & !info$bold & !info$italic][1]
+    gap <- systemfonts::string_width(light$label, path = lato, index = 0L,
+                                     size = print_text$small, res = 72) + 1.5
+    fig <- fig + annotate("text", x = 68 + gap, y = light$y, label = "\u2191", hjust = 0,
+                          size = txt, family = "Arial", colour = "grey15")
+  }
   if (ratings) {
     # Follow the slant of the question labels up to the shared study heading.
     # Each vertical row is 10 pt. The horizontal axis is already in points.

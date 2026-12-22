@@ -3859,6 +3859,982 @@
         "confidence",
         "task dependence"
       ]
+    },
+    {
+      "id": "geshvadi2025optimizing",
+      "source_type": "software system paper with a qualitative demonstration survey and a small game-based user study (within-subjects, without vs with visualization)",
+      "research_questions": [
+        {
+          "text": "How can the spatial distribution of image-registration uncertainty be shown to neurosurgeons during tumor resection, and does showing it change resection decisions in a simulated task?",
+          "refs": [
+            "p001-b006",
+            "p002-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "The authors present UVisExplore, an open-source 3D Slicer module with classic and two new uncertainty visualization paradigms (tumor-based and surgeon-centric), and introduce a game that simulates tumor resection under registration uncertainty to evaluate visualizations before surgery.",
+          "refs": [
+            "p001-b006",
+            "p002-b002",
+            "p003-b009"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Two evaluations. Study 1 (qualitative): iterative design with two neurosurgeons (informal interviews, questionnaires, think-aloud), then a demonstration of the module to 15 subjects, who filled in an online survey on how useful and intuitive each method and feature was, their preferred methods or combinations, and suggestions. Study 2 (game): a 5-min tutorial (mode order randomized), a time-limited training level in which players see the ground-truth error and their scores and choose a visualization combination, and a challenge level without scores or ground truth, played first without and then with the chosen visualization on the same data set. A researcher recorded comments and choices.",
+        "sample": "Study 1: 15 subjects (one neurosurgeon, one medical doctor, three senior image-guided neurosurgery researchers, ten junior researchers with computational and/or pre-medical backgrounds). Study 2: 9 players (five neurosurgeons, one MD without neurosurgery training, three computer scientists). Recruitment not reported. IRB approval at Brigham and Women's Hospital.",
+        "conditions": "Registration uncertainty: the spatially varying uncertainty (in mm) of the position of image content after deformable registration. Displays: color overlay (red high, green low), binary threshold map, overlay shown only above a threshold (Fig. 3); Gaussian blur, white noise, transparency (Fig. 4); tumor-based minimum and maximum offset boundaries around the tumor outline, with a 3D view of offset surfaces in the module (Fig. 5); surgeon-centric modes at the instrument tip: uncertainty in millimeters, resizable cursor, local color overlay (Fig. 6), auditory warnings, flicker. Game data: 2D axial post-contrast T1 slices from ReMIND; uncertainty map from Perlin noise weighted near the tumor, scaled to a maximum of 4 mm, zero outside the brain; true error = uncertainty times another Perlin noise in [0, 1]. Number of slices or cases per player not reported.",
+        "measurements": "Study 1: survey ratings of usefulness and intuitiveness, preferred methods, open comments. Study 2: chosen visualization combination; positive points per true tumor pixel erased and negative points per healthy pixel erased in each challenge run; final score as a weighted sum (weights not reported); comments and post-game interviews; whether neurosurgeons would use the chosen technique in the operating room.",
+        "analysis": "Descriptive only: percentages of subjects and players, per-player scores in Table 2. No statistical tests, no effect sizes.",
+        "refs": [
+          "p003-b009",
+          "p003-b010",
+          "p005-b002",
+          "p005-b003",
+          "p005-b006",
+          "p006-b004",
+          "p006-b005",
+          "p006-b007"
+        ]
+      },
+      "claims": [
+        {
+          "id": "geshvadi-visualization-categories",
+          "type": "descriptive_documentation",
+          "text": "UVisExplore offers four categories of uncertainty visualization: classic color overlays and image-filter methods, and two new paradigms. Tumor-based methods draw minimum and maximum offset boundaries around the tumor outline, like error bars. Surgeon-centric methods show uncertainty only at the tip of the surgical instrument: as a number in millimeters, a resizable cursor, a local color overlay, auditory warnings or flicker.",
+          "quantitative": "Four categories; overlay variants: color, binary threshold, threshold-limited overlay; filters: blur, noise, transparency; four surgeon-centric modes.",
+          "refs": [
+            {
+              "anchor": "p003-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b002",
+              "kind": "figure",
+              "label": "Fig. 3"
+            },
+            {
+              "anchor": "p004-b003",
+              "kind": "figure",
+              "label": "Fig. 4"
+            },
+            {
+              "anchor": "p004-b004",
+              "kind": "figure",
+              "label": "Fig. 5"
+            },
+            {
+              "anchor": "p004-b006",
+              "kind": "figure",
+              "label": "Fig. 6"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-game-2d-slices",
+          "type": "descriptive_documentation",
+          "text": "The game used 2D axial slices of post-contrast T1 MRI with manually delineated tumors from the ReMIND dataset. Because true registration error is unknown in clinical data, deformation and uncertainty were simulated with Perlin noise, concentrated near the tumor and zero outside the brain. Each data set is a triplet: the registered image, the uncertainty map and the true error map.",
+          "quantitative": "Maximum displacement 4 mm; true error = uncertainty upper bound times a second Perlin noise normalized to [0, 1].",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "figure",
+              "label": "Fig. 7"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-game-design",
+          "type": "methodological_claim",
+          "text": "Players erase tumor with the mouse: they gain points for each true tumor pixel and lose points for each healthy pixel. In training they see the true error and their scores and choose a visualization combination, which is then fixed. In the challenge level they see neither, and resect the same data first without and then with their chosen visualization.",
+          "quantitative": "Final score is a weighted sum with larger weights for negative points; the weights are not reported. Best possible score: 404 positive, 0 negative.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b002",
+              "kind": "figure",
+              "label": "Fig. 8"
+            },
+            {
+              "anchor": "p006-b004",
+              "kind": "figure",
+              "label": "Fig. 9"
+            },
+            {
+              "anchor": "p006-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b007",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-survey-tumor-based-preferred",
+          "type": "empirical_finding",
+          "text": "In the demonstration survey, tumor-based visualizations were selected as the most intuitive, and 53% of subjects named tumor-based methods as useful. The neurosurgeon said the most helpful method depends on the surgical phase and asked for a customizable tool.",
+          "quantitative": "n = 15; 53% (about 8 of 15) for usefulness. Ratings for the other methods are not reported.",
+          "refs": [
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b010",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-game-choices",
+          "type": "empirical_finding",
+          "text": "After training, 8 of 9 players chose a combination that included tumor-based modes and 8 of 9 one that included the surgeon-centric text mode. All five neurosurgeons chose tumor-based plus text mode, one of them also a color overlay. No player chose filtering, flicker or audio modes; players found it hard to set useful thresholds for them. Four of five neurosurgeons said they would use their chosen technique in the operating room.",
+          "quantitative": "Table 1: P1 CO + SCTM; P2 CO + TB; P3 SCTM + TB; P4 SCCO + SCTM + TB; P5 CO + SCTM + TB; P6-P9 SCTM + TB. Reported as 88% (8/9) for both modes, 77% (7/9) explored several techniques, 80% (4/5) would use it.",
+          "refs": [
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b002",
+              "kind": "table",
+              "label": "Table 1"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-game-scores",
+          "type": "empirical_finding",
+          "text": "The authors report that all non-neurosurgeons had fewer negative points with uncertainty visualization, and that results were mixed for neurosurgeons: only 40% improved their overall score and 40% reduced their negative points. Scores are per player; no test was run.",
+          "quantitative": "Table 2, negative points without -> with visualization: P1 -22 -> -11, P2 -18 -> -1, P3 -84 -> -48, P4 0 -> 0, P5 -24 -> -12, P6 -33 -> -35, P7 -26 -> -3, P8 -23 -> -31, P9 -6 -> -6. Positive points: P1 259 -> 259, P2 279 -> 237, P3 347 -> 318, P4 156 -> 169, P5 163 -> 176, P6 315 -> 294, P7 262 -> 206, P8 284 -> 297, P9 264 -> 274. Values read from the PDF table; the raw extraction misplaces the last column.",
+          "refs": [
+            {
+              "anchor": "p007-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b001",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-neurosurgeons-ignored-map",
+          "type": "empirical_finding",
+          "text": "In post-game interviews, two neurosurgeons said they ignored the uncertainty visualization and relied on anatomy. A third dismissed the uncertainty map because it did not fit their experience: they expected brain shift to follow gravity and uncertainty to be higher inside the tumor.",
+          "quantitative": "3 of 5 neurosurgeons.",
+          "refs": [
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b008",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-novel-techniques-effective",
+          "type": "author_interpretation",
+          "text": "The authors read the neurosurgeons' choice of tumor-based and text modes as showing the effectiveness of their new techniques, and conclude that uncertainty visualization helped non-surgeons but was less helpful to neurosurgeons.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p007-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "geshvadi-game-evaluation-argument",
+          "type": "methodological_claim",
+          "text": "The authors argue that games are a controlled, low-stress way to evaluate uncertainty visualization before testing in the operating room, where there is little time for iterative exploration.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p003-b012",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b008",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "UVisExplore and the game helped narrow the candidate visualizations to tumor-based and surgeon-centric text modes for testing during surgery. Visualization helped non-surgeons in the game; results for neurosurgeons were mixed. Next steps: anatomically realistic deformations, cost functions for critical regions, a 3D version of the game, and evaluation in real surgery.",
+          "refs": [
+            "p001-b006",
+            "p007-b004",
+            "p008-b008"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Neurosurgeons were not involved in selecting cases or deformation models; some simulated deformations were not physically realistic (in one case the brain shifted against gravity), so some neurosurgeons mistrusted the visualization.",
+          "source": "authors",
+          "refs": [
+            "p008-b008"
+          ]
+        },
+        {
+          "text": "A 2D game model cannot capture the complexity of brain tumor surgery: infiltrative tumor margins and a multifactorial brain shift that develops over time.",
+          "source": "authors",
+          "refs": [
+            "p008-b009"
+          ]
+        },
+        {
+          "text": "Encodings are not compared with each other in the game: each player used a self-chosen combination of displays, compared only with no visualization, always in the order without then with (practice and order confounded). Samples are very small (15 and 9), there are no statistical tests, the score weights and the number of data sets per player are not reported, and Study 1 reports ratings only for tumor-based methods. The uncertainty is about position (how far image content and the tumor outline may be displaced), not about a data value. The 3D view (Fig. 5C) only demonstrates the module; all game data are 2D slices.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p006-b005",
+            "p006-b007",
+            "p007-b002",
+            "p007-b003",
+            "p005-b003",
+            "p004-b004"
+          ]
+        },
+        {
+          "text": "Internal inconsistencies: the text says all non-neurosurgeons had fewer negative points with visualization, but in Table 2 participant 4 has 0 negative points in both runs. The abstract says surgeons preferred surgeon-centric approaches, while the results stress that all neurosurgeons chose tumor-based plus text mode. Percentages for 9 players are printed as 88% and 77% (8/9 = 89%, 7/9 = 78%). The abstract counts six clinicians, the evaluation five neurosurgeons and one MD.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p007-b002",
+            "p008-b003",
+            "p001-b006",
+            "p007-b004"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two columns on most pages and misplaces the last column of Table 2 (with-visualization negative points); the values in the claims were read from the PDF table on printed p. 1756. Table 1 is merged with the results text but its rows are readable.",
+          "source": "source_quality_note",
+          "refs": [
+            "p008-b002",
+            "p008-b003",
+            "p007-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "medical imaging uncertainty",
+        "preference",
+        "expertise",
+        "decision quality",
+        "implementation context"
+      ]
+    },
+    {
+      "id": "clive2023visual",
+      "source_type": "online survey with three between-group experiments (randomized groups), plus content analysis of open answers",
+      "research_questions": [
+        {
+          "text": "How do the visualization of the time frame, the expression of uncertainty, the representation of the forecast area and weather icons in a severe weather outlook affect comprehension, perceived likelihood, concern, intended decisions and ease of reading among outlook users?",
+          "refs": [
+            "p001-b006",
+            "p002-b002",
+            "p003-b003"
+          ]
+        },
+        {
+          "text": "How do people interpret the term 'confidence' in the outlook?",
+          "refs": [
+            "p005-b003",
+            "p012-b006"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Empirical test of design variables of an operational national weather outlook (MetService, New Zealand) with 417 users, using 12 null hypotheses in three experiments, and design recommendations for long-term outlooks. The authors present the designs as controlled test variants, not as products for practice.",
+          "refs": [
+            "p001-b006",
+            "p007-b003",
+            "p015-b003",
+            "p016-b002"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Between-group mixed-methods online survey. Participants were randomly assigned to one of three groups and answered the same multiple-choice and open-ended questions while viewing different modified versions of the outlook. Three successive experiments, each with three conditions (Table 1): A, time frame (composite, animated, panel); B, forecast area and expression of uncertainty (outlines + extrinsic, shapes + extrinsic, shapes + intrinsic); C, icons (no icons, weather icons, weather + confidence icons). Group 1 saw composite, outlines + extrinsic and no icons; group 2 animated, shapes + extrinsic and weather icons; group 3 panel, shapes + intrinsic and weather + confidence icons. Scenario: planning a camping trip or walk on a holiday weekend, with a starred campsite on the map.",
+        "sample": "Purposive, nonprobability sample recruited through the MetService website and social media and special interest groups, mid-October to mid-December 2019. 417 participated, 369 completed. Of 369 who answered, 93% were aged 20-69 and 68% held a university degree; 77% of 417 had lived in New Zealand 20 years or more; 42% spent most time in Wellington. 51% reported high confidence in reading forecasts and 50% high familiarity with the outlook; neither differed between groups (chi2 tests, p = 0.105 and 0.249). Group sizes were about 138-140 in Experiment A, 132-133 in B and 124-128 in C.",
+        "conditions": "Experiment A (outlook of 9 May 2018, dates changed): composite map of 4 days (MetService design); animated GIF showing each day for 3 s in a loop, not pausable; four panels side by side. Experiment B (panel layout, Friday-Sunday): outlines + extrinsic, hashed outlines of random color with text labels for weather type and confidence (the MetService design); shapes + extrinsic, solid shapes of random color with the same text labels; shapes + intrinsic, solid shapes whose hue shows the weather type (heavy rain blue, severe gale green) and whose saturation shows the confidence (low, moderate, high), with a legend. Confidence levels: low 20%, moderate 40%, high 60% likelihood that the event will actually happen; the campsite had heavy rain with low confidence on Friday and moderate on Saturday and Sunday. Experiment C (outlook of 18 May 2018, composite): hue shows weather type, text labels for all groups; no icons, weather icons, or weather icons plus a confidence icon (an arrow pointing to one of three increasingly saturated bars).",
+        "measurements": "Table A1, 24 questions. A: days with severe weather (correct answer), likelihood of heavy rain on Friday (no forecast), concern about driving on Friday, likelihood of changing plans, ease of reading. B: percent confidence (0-100) that heavy rain will actually occur on Friday ('low') and Saturday ('moderate'), day chosen for a walk, ease of reading. C: number of weather types (correct answer), true statement about gale areas, which island is more likely to get severe weather on Sunday, ease of reading. Open questions on the meaning of 'confidence' and likes or dislikes. Likert items with five levels; response times not reported.",
+        "analysis": "IBM SPSS 24, alpha 0.05. Pearson chi-squared tests with Cramer's phi for categorical answers by group; Mann-Whitney U tests for percent estimates between two sets of groups; Kruskal-Wallis test for the change in estimates between 'low' and 'moderate' across groups; Shapiro-Wilk tests of normality. Groups were pooled for some tests: animated and panel as 'separate' days (A); both shapes groups vs outlines (H5) and both extrinsic groups vs intrinsic (H6). Inductive content analysis of open answers. No correction for multiple tests reported; effect sizes for the Mann-Whitney tests not reported.",
+        "refs": [
+          "p007-b003",
+          "p008-b002",
+          "p008-b003",
+          "p009-b003",
+          "p011-b009",
+          "p017-b002"
+        ]
+      },
+      "claims": [
+        {
+          "id": "clive-three-experiments-design",
+          "type": "descriptive_documentation",
+          "text": "Participants were randomly assigned to one of three groups. Each group answered the same questions in three successive experiments, seeing one condition per experiment: time frame (composite, animated, panel), forecast area and uncertainty expression (outlines + extrinsic, shapes + extrinsic, shapes + intrinsic), and icons (none, weather, weather + confidence).",
+          "quantitative": "417 participants, 369 completed; 3 groups x 3 experiments.",
+          "refs": [
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b002",
+              "kind": "table",
+              "label": "Table 1"
+            },
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-confidence-encodings",
+          "type": "descriptive_documentation",
+          "text": "In Experiment B, two groups saw weather type and confidence written as text labels, on hashed outlines (the MetService design) or on solid shapes, both in random colors. The third group saw solid shapes whose hue showed the weather type and whose saturation showed the confidence level, explained in a legend. Confidence levels stand for a 20%, 40% or 60% likelihood that the event will actually happen.",
+          "quantitative": "Three confidence levels: low 20%, moderate 40%, high 60%.",
+          "refs": [
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b002",
+              "kind": "figure",
+              "label": "Fig. 3"
+            },
+            {
+              "anchor": "p002-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-time-frame-conditions",
+          "type": "descriptive_documentation",
+          "text": "Experiment A compared a composite map with all 4 days (the MetService design), an animated GIF that showed each day for 3 s in a loop and could not be paused, and four panels side by side. The campsite had severe weather on Thursday and Saturday but none on Friday and Sunday.",
+          "quantitative": "Group sizes: composite 139, animated 140, panel 138.",
+          "refs": [
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b002",
+              "kind": "figure",
+              "label": "Fig. 2"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-sample",
+          "type": "descriptive_documentation",
+          "text": "The sample was recruited through MetService channels and special interest groups. Most respondents were aged 20-69, held a university degree, were long-term residents and used forecasts at least weekly. Confidence in reading forecasts and familiarity with the outlook did not differ between groups.",
+          "quantitative": "417 participated, 369 completed. 93% aged 20-69 and 68% with a degree (of 369); 77% resident 20+ years and 88% regular forecast users (of 417). Group balance: chi2(4) = 7.66, p = 0.105 (confidence); chi2(4) = 5.39, p = 0.249 (familiarity).",
+          "refs": [
+            {
+              "anchor": "p007-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p008-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-days-accuracy-null",
+          "type": "empirical_finding",
+          "text": "The proportion of participants who correctly named Thursday and Saturday as the days with severe weather did not differ between the composite group and the groups with separate days.",
+          "quantitative": "Composite 62% (86/139), animated 63% (88/140), panel 69% (43/138, as printed); chi2(2) = 1.72, p = 0.423.",
+          "refs": [
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-composite-overestimates-gap-day",
+          "type": "empirical_finding",
+          "text": "Composite-map viewers more often rated heavy rain as likely on Friday, a day with no forecast, than viewers of separate days. They were also more concerned about driving on Friday. The panel group gave the most correct 'not likely' answers.",
+          "quantitative": "Likelihood: chi2(4) = 52.3, p < 0.01, phi_c = 0.250; composite 12% 'extremely' or 'very' and 35% 'reasonably' likely; panel 90% (124/138) 'not very' or 'not at all'. Concern: chi2(4) = 50.06, p < 0.01; low concern composite 24%, animated 50%, panel 64%.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b002",
+              "kind": "figure",
+              "label": "Fig. 7"
+            }
+          ]
+        },
+        {
+          "id": "clive-change-plans-and-ease-a",
+          "type": "empirical_finding",
+          "text": "Composite and animated groups more often intended to change plans than the panel group. The panel group most often rated the map easy to read; the animated group most often rated it hard.",
+          "quantitative": "Change plans: chi2(4) = 10.269, p = 0.036; high likelihood composite 56%, animated 51%, panel 40%. Ease: chi2(4) = 10.276, p = 0.036; 'extremely' or 'very' easy panel 62%, composite 50%, animated 45%; low ease animated 16%.",
+          "refs": [
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-shapes-raise-confidence",
+          "type": "empirical_finding",
+          "text": "Participants who saw forecast areas as solid shapes gave higher percent confidence that heavy rain would actually occur than those who saw hashed outlines, for both the 'low' and the 'moderate' day. The shapes set pools the shapes + extrinsic and shapes + intrinsic groups.",
+          "quantitative": "Shapes n = 264, outlines n = 133. Friday U = 20 486, p = 0.001; Saturday U = 21 108, p = 0.001. Effect size not reported.",
+          "refs": [
+            {
+              "anchor": "p011-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p011-b011",
+              "kind": "figure",
+              "label": "Fig. 10"
+            }
+          ]
+        },
+        {
+          "id": "clive-text-vs-saturation-estimates",
+          "type": "empirical_finding",
+          "text": "Confidence written as text ('low', 'moderate') gave lower percent confidence estimates than confidence shown by saturation, for both days. The text set pools the outlines + extrinsic and shapes + extrinsic groups; the saturation group also had hue for weather type and a legend. Every group's mean was above the intended 20% and 40%, and the text groups were closer to them.",
+          "quantitative": "Text n = 264, saturation n = 133. Friday U = 21 322, Saturday U = 23 354, both p < 0.01. Table 2, mean / median / mode / SD. 'Low' (20%): outlines + text 30/25/20/19, shapes + text 35/29/20/24, shapes + saturation 40/31/30/24. 'Moderate' (40%): 58/58/50/17, 59/60/50/19, 69/69/100/21. A direct test of shapes + text vs shapes + saturation is not reported.",
+          "refs": [
+            {
+              "anchor": "p011-b010",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p011-b011",
+              "kind": "figure",
+              "label": "Fig. 10"
+            }
+          ]
+        },
+        {
+          "id": "clive-uncertainty-expression-nulls",
+          "type": "empirical_finding",
+          "text": "The difference between estimates for the 'low' and the 'moderate' day did not differ across the three Experiment B groups. Most participants chose Friday, the lowest-confidence day, for a walk, and the choice did not differ by map.",
+          "quantitative": "Spread: Kruskal-Wallis chi2(2) = 0.340, p = 0.843. Walk: 79% (315/397) chose Friday; chi2(4) = 4.89, p = 0.299 (effect size printed as 0.79, likely 0.079).",
+          "refs": [
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b002",
+              "kind": "figure",
+              "label": "Fig. 11"
+            }
+          ]
+        },
+        {
+          "id": "clive-ease-experiment-b",
+          "type": "empirical_finding",
+          "text": "Shapes + extrinsic was most often rated easy to read; shapes + intrinsic had the most low-ease ratings.",
+          "quantitative": "chi2(4) = 9.54, p = 0.049, phi_c = 0.109. 'Extremely' or 'very' easy: shapes + extrinsic 57% (75/132), outlines group 47% (63/133; printed as 'outlines + intrinsic'), shapes + intrinsic 50% (67/133). Low ease: shapes + intrinsic 17% (23).",
+          "refs": [
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-icons-results",
+          "type": "empirical_finding",
+          "text": "Weather icons increased correct counts of the three weather types; weather plus confidence icons did not differ from no icons. Icons did not change the share of correct answers about likelihood varying between days or about which island was more likely to get severe weather. The no-icons group rated the map easiest to read.",
+          "quantitative": "Weather types: no icons 78% (96/124), weather icons 90% (115/128), chi2(1) = 6.37, p = 0.012; weather + confidence icons 82% (103/126), chi2(1) = 0.484, p = 0.487. Likelihood statement: 36%, 37%, 37% correct, chi2(2) = 0.005, p = 0.998. Island: 79%, 74%, 79%, chi2(2) = 0.974, p = 0.615. Ease: chi2(4) = 25.5, p < 0.01.",
+          "refs": [
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b002",
+              "kind": "figure",
+              "label": "Fig. 4"
+            }
+          ]
+        },
+        {
+          "id": "clive-meaning-of-confidence",
+          "type": "empirical_finding",
+          "text": "Open answers showed a wide range of readings of 'confidence': most often occurrence or likelihood, then statistics or chance, forecasts and models, model agreement and accuracy. Some respondents found the term confusing or read it as a subjective guess.",
+          "quantitative": "n = 329 answers. Occurrence 156, likelihood 133, both 83; statistics/probability 61; possibility/chance 37; forecasts/predictions 69; agreement 45; accuracy 41; confusing 35; subjective guess 10 (Table 3).",
+          "refs": [
+            {
+              "anchor": "p012-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b004",
+              "kind": "table",
+              "label": "Table 3"
+            }
+          ]
+        },
+        {
+          "id": "clive-extrinsic-recommendation",
+          "type": "author_interpretation",
+          "text": "The authors conclude that extrinsic expressions of uncertainty, such as text, may support more accurate likelihood interpretations than intrinsic expressions such as color saturation, and that salient solid areas may raise perceived confidence above the intended level. They link this to visual saliency.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p014-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p016-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-panels-recommendation",
+          "type": "author_interpretation",
+          "text": "The authors conclude that showing each day separately, especially in panels, may reduce a perceived underforecasting bias of composite maps, and suggest interactive maps as an alternative.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p014-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p016-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "clive-moderate-read-as-midpoint",
+          "type": "author_interpretation",
+          "text": "Participants tended to give 'moderate' confidence a value of 50% or more, above the intended 40%. The authors suggest 'moderate' may be read as a midpoint and that verbal probability terms should be tested.",
+          "quantitative": "Medians for 'moderate': 58, 60 and 69 (Table 2).",
+          "refs": [
+            {
+              "anchor": "p015-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "table",
+              "label": "Table 2"
+            }
+          ]
+        },
+        {
+          "id": "clive-designs-not-for-practice",
+          "type": "methodological_claim",
+          "text": "The authors state that the tested designs were built to control visual variables between groups and are not proposed as solutions for practice. Findings come from a hypothetical scenario; Experiment A asked about a day with no severe weather, where no action is the desired behavior.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p015-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p016-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The visual design of a severe weather outlook (time window, forecast area, icons and uncertainty expression) affects inferences and intended decisions. The authors recommend panels over composite maps, extrinsic (text) over intrinsic expressions of uncertainty, caution with salient solid areas, icons in moderation, and testing designs with users.",
+          "refs": [
+            "p016-b002",
+            "p014-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The purposive sample of engaged, highly educated, long-term urban residents with high familiarity with the outlook may not transfer to other groups or countries.",
+          "source": "authors",
+          "refs": [
+            "p015-b003"
+          ]
+        },
+        {
+          "text": "Responses come from a hypothetical scenario and may differ from behavior in a real event; Experiment A only asked about a day without severe weather. Color choice was not studied; the control map's colors were kept.",
+          "source": "authors",
+          "refs": [
+            "p016-b002",
+            "p014-b003"
+          ]
+        },
+        {
+          "text": "Scope for comparing encodings: in Experiment B, text and saturation are compared by pooling two text groups (outlines and shapes) against one saturation group, so the area style is not held constant in that test; no direct test of shapes + text vs shapes + saturation is reported, only Table 2 descriptives. The saturation map also replaced the text label for weather type with hue and added a legend, so more than the confidence encoding changed. Each group did Experiments A, B and C in order with different maps, and one forecast scenario per experiment was used. The outcome is a percent estimate compared with the intended 20% and 40%; there is no ground truth for whether rain occurs, and decision tasks did not differ. Response times were not recorded and no correction for 12 hypothesis tests is reported.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p008-b003",
+            "p011-b009",
+            "p012-b003",
+            "p011-b002"
+          ]
+        },
+        {
+          "text": "Printing slips: the panel group's correct share for H1 is given as 69% with n = 43 of 138; the H8 effect size is printed as 0.79; the ease result for Experiment B names an 'outlines + intrinsic' group, which does not exist (the outlines group was extrinsic).",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p009-b003",
+            "p012-b003"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two columns on most pages, and Table 2 is scattered over several blocks; its values were read from the rendered PDF page 11. Fig. 3 (the three Experiment B maps) and Fig. 10 were checked against the PDF. Equals signs appear as '5' and the chi symbol as 'x' in the extracted text.",
+          "source": "source_quality_note",
+          "refs": [
+            "p011-b002",
+            "p011-b003",
+            "p006-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "geospatial uncertainty",
+        "weather decisions",
+        "intrinsic versus extrinsic uncertainty",
+        "separate versus combined display",
+        "visual saliency",
+        "decision making"
+      ]
+    },
+    {
+      "id": "zhang2008animated",
+      "source_type": "design study with prototype; focus group and small usability study (task and questionnaire session), descriptive scores",
+      "research_questions": [
+        {
+          "text": "How can uncertainty and fuzziness in Dutch spatial planning maps be shown with animated cartographic symbols, and how usable are these animated representations for spatial planners?",
+          "refs": [
+            "p001-b007"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "A taxonomy of uncertainty and fuzziness in Dutch spatial planning maps (two sources, five geometric aspects), a table of animated symbols per aspect, a conceptual framework linking graphic and dynamic visualization variables, a prototype for the Noord-Brabant regional plan, and a two-phase usability evaluation.",
+          "refs": [
+            "p003-b002",
+            "p003-b003",
+            "p004-b002",
+            "p004-b009",
+            "p005-b003"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Two-phase evaluation of a prototype. Phase 1: focus group in which six domain experts judged a first design of the symbols. Their suggestions were added to the prototype. Phase 2: task and questionnaire session. A scenario (an expert preparing a regional implementation plan who wants to be warned, for example, of a fuzzy boundary) was followed by tasks that covered the four types of planning object. Each participant saw the animated approaches; the order of presentation is not reported. No condition without uncertainty display was included.",
+        "sample": "Focus group: six domain experts (fields not further specified). Task and questionnaire session: nine participants from ITC, six from urban and regional planning and three from geovisualization. Recruitment, age and experience not reported.",
+        "conditions": "Case study: plan map 1 (main environment structure) of the 2002 Noord-Brabant regional plan. Four example planning objects (Table 2): aquatic recreation (point), landscape ecological zone (line), greenhouse farming (area), noise area and boundaries (discretely defined continuous phenomenon, point source). For each, two or three animated cartographic symbols were designed, drawn from Table 1 (location change, size change, color saturation change or value fade, transparency change, blurring, orientation switch, shape morphing). Moment of display and order were the main dynamic variables. Clicking an object in the map window showed its animation at a larger scale in a second window, with text uncertainty information below (Figure 4). The uncertainty information was extracted from the regional plan text. Which symbols were used for which object is not reported.",
+        "measurements": "Questionnaire of mainly closed questions with options to explain answers. Scores for effectiveness (E), efficiency (EF) and satisfaction (S), maximum 5, averaged per approach (Table 3). Focus-group feedback (qualitative). Task accuracy and time are not reported.",
+        "analysis": "Descriptive averages per numbered approach and planning object type (Table 3), plus qualitative feedback. No statistical test. The number of answers per approach ranges from 6 to 9 and is not explained.",
+        "refs": [
+          "p003-b003",
+          "p004-b009",
+          "p005-b003",
+          "p005-b002"
+        ]
+      },
+      "claims": [
+        {
+          "id": "zhang2008-uncertainty-fuzziness-definitions",
+          "type": "theoretical_argument",
+          "text": "Uncertainty is defined as a lack of knowledge about a planning object, caused by imperfect or incomplete information. Fuzziness is imprecision in classes without sharply defined boundaries, an inherent property of the phenomenon, such as a noise boundary or a coastline.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p003-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-five-geometric-aspects",
+          "type": "theoretical_argument",
+          "text": "Two sources (incompletely defined planning objects and discretely defined continuous phenomena) give five geometric aspects of uncertainty and fuzziness: location, boundary, orientation, size and shape. Orientation applies only to line symbols. The uncertainty concerns where an object is and how far it extends, not the uncertainty of a measured value. The evaluated fuzzy object was point sources of noise.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p003-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "figure",
+              "label": "Figure 1"
+            },
+            {
+              "anchor": "p001-b008",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-animated-symbols-per-aspect",
+          "type": "descriptive_documentation",
+          "text": "Table 1 assigns animated cartographic symbols to each aspect: location change and size change for location; color saturation change or value fade, transparency change and blurring for boundary; orientation switch for orientation; size change for size; shape morphing for shape. Moment of display and order were the dominant dynamic visualization variables.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p003-b003",
+              "kind": "table",
+              "label": "Table 1"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-prototype-and-objects",
+          "type": "descriptive_documentation",
+          "text": "The prototype showed the Noord-Brabant regional plan in a map window. Clicking an uncertain or fuzzy object showed its animation, larger, in a second window, with text uncertainty information below. Four example objects were used: aquatic recreation (point), landscape ecological zone (line), greenhouse farming (area) and noise area and boundaries (continuous phenomenon). For each, two or three animated symbols were designed. The uncertainty information was extracted from the plan text.",
+          "quantitative": "4 planning objects; 2-3 animated symbols each (9 numbered approaches in Table 3).",
+          "refs": [
+            {
+              "anchor": "p004-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b008",
+              "kind": "table",
+              "label": "Table 2"
+            },
+            {
+              "anchor": "p005-b003",
+              "kind": "figure",
+              "label": "Figure 4"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-focus-group",
+          "type": "empirical_finding",
+          "text": "In the focus group, six domain experts judged a first design of the symbols. Most found transparency useful because it does not obscure other planning objects. They could not indicate a preference among alternative visualizations for an object, saying the choice should depend on tasks and user requirements. All agreed that animated representation would make planners better aware of uncertainty and fuzziness.",
+          "quantitative": "n = 6 experts. Counts behind 'most' not reported.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-usability-session-design",
+          "type": "descriptive_documentation",
+          "text": "Nine ITC participants (six from urban and regional planning, three from geovisualization) followed a planning scenario with tasks covering the four planning objects. A questionnaire of mainly closed questions gave scores for effectiveness, efficiency and satisfaction, with a maximum of 5.",
+          "quantitative": "n = 9. Number of tasks and question wording not reported.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-usability-scores",
+          "type": "empirical_finding",
+          "text": "Average usability scores of the nine numbered approaches ranged from 3.03 to 4.00 out of 5. The authors report that differences between approaches for the same planning object were very small and that there was no obvious preference.",
+          "quantitative": "Average score (E, EF, S) from Table 3, read from the PDF: point 1: 3.83 (3.29, 3.57, 3.29; 7 answers); point 2: 3.72 (3.83, 3.83, 3.5; 6); line 1: 3.87 (3.71, 3.86, 4; 7); line 2: 3.14 (3.14, 3.14, 3.14; 7); line 3: 3.03 (3, 2.89, 3.2; 9); area 1: 4.00 (4.13, 4, 3.88; 8); area 2: 3.29 (3.33, 3.33, 3.22; 9); continuous 1: 3.56 (3.67, 3.67, 3.33; 6); continuous 2: 3.22 (3.17, 3.5, 3; 6). No statistical test; how 'Average score' is computed from E, EF and S is not stated (it is not always their mean).",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "table",
+              "label": "Table 3"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-approaches-not-named",
+          "type": "descriptive_documentation",
+          "text": "Table 3 identifies approaches only by number within each planning object type. Neither the table, its caption nor the text says which animated symbol each number stands for, so the scores cannot be tied to specific encodings.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "table",
+              "label": "Table 3"
+            },
+            {
+              "anchor": "p004-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-point-object-confusion",
+          "type": "empirical_finding",
+          "text": "One participant was confused that aquatic recreation, a point symbol on the conventional map, was shown as an area in the animation window. The prototype used area symbols to show the space available for such an object.",
+          "quantitative": "1 of 9 participants.",
+          "refs": [
+            {
+              "anchor": "p005-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-sample-too-small",
+          "type": "methodological_claim",
+          "text": "The authors state that nine participants are not enough to quantify the results and make them statistically valid, and suggest more participants and realistic planning tasks with detailed plan regulations.",
+          "quantitative": "n = 9; the authors cite 3-5 as optimal for usability testing (Nielsen 1993).",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "zhang2008-recommendation",
+          "type": "author_interpretation",
+          "text": "The authors conclude that all tested animated symbols gained moderate or higher than moderate effectiveness, efficiency and satisfaction, and recommend the combination of variables to help planners make better decisions, with some fine-tuning. The abstract states that animated representations make planners better aware of uncertainty and fuzziness than current visualizations; current visualizations were not tested.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p005-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p001-b007",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "Animated cartographic symbols combining graphic and dynamic visualization variables received moderate or better usability ratings for showing uncertainty and fuzziness of planning objects, and are recommended with fine-tuning. Differences between alternative symbols for the same object were small, with no clear preference.",
+          "refs": [
+            "p005-b002",
+            "p005-b003",
+            "p006-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Nine participants are not enough to quantify the results or make them statistically valid; realistic planning tasks with detailed plan regulations might give more realistic assessments. Showing point objects as areas confused a participant and should be avoided.",
+          "source": "authors",
+          "refs": [
+            "p005-b003",
+            "p005-b002"
+          ]
+        },
+        {
+          "text": "The uncertainty is geometric (location, boundary, size, shape of planning objects) and was taken from the plan text, not a numeric uncertainty of a data value. Results are self-reported ratings only; no task accuracy or time, no statistical test, no baseline without uncertainty display and no comparison with current visualizations, although the abstract claims an advantage over them. Approaches are numbered, not named, so ratings cannot be linked to specific animated symbols. The number of answers per approach (6-9) varies without explanation, and the 'Average score' column is not always the mean of E, EF and S. Peer review of the ISPRS Archives paper is not stated.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p003-b003",
+            "p004-b009",
+            "p005-b003",
+            "p001-b007"
+          ]
+        },
+        {
+          "text": "The raw extraction interleaves the two columns, scrambles Tables 1-3 (Table 3 loses its approach numbers and mixes rows) and omits the content of Figures 1-4. Tables 1-3 and Figures 1-4 were read from the rendered PDF pages 3-5; Table 3 values in this record come from the PDF.",
+          "source": "source_quality_note",
+          "refs": [
+            "p003-b003",
+            "p004-b004",
+            "p005-b003"
+          ]
+        }
+      ],
+      "topics": [
+        "animated uncertainty",
+        "geospatial uncertainty",
+        "positional uncertainty",
+        "preference",
+        "expertise"
+      ]
     }
   ]
 }

@@ -229,8 +229,8 @@ probability judgments, decision-making tasks, and subjective assessments. For 2D
 collected 412 publications from the reference lists of three reviews @hullman2019pursuit
 @kinkeldey2014assess @tennant2025human, from papers citing Hullman et al.
 @hullman2019pursuit, and from web searches (#sref("fig:lit-flow")). After screening titles
-and abstracts, we read 67 in full and applied the criteria in #sref("tab:lit-criteria").
-#sref("fig:lit-tasks") summarizes the 23 studies from the 21 eligible publications. Following
+and abstracts, we read 71 in full and applied the criteria in #sref("tab:lit-criteria").
+#sref("fig:lit-tasks") summarizes the 24 studies from the 22 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
 #sref("fig:lit-preferences") shows how participants rated the visualizations.
@@ -321,7 +321,7 @@ uncertainty, and ask which designs they prefer.
       @kubicek2011thematic],
     table.cell(fill: luma(225))[@nadavgreenberg2008uncertainty @viard2011adjacent
       @senaratne2012usability @ristovski2019uncertainty @courteille2025best \ *Our study*],
-    [2D discrete], [@correll2018task @srabanti2022comparative],
+    [2D discrete], [@correll2018task @srabanti2022comparative @clive2023visual],
     [@evans1997dynamic @maceachren1998reliability
       @blenkinsop200alternative @leitner2000guidelines @edwards2001visualizing
       @maceachren2012semiotics
@@ -333,8 +333,8 @@ uncertainty, and ask which designs they prefer.
   )
   },
   kind: table,
-  caption: [Data and participants in 29 publications across data types, including
-    all 21 publications in #sref("fig:lit-tasks"). A publication can appear in
+  caption: [Data and participants in 30 publications across data types, including
+    all 22 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>
@@ -674,7 +674,8 @@ within-participant design.
 
 All visualization types were implemented in Julia using Makie @danisch2021makie. We used
 this implementation to render the static plots and the HOP animations presented as stimuli
-in the online survey.
+in the online survey. #sref("tab:hop-implementations") of the supplementary material
+compares our HOP animation with earlier ones.
 
 Each stimulus had its own color scale, fitted to its data. This showed each pattern at full
 contrast. The voltage scale was symmetric around zero. A diverging color map shows the sign
@@ -684,9 +685,11 @@ follows the advice for diverging data @wilke2019fundamentals and is the default 
 topoplot @delorme2004eeglab. The limits of our voltage scale were ± the larger absolute
 value of the 1st and 99th percentiles of the electrode voltages. Percentiles instead of the
 maximum kept a single extreme electrode from compressing the scale. The SE scale ran from
-the smallest to the largest SE of the stimulus, again for full contrast. In Task 1, the
-target and the two alternatives therefore had different scales. The task asked only about
-the shape of the pattern, so the scales did not need to match.
+the smallest to the largest SE of the stimulus, again for full contrast.
+#sref("tab:se-reference") of the supplementary material checks this SE against ERP CORE's
+single trials. In Task 1, the target and the two alternatives therefore had different
+scales. The task asked only about the shape of the pattern, so the scales did not need to
+match.
 
 == Tasks
 
@@ -1131,15 +1134,17 @@ change a decision.
 Ratings and comments differed much more than performance. Designs that keep the familiar
 voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
 colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
-comparison and less appealing. Earlier studies also found that people do not always prefer
-what works best. Gradient plots were best for judging probabilities but liked least
-@gschwandtner2016visual. The forecast display rated highest in a survey performed worst in a
-farming game @greis2015investigating. Since accuracy hardly differed in our study, these
-preferences likely reflect familiarity, reading effort and legend complexity. Sterzik et al.
-expected such a bias toward familiar visualizations in domain experts and therefore ran
-their perceptual studies with lay participants @sterzik2025. The preferences still matter: a
-display that researchers find hard to read is unlikely to be used. HOP divided participants,
-and its value depends on the medium.
+comparison and less appealing. The preferred designs are juxtaposed and the less liked ones
+superimposed; earlier studies that compared the two layouts also found higher ratings for
+juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people do not
+always prefer what works best. Gradient plots were best for judging probabilities but liked
+least @gschwandtner2016visual. The forecast display rated highest in a survey performed
+worst in a farming game @greis2015investigating. Since accuracy hardly differed in our
+study, these preferences likely reflect familiarity, reading effort and legend complexity.
+Sterzik et al. expected such a bias toward familiar visualizations in domain experts and
+therefore ran their perceptual studies with lay participants @sterzik2025. The preferences
+still matter: a display that researchers find hard to read is unlikely to be used. HOP
+divided participants, and its value depends on the medium.
 
 == Reading the Edge of a Topoplot
 

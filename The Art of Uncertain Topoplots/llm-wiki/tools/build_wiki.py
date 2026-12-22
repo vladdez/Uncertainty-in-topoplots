@@ -42,7 +42,7 @@ CANDIDATES = SOURCE / "candidates"
 # screening log, not curated in the wiki, so the builder skips them (18 Dec 2026).
 SKIPPED_CANDIDATES = CANDIDATES / "2d-review"
 # Exceptions: open screening cases read through the wiki (21 Dec 2026).
-WIKI_2D_REVIEW_IDS = {"geshvadi2025optimizing", "clive2023visual", "zhang2008animated"}
+WIKI_2D_REVIEW_IDS = {"geshvadi2025optimizing", "zhang2008animated"}
 # A layout-search paper read only to screen it, not curated in the wiki (21 Dec 2026).
 SKIPPED_IDS = {"penaaraya2020comparison"}
 HANDBOOKS = WIKI / "handbooks"

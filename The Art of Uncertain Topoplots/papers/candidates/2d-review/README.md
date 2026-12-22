@@ -1,7 +1,7 @@
 # 2D uncertainty review: candidate PDFs
 
 Full texts for new candidates in `data/literature_2d_candidates.csv`. The included papers that the paper or supplement cites (Gebauer, Islam, Leitner, Ristovski,
-Srabanti and Courteille) moved to `papers/` on 21 December 2026; Preston fails R2. When a paper is cited in `journal.typ`, move its PDF to `papers/` under its `refs.bib`
+Srabanti and Courteille) moved to `papers/` on 21 December 2026, Clive on 22 December; Preston fails R2. When a paper is cited in `journal.typ`, move its PDF to `papers/` under its `refs.bib`
 key and record its source in `papers/README.md`.
 
 Papers excluded in the screening are in `excluded/` (21 December 2026); the folder holds only full texts that were downloaded. Included papers, further reports of included studies and papers not yet assessed stay here.
@@ -28,10 +28,9 @@ Papers excluded in the screening are in `excluded/` (21 December 2026); the fold
 | [vullings2013dealing](excluded/vullings2013dealing.pdf) | Publisher (Springer, open access), 21 pages | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1007/s12061-012-9076-1> |
 | [gulacsik2022communicating](excluded/gulacsik2022communicating.pdf) | Publisher (AMS), 16 pages | Downloaded 18 December 2026 in the browser · [NOAA repository](https://repository.library.noaa.gov/view/noaa/51141) · [Published article](https://doi.org/10.1175/wcas-d-21-0186.1) |
 | [siddiqui2024effect](excluded/siddiqui2024effect.pdf) | Publisher (IEEE CG&A, 2025), 17 pages including the TU/e repository cover | Downloaded 18 December 2026 in the browser · [TU/e repository](https://research.tue.nl/en/publications/0bf7238f-5f78-4d03-8a21-6437cb8660e3) · [Published article](https://doi.org/10.1109/mcg.2024.3462926) |
-| [geshvadi2025optimizing](geshvadi2025optimizing.pdf) | Publisher (Springer, © CARS 2025), 9 pages. Replaced the PMC author manuscript the same day | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1007/s11548-025-03407-z> |
+| [geshvadi2025optimizing](excluded/geshvadi2025optimizing.pdf) | Publisher (Springer, © CARS 2025), 9 pages. Replaced the PMC author manuscript the same day | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1007/s11548-025-03407-z> |
 | [klockow2020cartographic](excluded/klockow2020cartographic.pdf) | Publisher (Annals of the AAG 110(1), pp. 314–333), 22 pages including the JSTOR cover. The article has a published [correction](https://doi.org/10.1080/24694452.2019.1642026); check it during screening | Downloaded 18 December 2026 from JSTOR · <https://doi.org/10.1080/24694452.2019.1602467> |
 | [silva2020comparative](silva2020comparative.pdf) | Publisher (SBC, SIBGRAPI 2020 extended proceedings), 7 pages | Downloaded 18 December 2026 in the browser · <https://doi.org/10.5753/sibgrapi.est.2020.12989> |
-| [clive2023visual](clive2023visual.pdf) | Publisher (AMS, open access), 19 pages | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1175/wcas-d-23-0010.1> |
 | [calvo2022users](excluded/calvo2022users.pdf) | Publisher (AMS), 16 pages | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1175/bams-d-20-0166.1> |
 | [davis2020visually](excluded/davis2020visually.pdf) | Publisher (AMS, open access), 20 pages | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1175/wcas-d-19-0152.1> |
 | [matzen2024transparent](excluded/matzen2024transparent.pdf) | Publisher (Wiley, Computer Graphics Forum, EuroVis 2024), 12 pages | Downloaded 18 December 2026 through the library · <https://doi.org/10.1111/cgf.15094> |
@@ -50,4 +49,4 @@ Papers excluded in the screening are in `excluded/` (21 December 2026); the fold
 | [deitrick2013uncertain](excluded/deitrick2013uncertain.pdf) | Publisher (Springer, Lecture Notes in Geoinformation and Cartography, pp. 117–134), 18 pages. Second version of Deitrick 2012, no user study | Received from you 18 December 2026 · <https://doi.org/10.1007/978-3-642-29770-0_10> |
 | [wittenbrink1996glyphs](excluded/wittenbrink1996glyphs.pdf) | Publisher (IEEE TVCG 2(3), 266–278), 13 pages | Received from you 18 December 2026 · <https://doi.org/10.1109/2945.537309> |
 | [deitrick2007uncertainty](excluded/deitrick2007uncertainty.doc) | Word file of the conference paper, ICC 2007 Moscow (XXIII International Cartographic Conference; abstract listed in an oral session). Peer review of full papers not confirmed | Received from you 18 December 2026 |
-| [zhang2008animated](zhang2008animated.pdf) | ISPRS Archives XXXVII-B2 (Beijing 2008), pp. 1043–1048, 6 pages. The candidate “Zhang 2008”; not yet assessed | Downloaded 21 December 2026 · <https://www.isprs.org/proceedings/XXXVII/congress/2_pdf/11_ThS-6/03.pdf> |
+| [zhang2008animated](excluded/zhang2008animated.pdf) | ISPRS Archives XXXVII-B2 (Beijing 2008), pp. 1043–1048, 6 pages. The candidate “Zhang 2008”; excluded 22 December 2026 | Downloaded 21 December 2026 · <https://www.isprs.org/proceedings/XXXVII/congress/2_pdf/11_ThS-6/03.pdf> |

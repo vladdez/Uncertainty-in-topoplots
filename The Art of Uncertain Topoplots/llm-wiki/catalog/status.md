@@ -9,6 +9,8 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/ai-tools/anthropic2026opus55.pdf` | **current** | `4af144fbfcb0b8e5e9a130f2663287283bf4b79e9f79f6a1ceeff147bdad38aa` |
 | `The Art of Uncertain Topoplots/papers/ai-tools/gwdgVoiceAI.pdf` | **current** | `d910318d0a8c0157098bd61a0b6336b97f5a5e0a28722a46ba0e2eb34ed363bc` |
 | `The Art of Uncertain Topoplots/papers/ai-tools/openai2026gpt56sol.pdf` | **current** | `10c31a531ae32c6bab116164d531cf94b9d7d3a49fd0660202ef7fad615a1825` |
+| `The Art of Uncertain Topoplots/papers/candidates/2d-review/excluded/geshvadi2025optimizing.pdf` | **current** | `567e6e96f82485ea23d008f56d1eef966d560bb3707817f37aa99d7e914b958f` |
+| `The Art of Uncertain Topoplots/papers/candidates/2d-review/excluded/zhang2008animated.pdf` | **current** | `3e3657f02ea144bb29a7e50f340c5528c969099be167c6f2697a8fa3a66b1335` |
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/haghshenas2007weaving.pdf` | **current** | `ea439b56a11cce39f6465283aae131b4b51119a698863ada8e8a0ec36d02cf68` |
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/kraus2020assessing.pdf` | **current** | `9af15d97577b69f199d69d746c7633273947ef48dbe5096e20e4d923b4b4663a` |
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/lundstrom2007uncertainty.pdf` | **current** | `afaf8eea4f7c4a24f67b168c55d84bb9bf4dd3759ff09a0c30bea189b0501772` |
@@ -37,6 +39,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/statistics-software/rcoreteam2026r.pdf` | **current** | `380dd24ddc01f04768c09cada98e4e095a1fd73baaa4c820d5148b5537ac6c60` |
 | `The Art of Uncertain Topoplots/papers/studies/aerts2003testing.pdf` | **current** | `915f8e8f6ebb9b8126c50e870ec5e4a151602921ef9a2f83cda9c7d39698f73d` |
 | `The Art of Uncertain Topoplots/papers/studies/blenkinsop200alternative.pdf` | **current** | `7913372d8195e33e6a37bcbde160513993ebc979b5545bc3688dfbb451dec5ab` |
+| `The Art of Uncertain Topoplots/papers/studies/clive2023visual.pdf` | **current** | `2c0751589566bbf40c99e879b06740a38f9d5776ce039a43922386dd5adf2296` |
 | `The Art of Uncertain Topoplots/papers/studies/correll2014error.pdf` | **current** | `4496ad9c1342aeae07cb4ef4f28265c27cc680a3557fb5f5cd1f4ab6af76bf44` |
 | `The Art of Uncertain Topoplots/papers/studies/correll2018task.pdf` | **current** | `cceb70d9b044e489d263d5c8d23f585050e90a8cb86325b9883c5147b3689817` |
 | `The Art of Uncertain Topoplots/papers/studies/courteille2025best.pdf` | **current** | `c4128695eb3b19550ff27c5ac15e7ea9ecc11293fe7320caa41b9bfc7e7fb19a` |
@@ -77,7 +80,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/hullman2020why.pdf` | **current** | `4e44678c5a0c5c8b9f46186e170c5b7193e5bfd76faba40e8efccfcc6a9505a2` |
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/jain2026communicating.pdf` | **current** | `d991530438e7c2f570d563239f8e0f51be160cea114c1c12c0a64b8b97b5efc0` |
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/kay2024ggdist.pdf` | **current** | `9120101bd416a4f7a6ece08bec8eb94e914e83c6e2c0e5b36932e3c6e1ae8ae2` |
-| `The Art of Uncertain Topoplots/papers/uncertainty-methods/kinkeldey2014assess.pdf` | **review_required** | `5a1b882e25334a966ebc22bb19bbd2efadbfef773aefe944fa8f2383dd565ddd` |
+| `The Art of Uncertain Topoplots/papers/uncertainty-methods/kinkeldey2014assess.pdf` | **current** | `5a1b882e25334a966ebc22bb19bbd2efadbfef773aefe944fa8f2383dd565ddd` |
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/koo2018geovisualizing.pdf` | **current** | `b1199064405d3a331b60219053659033033977ab1e0267737828de90a40d78c4` |
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/maceachren1992visualizing.pdf` | **current** | `b937baf4fdae639d45ca6d848d49c3cd61d2d90a52dda7645285a53d5c3d95b7` |
 | `The Art of Uncertain Topoplots/papers/uncertainty-methods/meyer1975census.pdf` | **current** | `9f93f1340741b6f392deb992e9276f60b590bdf147fb8214b15e73db46977b63` |
