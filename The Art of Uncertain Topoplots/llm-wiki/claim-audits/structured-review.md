@@ -52,15 +52,15 @@ Code every study, then organize by design question.
 
 | Axis                | Values                                                                  | Our designs                                               |
 |---------------------|-------------------------------------------------------------------------|-----------------------------------------------------------|
-| A1 Composition      | juxtaposed · superimposed · temporal                                    | adjacent, interval triad · bivariate, markers · animation |
+| A1 Composition      | juxtaposed · superimposed · animated                                    | adjacent, interval triad · bivariate, markers · animation |
 | A2 Uncertainty form | summary · distribution · samples · visual variable                      | interval triad · — · animation · markers, bivariate       |
-| A3 Data             | 1D/charts · 2D spatial                                                  | 2D fields                                                 |
+| A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             |
 | A4 Task             | read · find extreme · judge probability · decide · combine · preference | Task 1 ≈ compare; Task 2 ≈ combine; ratings               |
-| A5 Participants     | crowd · students · experts                                              | EEG experts                                               |
-| A6 Measures         | performance · preference · both                                         | both                                                      |
+| A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          |
+| A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews |
 
 Design questions: juxtaposed vs superimposed · summary vs samples · static vs animated ·
-preference vs performance · lay vs expert participants.
+preference vs performance · lay vs domain-trained participants.
 
 A1 framework: Gleicher et al. 2011 (PDF in papers/), Javed & Elmqvist 2012.
 
