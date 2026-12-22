@@ -2,6 +2,13 @@
 
 17 December 2026
 
+**Scope (22 December 2026):** this audit covers only the seven papers with continuous 2D data
+coded on 17 December, under the figure numbers and data files of that day (the figures are now
+S2–S4 and read `literature_2d_screening.csv` and `literature_2d_outcomes.csv`). It is not extended
+to the papers added later (Islam, Leitner, Clive and the others) and is kept as history. For all
+24 studies, the evidence is in the `source` column of both files (pages) and in
+[table-1-setting.md](table-1-setting.md) (data form and participants, with quotes).
+
 **Status:** coding of the seven papers added to `fig:lit-tasks` (Figure S1) and `fig:lit-visualizations` (Figure S2) on 17 December 2026. Not committed, for review. The other 11 papers come from the former Tables S2 and S3: [tables-s2-s3-archive.md](tables-s2-s3-archive.md).
 **Data:** [`literature_studies.csv`](../../../data/literature_studies.csv) (tasks, N) and [`literature_visualizations.csv`](../../../data/literature_visualizations.csv) (visualizations, best = 1). Script: [`literature_split_figures.R`](../../../scripts/literature_split_figures.R).
 
