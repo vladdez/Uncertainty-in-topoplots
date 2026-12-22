@@ -52,8 +52,8 @@ Code every study, then organize by design question.
 
 | Axis                | Values                                                                  | Our designs                                               | Status (22 Dec 2026) |
 |---------------------|-------------------------------------------------------------------------|-----------------------------------------------------------|----------------------|
-| A1 Composition      | juxtaposed · superimposed · animated                                    | adjacent, interval triad · bivariate, markers · animation | Partly: no per-study code; follows from the encodings in Figures S3–S4 (adjacent maps = juxtaposed; Animation group and HOPs = animated; rest superimposed). Coded explicitly only in the layout review (`literature_layout.csv`, Figures S7–S8) |
-| A2 Encoding         | Maps · Color · Symbols · Blur and texture · Animation · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Animation group also carry A1 |
+| A1 Composition      | juxtaposed · superimposed · dynamic · text (none for the baseline)      | adjacent, interval triad · bivariate, markers · HOP animation · — | Done: by display, see [A1 by display](#a1-by-display) |
+| A2 Encoding         | Maps · Color · Symbols · Blur and texture · Dynamic · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Dynamic group also carry A1 |
 | A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 22 publications (1D and 3D only outside the review, R3) |
 | A4 Task             | read · find extreme · judge probability · decide · combine · preference | Task 1 ≈ compare; Task 2 ≈ combine; ratings               | Not done: only free-text `question` in `literature_2d_outcomes.csv`; overlaps A6 (probability, decision) |
 | A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 22 publications |
@@ -62,10 +62,60 @@ Code every study, then organize by design question.
 Status refers to the 24 included studies (22 publications) of the 2D review. Data origin (plan, "Later")
 is coded only in the archive.
 
-Design questions: juxtaposed vs superimposed · Intervals vs Samples · static vs animated ·
+Design questions: juxtaposed vs superimposed · Intervals vs Samples · static vs dynamic ·
 preference vs performance · lay vs domain-trained participants.
 
 A1 framework: Gleicher et al. 2011 (PDF in papers/), Javed & Elmqvist 2012.
+
+### A1 by display
+
+How each display in Figures S3–S4 combines value and uncertainty. A study gets the A1 codes of the
+displays it compares (`compared` in `literature_2d_outcomes.csv`). Values after Kinkeldey et al.
+2014 (p. 3) and 2017 (p. 3): coincident (superimposed) or adjacent (juxtaposed) views, static or
+dynamic ("animation and/or user interaction"); text is a fourth value. Decided 22 Dec 2026.
+
+| Group            | Display                         | A1           | Studies | Basis |
+|------------------|---------------------------------|--------------|---------|-------|
+| Maps             | Adjacent maps                   | juxtaposed   | MacEachren 1998, Edwards, Aerts, Nadav-Greenberg, Kubíček, Viard, Senaratne, Retchless, Correll, Ristovski, Schneider, Courteille | |
+| Maps             | Bivariate map (discrete)        | superimposed | Evans, MacEachren 1998, Retchless, Correll | |
+| Maps             | Bivariate map (continuous)      | superimposed | Kubíček, Retchless, Correll | |
+| Maps             | Value-suppressing palette       | superimposed | Correll, Islam | |
+| Color            | Lightness                       | superimposed | Leitner, Scholz | |
+| Color            | Saturation                      | superimposed | Leitner, Clive | |
+| Color            | Symbol color                    | superimposed | Sanyal, Courteille | |
+| Color            | Surface color                   | superimposed | Sanyal, Gebauer | |
+| Symbols          | Symbol size                     | superimposed | Sanyal, Retchless | |
+| Symbols          | Symbol shape                    | superimposed | Scholz | |
+| Symbols          | Circle fill                     | superimposed | Edwards | |
+| Symbols          | Circle outline                  | superimposed | Edwards | |
+| Symbols          | Circular glyph                  | superimposed | Gebauer, Ristovski | |
+| Blur and texture | Fuzziness                       | superimposed | Scholz | |
+| Blur and texture | Transparency                    | superimposed | Scholz, Schneider | |
+| Blur and texture | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
+| Blur and texture | Contours                        | superimposed | Senaratne | |
+| Blur and texture | Chromatic aberration            | superimposed | Islam | |
+| Dynamic          | Flickering overlay              | dynamic      | Evans | |
+| Dynamic          | Alternating maps                | dynamic      | Aerts | |
+| Dynamic          | Animated surface                | dynamic      | Gebauer | |
+| Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |
+| Samples          | HOP                             | dynamic      | Blenkinsop, Srabanti, Zhao | |
+| Samples          | HOP + greyscale                 | dynamic      | Blenkinsop | |
+| Samples          | HOP + histogram                 | dynamic      | Blenkinsop | |
+| Samples          | HOP + spectral signatures       | dynamic      | Blenkinsop | |
+| Samples          | Static ensemble                 | juxtaposed   | Zhao | 2 × 5 small multiples ([summary](../summaries/zhao2026evaluating.md)) |
+| Samples          | Dot map                         | superimposed | Srabanti | |
+| Intervals        | Upper-bound map                 | juxtaposed   | Nadav-Greenberg | All bounds juxtaposed (decision); shown beside the median chart in every condition ([p. 6](../raw/nadavgreenberg2008uncertainty.md#page-006)) |
+| Intervals        | Lower and upper bounds          | juxtaposed   | Schneider | All bounds juxtaposed (decision); "adjacent displays showing the lowest and highest likelihoods" (Tennant & Randall 2025, [p. 6](../raw/tennant2025human.md#page-006)) |
+| Intervals        | Error bars                      | superimposed | Sanyal | |
+| Distributions    | Box plot                        | juxtaposed   | Nadav-Greenberg | "a box plot graph for each forecast location", beside the median chart ([pp. 6](../raw/nadavgreenberg2008uncertainty.md#page-006) and [8](../raw/nadavgreenberg2008uncertainty.md#page-008), Figure 4) |
+| Distributions    | Distribution plot               | superimposed | Ristovski | One plot per voxel in place of the image (Fig. 1, p. 2; panning "the image with the plots", [p. 10](../raw/ristovski2019uncertainty.md#page-010)) |
+| Text             | Legend statement                | text         | Edwards | "a verbal description of how data certainty varied across the mapped region" in the legend ([p. 8](../raw/edwards2001visualizing.md#page-008)) |
+| Text             | Text label                      | text         | Clive | On the map: "Heavy Rain / Confidence Low" with an arrow to each forecast area ("a text label defining the confidence level", [p. 8](../raw/clive2023visual.md#page-008); Fig. 3a–b, p. 6) |
+| Baseline         | No uncertainty shown            | none         | Leitner, Viard, Retchless, Ristovski, Schneider | |
+
+Our designs: adjacent maps and interval triad juxtaposed; bivariate map and markers superimposed;
+HOP dynamic. The group "Dynamic" in Figures S3–S4 was "Animation" until 22 Dec 2026; the interactive
+probability map moved there from "Maps".
 
 ### Source pool
 
