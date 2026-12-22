@@ -1,67 +1,67 @@
-key,study,type,question,compared,leaders,significant,test,source
-evans1997dynamic,S1,PT,Land cover and reliability,bivariate;flicker,,,no leader,Fig. 12 no clear advantage
-evans1997dynamic,S1,SR,Helpfulness,bivariate;flicker,,,no leader,Fig. 5 and text reverse the two nearly identical means
-maceachren1998reliability,S1,PT,Read area values or reliability,juxtaposed;texture;bivariate,,,no leader,p. 11
-maceachren1998reliability,S1,PT,Compare regional reliability,juxtaposed;texture;bivariate,juxtaposed,juxtaposed,p = .011 as printed (p. 11),p. 11
-maceachren1998reliability,S1,SR,Readability,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
-maceachren1998reliability,S1,SR,Pleasantness,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
-blenkinsop200alternative,S1,PT,Identify the more certain pixel,hops;linkedgrey;hist;signature,hist,,96% vs 75%; not tested (p. 8),Fig. 11 experienced participants; descriptive
-blenkinsop200alternative,S2,PT,Identify the more certain pixel,hops;linkedgrey;hist;signature,linkedgrey;hist,,tie at 74.2%; not tested (p. 8); only signatures vs animation alone tested; p = .70 (p. 10),p. 8 and Fig. 11 novice participants; descriptive
-edwards2001visualizing,S1,PT,Recall thematic values,legend;juxtaposed;fill;outline,,,no leader,p. 14
-edwards2001visualizing,S1,PT,Recall certainty,legend;juxtaposed;fill;outline,outline,outline,better than the legend statement only (p. 14); other differences not significant (p. 15),Table 5 focus highest numerically; only legend statement clearly worse
-aerts2003testing,S1,SR,Preference,juxtaposed;toggle,juxtaposed,,72% chose static; not tested (p. 10),p. 10 Q7 overall 72% static; descriptive
-nadavgreenberg2008uncertainty,S1,PT,Read the median,juxtaposed;upper;box_plot,box_plot,box_plot,better than both others; p < .02 and p < .04 (p. 10),pp. 10-11
-nadavgreenberg2008uncertainty,S1,PT,Estimate the range,juxtaposed;upper;box_plot,juxtaposed,juxtaposed,better than the upper bound; p < .05; box plot p = .07 (p. 11),pp. 10-11 highest median correlation
-nadavgreenberg2008uncertainty,S1,DM,Post an advisory,juxtaposed;upper;box_plot,,,no leader,p. 12 Table 1
-nadavgreenberg2008uncertainty,S1,SR,Ease of use,juxtaposed;upper;box_plot,box_plot,box_plot,better than the margin-of-error map only; p < .02 (p. 12),p. 12 Table 2 experimental chart
-nadavgreenberg2008uncertainty,S1,SR,Clarity,juxtaposed;upper;box_plot,juxtaposed,,no significant difference mentioned (p. 12),p. 12 Table 2 experimental chart understandability; descriptive
-nadavgreenberg2008uncertainty,S2,PT,Read the median,juxtaposed;upper;box_plot,box_plot,box_plot,better than the upper bound only; p < .05 (p. 15),pp. 15-17
-nadavgreenberg2008uncertainty,S2,PT,Estimate the range,juxtaposed;upper;box_plot,juxtaposed,juxtaposed,better than the box plot only; p < .05 (p. 15),pp. 15-17
-nadavgreenberg2008uncertainty,S2,DM,Post an advisory,juxtaposed;upper;box_plot,,,no leader,p. 16 Table 3
-nadavgreenberg2008uncertainty,S2,SR,Ease of use,juxtaposed;upper;box_plot,box_plot,,approached significance; p < .06 and p < .09 (p. 16),p. 17 Table 4 experimental chart; descriptive
-nadavgreenberg2008uncertainty,S2,SR,Clarity,juxtaposed;upper;box_plot,box_plot,,no significant difference mentioned (p. 16),p. 17 Table 4 experimental chart understandability; descriptive
-sanyal2009user,S1,PT,Find minimum uncertainty,symbol_size;symbol_color;surface_color;error_bars,surface_color,surface_color,better than all others; p <= .0083 (Table 1),Table 1 2D only
-sanyal2009user,S1,PT,Find maximum uncertainty,symbol_size;symbol_color;surface_color;error_bars,surface_color;symbol_color,surface_color;symbol_color,surface color better than size and error bars; symbol color better than error bars (Table 1),Table 1 2D only
-sanyal2009user,S1,PT,Count uncertainty features,symbol_size;symbol_color;surface_color;error_bars,surface_color,surface_color,better than all others; p <= .0083 (Table 1),Table 1 2D only
-sanyal2009user,S1,PT,Count data features,symbol_size;symbol_color;surface_color;error_bars,symbol_size,symbol_size,better than all others; p <= .0083 (Table 1),Table 1 2D only
-kubicek2011thematic,S1,PT,Find value and uncertainty,juxtaposed;bivariate_continuous,juxtaposed,,accuracy not tested (p. 8),Fig. 8 accuracy 64% versus 56%; descriptive
-viard2011adjacent,S1,PT,Find highest pressure,juxtaposed;texture;none,,,no leader,Table 3 authors report near-ceiling performance
-viard2011adjacent,S1,DM,Compare two wells,juxtaposed;texture;none,,,no leader,Table 4 no preferred ordering of the three designs
-viard2011adjacent,S1,DM,Rank five wells,juxtaposed;texture;none,texture;none,texture;none,both better than separate maps; p = .0043 and p = .0002 (Table 6),Tables 5-6 both better than separate maps
-senaratne2012usability,S1,DM,Answer PM10 decision questions,juxtaposed;contours,juxtaposed,,no test,Fig. 7 descriptive
-senaratne2012usability,S1,SR,Would use,juxtaposed;contours,contours,,no test,Fig. 8 five domain groups; descriptive multiple selection
-scholz2014uncertainty,S1,SR,Preference,fuzziness;lightness;transparency;symbol_shape,fuzziness,,agreement on the whole ranking significant; p <= .005; pairs not tested (p. 7),p. 7 Table 1 valid rankings
-retchless2016guide,S1,PT,Rank temperature change,juxtaposed;texture;symbol_size;bivariate;bivariate_continuous;none,,,no leader,pp. 12-13 most styles similar
-retchless2016guide,S1,PT,Rank certainty,juxtaposed;texture;symbol_size;bivariate;bivariate_continuous;none,juxtaposed,juxtaposed,better than all five color styles; p < .01; patterns not different (p. 14),pp. 13-14 lowest error; patterns not clearly worse
-retchless2016guide,S1,SR,Preference,texture;symbol_size;bivariate;bivariate_continuous,texture,,32% chose Spots; not tested (p. 14),Fig. 16 Spots; eight combined maps only
-correll2018task,S1,PT,Find a target cell,juxtaposed;bivariate;bivariate_continuous;vsup,vsup;bivariate,vsup;bivariate,tested as groups: superimposed over juxtaposed p = .01; discrete over continuous p < .01 (pp. 5-6),Fig. 7 discrete combined palettes; grouped variants
-gebauer2019uni,S1,PT,Find the largest mean,surface_color;glyph,,,no difference; p = .76 (p. 3),p. 3
-gebauer2019uni,S1,PT,Find the largest standard deviation,surface_color;glyph,surface_color,surface_color,lower error; p = .019 (p. 3),p. 3
-gebauer2019uni,S1,PT,Read the mean,surface_color;glyph,,,no difference; p = .40 (p. 3),p. 3
-gebauer2019uni,S1,PT,Read the standard deviation,surface_color;glyph,surface_color,surface_color,lower error; p = .000005 (p. 3),p. 3
-gebauer2019uni,S1,PT,Compare means,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
-gebauer2019uni,S1,PT,Compare standard deviations,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
-gebauer2019uni,S1,PT,Six tasks with several modes,surface_animated;glyph,,,no difference; p = .19 to .95 (p. 4),p. 4 pie and ring glyphs grouped
-schneider2022effective,S1,PT,Read the rate,juxtaposed;bound_maps;transparency;none,,,no leader,p. 11 no clear difference
-schneider2022effective,S1,PT,Read uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
-schneider2022effective,S1,PT,Locate given rate and uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
-schneider2022effective,S1,PJ,Compare forecasts at equal rates,juxtaposed;bound_maps;transparency;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
-srabanti2022comparative,S1,PJ,Estimate a probability,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
-srabanti2022comparative,S1,PJ,Find the most or least probable region,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
-srabanti2022comparative,S1,PJ,Compare two regions,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 13),p. 13
-srabanti2022comparative,S1,PT,Estimate the mean,dot_map;hops;probability_map,hops,hops,lower error than both others; p <= .01 (pp. 13 and 16),pp. 13 and 16
-islam2024visualizing,S1,PT,Find a target cell,chromatic;vsup,chromatic,,5.94 vs 5.42 of 8; t = 3.61 but the authors' left-tailed test (H0: CA >= VSUP) was not rejected; no p-value; four-component ANOVA p = .0113 without post hoc (pp. 10-11),pp. 10-11 grid and circle chart combined
-islam2024visualizing,S1,SR,Usability (SUS),chromatic;vsup,,,60.1 vs 61.1; H = 0.146; not significant (p. 13),p. 13
-islam2024visualizing,S1,SR,Workload (NASA-TLX),chromatic;vsup,,,"six subscales; Kruskal-Wallis, none significant (all p > .05; performance p = .057); Table II labels one row ""Within groups"" (physical demand expected) with the same values as effort (p. 14)",p. 14 Table II
-courteille2025best,S1,SR,Better for a planning decision,juxtaposed;symbol_color,juxtaposed,juxtaposed,Elo scores from paired choices; ANOVA and Tukey; separate map preferred (p. 7),p. 7 Fig. 7
-zhao2026evaluating,S1,PT,Mark a correlated region,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays
-ristovski2019uncertainty,S1,PT,Order points by probability,glyph;juxtaposed;dist_plot;none,,,no leader: all correct; no error difference between glyphs and any alternative (p. 10),p. 10 T1; only pairs with the glyphs tested
-ristovski2019uncertainty,S1,PT,Order points by uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,lower error than juxtaposed maps (p = .03) and single runs (p = .0005); no error difference from plots (p. 10),p. 10 T2; normalized Kendall tau
-ristovski2019uncertainty,S1,PT,Read the probability,glyph;juxtaposed;dist_plot;none,dist_plot,dist_plot,plots lower error than glyphs (p = .0002); glyphs lower than juxtaposed maps (p = .0004); glyphs vs single runs n.s. (pp. 10-11),pp. 10-11 T3; plots vs juxtaposed maps not tested
-ristovski2019uncertainty,S1,PT,Read the uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,"lower error than plots (p = .006), juxtaposed maps (p printed as 0) and single runs (p = .0006; also given as p = .7 on the same page) (pp. 10-11)",pp. 10-11 T3
-ristovski2019uncertainty,S1,SR,Preference,glyph;juxtaposed;dist_plot;none,glyph,,"ranking points 46 glyphs, 35 juxtaposed maps, 27 plots, 12 single runs; not tested (p. 11)",p. 11; descriptive
-leitner2000guidelines,S1,DM,Choose a park site,lightness;saturation;texture;none,lightness,lightness,"lighter value 97% correct; better than the map without certainty, Friedman p = .0196; pairs with saturation or texture p > .05 or not listed (Table 1)",p. 7 and Table 1 (p. 9); two directions per encoding pooled; darker value worst (71%)
-leitner2000guidelines,S1,DM,Choose an airport site,lightness;saturation;texture;none,,,"no leader: darker value, more saturated and finer texture tied at 50% correct; no significant differences (Friedman, p. 11)",p. 7 and Fig. 3 (p. 8); airports after a correct park choice
-clive2023visual,S1,PJ,Estimate the chance of rain from a confidence level,text_label;saturation,text_label,text_label,"lower estimates than saturation, nearer the intended 20% and 40% (means 30 and 35 vs 40; 58 and 59 vs 69); Mann-Whitney p < .01 on both days; the two text groups pooled; the test compares estimates, not errors (PDF p. 11, Table 2)",PDF pp. 11-12 Table 2 and Fig. 10
-clive2023visual,S1,DM,Choose a day for a walk,text_label;saturation,,,"no leader: 79% of 397 chose Friday, the lowest-confidence day; no difference between the three groups, chi2(4) = 4.89, p = .299 (PDF p. 12)",PDF p. 12 Fig. 11
-clive2023visual,S1,SR,Readability,text_label;saturation,text_label,,"shapes + text 57% extremely or very easy, shapes + saturation 50%, outlines + text 47%; chi2(4) = 9.54, p = .049 across the three groups; pairs not tested (PDF p. 12)",PDF p. 12
+key,study,type,question,operation,target,compared,leaders,significant,test,source
+evans1997dynamic,S1,PT,Land cover and reliability,decide;aggregate,both,bivariate;flicker,,,no leader,Fig. 12 no clear advantage
+evans1997dynamic,S1,SR,Helpfulness,,,bivariate;flicker,,,no leader,Fig. 5 and text reverse the two nearly identical means
+maceachren1998reliability,S1,PT,Read area values or reliability,retrieve,value;uncertainty,juxtaposed;texture;bivariate,,,no leader,p. 11
+maceachren1998reliability,S1,PT,Compare regional reliability,compare,uncertainty,juxtaposed;texture;bivariate,juxtaposed,juxtaposed,p = .011 as printed (p. 11),p. 11
+maceachren1998reliability,S1,SR,Readability,,,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
+maceachren1998reliability,S1,SR,Pleasantness,,,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
+blenkinsop200alternative,S1,PT,Identify the more certain pixel,compare,uncertainty,hops;linkedgrey;hist;signature,hist,,96% vs 75%; not tested (p. 8),Fig. 11 experienced participants; descriptive
+blenkinsop200alternative,S2,PT,Identify the more certain pixel,compare,uncertainty,hops;linkedgrey;hist;signature,linkedgrey;hist,,tie at 74.2%; not tested (p. 8); only signatures vs animation alone tested; p = .70 (p. 10),p. 8 and Fig. 11 novice participants; descriptive
+edwards2001visualizing,S1,PT,Recall thematic values,retrieve,value,legend;juxtaposed;fill;outline,,,no leader,p. 14
+edwards2001visualizing,S1,PT,Recall certainty,retrieve,uncertainty,legend;juxtaposed;fill;outline,outline,outline,better than the legend statement only (p. 14); other differences not significant (p. 15),Table 5 focus highest numerically; only legend statement clearly worse
+aerts2003testing,S1,SR,Preference,,,juxtaposed;toggle,juxtaposed,,72% chose static; not tested (p. 10),p. 10 Q7 overall 72% static; descriptive
+nadavgreenberg2008uncertainty,S1,PT,Read the median,retrieve,value,juxtaposed;upper;box_plot,box_plot,box_plot,better than both others; p < .02 and p < .04 (p. 10),pp. 10-11
+nadavgreenberg2008uncertainty,S1,PT,Estimate the range,retrieve,uncertainty,juxtaposed;upper;box_plot,juxtaposed,juxtaposed,better than the upper bound; p < .05; box plot p = .07 (p. 11),pp. 10-11 highest median correlation
+nadavgreenberg2008uncertainty,S1,DM,Post an advisory,decide,both,juxtaposed;upper;box_plot,,,no leader,p. 12 Table 1
+nadavgreenberg2008uncertainty,S1,SR,Ease of use,,,juxtaposed;upper;box_plot,box_plot,box_plot,better than the margin-of-error map only; p < .02 (p. 12),p. 12 Table 2 experimental chart
+nadavgreenberg2008uncertainty,S1,SR,Clarity,,,juxtaposed;upper;box_plot,juxtaposed,,no significant difference mentioned (p. 12),p. 12 Table 2 experimental chart understandability; descriptive
+nadavgreenberg2008uncertainty,S2,PT,Read the median,retrieve,value,juxtaposed;upper;box_plot,box_plot,box_plot,better than the upper bound only; p < .05 (p. 15),pp. 15-17
+nadavgreenberg2008uncertainty,S2,PT,Estimate the range,retrieve,uncertainty,juxtaposed;upper;box_plot,juxtaposed,juxtaposed,better than the box plot only; p < .05 (p. 15),pp. 15-17
+nadavgreenberg2008uncertainty,S2,DM,Post an advisory,decide,both,juxtaposed;upper;box_plot,,,no leader,p. 16 Table 3
+nadavgreenberg2008uncertainty,S2,SR,Ease of use,,,juxtaposed;upper;box_plot,box_plot,,approached significance; p < .06 and p < .09 (p. 16),p. 17 Table 4 experimental chart; descriptive
+nadavgreenberg2008uncertainty,S2,SR,Clarity,,,juxtaposed;upper;box_plot,box_plot,,no significant difference mentioned (p. 16),p. 17 Table 4 experimental chart understandability; descriptive
+sanyal2009user,S1,PT,Find minimum uncertainty,search,uncertainty,symbol_size;symbol_color;surface_color;error_bars,surface_color,surface_color,better than all others; p <= .0083 (Table 1),Table 1 2D only
+sanyal2009user,S1,PT,Find maximum uncertainty,search,uncertainty,symbol_size;symbol_color;surface_color;error_bars,surface_color;symbol_color,surface_color;symbol_color,surface color better than size and error bars; symbol color better than error bars (Table 1),Table 1 2D only
+sanyal2009user,S1,PT,Count uncertainty features,count,uncertainty,symbol_size;symbol_color;surface_color;error_bars,surface_color,surface_color,better than all others; p <= .0083 (Table 1),Table 1 2D only
+sanyal2009user,S1,PT,Count data features,count,value,symbol_size;symbol_color;surface_color;error_bars,symbol_size,symbol_size,better than all others; p <= .0083 (Table 1),Table 1 2D only
+kubicek2011thematic,S1,PT,Find value and uncertainty,search,value;uncertainty;both,juxtaposed;bivariate_continuous,juxtaposed,,accuracy not tested (p. 8),Fig. 8 accuracy 64% versus 56%; descriptive
+viard2011adjacent,S1,PT,Find highest pressure,search,value,juxtaposed;texture;none,,,no leader,Table 3 authors report near-ceiling performance
+viard2011adjacent,S1,DM,Compare two wells,compare,both,juxtaposed;texture;none,,,no leader,Table 4 no preferred ordering of the three designs
+viard2011adjacent,S1,DM,Rank five wells,rank,both,juxtaposed;texture;none,texture;none,texture;none,both better than separate maps; p = .0043 and p = .0002 (Table 6),Tables 5-6 both better than separate maps
+senaratne2012usability,S1,DM,Answer PM10 decision questions,decide,both,juxtaposed;contours,juxtaposed,,no test,Fig. 7 descriptive
+senaratne2012usability,S1,SR,Would use,,,juxtaposed;contours,contours,,no test,Fig. 8 five domain groups; descriptive multiple selection
+scholz2014uncertainty,S1,SR,Preference,,,fuzziness;lightness;transparency;symbol_shape,fuzziness,,agreement on the whole ranking significant; p <= .005; pairs not tested (p. 7),p. 7 Table 1 valid rankings
+retchless2016guide,S1,PT,Rank temperature change,rank,value,juxtaposed;texture;symbol_size;bivariate;bivariate_continuous;none,,,no leader,pp. 12-13 most styles similar
+retchless2016guide,S1,PT,Rank certainty,rank,uncertainty,juxtaposed;texture;symbol_size;bivariate;bivariate_continuous;none,juxtaposed,juxtaposed,better than all five color styles; p < .01; patterns not different (p. 14),pp. 13-14 lowest error; patterns not clearly worse
+retchless2016guide,S1,SR,Preference,,,texture;symbol_size;bivariate;bivariate_continuous,texture,,32% chose Spots; not tested (p. 14),Fig. 16 Spots; eight combined maps only
+correll2018task,S1,PT,Find a target cell,search,both,juxtaposed;bivariate;bivariate_continuous;vsup,vsup;bivariate,vsup;bivariate,tested as groups: superimposed over juxtaposed p = .01; discrete over continuous p < .01 (pp. 5-6),Fig. 7 discrete combined palettes; grouped variants
+gebauer2019uni,S1,PT,Find the largest mean,search,value,surface_color;glyph,,,no difference; p = .76 (p. 3),p. 3
+gebauer2019uni,S1,PT,Find the largest standard deviation,search,uncertainty,surface_color;glyph,surface_color,surface_color,lower error; p = .019 (p. 3),p. 3
+gebauer2019uni,S1,PT,Read the mean,retrieve,value,surface_color;glyph,,,no difference; p = .40 (p. 3),p. 3
+gebauer2019uni,S1,PT,Read the standard deviation,retrieve,uncertainty,surface_color;glyph,surface_color,surface_color,lower error; p = .000005 (p. 3),p. 3
+gebauer2019uni,S1,PT,Compare means,compare,value,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
+gebauer2019uni,S1,PT,Compare standard deviations,compare,uncertainty,surface_color;glyph,surface_color,surface_color,lower error; p = .0016 (p. 3),p. 3
+gebauer2019uni,S1,PT,Six tasks with several modes,search;retrieve;compare,value;uncertainty,surface_animated;glyph,,,no difference; p = .19 to .95 (p. 4),p. 4 pie and ring glyphs grouped
+schneider2022effective,S1,PT,Read the rate,retrieve,value,juxtaposed;bound_maps;transparency;none,,,no leader,p. 11 no clear difference
+schneider2022effective,S1,PT,Read uncertainty,retrieve,uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
+schneider2022effective,S1,PT,Locate given rate and uncertainty,search,both,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
+schneider2022effective,S1,PJ,Compare forecasts at equal rates,compare,both,juxtaposed;bound_maps;transparency;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
+srabanti2022comparative,S1,PJ,Estimate a probability,retrieve,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
+srabanti2022comparative,S1,PJ,Find the most or least probable region,search,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
+srabanti2022comparative,S1,PJ,Compare two regions,compare,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 13),p. 13
+srabanti2022comparative,S1,PT,Estimate the mean,retrieve,value,dot_map;hops;probability_map,hops,hops,lower error than both others; p <= .01 (pp. 13 and 16),pp. 13 and 16
+islam2024visualizing,S1,PT,Find a target cell,search,both,chromatic;vsup,chromatic,,5.94 vs 5.42 of 8; t = 3.61 but the authors' left-tailed test (H0: CA >= VSUP) was not rejected; no p-value; four-component ANOVA p = .0113 without post hoc (pp. 10-11),pp. 10-11 grid and circle chart combined
+islam2024visualizing,S1,SR,Usability (SUS),,,chromatic;vsup,,,60.1 vs 61.1; H = 0.146; not significant (p. 13),p. 13
+islam2024visualizing,S1,SR,Workload (NASA-TLX),,,chromatic;vsup,,,"six subscales; Kruskal-Wallis, none significant (all p > .05; performance p = .057); Table II labels one row ""Within groups"" (physical demand expected) with the same values as effort (p. 14)",p. 14 Table II
+courteille2025best,S1,SR,Better for a planning decision,,,juxtaposed;symbol_color,juxtaposed,juxtaposed,Elo scores from paired choices; ANOVA and Tukey; separate map preferred (p. 7),p. 7 Fig. 7
+zhao2026evaluating,S1,PT,Mark a correlated region,search,uncertainty,hops;ensemble,hops,hops,p < .001 (p. 7),p. 7 IoU; sample counts differed between displays
+ristovski2019uncertainty,S1,PT,Order points by probability,rank,value,glyph;juxtaposed;dist_plot;none,,,no leader: all correct; no error difference between glyphs and any alternative (p. 10),p. 10 T1; only pairs with the glyphs tested
+ristovski2019uncertainty,S1,PT,Order points by uncertainty,rank,uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,lower error than juxtaposed maps (p = .03) and single runs (p = .0005); no error difference from plots (p. 10),p. 10 T2; normalized Kendall tau
+ristovski2019uncertainty,S1,PT,Read the probability,retrieve,value,glyph;juxtaposed;dist_plot;none,dist_plot,dist_plot,plots lower error than glyphs (p = .0002); glyphs lower than juxtaposed maps (p = .0004); glyphs vs single runs n.s. (pp. 10-11),pp. 10-11 T3; plots vs juxtaposed maps not tested
+ristovski2019uncertainty,S1,PT,Read the uncertainty,retrieve,uncertainty,glyph;juxtaposed;dist_plot;none,glyph,glyph,"lower error than plots (p = .006), juxtaposed maps (p printed as 0) and single runs (p = .0006; also given as p = .7 on the same page) (pp. 10-11)",pp. 10-11 T3
+ristovski2019uncertainty,S1,SR,Preference,,,glyph;juxtaposed;dist_plot;none,glyph,,"ranking points 46 glyphs, 35 juxtaposed maps, 27 plots, 12 single runs; not tested (p. 11)",p. 11; descriptive
+leitner2000guidelines,S1,DM,Choose a park site,decide,both,lightness;saturation;texture;none,lightness,lightness,"lighter value 97% correct; better than the map without certainty, Friedman p = .0196; pairs with saturation or texture p > .05 or not listed (Table 1)",p. 7 and Table 1 (p. 9); two directions per encoding pooled; darker value worst (71%)
+leitner2000guidelines,S1,DM,Choose an airport site,decide,both,lightness;saturation;texture;none,,,"no leader: darker value, more saturated and finer texture tied at 50% correct; no significant differences (Friedman, p. 11)",p. 7 and Fig. 3 (p. 8); airports after a correct park choice
+clive2023visual,S1,PJ,Estimate the chance of rain from a confidence level,retrieve,uncertainty,text_label;saturation,text_label,text_label,"lower estimates than saturation, nearer the intended 20% and 40% (means 30 and 35 vs 40; 58 and 59 vs 69); Mann-Whitney p < .01 on both days; the two text groups pooled; the test compares estimates, not errors (PDF p. 11, Table 2)",PDF pp. 11-12 Table 2 and Fig. 10
+clive2023visual,S1,DM,Choose a day for a walk,decide,both,text_label;saturation,,,"no leader: 79% of 397 chose Friday, the lowest-confidence day; no difference between the three groups, chi2(4) = 4.89, p = .299 (PDF p. 12)",PDF p. 12 Fig. 11
+clive2023visual,S1,SR,Readability,,,text_label;saturation,text_label,,"shapes + text 57% extremely or very easy, shapes + saturation 50%, outlines + text 47%; chi2(4) = 9.54, p = .049 across the three groups; pairs not tested (PDF p. 12)",PDF p. 12

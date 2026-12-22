@@ -55,7 +55,7 @@ Code every study, then organize by design question.
 | A1 Composition      | juxtaposed · superimposed · dynamic · text (none for the baseline)      | adjacent, interval triad · bivariate, markers · HOP animation · — | Done: by display, see [A1 by display](#a1-by-display) |
 | A2 Encoding         | Maps · Color · Symbols · Blur and texture · Dynamic · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Dynamic group also carry A1 |
 | A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 22 publications (1D and 3D only outside the review, R3) |
-| A4 Task             | Operation: retrieve · aggregate · compare · rank · search · count · decide; Target: value · uncertainty · both (after Kinkeldey et al. 2014, p. 7) | Task 1 (two-alternative forced choice, 2AFC): compare, value; Task 2 (selection on a grid): search, both | Not done: defined 22 Dec 2026; rows not yet coded (only free-text `question` in `literature_2d_outcomes.csv`). Performance rows only (A6 PT, PJ, DM); subjective ratings stay with A6 |
+| A4 Task             | Operation: retrieve · aggregate · compare · rank · search · count · decide; Target: value · uncertainty · both (after Kinkeldey et al. 2014, p. 7) | Task 1 (two-alternative forced choice, 2AFC): compare, value; Task 2 (selection on a grid): search, both | Done: `operation` and `target` in `literature_2d_outcomes.csv`, all 50 performance rows (A6 PT, PJ, DM) of 21 studies; subjective ratings stay with A6 (Aerts, Scholz and Courteille have none). See [A4 by task](#a4-by-task) |
 | A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 22 publications |
 | A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews | Done: Figure S2, all 24 studies (`type` in `literature_2d_outcomes.csv`; feedback and interview columns of `literature_2d_screening.csv`) |
 
@@ -124,6 +124,33 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 Our designs: adjacent maps and interval triad juxtaposed; bivariate map and markers superimposed;
 HOP dynamic. The group "Dynamic" in Figures S3–S4 was "Animation" until 22 Dec 2026; the interactive
 probability map moved there from "Maps".
+
+### A4 by task
+
+Coded 22 Dec 2026 from the task wording in each paper. A row that pools several tasks gets every
+code, separated by ";". Targets over the 50 rows: value 13, uncertainty 18, both 16, mixed 3.
+Our Task 1 is compare, value; Task 2 is search, both.
+
+Judgment calls:
+
+- Value is the mapped quantity even when it is itself a probability: Ristovski's ablation
+  probability is value, its uncertainty is uncertainty (T1–T3, [evidence](../evidence/ristovski2019uncertainty.md)).
+- A probability judged from the distribution is both: Srabanti's probability, extreme and
+  comparison questions; Schneider's comparative judgment ("where will there be more aftershocks",
+  equal rates, different uncertainty).
+- Clive's chance of rain from a confidence level is retrieve, uncertainty: the confidence level is
+  read and turned into a number.
+- Decide only where no other operation fits: Viard's two DM questions are compare and rank (worst
+  possible overpressure, so both); Nadav-Greenberg, Senaratne, Leitner and Clive's walk are decide.
+- Evans: questions 2–5 pooled (Fig. 12): a site choice (decide) and area proportions of reliable
+  land cover (aggregate); both ([p. 8](../raw/evans1997dynamic.md#p008-b009), [p. 9](../raw/evans1997dynamic.md#page-009)).
+- Edwards: recall from memory of the value at X and the certainty at Y on an outline map (Figure 7,
+  PDF p. 13) is retrieve.
+- MacEachren's local task asked for rate and reliability categories separately: retrieve,
+  value;uncertainty. Kubíček asked for value, uncertainty and their combination: search,
+  value;uncertainty;both ([p. 6](../raw/kubicek2011thematic.md#p006-b003)). Gebauer's multi-modal tasks
+  (7–12): search;retrieve;compare, value;uncertainty.
+- Zhao's correlated region is a structure of the ensemble, so uncertainty; marking it is search.
 
 ### Source pool
 
