@@ -293,9 +293,7 @@ ratings.
   image("figures/literature_tasks_figure.pdf", width: 246pt),
   caption: [Tasks and sample sizes in 24 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
-    columns highlight those used in our study.#footnote[Ristovski et al. (S3) and Schneider
-    et al. (S2) interviewed experts in a separate study. These two are not among the 24 studies
-    and not in the total number of participants.] Bars show sample sizes on a
+    columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
   placement: top,
   scope: "parent",
