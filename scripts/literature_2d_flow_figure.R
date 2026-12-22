@@ -26,9 +26,9 @@ stopifnot(!duplicated(cand$key),
                                  "not retrieved"))
 
 ## Counts ------------------------------------------------------------------------
-# Sources: reference lists of the three reviews first, then papers citing Hullman et al.
+# Sources: reference lists of the four reviews first (Kinkeldey 2017 since 22 Dec 2026), then papers citing Hullman et al.
 # 2019, then everything else (web searches, earlier selection, one citation chain).
-reviews <- grepl("(^|; )(Hullman 2019|Kinkeldey 2014|Tennant & Randall 2025)", cand$source)
+reviews <- grepl("(^|; )(Hullman 2019|Kinkeldey 2014|Kinkeldey 2017|Tennant & Randall 2025)", cand$source)
 citing <- !reviews & grepl("cites Hullman 2019", cand$source)
 found <- c(reviews = sum(reviews), citing = sum(citing), other = sum(!reviews & !citing))
 
@@ -67,7 +67,8 @@ rule_text <- c(
   R6 = "R6: no 2D data",
   "R2 and R6" = "R2 and R6",
   "R3 and R6" = "R3 and R6",
-  "R3 and R5" = "R3 and R5")
+  "R3 and R5" = "R3 and R5",
+  "R2 and R3" = "R2 and R3")
 reasons <- function(counts) {
   counts <- counts[order(-counts, names(counts))]
   # The reason without a rule goes first, then rules by count.
@@ -79,7 +80,7 @@ fmt <- function(x) format(x, big.mark = ",")
 
 boxes <- list(
   found = c(paste0("Records found: ", fmt(nrow(cand))),
-            paste0("Reference lists of three reviews: ", found[["reviews"]]),
+            paste0("Reference lists of four reviews: ", found[["reviews"]]),
             paste0("Papers citing Hullman et al. 2019: ", found[["citing"]]),
             paste0("Web search: ", found[["other"]])),
   full = paste0("Full texts sought: ", n_full),

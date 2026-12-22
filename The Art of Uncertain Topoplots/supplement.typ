@@ -252,7 +252,7 @@ ratings.
   #figure(
     kind: table,
     caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-      Of 71 publications read in full, 22 met all six criteria. @fig:lit-flow shows how the
+      Of 73 publications read in full, 22 met all six criteria. @fig:lit-flow shows how the
       publications were found and screened. @fig:lit-tasks summarizes
       tasks and sample sizes, @fig:lit-visualizations task performance, and
       @fig:lit-preferences subjective ratings.],
