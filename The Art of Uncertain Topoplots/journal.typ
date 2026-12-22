@@ -579,7 +579,10 @@ mixed: for the mean of a high-variance distribution, HOPs were less accurate tha
 and violin plots @hullman2015hypothetical. The most favorable results came from
 one-dimensional data, such as ordering judgments and trend discrimination
 @hullman2015hypothetical @kale2019hypothetical. For maps, a systematic review found no
-consistent advantage of animated over static displays @kinkeldey2014assess.
+consistent advantage of animated over static displays @kinkeldey2014assess. In a study of 2D
+fields, participants located a target region more accurately when the possible outcomes were
+animated as a HOP than when they were shown side by side. Side by side, however, they
+noticed larger target regions more often @zhao2026evaluating.
 
 In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
