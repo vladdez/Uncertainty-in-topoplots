@@ -237,6 +237,11 @@ draw_outcome <- function(ratings, filename) {
   rows$total <- as.integer(table(counted$key)[rows$key])
   rows$wins <- as.integer(tapply(counted$sig, counted$key, sum)[rows$key])
   stopifnot(all(rows$wins <= rows$total), sum(rows$total) == nrow(counted))
+  # Inside each group, most significant wins on top, then most studies (performance) or
+  # questions (ratings); the list above breaks ties. Groups keep their order (22 Dec 2026).
+  rows <- rows[order(match(rows$group, unique(rows$group)), -rows$wins, -rows$total, rows$y), ]
+  rows$y <- seq_len(nrow(rows))
+  rows$first <- !duplicated(rows$group)
   heads <- d[!duplicated(d$col), c("id", "col", "question")]
   heads <- heads[order(match(heads$id, studies$id)), ]
   info <- studies[match(heads$id, studies$id), ]
