@@ -283,8 +283,9 @@ ratings.
     // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
     image("figures/literature_2d_flow_figure.pdf", width: 100%),
     caption: [Search and screening of studies of uncertainty visualization in 2D data,
-      with the rules of @tab:lit-criteria. Publications came from the reference lists of three
-      reviews @hullman2019pursuit @kinkeldey2014assess @tennant2025human, from papers citing
+      with the rules of @tab:lit-criteria. Publications came from the reference lists of four
+      reviews @hullman2019pursuit @kinkeldey2014assess @kinkeldey2017evaluating
+      @tennant2025human, from papers citing
       Hullman et al. @hullman2019pursuit, and from web searches.],
   ) <fig:lit-flow>
 ])
