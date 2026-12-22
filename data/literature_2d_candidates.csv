@@ -3,15 +3,15 @@ evans1997dynamic,Evans,1997,,,Hullman 2019; Kinkeldey 2014,already screened,,,
 maceachren1998reliability,MacEachren et al.,1998,,,Hullman 2019; Kinkeldey 2014,already screened,,,
 blenkinsop200alternative,Blenkinsop et al.,2000,,,Hullman 2019; Kinkeldey 2014,already screened,,,
 edwards2001visualizing,Edwards & Nelson,2001,,,Hullman 2019; Kinkeldey 2014,already screened,,,
-aerts2003testing,Aerts et al.,2003,,,Hullman 2019; Kinkeldey 2014; Tennant & Randall 2025,already screened,,,
-nadavgreenberg2008uncertainty,Nadav-Greenberg et al.,2008,,,Kinkeldey 2014; Tennant & Randall 2025,already screened,,,
+aerts2003testing,Aerts et al.,2003,,,Hullman 2019; Kinkeldey 2014; Kinkeldey 2017; Tennant & Randall 2025,already screened,,,
+nadavgreenberg2008uncertainty,Nadav-Greenberg et al.,2008,,,Kinkeldey 2014; Kinkeldey 2017; Tennant & Randall 2025,already screened,,,
 sanyal2009user,Sanyal et al.,2009,,,Hullman 2019; Kinkeldey 2014,already screened,,,
 kubicek2011thematic,Kubíček & Šašinka,2011,,,Kinkeldey 2014; Tennant & Randall 2025,already screened,,,
-viard2011adjacent,Viard et al.,2011,,,Kinkeldey 2014; Tennant & Randall 2025,already screened,,,
+viard2011adjacent,Viard et al.,2011,,,Kinkeldey 2014; Kinkeldey 2017; Tennant & Randall 2025,already screened,,,
 maceachren2012semiotics,MacEachren et al.,2012,,,Hullman 2019; Kinkeldey 2014,already screened,,,
-senaratne2012usability,Senaratne et al.,2012,,,Kinkeldey 2014,already screened,,,
+senaratne2012usability,Senaratne et al.,2012,,,Kinkeldey 2014; Kinkeldey 2017,already screened,,,
 correll2014error,Correll & Gleicher,2014,,,Hullman 2019,already screened,,,
-scholz2014uncertainty,Scholz & Lu,2014,,,Hullman 2019; Tennant & Randall 2025,already screened,,,
+scholz2014uncertainty,Scholz & Lu,2014,,,Hullman 2019; Kinkeldey 2017; Tennant & Randall 2025,already screened,,,
 greis2015investigating,Greis et al.,2015,,,Hullman 2019,already screened,,,
 hullman2015hypothetical,Hullman et al.,2015,,,Hullman 2019,already screened,,,
 gschwandtner2016visual,Gschwandtner et al.,2016,,,Hullman 2019,already screened,,,
@@ -51,32 +51,32 @@ zhang2018,Zhang et al.,2018,Uncertainty visualization for variable associations 
 sanyal2010,Sanyal et al.,2010,Noodles: A Tool for Visualization of Numerical Weather Model Ensemble Uncertainty,10.1109/tvcg.2010.181,Tennant & Randall 2025,screened: exclude,R2,Opinions of two co-author meteorologists,full text
 korporaal2020,Korporaal et al.,2020,Effects of Uncertainty Visualization on Map-Based Decision Making Under Time Pressure,10.3389/fcomp.2020.00032,Tennant & Randall 2025; cites Hullman 2019,screened: exclude,R3 and R5,Pilot (N = 11): decision time only (R5); main study one encoding versus none (R3),full text
 johannsen2018,Johannsen et al.,2018,How do texture and color communicate uncertainty in climate change map displays?,10.5167/uzh-183205,Tennant & Randall 2025,screened: exclude,R2,How certain texture zones look; no scored answer or display rating,full text
-hope2007thematic,Hope & Hunter,2007,Testing the Effects of Thematic Uncertainty on Spatial Decision-making,10.1559/152304007781697884,Tennant & Randall 2025,screened: exclude,R3,"One encoding (certainty glyphs), no comparison",full text
+hope2007thematic,Hope & Hunter,2007,Testing the Effects of Thematic Uncertainty on Spatial Decision-making,10.1559/152304007781697884,Kinkeldey 2017; Tennant & Randall 2025,screened: exclude,R3,"One encoding (certainty glyphs), no comparison",full text
 kinkeldey2014noise,Kinkeldey et al.,2014,Evaluation of noise annotation lines: using noise to represent thematic uncertainty in maps,10.1080/15230406.2014.949868,Kinkeldey 2014; Tennant & Randall 2025,screened: exclude,R3,Variants of noise annotation lines only,full text
 kinkeldey2015,Kinkeldey et al.,2015,Evaluating the use of uncertainty visualization for exploratory analysis of land cover change: A qualitative expert user study,10.1016/j.cageo.2015.08.007,Tennant & Randall 2025,screened: exclude,R2,Expert group interviews on one tool,full text
-leitner2000,Leitner & Buttenfield,2000,Guidelines for the Display of Attribute Certainty,10.1559/152304000783548037,Hullman 2019; Kinkeldey 2014,screened: include,,"Value, saturation or texture versus no certainty on wetland maps; N = 68",full text
+leitner2000,Leitner & Buttenfield,2000,Guidelines for the Display of Attribute Certainty,10.1559/152304000783548037,Hullman 2019; Kinkeldey 2014; Kinkeldey 2017,screened: include,,"Value, saturation or texture versus no certainty on wetland maps; N = 68",full text
 schweizer1992,Schweizer & Goodchild,1992,,,Hullman 2019; Kinkeldey 2014,not retrieved,,Data quality on choropleth maps; no abstract found; full text not found (18 Dec 2026),title
 slocum2003,Slocum et al.,2003,Evaluating the Usability of a Tool for Visualizing the Uncertainty of the Future Global Water Balance,10.1559/152304003322606210,Hullman 2019; Kinkeldey 2014,screened: exclude,R2,Informal usability interviews only,full text
-cliburn2002,Cliburn et al.,2002,Design and evaluation of a decision support system in a water balance application,10.1016/s0097-8493(02)00181-4,Hullman 2019,screened: exclude,R2,Same study as Slocum 2003; informal preferences only,full text
+cliburn2002,Cliburn et al.,2002,Design and evaluation of a decision support system in a water balance application,10.1016/s0097-8493(02)00181-4,Hullman 2019; Kinkeldey 2017,screened: exclude,R2,Same study as Slocum 2003; informal preferences only,full text
 drecki2002,Drecki,2002,,,Kinkeldey 2014,not retrieved,,Classification uncertainty methods; book chapter; no abstract found; check R1; full text not found (18 Dec 2026),title
 kunz2011,Kunz et al.,2011,Visualization of uncertainty in natural hazards assessments using an interactive cartographic information system,10.1007/s11069-011-9864-y,Kinkeldey 2014,screened: exclude,R2,Expert attitude survey; encodings not tested with users,full text
 kardos2003,Kardos et al.,2003,,,Kinkeldey 2014,not retrieved,,Census uncertainty methods; no abstract found; full text not found (18 Dec 2026),title
 kardos2007,Kardos et al.,2007,Assessing different approaches to visualise spatial and attribute uncertainty in socioeconomic data using the hexagonal or rhombus (HoR) trustree,10.1016/j.compenvurbsys.2005.07.007,Kinkeldey 2014,screened: exclude,R3,Six layouts of one trustree encoding; no second encoding,full text
 kardos2008,Kardos et al.,2008,Exploring Tessellation Metaphors in the Display of Geographical Uncertainty,10.1007/978-3-540-70970-1_6,Kinkeldey 2014,screened: exclude,R3,Resolution levels of one trustree overlay,full text
-gerharz2009,Gerharz & Pebesma,2009,,,Hullman 2019; Kinkeldey 2014,not retrieved,,Adjacent versus whitening map versus interactive tool (N = 10); left out of the layout figure before but R1-R6 differ; full text not found (18 Dec 2026),title
+gerharz2009,Gerharz & Pebesma,2009,,,Hullman 2019; Kinkeldey 2014; Kinkeldey 2017,not retrieved,,Adjacent versus whitening map versus interactive tool (N = 10); left out of the layout figure before but R1-R6 differ; full text not found (18 Dec 2026),title
 vullings2013,Vullings et al.,2013,Dealing with the Uncertainty of Having Incomplete Sources of Geo-Information in Spatial Planning,10.1007/s12061-012-9076-1,Kinkeldey 2014,screened: exclude,R2,Workshop opinions only; no scored tasks or display ratings,full text
 zhang2008,Zhang et al.,2008,Animated representation of uncertainty and fuzziness in Dutch spatial planning maps,,Kinkeldey 2014,screened: exclude,R3 and R5,"Uncertainty and fuzziness of object position, boundary and shape from the plan text, not of a value; Table 3 does not say which symbol each approach is (you, 22 Dec 2026)",full text
 wray2007,Wray,2007,,,Kinkeldey 2014,not retrieved,,Illustrative rendering of information quality; not looked up; full text not found (18 Dec 2026),title
 wittenbrink1996,Wittenbrink et al.,1996,,,Hullman 2019; Kinkeldey 2014,screened: exclude,R3,One uncertainty glyph against arrows without uncertainty,full text
 deitrick2007,Deitrick,2007,,,Hullman 2019,screened: exclude,R2,Decisions without correct answers and confidence only; ICC 2007 paper,full text
-deitrick2012,Deitrick,2012,,,Hullman 2019,screened: exclude,R3,Only one display shows value and uncertainty separately (transparency map); 2013 chapter without user study,full text
-deitrick2006,Deitrick & Edsall,2006,The Influence of Uncertainty Visualization on Decision Making: An Empirical Evaluation,10.1007/3-540-35589-8_45,web search 21 Dec,exclude,R2,"Texture versus value; decisions and confidence in them only (abstract), as in Deitrick 2007; probably the 2006 MSc thesis study",title and abstract
+deitrick2012,Deitrick,2012,,,Hullman 2019; Kinkeldey 2017,screened: exclude,R3,Only one display shows value and uncertainty separately (transparency map); 2013 chapter without user study,full text
+deitrick2006,Deitrick & Edsall,2006,The Influence of Uncertainty Visualization on Decision Making: An Empirical Evaluation,10.1007/3-540-35589-8_45,Kinkeldey 2017; web search 21 Dec,exclude,R2,"Texture versus value; decisions and confidence in them only (abstract), as in Deitrick 2007; probably the 2006 MSc thesis study",title and abstract
 liu2016,Liu et al.,2016,Uncertainty Visualization by Representative Sampling from Prediction Ensembles,10.1109/tvcg.2016.2607204,Hullman 2019,screened: exclude,R3,Hurricane position only,full text
 ruginski2016,Ruginski et al.,2016,Non-expert interpretations of hurricane forecast uncertainty visualizations,10.1080/13875868.2015.1137577,Tennant & Randall 2025,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
 padilla2017ensemble,Padilla et al.,2017,Effects of ensemble and summary displays on interpretations of geospatial uncertainty data,10.1186/s41235-017-0076-1,Hullman 2019; Tennant & Randall 2025,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
 witt2022,Witt & Clegg,2022,Dynamic ensemble visualizations to support understanding for uncertain trajectories.,10.1037/xap0000370,Tennant & Randall 2025,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
 witt2023,Witt et al.,2023,Visualizing Uncertainty in Hurricane Forecasts with Animated Risk Trajectories,10.1175/wcas-d-21-0173.1,Tennant & Randall 2025,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
-cox2013,Cox et al.,2013,VISUALIZING UNCERTAINTY IN PREDICTED HURRICANE TRACKS,10.1615/int.j.uncertaintyquantification.2012003966,Hullman 2019,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
+cox2013,Cox et al.,2013,VISUALIZING UNCERTAINTY IN PREDICTED HURRICANE TRACKS,10.1615/int.j.uncertaintyquantification.2012003966,Hullman 2019; Kinkeldey 2017,exclude,R3,Uncertain hurricane track without a mapped value,title and abstract
 burigat2011,Burigat & Chittaro,2011,Pedestrian navigation with degraded GPS signal: investigating the effects of visualizing position uncertainty,10.1145/2037373.2037407,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
 ranasinghe2016,Ranasinghe & Kray,2016,Visualizing Location Uncertainty on Mobile Devices: Assessing Users’ Perception and Preferences,10.1007/978-3-319-33783-8_18,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title
 ranasinghe2018a,Ranasinghe et al.,2018,Visualizing Location Uncertainty on Mobile Devices: Cross-Cultural Differences in Perceptions and Preferences,10.1145/3191762,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
@@ -84,26 +84,26 @@ ranasinghe2018b,Ranasinghe et al.,2018,,,Tennant & Randall 2025,exclude,R3,Uncer
 ranasinghe2019a,Ranasinghe et al.,2019,Visualising Location Uncertainty to Support Navigation under Degraded GPS Signals: a Comparison Study,10.1145/3338286.3340128,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
 ranasinghe2019b,Ranasinghe et al.,2019,,,"Tennant & Randall 2025 (cited, not in its 40)",exclude,R3,Uncertain position without a mapped value,title
 mckenzie2016,McKenzie et al.,2016,Assessing the effectiveness of different visualizations for judgments of positional uncertainty,10.1080/13658816.2015.1082566,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
-hope2007positional,Hope & Hunter,2007,Testing the effects of positional uncertainty on spatial decision‐making,10.1080/13658810601073273,Hullman 2019,exclude,R3,Uncertain position without a mapped value,title and abstract
-kirschenbaum2014,Kirschenbaum et al.,2014,Visualizing Uncertainty: The Impact on Performance,10.1177/0018720813498093,Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
+hope2007positional,Hope & Hunter,2007,Testing the effects of positional uncertainty on spatial decision‐making,10.1080/13658810601073273,Hullman 2019; Kinkeldey 2017,exclude,R3,Uncertain position without a mapped value,title and abstract
+kirschenbaum2014,Kirschenbaum et al.,2014,Visualizing Uncertainty: The Impact on Performance,10.1177/0018720813498093,Kinkeldey 2017; Tennant & Randall 2025,exclude,R3,Uncertain position without a mapped value,title and abstract
 fletcher2017,Fletcher et al.,2017,Visualizing Probability of Detection to Aid Sonar Operator Performance,10.1177/1541931213601556,Tennant & Randall 2025,exclude,R3,Detection rings without a mapped value,title and abstract
-riveiro2014,Riveiro et al.,2014,Effects of visualizing uncertainty on decision-making in a target identification scenario,10.1016/j.cag.2014.02.006,Hullman 2019; Tennant & Randall 2025,exclude,R3,Uncertain radar targets without a mapped value,title
+riveiro2014,Riveiro et al.,2014,Effects of visualizing uncertainty on decision-making in a target identification scenario,10.1016/j.cag.2014.02.006,Hullman 2019; Kinkeldey 2017; Tennant & Randall 2025,exclude,R3,Uncertain radar targets without a mapped value,title
 riveiro2016,Riveiro,2016,Visually supported reasoning under uncertain conditions: Effects of domain expertise on air traffic risk assessment,10.1080/13875868.2015.1137576,Tennant & Randall 2025,exclude,R3,Uncertain radar targets without a mapped value,title and abstract
-andre1998,Andre & Cutler,1998,,,Hullman 2019,exclude,R3,Uncertain position without a mapped value,title
+andre1998,Andre & Cutler,1998,,,Hullman 2019; Kinkeldey 2017,exclude,R3,Uncertain position without a mapped value,title
 diehl2017,Diehl et al.,2017,Albero: A Visual Analytics Approach for Probabilistic Weather Forecasting,10.1111/cgf.13279,Tennant & Randall 2025,exclude,R3,Tool with case studies and no comparison of encodings,title and abstract
 morss2016,Morss et al.,2016,,,Tennant & Randall 2025,exclude,R3,Survey on hurricane messages,title
 bisantz2009,Bisantz et al.,2009,Visual Representations of Meta-Information,10.1518/155534309x433726,Kinkeldey 2014,exclude,R3,Regions show only the uncertainty,title and abstract
 tak2014,Tak & Toet,2014,Color and Uncertainty: It is not always Black and White,10.2312/eurovisshort.20141157,Hullman 2019,exclude,R3,Color scales for uncertainty alone,title and abstract
 herring2017,Herring et al.,2017,,,Hullman 2019,exclude,R3,One interactive climate display,title
 brus2019,Brus et al.,2019,Intuitiveness of geospatial uncertainty visualizations: a user study on point symbols,10.37040/geografie2019124020163,Tennant & Randall 2025,exclude,R6,Isolated point symbols,title and abstract
-finger2002,Finger & Bisantz,2002,Utilizing graphical formats to convey uncertainty in a decision-making task,10.1080/14639220110110324,Kinkeldey 2014,exclude,R6,Radar icons,title and abstract
+finger2002,Finger & Bisantz,2002,Utilizing graphical formats to convey uncertainty in a decision-making task,10.1080/14639220110110324,Kinkeldey 2014; Kinkeldey 2017,exclude,R6,Radar icons,title and abstract
 bisantz1999,Bisantz et al.,1999,,,Kinkeldey 2014,exclude,R6,Icons in decision aids,title
-bisantz2005,Bisantz et al.,2005,Displaying Uncertainty: Investigating the Effects of Display Format and Specificity,10.1518/001872005775570916,Hullman 2019,exclude,R6,Icons in a stock task,title and abstract
+bisantz2005,Bisantz et al.,2005,Displaying Uncertainty: Investigating the Effects of Display Format and Specificity,10.1518/001872005775570916,Hullman 2019; Kinkeldey 2017,exclude,R6,Icons in a stock task,title and abstract
 boukhelifa2012,Boukhelifa et al.,2012,,,Hullman 2019; Kinkeldey 2014,exclude,R6,Line styles,title
 alberti2013,Alberti,2013,,,Kinkeldey 2014,exclude,R1,Master's thesis,title
 kolbeinsson2013,Kolbeinsson,2013,,,Kinkeldey 2014,exclude,R1,Master's thesis,title
 luzzi2016,Luzzi,2016,,,Hullman 2019,exclude,R1,Thesis report,title
-retchless2012,Retchless,2012,,,Kinkeldey 2014,exclude,R1,Poster of the study published in 2016,title
+retchless2012,Retchless,2012,,,Kinkeldey 2014; Kinkeldey 2017,exclude,R1,Poster of the study published in 2016,title
 colourblinded2026,Colour Blinded by the Noise,2026,Colour Blinded by the Noise,10.48550/arxiv.2608.17976,web search 14 Dec,exclude,R1,Preprint; check again if published,title and abstract
 grigoryan2004,Grigoryan & Rheingans,2004,,,Hullman 2019; Kinkeldey 2014,exclude,R6,3D surfaces,title
 newman2004,Newman & Lee,2004,,,Hullman 2019; Kinkeldey 2014,exclude,R6,3D volumes,title
@@ -133,9 +133,9 @@ chua2006,Chua et al.,2006,,,Hullman 2019,exclude,R6,Not a 2D spatial display,tit
 cumming2014,Cumming et al.,2014,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
 daradkeh2015a,Daradkeh,2015,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
 daradkeh2015b,Daradkeh et al.,2015,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
-dong2012,Dong & Hayes,2012,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
+dong2012,Dong & Hayes,2012,,,Hullman 2019; Kinkeldey 2017,exclude,R6,Not a 2D spatial display,title
 dong2017,Dong et al.,2017,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
-ferreira2014,Ferreira et al.,2014,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
+ferreira2014,Ferreira et al.,2014,,,Hullman 2019; Kinkeldey 2017,exclude,R6,Not a 2D spatial display,title
 franklin2014,Franklin et al.,2014,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
 greis2017,Greis et al.,2017,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
 greis2018,Greis et al.,2018,,,Hullman 2019,exclude,R6,Not a 2D spatial display,title
@@ -411,3 +411,16 @@ bannister2021,Bannister et al.,2021,Improving the visual communication of enviro
 daron2021,Daron et al.,2021,Communicating future climate projections of precipitation change,10.1007/s10584-021-03118-9,search 17 Dec: last 5 years,screened: exclude,R3,Same map type with different ensemble statistics; borderline,full text
 lim2024,Lim et al.,2024,Assessment of how uncertainty representation in flood maps can affect geographic-based decisions,10.1007/s43832-024-00170-1,search 17 Dec: last 5 years,screened: exclude,R3,Maps of flood probability or entropy only; value and uncertainty cannot be read separately,full text
 courteille2025,Courteille et al.,2025,What is the best way to communicate the uncertainty of a digital soil mapping product? Some lessons from an end-users survey,10.1016/j.geoderma.2025.117302,search 17 Dec: last 5 years,screened: include,,Separate uncertainty map versus grey dots; 263 end-users; added to Figures S1 S3 and S5 on 18 Dec,full text
+ash2014,Ash et al.,2014,Tornado Warning Trade-Offs: Evaluating Choices for Visually Communicating Risk,10.1175/WCAS-D-13-00021.1,Kinkeldey 2017,full text,,Tornado warning displays (N = 501); positional uncertainty in Kinkeldey 2017; check R3 as for Klockow-McClain 2020,title
+bisantz2011,Bisantz et al.,2011,Comparing Uncertainty Visualizations for a Dynamic Decision-Making Task,10.1177/1555343411415793,Kinkeldey 2017,exclude,R6,Icons for uncertain aircraft identity in an air-defense task,title
+brolese2006,Brolese & Huf,2006,Visualizing Uncertainty to Improve Operators' Spatial Proximity Judgments in Uncertain Surroundings,10.1177/154193120605000318,Kinkeldey 2017,exclude,R3,Uncertain position without a mapped value,title
+fisher2012,Fisher et al.,2012,"Trust Me, I'm Partially Right: Incremental Visualization Lets Analysts Explore Large Datasets Faster",,Kinkeldey 2017,exclude,R6,Bar charts of incremental query results,title
+kirschenbaum1994,Kirschenbaum & Arruda,1994,Effects of Graphic and Verbal Probability Information on Command Decision Making,,Kinkeldey 2017,exclude,R3,"Uncertain position, graphic versus verbal; no mapped value",title
+kobus2001,Kobus et al.,2001,Effects of Experience and Uncertainty during Dynamic Decision Making,10.1016/S0169-8141(01)00022-1,Kinkeldey 2017,exclude,R3,"Uncertainty given in text, not shown visually (Kinkeldey 2017, p. 2)",title
+pyysalo2014,Pyysalo & Oksanen,2014,Visualization of Uncertain Catchment Boundaries and Its Influence on Decision Making,,Kinkeldey 2017,exclude,R1,Conference poster (AGILE 2014),title
+riveiro2014meta,Riveiro et al.,2014,Influence of Meta-Information on Decision-Making: Lessons Learned from Four Case Studies,,Kinkeldey 2017,exclude,R3,"Summary of four case studies, including Riveiro et al. 2014b; uncertain targets without a mapped value",title
+roth2009,Roth,2009,The Impact of User Expertise on Geographic Risk Assessment under Uncertain Conditions,10.1559/152304009787340160,Kinkeldey 2017,exclude,R4,"Effect of user expertise on risk assessment, not a comparison of encodings",title
+severtson2013,Severtson & Myers,2013,The Influence of Uncertain Map Features on Risk Beliefs and Perceived Ambiguity for Maps of Modeled Cancer Risk from Air Pollution,10.1111/j.1539-6924.2012.01893.x,Kinkeldey 2017,full text,,Cancer risk maps with uncertain features (N = 826); risk beliefs and perceived ambiguity; check R3 and R5,title
+shattuck2009,Shattuck et al.,2009,Tactical Decision Making under Conditions of Uncertainty: An Empirical Study,10.1177/154193120905300417,Kinkeldey 2017,exclude,R3,"Uncertainty given in text, not shown visually (Kinkeldey 2017, p. 2)",title
+simpson2006,Simpson et al.,2006,Using Registration Uncertainty Visualization in a User Study of a Simple Surgical Task,,Kinkeldey 2017,exclude,R3,Uncertain registration (position) in surgical navigation; no mapped value,title
+stjohn2000,St. John et al.,2000,Tactical Decision-Making under Uncertainty: Experiments I and II,,Kinkeldey 2017,exclude,R1,"Technical report (SPAWAR TR 1821), not peer reviewed",title
