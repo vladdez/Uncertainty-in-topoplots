@@ -441,7 +441,8 @@ Earlier studies that compared the two layouts on the same kind of data found no 
 winner
 (#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
 better for reading the value or the uncertainty alone, superimposed maps when a task needed
-both. Ratings in the uncertainty studies favored juxtaposed maps (#sref("fig:lit-ratings")).
+both. In the uncertainty studies, all significant rating differences favored juxtaposed maps
+(#sref("fig:lit-ratings")).
 
 The sixth design, a hypothetical outcome plot (HOP), animates a sequence of possible voltage
 maps. Readers judge uncertainty at each location by how much the voltage varies from frame
