@@ -1109,7 +1109,7 @@ adjacent plots were positive. HOP split opinion: on interpretability,
   image("figures/a305_intensity_distribution_figure.pdf", width: 100%),
   caption: [Open-ended comments by theme and visualization. Each dot is one participant, in
     the row of their median evaluation intensity (+2 at the top, −2 at the bottom); cell
-    color is the median across participants. Grey cells have only one or two participants.],
+    color is the median across participants. Gray cells have only one or two participants.],
   placement: top,
   scope: "parent",
 ) <fig:feedback>
