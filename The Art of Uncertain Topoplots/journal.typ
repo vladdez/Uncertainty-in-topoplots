@@ -1139,16 +1139,16 @@ Ratings and comments differed much more than performance. Designs that keep the 
 voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
 colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
 comparison and less appealing. The preferred designs are juxtaposed and the less liked ones
-superimposed; earlier studies that compared the two layouts also found higher ratings for
-juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people do not
-always prefer what works best. Gradient plots were best for judging probabilities but liked
-least @gschwandtner2016visual. The forecast display rated highest in a survey performed
-worst in a farming game @greis2015investigating. Since accuracy hardly differed in our
-study, these preferences likely reflect familiarity, reading effort and legend complexity.
-Sterzik et al. expected such a bias toward familiar visualizations in domain experts and
-therefore ran their perceptual studies with lay participants @sterzik2025. The preferences
-still matter: a display that researchers find hard to read is unlikely to be used. HOP
-divided participants, and its value depends on the medium.
+superimposed; earlier uncertainty studies that compared the two layouts also found higher
+ratings for juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people
+do not always prefer what works best. Gradient plots were best for judging probabilities but
+liked least @gschwandtner2016visual. The forecast display rated highest in a survey
+performed worst in a farming game @greis2015investigating. Since accuracy hardly differed in
+our study, these preferences likely reflect familiarity, reading effort and legend
+complexity. Sterzik et al. expected such a bias toward familiar visualizations in domain
+experts and therefore ran their perceptual studies with lay participants @sterzik2025. The
+preferences still matter: a display that researchers find hard to read is unlikely to be
+used. HOP divided participants, and its value depends on the medium.
 
 == Reading the Edge of a Topoplot
 
