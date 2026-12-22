@@ -187,7 +187,6 @@ Maps,juxtaposed,Adjacent maps
 Maps,bivariate,Bivariate map (discrete)
 Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
-Maps,probability_map,Interactive probability map
 Color,lightness,Lightness
 Color,saturation,Saturation
 Color,symbol_color,Symbol color
@@ -202,9 +201,10 @@ Blur and texture,transparency,Transparency
 Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
 Blur and texture,chromatic,Chromatic aberration
-Animation,flicker,Flickering overlay
-Animation,toggle,Alternating maps
-Animation,surface_animated,Animated surface
+Dynamic,flicker,Flickering overlay
+Dynamic,toggle,Alternating maps
+Dynamic,surface_animated,Animated surface
+Dynamic,probability_map,Interactive probability map
 Samples,hops,Hypothetical outcome plot (HOP)
 Samples,linkedgrey,HOP + greyscale
 Samples,hist,HOP + histogram
