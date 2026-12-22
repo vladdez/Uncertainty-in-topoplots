@@ -55,7 +55,7 @@ Code every study, then organize by design question.
 | A1 Composition      | juxtaposed · superimposed · dynamic · text (none for the baseline)      | adjacent, interval triad · bivariate, markers · HOP animation · — | Done: by display, see [A1 by display](#a1-by-display) |
 | A2 Encoding         | Maps · Color · Symbols · Blur and texture · Dynamic · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Dynamic group also carry A1 |
 | A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 22 publications (1D and 3D only outside the review, R3) |
-| A4 Task             | read · find extreme · judge probability · decide · combine · preference | Task 1 ≈ compare; Task 2 ≈ combine; ratings               | Not done: only free-text `question` in `literature_2d_outcomes.csv`; overlaps A6 (probability, decision) |
+| A4 Task             | Operation: retrieve · aggregate · compare · rank · search · count · decide; Target: value · uncertainty · both (after Kinkeldey et al. 2014, p. 7) | Task 1 (two-alternative forced choice, 2AFC): compare, value; Task 2 (selection on a grid): search, both | Not done: defined 22 Dec 2026; rows not yet coded (only free-text `question` in `literature_2d_outcomes.csv`). Performance rows only (A6 PT, PJ, DM); subjective ratings stay with A6 |
 | A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 22 publications |
 | A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews | Done: Figure S2, all 24 studies (`type` in `literature_2d_outcomes.csv`; feedback and interview columns of `literature_2d_screening.csv`) |
 
@@ -63,9 +63,17 @@ Status refers to the 24 included studies (22 publications) of the 2D review. Dat
 is coded only in the archive.
 
 Design questions: juxtaposed vs superimposed · Intervals vs Samples · static vs dynamic ·
-preference vs performance · lay vs domain-trained participants.
+preference vs performance · lay vs domain-trained participants · value-only vs uncertainty-only
+vs combined tasks.
 
 A1 framework: Gleicher et al. 2011 (PDF in papers/), Javed & Elmqvist 2012.
+
+A4 framework: Kinkeldey et al. 2014, p. 7 ([raw](../raw/kinkeldey2014assess.md#p007-b002)): value
+retrieval of data, uncertainty or both at once; aggregation of uncertainty over an area (Evans 1997
+among its examples); comparison; ranking; search for entities with a
+given characteristic (extremes, clusters), extended to counting. The review leaves out decision
+tasks and ranking "by combined data value and uncertainty", which "require interpretation"; our
+Task 2 is such a combined task. Decide is added for the decision-making rows (A6 DM).
 
 ### A1 by display
 
