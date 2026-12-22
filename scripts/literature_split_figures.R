@@ -46,13 +46,35 @@ base <- theme_minimal(base_size = print_text$text, base_family = "Lato") +
                                        hjust = 0, vjust = 0, colour = "grey20"))
 
 ## 1. Tasks and N ------------------------------------------------------------
-# S1 retains all five categories, including tasks without a scored outcome.
-# Qualitative feedback requires collected and reported comments on an eligible
-# display. It never enters either result matrix. See the screening log.
-tasks <- c(PT = "Perceptual task", SR = "Subjective rating", QF = "Qualitative feedback",
-           PJ = "Probability judgment", DM = "Decision-making")
+# S1 retains all categories, including tasks without a scored outcome.
+# Open-ended feedback (key QF) requires collected and reported comments on an eligible
+# display, written or spoken (thinking aloud). It never enters either result matrix. See the
+# screening log. Expert interviews (EI): column `interviews` of the screening log. In an
+# included study (Nadav-Greenberg S2) they add a dot; interviews outside the included studies
+# (Ristovski S3, Schneider's formative ones as S2; both R2) get a row of their own under their
+# publication, labeled with their study number, like our interviews (22 Dec 2026). These rows are not among the included studies:
+# they count in the dot sums but not in the participant total. Labels as in journal.typ.
+tasks <- c(PT = "Perceptual task", SR = "Subjective rating", QF = "Open-ended feedback",
+           EI = "Expert interviews", PJ = "Probability judgment", DM = "Decision-making")
 review_feedback <- nzchar(studies$qualitative_feedback)
 studies$tasks[review_feedback] <- paste0(studies$tasks[review_feedback], ";QF")
+review_interviews <- nzchar(studies$interviews)
+studies$tasks[review_interviews] <- paste0(studies$tasks[review_interviews], ";EI")
+studies_review <- studies  # restored for Figures S3 and S4 below
+iv <- subset(screen, nzchar(interviews) & selection != "include")
+stopifnot(all(iv$key %in% studies$key))
+iv$author_font <- studies$author_font[match(iv$key, studies$key)]
+iv$n <- as.integer(iv$n)
+iv$n_label <- as.character(iv$n)
+iv$id <- paste(iv$key, iv$study)
+iv$tasks <- "EI"
+iv$first <- FALSE
+studies$first <- !duplicated(studies$paper)
+studies <- rbind(studies, iv[names(studies)])
+studies$included <- studies$selection == "include"
+# Each interview row directly under its publication's studies.
+studies <- studies[order(match(studies$key, studies$key), !studies$included), ]
+n <- nrow(studies)
 studies$row <- seq_len(n)
 task <- do.call(rbind, lapply(seq_len(n), function(i) {
   data.frame(row = i, key = strsplit(studies$tasks[i], ";")[[1]])
@@ -66,7 +88,7 @@ rule <- geom_hline(yintercept = which(studies$first)[-1] - 0.5, colour = "grey80
 stopifnot(!anyDuplicated(task[c("row", "key")]), !anyDuplicated(studies$id))
 y_sum <- n + 1.35
 sums <- data.frame(x = seq_along(tasks), label = tabulate(task$x, nbins = length(tasks)))
-total <- format(sum(studies$n), big.mark = ",")
+total <- format(sum(studies$n[studies$included]), big.mark = ",")
 # Reference rows come after the subtotal. Never append them to the screen
 # or to the literature outcomes used for the two subsequent figures.
 numbers <- jsonlite::read_json(project_path("The Art of Uncertain Topoplots", "numbers.json"),
@@ -75,15 +97,20 @@ experts <- read.csv(project_path("data", "interviews", "interview_participants.c
                     encoding = "UTF-8")
 stopifnot(!anyDuplicated(experts$Respondent),
           numbers$sample$n_participants == numbers$feedback$n_participants_total)
-ours_n <- data.frame(row = n + c(3, 4), study = c("Interviews", "Survey"),
-                     n = c(nrow(experts), numbers$sample$n_participants))
+# Only some survey participants wrote open-ended feedback: they get their own row with their N
+# (22 Dec 2026).
+ours_n <- data.frame(row = n + c(3, 4, 5),
+                     study = c("Interviews", "Open-ended feedback", "Survey"),
+                     n = c(nrow(experts), numbers$feedback$n_participants_coded,
+                           numbers$sample$n_participants))
 ours_n$n_label <- as.character(ours_n$n)
-our_task_rows <- data.frame(row = rep(ours_n$row, c(1, 3)),
-                            key = c("QF", "PT", "SR", "QF"))
+our_task_rows <- data.frame(row = rep(ours_n$row, c(1, 1, 2)),
+                            key = c("EI", "QF", "PT", "SR"))
 our_task_rows$x <- match(our_task_rows$key, names(tasks))
 our_tasks <- sort(unique(our_task_rows$x))
-stopifnot(!anyNA(our_tasks), all(ours_n$n > 0), sum(sums$label) == nrow(task))
-sum_height <- 4.2
+stopifnot(!anyNA(our_tasks), all(ours_n$n > 0), sum(sums$label) == nrow(task),
+          ours_n$n[2] < ours_n$n[3])
+sum_height <- 5.2
 sum_line <- geom_hline(yintercept = n + c(0.65, 2.1), colour = "grey60", linewidth = 0.3)
 y_scale <- scale_y_reverse(limits = c(n + 0.5 + sum_height, 0.5), expand = c(0, 0))
 
@@ -126,13 +153,16 @@ n_panel <- ggplot(bind_rows(studies, ours_n), aes(y = row)) + rule + sum_line +
                                        vjust = 0),
         plot.margin = margin(0, 2, 0, 16))
 fig_tasks <- labels + task_panel + free(n_panel, type = "label", side = "t") +
-  plot_layout(widths = c(2.0, 0.95, 0.9)) +
+  plot_layout(widths = c(1.87, 1.08, 0.9)) +  # six task columns since 22 Dec (were 2.0, 0.95)
   plot_annotation(theme = theme(plot.margin = margin(0, 0, 0, 0)))
 overview_height <- (n + sum_height) * 10 + 54
 ggsave_print(project_path("figures", "print", "literature_tasks_figure.pdf"), fig_tasks,
              width = print_width[["column"]], height = overview_height / 72)
 print(sums)
 cat("participants:", total, " height:", overview_height, "pt\n")
+
+studies <- studies_review
+n <- nrow(studies)
 
 ## 2. Scored performance and display ratings -----------------------------------
 # One observation per encoding and question. A response about a forecast is
