@@ -38,7 +38,7 @@ two <- c("map pair" = "Two maps, one smaller", "two maps" = "Two maps", "two one
          "separate map" = "Two maps")
 one <- c("texture overlay" = "Texture", "color merger" = "Mixed color",
          "contour overlay" = "Contours",
-         "grey dots on the map" = "Grey dots",
+         "grey dots on the map" = "Gray dots",
          "ring glyphs" = "Ring glyphs",
          "bivariate color, no note" = "Bivariate color",
          "bivariate color, 3×3" = "Bivariate color")
