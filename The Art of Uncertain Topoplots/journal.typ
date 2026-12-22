@@ -181,7 +181,7 @@ Second, we created a design pool of uncertainty representations for EEG/ERP topo
 Third, we provide empirical evidence of how different plot types affect participants’
 ability to interpret the underlying spatial ERP pattern and make judgments that combine
 signal and uncertainty. This is complemented by participants’ subjective ratings and
-qualitative feedback explaining their preferences and interpretation difficulties. Finally,
+open-ended feedback explaining their preferences and interpretation difficulties. Finally,
 we derive practical recommendations for the usage of uncertainty-aware EEG/ERP topoplots.
 
 = Related Work
@@ -259,7 +259,7 @@ effectiveness. Reviews by Kinkeldey et al. @kinkeldey2014assess and Hullman et a
 performance from decision quality. Accordingly, our study combines two tasks: pattern
 comparison, assessing whether users can recognize EEG scalp patterns, and signal-to-noise
 integration, assessing whether they can use voltage and standard error together. Subjective
-ratings and qualitative feedback complement these performance measures by examining
+ratings and open-ended feedback complement these performance measures by examining
 participants' experiences with each visualization design.
 == Uncertainty in EEG/ERP Visualization
 
@@ -947,7 +947,7 @@ recoded (#nf.n_recoded of #nf.n_units). The codebook is given in
     and fcell("Interpretability | Adjacent plots").positive == fcell("Interpretability | Adjacent plots").n
     and fcell("Interpretability | HOP").negative > 0
     and fcell("Interpretability | HOP").at_plus2 > 0,
-  message: "Feedback directions or cells changed; update Qualitative Feedback",
+  message: "Feedback directions or cells changed; update Open-ended Feedback",
 )
 
 == Task Performance
@@ -1079,7 +1079,7 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and HOP
   scope: "parent",
 ) <fig:ratings>
 
-== Qualitative Feedback
+== Open-ended Feedback
 
 #nf.n_participants_coded of #nf.n_participants_total participants commented on the
 visualizations (@fig:feedback). Comments were mostly positive for adjacent plots
