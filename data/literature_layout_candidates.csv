@@ -13,31 +13,31 @@ leonowicz2006two,Leonowicz,2006,web search 3 Dec,full text,include,Precedent: on
 edwards2001visualizing,Edwards & Nelson,2001,web search 3 Dec,full text,include,Bivariate symbols vs a small map in the legend
 haghshenas2007weaving,Hagh-Shenas et al.,2007,web search 3 Dec,full text (in part),C3,"Blended vs woven colors, both in one map"
 nadavgreenberg2008uncertainty,Nadav-Greenberg et al.,2008,web search 3 Dec,full text,C3,Every uncertainty display stood next to the value map; all juxtaposed
-besancon2020,Besançon et al.,2020,web search 3 Dec,abstract,C1,arXiv preprint
+besancon2020,Besançon et al.,2020,web search 3 Dec,full text,C1,"Full text (22 Dec): arXiv preprint only, no published version found; otherwise a precedent (juxtaposed maps vs 3D, glyph and cartogram maps of two variables, pp. 2-6)"
 robertson2008,Robertson et al.,2008,web search 3 Dec,full text,C5,Trends over time; no 2D map
-griffin2006,Griffin et al.,2006,web search 3 Dec,abstract,C3,Small multiples vs animation over time; no superimposed map
+griffin2006,Griffin et al.,2006,web search 3 Dec,full text,C3,Full text (22 Dec): animated vs static small-multiple maps of one variable over time; no superimposed map (pp. 1-2)
 ondov2019,Ondov et al.,2019,web search 3 Dec,full text (in part),C5,"Bar, slope and donut charts; no maps"
-javed2010,Javed et al.,2010,web search 3 Dec,abstract,C5,Time series charts
+javed2010,Javed et al.,2010,web search 3 Dec,full text,C5,"Full text (22 Dec): line graphs of time series, shared space (simple, braided) vs split space (small multiples, horizon), correctness and time; no 2D data (pp. 4-7)"
 penaaraya2020,Peña-Araya et al.,2020,web search 3 Dec,full text,C3,"Three designs (Dorling cartograms and circle maps as small multiples, bar charts on one map) each show both variables in one symbol; juxtaposed over time steps, not between the variables; no uncertainty (you, 21 Dec 2026)"
-brehmer2020,Brehmer et al.,2020,web search 3 Dec,abstract,C3,Small multiples vs animation over time; no superimposed map
+brehmer2020,Brehmer et al.,2020,web search 3 Dec,full text,C3,"Full text (22 Dec): animated vs small-multiple scatterplots on phones; no superimposed condition, no maps (p. 1)"
 lundstrom2007uncertainty,Lundström et al.,2007,web search 3 Dec,full text,C3,Animation vs a picture without uncertainty
 xiong2022,Xiong et al.,2022,web search 3 Dec,full text,C5,Bar chart arrangements
-srinivasan2018,Srinivasan et al.,2018,web search 3 Dec,abstract,C5,Multi-series bar charts
+srinivasan2018,Srinivasan et al.,2018,web search 3 Dec,full text,C5,Full text (22 Dec): grouped bar charts vs bar charts with difference overlays and difference charts; no 2D data (p. 1)
 kraus2020assessing,Kraus et al.,2020,web search 3 Dec,full text (in part),C5,Juxtaposed 2D vs stacked 3D heatmaps
-kubler2020,Kübler et al.,2020,web search 3 Dec,abstract,C3,"Color value, focus or texture in one map; no adjacent condition"
+kubler2020,Kübler et al.,2020,web search 3 Dec,full text,C3,"Full text (22 Dec): one hazard map with or without uncertainty (color value, focus or texture); no juxtaposed condition (pp. 5, 7)"
 kunz2011,Kunz et al.,2011,web search 3 Dec,none,not retrieved,No full text found (15 Dec)
 slocum2003,Slocum et al.,2003,web search 3 Dec,full text,C3,Full text (18 Dec): every display draws uncertainty on the one value surface; a map next to an uncertainty map was only asked for by participants (p. 14)
 cliburn2002,Cliburn et al.,2002,web search 3 Dec,full text,C3,Full text (18 Dec): same study as Slocum 2003; preferences compare single-surface methods only (p. 14)
 cheong2016,Cheong et al.,2016,web search 3 Dec,full text,C3,Full text (18 Dec): each condition is one map of burn probability (five encodings) or text; no condition with two maps (p. 8)
-alper2013,Alper et al.,2013,web search 3 Dec,abstract,C5,Matrices vs node-link diagrams of brain connectivity; no maps
+alper2013,Alper et al.,2013,web search 3 Dec,full text,C3,Full text (22 Dec): overlaid matrix vs overlaid node-link diagram of two brain graphs; no juxtaposed condition (pp. 5-6)
 elmer2012,Elmer,2012,web search 3 Dec,abstract,C1,MSc thesis
-viau2025,Viau et al.,2025,web search 3 Dec,abstract,C3,Five single-map hybrids
-srivastava2026,Srivastava et al.,2026,web search 3 Dec,abstract,C1,arXiv preprint
-coninx2011,Coninx et al.,2011,web search 3 Dec,abstract,C3,Psychophysics of a noise overlay; no layout comparison
-lucchesi2017,Lucchesi & Wikle,2017,web search 3 Dec,abstract,C2,Methods and guidance; no user study
-kaye2012,Kaye et al.,2012,web search 3 Dec,abstract,C2,Methods and guidance; no user study
-kause2020,Kause et al.,2020,web search 3 Dec,abstract,C2,Interviews; no task performance or ratings of layouts
-lorenz2015,Lorenz et al.,2015,web search 3 Dec,abstract,C5,Graph formats; no maps
+viau2025,Viau et al.,2025,web search 3 Dec,full text,C3,"Full text (22 Dec): five bivariate maps, each a single map; no juxtaposed condition (pp. 4-5)"
+srivastava2026,Srivastava et al.,2026,web search 3 Dec,full text,C3,"Full text (22 Dec): published at CHI 2026; maps with fuzzy circles vs maps without uncertainty (between subjects), trust ratings; no juxtaposed condition (pp. 2, 6)"
+coninx2011,Coninx et al.,2011,web search 3 Dec,full text,C3,Full text (22 Dec): psychophysical thresholds for Perlin noise patches (7 subjects); the method overlays noise on one color map; no juxtaposed condition (pp. 5-7)
+lucchesi2017,Lucchesi & Wikle,2017,web search 3 Dec,full text,C2,"Full text (22 Dec): three methods (bivariate choropleth, pixelation, glyph rotation) shown on survey data; no user study (p. 1)"
+kaye2012,Kaye et al.,2012,web search 3 Dec,full text,C2,Full text (22 Dec): guidance on mapping climate data and their uncertainty; no user study (p. 1)
+kause2020,Kause et al.,2020,web search 3 Dec,full text,C3,"Full text (22 Dec): interviews with understandability and helpfulness ratings (24 participants), but one set of separate maps only; no superimposed map (pp. 3, 6-8)"
+lorenz2015,Lorenz et al.,2015,web search 3 Dec,full text,C3,"Full text (22 Dec): survey of four graph formats (scatter plot, histogram, pictograph, bubble plot) for one grid cell; no maps, no layout comparison (pp. 4-5)"
 libertini2021,Libertini et al.,2021,web search 3 Dec,full text (layout words),C3,Compares kinds of borders
 wainer1980colormaps,Wainer & Francolini,1980,already cited,full text,include,Precedent: two maps vs one bivariate color map
 olson1981spectrally,Olson,1981,already cited,full text,include,Precedent: two maps vs one bivariate color map

@@ -38,6 +38,31 @@ note).
 | 17 | [ondov2019face](excluded/ondov2019face.pdf) | **Accepted version** on the author's page ("Accepted to IEEE InfoVis 2018"), 11 pages like the published article, but without the final TVCG header. Peer reviewed, not a preprint; replace with the publisher PDF if needed | <https://cs.au.dk/~elm/pdf/face2face.pdf> |
 | – | [penaaraya2020comparison](excluded/penaaraya2020comparison.pdf) | **Author's version** on arXiv (1907.06399v2), 11 pages, as a record of the screening only; published in *IEEE TVCG* 26(1), 375–385. Excluded under C3 (21 December 2026) | Downloaded 21 December 2026 · <https://arxiv.org/abs/1907.06399v2> · <https://doi.org/10.1109/TVCG.2019.2934807> |
 
+## Abstract exclusions read in full (22 December 2026)
+
+The 15 papers first excluded from their abstract (basis “abstract” in
+`data/literature_layout_candidates.csv`), downloaded on 22 December 2026 and screened against C1–C5 one
+at a time. The rule is the first one that fails.
+
+| File | Version | Source | Result |
+| --- | --- | --- | --- |
+| [besancon2020evaluation](excluded/besancon2020evaluation.pdf) | **Preprint** on arXiv (2005.00324v1), 11 pages, IEEE template with blank publication data; no published version found in Crossref or on the web (22 December 2026) | <https://arxiv.org/abs/2005.00324> | C1 |
+| [griffin2006comparison](excluded/griffin2006comparison.pdf) | Publisher (*Annals AAG* 96(4), 740–753) | <https://doi.org/10.1111/j.1467-8306.2006.00514.x> | C3 |
+| [javed2010graphical](excluded/javed2010graphical.pdf) | Publisher (IEEE Xplore; *IEEE TVCG* 16(6), 927–934) | <https://doi.org/10.1109/TVCG.2010.162> | C5 |
+| [brehmer2020comparative](excluded/brehmer2020comparative.pdf) | Publisher (IEEE Xplore; *IEEE TVCG* 26(1), 364–374) | <https://doi.org/10.1109/TVCG.2019.2934397> | C3 |
+| [srinivasan2018whats](excluded/srinivasan2018whats.pdf) | Publisher (ACM DL; CHI 2018) | <https://doi.org/10.1145/3173574.3173878> | C5 |
+| [kubler2020against](excluded/kubler2020against.pdf) | Publisher (Taylor & Francis; *Annals AAG* 110(3), 661–683) | <https://doi.org/10.1080/24694452.2019.1644992> | C3 |
+| [alper2013weighted](excluded/alper2013weighted.pdf) | Publisher (ACM DL; CHI 2013) | <https://doi.org/10.1145/2470654.2470724> | C3 |
+| [viau2025comparison](excluded/viau2025comparison.pdf) | Publisher (SAGE; *Information Visualization* 24(3), 269–283) | <https://doi.org/10.1177/14738716251325133> | C3 |
+| [srivastava2026impact](excluded/srivastava2026impact.pdf) | Publisher (ACM DL; CHI 2026), 14 pages; replaces the arXiv version 2602.00248v1 | <https://doi.org/10.1145/3772318.3790743> | C3 |
+| [coninx2011visualization](excluded/coninx2011visualization.pdf) | Publisher (ACM DL; APGV 2011) | <https://doi.org/10.1145/2077451.2077462> | C3 |
+| [lucchesi2017visualizing](excluded/lucchesi2017visualizing.pdf) | Publisher (Wiley; *Stat* 6) | <https://doi.org/10.1002/sta4.150> | C2 |
+| [kaye2012mapping](excluded/kaye2012mapping.pdf) | Publisher, open access (*Geosci. Model Dev.* 5, 245–256) | <https://doi.org/10.5194/gmd-5-245-2012> | C2 |
+| [kause2020visualizations](excluded/kause2020visualizations.pdf) | Publisher, open access (*Sustainability* 12(7), 2955) | <https://doi.org/10.3390/su12072955> | C3 |
+| [lorenz2015tailoring](excluded/lorenz2015tailoring.pdf) | Publisher (*Phil. Trans. R. Soc. A* 373, 20140457) | <https://doi.org/10.1098/rsta.2014.0457> | C3 |
+
+Not downloaded: Elmer 2012 (MSc thesis, University of Wisconsin–Madison; C1 from the abstract).
+
 ## Dropped (8 December 2026)
 
 - 5 `gerharz2009usability`: not relevant (author's decision, 8 December 2026). Geoinformatik 2009
