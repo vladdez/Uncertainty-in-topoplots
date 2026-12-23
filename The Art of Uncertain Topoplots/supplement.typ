@@ -1247,9 +1247,12 @@ the region labels used in the data. Participants saw the grid without labels.
 }
 #for (i, c) in chapters.enumerate() {
   if i > 0 { chapter-break }
-  if c.label == none { heading(level: 1, c.title) } else [
+  let h = if c.label == none { heading(level: 1, c.title) } else [
     #heading(level: 1, c.title) #label(c.label)
   ]
+  // Chapter heading above the chapter's floats: a full-width float, queued first. The
+  // template already floats the first chapter's heading.
+  if i == 0 { h } else { place(top + left, float: true, scope: "parent", h) }
   for p in order-parts(c.parts) { p.body }
 }
 // The last chapter's floats come before the references.
