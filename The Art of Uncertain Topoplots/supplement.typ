@@ -314,22 +314,7 @@ ratings.
     means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
     counted. Several visualizations can be best in
-    one study. Footnotes explain spots#footnote[Retchless and Brewer's *spots* change order, lightness and presence together: a
-    grid of black dots for high certainty, plain color, random white spots, and areas whited
-    out, without the temperature color, for the lowest certainty.],
-    the interactive range#footnote[Srabanti et al. call the *interactive range* a Distribution
-    Interaction Map (DIM): a slider sets a range of values, and each region is colored by the probability
-    that its value falls in it.],
-    flickering#footnote[In Evans's *flickering* map, the land-use map alternates four times a second with a copy in which cells
-    of at least 95% reliability are darker and more saturated, so only these cells flicker.],
-    the dot map#footnote[In Srabanti et al.'s
-    *dot map*, each region is filled with dots at random positions; each dot is one sample from
-    the region's distribution, colored by its value.],
-    the static ensemble#footnote[Zhao et al.'s *static ensemble* shows ten random samples of the
-    data at once, as a grid of 2 × 5 small maps.] and the bullseye.#footnote[In a *bullseye*, the
-    inner disc, ring and corners of each cell show mean − SD, mean and mean + SD. Gebauer and
-    Linsen's multi-peak data used two variants: one bullseye slice per peak, or one ring per
-    peak.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
+    one study. @tab:lit-glossary explains each visualization. A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
     although the term was introduced later @hullman2015hypothetical.]],
   placement: top,
   scope: "parent",
@@ -350,21 +335,87 @@ ratings.
     means that it was not significant or not tested. The last column counts winners among
     the questions that compared each visualization; only significant ones (#red-dot) are
     counted. One study can count several times. Several visualizations can be top rated for one question.
-    Footnotes explain spots#footnote[Retchless and Brewer's *spots* change order, lightness and presence together: a
-    grid of black dots for high certainty, plain color, random white spots, and areas whited
-    out, without the temperature color, for the lowest certainty.],
-    alternating maps#footnote[In *alternating maps*, the value map and the uncertainty map take turns in the same
-    place: at four frames per second for Aerts et al., at a speed the viewer chose (0.2–10 s)
-    for Kardos et al.],
-    flickering#footnote[In Evans's *flickering* map, the land-use map alternates four times a second with a copy in which cells
-    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a *bullseye*, the
-    inner disc, ring and corners of each cell show mean − SD, mean and mean + SD.] A
+    @tab:lit-glossary explains each visualization. A
     column without a red dot had no clear leader.],
   placement: top,
   scope: "parent",
 ) <fig:lit-preferences>
 
 #place.flush()
+
+// One row per visualization of Figures S3 and S4, in the figures' order (23 Dec 2026), checked
+// against each paper; coding notes in llm-wiki/claim-audits/structured-review.md.
+#figure(
+  kind: table,
+  caption: [Explanation of the uncertainty visualization methods in @fig:lit-visualizations
+    and @fig:lit-preferences, with the studies that tested each.#footnote[In
+    Scholz et al.'s maps, the legend did not say which direction meant more uncertain;
+    participants judged it. Leitner and Buttenfield tested lightness, saturation and texture
+    in both directions.]],
+  {
+    set text(size: 7.5pt)
+    set par(justify: false)
+    table(
+      columns: (auto, auto, 2.6fr, 1fr),
+      align: left,
+      inset: (x: 4pt, y: 2.6pt),
+      stroke: none,
+      table.hline(),
+      table.header([*Group*], [*Visualization*], [*What it does*], [*Studies*]),
+      table.hline(stroke: 0.5pt),
+      [*Maps*], [Adjacent maps], [A map of the value next to a separate map of its uncertainty (Edwards et al.: a small copy of the map in the legend).], [@aerts2003testing @correll2018task @courteille2025best @edwards2001visualizing @kardos2007assessing @kubicek2011thematic @maceachren1998reliability @retchless2016guide @ristovski2019uncertainty @schneider2022effective @senaratne2012usability @viard2011adjacent],
+      [], [Bivariate map (discrete)], [One map with a two-dimensional color scale: hue shows the value, classes of saturation or lightness the uncertainty.], [@correll2018task @evans1997dynamic @maceachren1998reliability @retchless2016guide],
+      [], [Bivariate map (continuous)], [The same with a continuous uncertainty dimension: paler or grayer for more uncertainty.], [@correll2018task @kubicek2011thematic @retchless2016guide],
+      [], [Value-suppressing palette (VSUP)], [A bivariate color scale in which values share fewer, lighter and grayer colors as uncertainty rises.], [@correll2018task @islam2024visualizing],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Color*], [Lightness of areas], [The lightness of colored areas shows the uncertainty (Gebauer and Linsen: on a 3D surface whose height is the mean).], [@gebauer2019uni @leitner2000guidelines],
+      [], [Lightness of markers], [The lightness of point symbols, or of gray dots over the map, shows the uncertainty.], [@courteille2025best @edwards2001visualizing @scholz2014uncertainty],
+      [], [Lightness of marker outlines], [The lightness of a circle's outline shows the uncertainty; the circle's size shows the value.], [@edwards2001visualizing],
+      [], [Saturation of areas], [Paler, less saturated areas show more uncertainty.], [@clive2023visual @leitner2000guidelines @sanyal2009user],
+      [], [Saturation of markers], [Paler glyphs on a surface show more uncertainty.], [@sanyal2009user],
+      [], [Transparency of areas], [The value color fades toward white with more uncertainty.], [@schneider2022effective],
+      [], [Transparency of markers], [The transparency of point symbols shows the uncertainty.], [@scholz2014uncertainty],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Size*], [Marker size], [The size of glyphs or colored squares shows the uncertainty.], [@retchless2016guide @sanyal2009user],
+      [], [Hexagonal cell size], [A hexagonal grid over the map, with larger cells for more uncertainty.], [@kardos2007assessing],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Edges*], [Fuzziness], [Blurred symbol edges show the uncertainty.], [@scholz2014uncertainty],
+      [], [Shape angularity], [Symbols change from circle to octagon to pentagon with the uncertainty.], [@scholz2014uncertainty],
+      [], [Chromatic aberration], [Red, green and blue copies of a mark are pushed apart; a wider colored edge shows more uncertainty.], [@islam2024visualizing],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Lines*], [Contour thickness], [Contour lines of the uncertainty over the value map, thicker for more uncertainty.], [@senaratne2012usability],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Fill*], [Pattern fading], [A grid pattern over the value colors, more visible with more uncertainty.], [@viard2011adjacent],
+      [], [Pattern density], [A texture or line pattern over the value colors whose density changes with the uncertainty.], [@leitner2000guidelines @retchless2016guide],
+      [], [Hatching], [Black-and-white diagonal lines mark the unreliable areas.], [@maceachren1998reliability],
+      [], [Spots], [Four certainty classes, from most to least certain: a grid of black dots, plain color, random white spots, and areas whited out.], [@retchless2016guide],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Dynamic*], [Interactive range], [The user sets a range of values with a slider; each region is colored by the probability that its value falls in it (Distribution Interaction Map, DIM).], [@srabanti2022comparative],
+      [], [Flickering], [The map alternates four times a second with a copy in which the reliable cells are darker and more saturated, so only these cells flicker.], [@evans1997dynamic],
+      [], [Alternating maps], [The value map and the uncertainty map take turns in the same place.], [@aerts2003testing @kardos2007assessing],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Samples*], [Hypothetical outcome plot (HOP)], [An animation of possible outcomes; the more the colors change, the more uncertain.], [@blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating],
+      [], [HOP + lightness], [A HOP linked to a gray-scale image of membership in one class.], [@blenkinsop200alternative],
+      [], [HOP + bar height], [A HOP linked to stacked bars of class memberships for a pixel and its neighbors.], [@blenkinsop200alternative],
+      [], [HOP + band width], [A HOP linked to a line chart of the spectral signature, whose bands show the spread of memberships.], [@blenkinsop200alternative],
+      [], [Dot map], [Dots at random positions fill each region; each dot is one sample, colored by its value.], [@srabanti2022comparative],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Small multiples*], [Small-multiple distributions], [A small plot of the probability distribution replaces each voxel.], [@ristovski2019uncertainty],
+      [], [Static ensemble], [Ten sampled maps shown at once, as a 2 × 5 grid.], [@zhao2026evaluating],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Intervals*], [Bullseye], [Each cell shows mean − SD in the inner disc, the mean in the ring and mean + SD in the corners (Gebauer and Linsen's multi-peak data: one slice or one ring per peak).], [@gebauer2019uni @ristovski2019uncertainty],
+      [], [Error bars], [Bars on a surface, longer for more uncertainty.], [@sanyal2009user],
+      [], [Lower and upper bounds], [Two maps of the lowest and highest likely values; their difference shows the uncertainty.], [@schneider2022effective],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Text*], [Text], [Words: a sentence in the legend, or a label such as "Confidence Low" at each area.], [@clive2023visual @edwards2001visualizing],
+      table.hline(stroke: 0.3pt + luma(180)),
+      [*Baseline*], [No uncertainty shown], [The value map alone (Ristovski et al.: single simulation runs).], [@leitner2000guidelines @retchless2016guide @ristovski2019uncertainty @schneider2022effective @viard2011adjacent],
+      table.hline(),
+    )
+  },
+  placement: top,
+  scope: "parent",
+) <tab:lit-glossary>
 ]
 
 // No footnote marks inside the figure (17 Dec): each note stands at its citation. Quotes and
@@ -1125,7 +1176,7 @@ the region labels used in the data. Participants saw the grid without labels.
   (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
     (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
     (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
-      "fig:lit-preferences"), body: part-lit-evaluations),
+      "fig:lit-preferences", "tab:lit-glossary"), body: part-lit-evaluations),
   )),
   (title: [Expert interviews], label: none, parts: (
     (labels: ("tab:interview-participants",), body: part-interview-participants),
