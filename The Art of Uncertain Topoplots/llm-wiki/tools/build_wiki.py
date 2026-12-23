@@ -45,6 +45,15 @@ SKIPPED_CANDIDATES = CANDIDATES / "2d-review"
 WIKI_2D_REVIEW_IDS = {"geshvadi2025optimizing", "zhang2008animated"}
 # A layout-search paper read only to screen it, not curated in the wiki (21 Dec 2026).
 SKIPPED_IDS = {"penaaraya2020comparison"}
+# The 14 abstract exclusions of the layout search, read in full only to screen them and not
+# curated in the wiki (papers/candidates/juxtaposed-superimposed/excluded/; 22 Dec 2026).
+SKIPPED_IDS |= {
+    "alper2013weighted", "besancon2020evaluation", "brehmer2020comparative",
+    "coninx2011visualization", "griffin2006comparison", "javed2010graphical",
+    "kause2020visualizations", "kaye2012mapping", "kubler2020against", "lorenz2015tailoring",
+    "lucchesi2017visualizing", "srinivasan2018whats", "srivastava2026impact",
+    "viau2025comparison",
+}
 HANDBOOKS = WIKI / "handbooks"
 WILKE_SOURCE = HANDBOOKS / "wilke2019fundamentals.pdf"
 BIB = PROJECT / "refs.bib"
