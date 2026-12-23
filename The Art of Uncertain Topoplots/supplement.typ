@@ -1239,12 +1239,21 @@ the region labels used in the data. Participants saw the grid without labels.
 // The template's empty teaser counts as an image figure; restart at S1.
 #counter(figure.where(kind: image)).update(0)
 
-#for c in chapters {
+// Each chapter starts on a new page, so no figure or table floats into the next chapter.
+// The template sets the body in columns(2), where pagebreak() is not allowed: place the
+// chapter's pending floats, then break to the next column, twice from the left column.
+#let chapter-break = place.flush() + context {
+  if here().position().x < page.width / 2 { colbreak(); colbreak() } else { colbreak() }
+}
+#for (i, c) in chapters.enumerate() {
+  if i > 0 { chapter-break }
   if c.label == none { heading(level: 1, c.title) } else [
     #heading(level: 1, c.title) #label(c.label)
   ]
   for p in order-parts(c.parts) { p.body }
 }
+// The last chapter's floats come before the references.
+#place.flush()
 
 // Numbers of every labeled table, figure and section, for the paper (supp-numbers.json).
 #context {
