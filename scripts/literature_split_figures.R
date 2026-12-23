@@ -245,18 +245,17 @@ draw_outcome <- function(ratings, filename) {
   heads <- d[!duplicated(d$col), c("id", "col", "question")]
   heads <- heads[order(match(heads$id, studies$id)), ]
   info <- studies[match(heads$id, studies$id), ]
-  # Without "et al." (18 Dec): the year and, if needed, the study tell the papers apart.
-  heads$label <- paste0(sub(" et al[.]$", "", info$paper), " (", info$year, ")")
+  # Both figures: first surname and year, the study only for papers with two studies
+  # ("Nadav-Greenberg 2008 S1"); S3 as S4 since 23 Dec 2026 (you).
   heads$author_font <- info$author_font
-  heads$sub <- if (ratings) heads$question else info$study
-  if (ratings) {
-    # Keep compound surnames intact. Wrap long names over their paired questions.
-    surname <- sub(" (et al[.]|& .*)$", "", info$paper)
-    wrap <- nchar(surname) > 11 & (duplicated(heads$id) | duplicated(heads$id, fromLast = TRUE))
-    heads$label <- paste0(surname, ifelse(wrap, "\n", " "), info$year)
-    multi <- info$key %in% studies$key[duplicated(studies$key)]
-    heads$label[multi] <- paste(heads$label[multi], info$study[multi])
-  }
+  heads$sub <- heads$question
+  # Keep compound surnames intact. In S4, wrap long names over their paired questions.
+  surname <- sub(" (et al[.]|& .*)$", "", info$paper)
+  wrap <- ratings & nchar(surname) > 11 &
+    (duplicated(heads$id) | duplicated(heads$id, fromLast = TRUE))
+  heads$label <- paste0(surname, ifelse(wrap, "\n", " "), info$year)
+  multi <- info$key %in% studies$key[duplicated(studies$key)]
+  heads$label[multi] <- paste(heads$label[multi], info$study[multi])
   # Horizontal coordinates in points, vertical coordinates in rows.
   left <- 199
   right <- 433
@@ -356,9 +355,6 @@ draw_outcome <- function(ratings, filename) {
       geom_text(data = authors, aes(x + shift, rule_y - 0.35, label = label,
                                     family = I(author_font)),
                 angle = 65, size = txt, hjust = 0, vjust = 0.5)
-  } else {
-    fig <- fig + geom_text(data = heads, aes(x, -0.1, label = sub),
-                           size = txt, family = "Lato", colour = "grey35")
   }
   cat(filename, "groups:", length(unique(d$id)), "columns:", nrow(heads),
       "rows:", m, "dots:", nrow(cells), "\n")
