@@ -2,15 +2,15 @@
 # literature_2d_flow_figure.R (Figure S1) and literature_layout_flow_figure.R.
 # boxes: named list of character vectors, one line each; the first line is bold, and so is a
 # line starting with "Not yet assessed: ". Left column: found, full, assessed, included; right
-# of the arrows between them: title_out, sought_out, full_out. Full page width (504 pt).
+# of the arrows between them: title_out, sought_out, full_out. Full page width (504 pt) by
+# default; width = "column" (246 pt) for a chart beside another figure, with shorter arrows.
 # Boxes fit their text (22 Dec 2026): the left column is as wide as its longest line, each
 # right box as wide as its own; the horizontal arrows have one length and the chart is centred.
 # Returns the height in points.
-draw_flow <- function(boxes, path) {
-  full <- print_width[["full"]] * 72
+draw_flow <- function(boxes, path, width = "full", arrow_len = 40) {
+  full <- print_width[[width]] * 72
   line <- 9.5
   pad <- 5
-  arrow_len <- 40
   text_w <- function(x, bold = FALSE) {
     systemfonts::string_width(x, family = "Lato", size = print_text$small,
                               weight = if (bold) "bold" else "normal")  # pt: res = 72
@@ -27,6 +27,8 @@ draw_flow <- function(boxes, path) {
   band_gap <- 6
   stage <- c(found = "Identification", included = "Included")
   x_band <- (full - (band_w + band_gap + w_left + arrow_len + max(w_side))) / 2
+  if (x_band < 0) stop("Flow chart ", round(full - 2 * x_band), " pt wide, more than the ",
+                       round(full), " pt available: shorten the longest lines")
   x_left <- x_band + band_w + band_gap
   x_right <- x_left + w_left + arrow_len
   gap <- 14
@@ -95,6 +97,6 @@ draw_flow <- function(boxes, path) {
     coord_cartesian(clip = "off") +
     theme_void(base_family = "Lato") + theme(plot.margin = margin(0, 0, 0, 0))
   ggsave_print(path, fig,
-               width = print_width[["full"]], height = bottom / 72)
+               width = print_width[[width]], height = bottom / 72)
   bottom
 }

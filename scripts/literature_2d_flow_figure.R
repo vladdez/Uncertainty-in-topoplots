@@ -1,8 +1,8 @@
 # Figure: flow chart of the 2D review (option B): records found, screened by title and
 # abstract, full texts, included publications, with reasons for exclusion (18 Dec 2026).
 #   Rscript scripts/literature_2d_flow_figure.R
-# Output: figures/print/literature_2d_flow_figure.pdf (full width, 504 pt); supplement
-# Figure S1 (fig:lit-flow), on one page with Table S2. Layout and drawing: scripts/flow_chart.R.
+# Output: figures/print/literature_2d_flow_figure.pdf (one column, 246 pt); supplement
+# Figure S1 (fig:lit-flow), beside Figure S2 under Table S2. Layout and drawing: scripts/flow_chart.R.
 #
 # Data, all counts computed here so the chart follows the screening:
 # - data/literature_2d_candidates.csv: one line per record found. first_pass "exclude" =
@@ -58,22 +58,16 @@ stopifnot(n_assessed == sum(screened),
           sum(found) == nrow(cand))
 
 ## Labels ------------------------------------------------------------------------
-rule_text <- c(
-  none = "No comparison of uncertainty encodings for 2D data",
-  R1 = "R1: no peer-reviewed full text in English",
-  R2 = "R2: no task performance or ratings",
-  R3 = "R3: fewer than two encodings of value and uncertainty",
-  R4 = "R4: comparing encodings not a main aim",
-  R6 = "R6: no 2D data",
-  "R2 and R6" = "R2 and R6",
-  "R3 and R6" = "R3 and R6",
-  "R3 and R5" = "R3 and R5",
-  "R2 and R3" = "R2 and R3",
-  "R3 and R4" = "R3 and R4")
+# Rule codes only: Table S2 explains them right above the chart (23 Dec 2026). A publication
+# that failed two rules counts once, under "Two rules".
+rule_text <- c(none = "Off topic", R1 = "R1", R2 = "R2", R3 = "R3", R4 = "R4", R5 = "R5",
+               R6 = "R6", several = "Two rules")
 reasons <- function(counts) {
+  names(counts)[grepl(" and ", names(counts))] <- "several"
+  counts <- tapply(as.vector(counts), names(counts), sum)
   counts <- counts[order(-counts, names(counts))]
-  # The reason without a rule goes first, then rules by count.
-  counts <- counts[order(names(counts) != "none")]
+  # Off topic first, then rules by count, the publications that failed two rules last.
+  counts <- counts[order(names(counts) != "none", names(counts) == "several")]
   stopifnot(names(counts) %in% names(rule_text))
   paste0(rule_text[names(counts)], ": ", counts)
 }
@@ -81,16 +75,16 @@ fmt <- function(x) format(x, big.mark = ",")
 
 boxes <- list(
   found = c(paste0("Records found: ", fmt(nrow(cand))),
-            paste0("Reference lists of four reviews: ", found[["reviews"]]),
-            paste0("Papers citing Hullman et al. 2019: ", found[["citing"]]),
+            paste0("From four reviews: ", found[["reviews"]]),
+            paste0("Citing Hullman et al.: ", found[["citing"]]),
             paste0("Web search: ", found[["other"]])),
   full = paste0("Full texts sought: ", n_full),
   assessed = paste0("Full texts assessed: ", n_assessed),
   included = c(paste0("Included: ", n_included, " publications"),
                paste0("with ", n_studies, " studies"),
                if (n_reports > 0)
-                 paste0("and ", n_reports, " further report", if (n_reports > 1) "s", " of these studies")),
-  title_out = c(paste0("Excluded by title and abstract: ", sum(nrow(title_out))),
+                 paste0("and ", n_reports, " more report", if (n_reports > 1) "s", " of them")),
+  title_out = c(paste0("Excluded by title, abstract: ", sum(nrow(title_out))),
                 reasons(table(title_out$why))),
   # Beside "Full texts sought", as in PRISMA 2020. Publications still waiting are listed
   # under their own heading while there are any; at zero the heading disappears.
@@ -100,12 +94,14 @@ boxes <- list(
                      if (pending[["decision"]] > 0)
                        c(paste0("Full text still to screen: ", pending[["full_text"]]),
                          paste0("Waiting for a decision on R3: ", pending[["decision"]])))),
-  full_out = c(paste0("Excluded after reading the full text: ", sum(full_out)),
+  full_out = c(paste0("Excluded after full text: ", sum(full_out)),
                reasons(full_out)))
 
 ## Drawing (scripts/flow_chart.R) ---------------------------------------------
 source("scripts/flow_chart.R")
-bottom <- draw_flow(boxes, project_path("figures", "print", "literature_2d_flow_figure.pdf"))
+# One column (246 pt), beside Figure S2 under Table S2 (23 Dec 2026).
+bottom <- draw_flow(boxes, project_path("figures", "print", "literature_2d_flow_figure.pdf"),
+                    width = "column", arrow_len = 14)
 cat("found:", nrow(cand), " title/abstract out:", nrow(title_out), " full texts:", n_full,
     " assessed:", n_assessed, " pending:", sum(pending), " included:", n_included,
     "publications,", n_studies, "studies  height:", bottom, "pt\n")

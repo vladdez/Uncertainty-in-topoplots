@@ -260,27 +260,31 @@
     },
   ) <tab:lit-criteria>
 
-  #figure(
-    // Print PDF at the full page width (scripts/literature_2d_flow_figure.R); counts come
-    // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
-    image("figures/literature_2d_flow_figure.pdf", width: 100%),
-    caption: [Search and screening of studies of uncertainty visualization in 2D data,
-      with the rules of @tab:lit-criteria. Publications came from the reference lists of four
-      reviews @hullman2019pursuit @kinkeldey2014assess @kinkeldey2017evaluating
-      @tennant2025human, from papers citing
-      Hullman et al. @hullman2019pursuit, and from web searches.],
-  ) <fig:lit-flow>
+  // Flow chart and study matrix side by side, one column each, under the criteria
+  // (23 Dec 2026).
+  #grid(
+    columns: (246pt, 246pt),
+    column-gutter: 12pt,
+    align: bottom,
+    [#figure(
+      // Print PDF at one column width (scripts/literature_2d_flow_figure.R); counts come
+      // from data/literature_2d_candidates.csv and data/literature_2d_screening.csv.
+      image("figures/literature_2d_flow_figure.pdf", width: 246pt),
+      caption: [Search and screening of studies of uncertainty visualization in 2D data,
+        with the rules of @tab:lit-criteria. Publications came from the reference lists of
+        four reviews @hullman2019pursuit @kinkeldey2014assess @kinkeldey2017evaluating
+        @tennant2025human, from papers citing Hullman et al. @hullman2019pursuit, and from
+        web searches.],
+    ) <fig:lit-flow>],
+    [#figure(
+      image("figures/literature_tasks_figure.pdf", width: 246pt),
+      caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
+        data selected according to @tab:lit-criteria. Dots indicate task types. Gray
+        columns highlight those used in our study. Bars show sample sizes on a
+        logarithmic scale.],
+    ) <fig:lit-tasks>],
+  )
 ])
-
-#figure(
-  image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
-    data selected according to @tab:lit-criteria. Dots indicate task types. Gray
-    columns highlight those used in our study. Bars show sample sizes on a
-    logarithmic scale.],
-  placement: top,
-  scope: "parent",
-) <fig:lit-tasks>
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
