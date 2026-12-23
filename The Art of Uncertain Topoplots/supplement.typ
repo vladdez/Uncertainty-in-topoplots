@@ -104,10 +104,6 @@
 // its part's labels (checked below).
 
 #let part-interview-participants = [
-== Participants
-
-@tab:interview-participants lists the nine experts interviewed in the formative study.
-
 #figure(
   // Coarse version of data/interviews/interview_participants.csv (you, 9 Dec 2026): broad
   // field and no continent. R7 reported a start year and unspecified breaks.
@@ -140,10 +136,6 @@
 ]
 
 #let part-interview-guide = [
-== Interview guide
-
-@tab:interview-guide gives the semi-structured guide used in the nine interviews.
-
 #figure(
   kind: table,
   placement: top,
@@ -208,10 +200,6 @@
 ]
 
 #let part-interview-codes = [
-== Interview codes
-
-@fig:interview-codes shows the codes that at least three of the nine experts mentioned.
-
 #figure(
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
@@ -240,12 +228,6 @@
   <zhao2026evaluating>, <leitner2000guidelines>, <ristovski2019uncertainty>,
   <clive2023visual>, <kardos2007assessing>,
 ) { cite(paper, form: none) }
-== Search, criteria and results
-
-@tab:lit-criteria gives the selection criteria and @fig:lit-flow the search and screening.
-@fig:lit-tasks summarizes the tasks and sample sizes of the 25 included studies,
-@fig:lit-visualizations their task performance and @fig:lit-preferences their subjective
-ratings.
 
 // Criteria and flow chart in one float, so they share a page (18 Dec 2026).
 #place(top, scope: "parent", float: true, block(width: 100%)[
@@ -429,10 +411,6 @@ ratings.
   <schneider2022effective>, <courteille2025best>, <wainer1980colormaps>,
   <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
-== Search and criteria
-
-@tab:layout-criteria gives the selection criteria and @fig:lit-layout-flow the search and
-screening.
 
 // Criteria and flow chart in one float, so they share a page (18 Dec 2026).
 #place(top, scope: "parent", float: true, block(width: 100%)[
@@ -476,11 +454,6 @@ screening.
   ) <fig:lit-layout-flow>
 ])
 
-== Task performance
-
-@fig:lit-layout compares task performance with juxtaposed and superimposed maps in 12 of
-the 13 selected publications.
-
 #figure(
   // Print PDF at the full page width (scripts/literature_layout_figure.R).
   image("figures/literature_layout_figure.pdf", width: 100%),
@@ -508,10 +481,6 @@ the 13 selected publications.
   <maceachren1998reliability>, <senaratne2012usability>, <courteille2025best>,
   <olson1981spectrally>, <leonowicz2006two>, <ristovski2019uncertainty>,
 ) { cite(paper, form: none) }
-== Subjective ratings
-
-@fig:lit-ratings compares subjective ratings of juxtaposed and superimposed maps in the six
-selected publications that collected such ratings.
 
 #figure(
   // Print PDF at the full page width (scripts/literature_ratings_figure.R).
@@ -531,11 +500,6 @@ selected publications that collected such ratings.
 ]
 
 #let part-lit-reporting = [
-== Uncertainty reporting across domains
-
-@tab:uncertainty-reporting gives representative evidence of incomplete uncertainty reporting
-and visualization across scientific domains, and of limited software support.
-
 #figure(
   table(
     columns: (1.1fr, 1.4fr, 1.8fr, 3fr),
