@@ -339,7 +339,9 @@ ratings.
     counted. One study can count several times. Several visualizations can be top rated for one question.#footnote[Retchless and Brewer's spots change order,
     lightness and presence together: a grid of black dots for high certainty, plain color,
     random white spots, and areas whited out, without the temperature color, for the lowest
-    certainty.] A
+    certainty. In alternating maps, the value map and the uncertainty map take turns in the
+    same place: at four frames per second for Aerts et al., at a speed the viewer chose
+    (0.2–10 s) for Kardos et al.] A
     column without a red dot had no clear leader.],
   placement: top,
   scope: "parent",
