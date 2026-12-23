@@ -213,9 +213,9 @@ Dynamic,toggle,Alternating maps
 Dynamic,flicker,Flickering
 Dynamic,probability_map,Interactive range
 Samples,hops,Hypothetical outcome plot (HOP)
-Samples,linkedgrey,HOP + greyscale
-Samples,hist,HOP + histogram
-Samples,signature,HOP + spectral signatures
+Samples,linkedgrey,HOP + lightness
+Samples,hist,HOP + bar height
+Samples,signature,HOP + band width
 Samples,ensemble,Static ensemble
 Samples,dot_map,Dot map
 Intervals,upper,Upper-bound map

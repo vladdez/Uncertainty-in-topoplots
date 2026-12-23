@@ -110,9 +110,9 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Dynamic          | Animated surface                | dynamic      | Gebauer | Removed with its only outcome, the multi-modal comparison with the glyphs (you, 23 Dec 2026) |
 | Dynamic          | Interactive range              | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3); Srabanti's DIM; renamed "Interactive range" (you, 23 Dec 2026) |
 | Samples          | HOP                             | dynamic      | Blenkinsop, Srabanti, Zhao | |
-| Samples          | HOP + greyscale                 | dynamic      | Blenkinsop | |
-| Samples          | HOP + histogram                 | dynamic      | Blenkinsop | |
-| Samples          | HOP + spectral signatures       | dynamic      | Blenkinsop | |
+| Samples          | HOP + lightness                 | dynamic      | Blenkinsop | Linked grey-scale membership image; renamed from "HOP + greyscale" (you, 23 Dec 2026) |
+| Samples          | HOP + bar height                | dynamic      | Blenkinsop | Linked membership histograms (Fig. 6); renamed from "HOP + histogram" (you, 23 Dec 2026) |
+| Samples          | HOP + band width                | dynamic      | Blenkinsop | Linked fuzzy spectral signatures, spread bands per spectral band (Fig. 5); renamed from "HOP + spectral signatures" (you, 23 Dec 2026) |
 | Samples          | Static ensemble                 | juxtaposed   | Zhao | 2 × 5 small multiples ([summary](../summaries/zhao2026evaluating.md)) |
 | Samples          | Dot map                         | superimposed | Srabanti | |
 | Intervals        | Upper-bound map                 | juxtaposed   | Nadav-Greenberg | All bounds juxtaposed (decision); shown beside the median chart in every condition ([p. 6](../raw/nadavgreenberg2008uncertainty.md#page-006)) |
