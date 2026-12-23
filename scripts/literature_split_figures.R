@@ -219,12 +219,12 @@ Samples,hops,Hypothetical outcome plot (HOP)
 Samples,linkedgrey,HOP + lightness
 Samples,hist,HOP + bar height
 Samples,signature,HOP + band width
-Samples,ensemble,Static ensemble
 Samples,dot_map,Dot map
+Small multiples,ensemble,Static ensemble
+Small multiples,dist_plot,Small-multiple distributions
 Intervals,error_bars,Error bars
 Intervals,bound_maps,Lower and upper bounds
 Intervals,glyph,Bullseye
-Distributions,dist_plot,Distribution plot
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
