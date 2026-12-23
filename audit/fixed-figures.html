@@ -251,7 +251,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./fixed-figures.html">Fixed figures (52)</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./fixed-figures.html">Fixed figures (54)</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -395,7 +395,7 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Fixed figures (52)</span></a>
+ <span class="menu-text">Fixed figures (54)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
@@ -433,7 +433,9 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#v43" id="toc-v43" class="nav-link active" data-scroll-target="#v43">V43. Figure S6: two uncited papers counted as “already cited”</a></li>
+  <li><a href="#v45" id="toc-v45" class="nav-link active" data-scroll-target="#v45">V45. Figure S6: three studies listed by Kinkeldey et al.&nbsp;2014 missing</a></li>
+  <li><a href="#v44" id="toc-v44" class="nav-link" data-scroll-target="#v44">V44. Figure S6: four records of the layout search missing</a></li>
+  <li><a href="#v43" id="toc-v43" class="nav-link" data-scroll-target="#v43">V43. Figure S6: two uncited papers counted as “already cited”</a></li>
   <li><a href="#v42" id="toc-v42" class="nav-link" data-scroll-target="#v42">V42. Figure S6: C3 reads “the same kind of data”</a></li>
   <li><a href="#v41" id="toc-v41" class="nav-link" data-scroll-target="#v41">V41. Figure S3 (2D review): Islam &amp; Brooks accuracy dot wrongly filled</a></li>
   <li><a href="#v40" id="toc-v40" class="nav-link" data-scroll-target="#v40">V40. Figure S3: two results missing, six dots wrongly filled</a></li>
@@ -492,7 +494,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./fixed-figures.html">Fixed figures (52)</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./fixed-figures.html">Fixed figures (54)</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Fixed figures</h1>
 <p class="subtitle lead">Figure problems that have been fixed: the Wilke review (V1–V18) and later finds (V19–)</p>
@@ -523,6 +525,18 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </thead>
 <tbody>
+<tr class="odd">
+<td><span class="badge sev-low">Low</span></td>
+<td><a href="#v45">V45. Figure S6: three studies listed by Kinkeldey et al.&nbsp;2014 missing</a></td>
+<td>Supplement Figure S6</td>
+<td>23 Dec 2026</td>
+</tr>
+<tr class="even">
+<td><span class="badge sev-low">Low</span></td>
+<td><a href="#v44">V44. Figure S6: four records of the layout search missing</a></td>
+<td>Supplement Figure S6</td>
+<td>23 Dec 2026</td>
+</tr>
 <tr class="odd">
 <td><span class="badge sev-low">Low</span></td>
 <td><a href="#v43">V43. Figure S6: two uncited papers counted as “already cited”</a></td>
@@ -837,6 +851,62 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<section id="v45" class="level2">
+<h2 class="anchored" data-anchor-id="v45">V45. Figure S6: three studies listed by Kinkeldey et al.&nbsp;2014 missing</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Severity:</strong> Low · <strong>Figures:</strong> Supplement Figure S6 (layout flow chart) · <strong>Fixed:</strong> 23 Dec 2026</p>
+</div>
+<p><strong>Problem.</strong> Kinkeldey et al.&nbsp;(2014, p.&nbsp;10) name Kardos et al.&nbsp;2003, Kardos et al.&nbsp;2007 and Alberti 2013 among the studies that compare adjacent and coincident views. None of the three was in the list of the layout review. The 2D review had already found all three.</p>
+<p><strong>Fix.</strong> All three added to <code>data/literature_layout_candidates.csv</code> (you, 23 Dec 2026). Kardos et al. 2007 was read in full and is excluded under C3: its adjacent displays add a plain value map beside a combined map, so no map shows the uncertainty alone (pp.&nbsp;97–99). It is included in the 2D review instead (you). Kardos et al.&nbsp;2003 was not retrieved, and Alberti 2013 is a master’s thesis (C1). Figure S6 now reads 61 records, 55 full texts sought, 3 not retrieved, 52 assessed and 39 excluded. The 13 included publications, Figures S7 and S8 and Table S5 do not change.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s6-kardos-before.png" class="img-fluid figure-img" alt="Figure S6 before: 58 records, 3 from the 2D review, 53 full texts sought, 51 assessed"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s6-kardos-after.png" class="img-fluid figure-img" alt="Figure S6 after: 61 records, 6 from the 2D review, 55 full texts sought, 3 not retrieved, 52 assessed, 39 excluded, 13 included"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="v44" class="level2">
+<h2 class="anchored" data-anchor-id="v44">V44. Figure S6: four records of the layout search missing</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Severity:</strong> Low · <strong>Figures:</strong> Supplement Figure S6 (layout flow chart) · <strong>Fixed:</strong> 23 Dec 2026</p>
+</div>
+<p><strong>Problem.</strong> The search of 3 December 2026 looked for three named papers but left no record of the result: Brus et al.&nbsp;(2013), Dunn (1989) and Nelson (2000). Retchless (2012), which Kinkeldey et al. (2014, p.&nbsp;10) list as a direct comparison of adjacent and coincident views, was also missing. The list of the layout review is rebuilt from notes, so these four were never counted.</p>
+<p><strong>Fix.</strong> All four screened from their abstracts and added to <code>data/literature_layout_candidates.csv</code> (you, 23 Dec 2026). Brus et al.&nbsp;2013 and Dunn 1989 report no user study (C2). Nelson 2000 tested symbols in an abstract setting, without maps (C3). Retchless 2012 is a conference poster of the study published as Retchless &amp; Brewer 2016 (C1). Figure S6 now reads 58 records and 5 excluded by abstract. The full texts sought and assessed, the 13 included publications, Figures S7 and S8 and Table S5 do not change.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s6-four-papers-before.png" class="img-fluid figure-img" alt="Figure S6 before: 54 records, 40 from the web search, 2 from the 2D review, 1 excluded by abstract"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s6-four-papers-after.png" class="img-fluid figure-img" alt="Figure S6 after: 58 records, 43 from the web search, 3 from the 2D review, 5 excluded by abstract (C1 2, C2 2, C3 1)"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
 <section id="v43" class="level2">
 <h2 class="anchored" data-anchor-id="v43">V43. Figure S6: two uncited papers counted as “already cited”</h2>
 <div class="finding-meta sev-low status-resolved">
