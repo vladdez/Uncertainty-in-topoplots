@@ -192,12 +192,11 @@ Maps,juxtaposed,Adjacent maps
 Maps,bivariate,Bivariate map (discrete)
 Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
-Color,lightness,Lightness
-Color,saturation,Saturation
-Color,symbol_color,Marker color
-Color,surface_color,Surface color
-Color,fill,Circle fill
-Color,outline,Circle outline
+Color,lightness,Lightness of areas
+Color,lightness_marker,Lightness of markers
+Color,lightness_outline,Lightness of marker outlines
+Color,saturation,Saturation of areas
+Color,saturation_marker,Saturation of markers
 Size,symbol_size,Symbol size
 Size,tessellation,Hexagonal cell size
 Edges and lines,contours,Contours
@@ -330,21 +329,6 @@ draw_outcome <- function(ratings, filename) {
     scale_x_continuous(limits = c(0, 504), expand = c(0, 0)) +
     scale_y_reverse(limits = c(m + 0.5, -top), expand = c(0, 0)) +
     coord_cartesian(clip = "off") + theme_void(base_family = "Lato")
-  # Performance only: the lightness row holds Leitner & Buttenfield, where lighter meant more certain
-  # (best); the reverse direction was worst. Arrow after the label, explained in a caption footnote
-  # (22 Dec 2026). Lato has no arrow glyph, so the arrow is set in Arial after the measured label.
-  if (!ratings) {
-    light <- rows[rows$key == "lightness", ]
-    # Width of "Lightness" in Lato, in points (at 72 dpi, pixels = points), plus about one thin
-    # space. Measured from the Lato file sysfonts downloaded; systemfonts alone falls back to Arial.
-    ttf <- list.files(tempdir(), "[.]ttf$", full.names = TRUE)
-    info <- systemfonts::font_info(path = ttf)
-    lato <- ttf[info$family == "Lato" & !info$bold & !info$italic][1]
-    gap <- systemfonts::string_width(light$label, path = lato, index = 0L,
-                                     size = print_text$small, res = 72) + 1.5
-    fig <- fig + annotate("text", x = 68 + gap, y = light$y, label = "\u2191", hjust = 0,
-                          size = txt, family = "Arial", colour = "grey15")
-  }
   if (ratings) {
     # Follow the slant of the question labels up to the shared study heading.
     # Each vertical row is 10 pt. The horizontal axis is already in points.

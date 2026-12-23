@@ -304,8 +304,8 @@ ratings.
   image("figures/literature_visualizations_figure.pdf", width: 100%),
   caption: [Comparison of the 21 studies that measured task performance, out of the 25
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
-    one task (accuracy, score, or lowest error).#footnote[The arrow in "Lightness ↑" marks the
-    direction: in Leitner and Buttenfield's study, lighter areas showed more certain data. With
+    one task (accuracy, score, or lowest error).#footnote[In Leitner and Buttenfield's study, lighter areas showed more certain
+    data. With
     the reverse direction, darker for more certain, the same study found the fewest correct
     choices of all its maps (71% vs 97%).] A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)

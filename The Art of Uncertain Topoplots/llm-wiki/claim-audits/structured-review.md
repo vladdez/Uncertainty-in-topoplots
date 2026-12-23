@@ -88,12 +88,11 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Maps             | Bivariate map (discrete)        | superimposed | Evans, MacEachren 1998, Retchless, Correll | |
 | Maps             | Bivariate map (continuous)      | superimposed | Kubíček, Retchless, Correll | |
 | Maps             | Value-suppressing palette       | superimposed | Correll, Islam | |
-| Color            | Lightness                       | superimposed | Leitner, Scholz | |
-| Color            | Saturation                      | superimposed | Leitner, Clive | |
-| Color            | Marker color                    | superimposed | Sanyal, Courteille | Was "Symbol color" (you, 23 Dec 2026) |
-| Color            | Surface color                   | superimposed | Sanyal, Gebauer | |
-| Color            | Circle fill                     | superimposed | Edwards | Fill value of the graduated circle (p. 4); moved from Symbols (you, 23 Dec 2026) |
-| Color            | Circle outline                  | superimposed | Edwards | Value of the outline, "focus" (p. 4); moved from Symbols (you, 23 Dec 2026) |
+| Color            | Lightness of areas              | superimposed | Leitner, Gebauer | Leitner: wetland areas, lighter = more certain (S3 footnote); Gebauer: heat scale on the height surface (Fig. 1, p. 3), was "Surface color". Rows name feature and carrier since 23 Dec 2026; areas and surfaces merged (you, 23 Dec 2026) |
+| Color            | Lightness of markers            | superimposed | Edwards, Scholz, Courteille | Edwards: fill value of the graduated circle (p. 4), was "Circle fill"; Scholz: symbol lightness, was "Lightness"; Courteille: grey level of dots, was "Marker color" (you, 23 Dec 2026) |
+| Color            | Lightness of marker outlines    | superimposed | Edwards | Value of the outline, "focus" (p. 4); was "Circle outline" (you, 23 Dec 2026) |
+| Color            | Saturation of areas             | superimposed | Leitner, Clive, Sanyal | Sanyal: saturated to pale blue on the height surface (p. 5), was "Surface color" (you, 23 Dec 2026) |
+| Color            | Saturation of markers           | superimposed | Sanyal | Glyphs saturated to pale blue (p. 5); was "Marker color" (you, 23 Dec 2026) |
 | Size             | Symbol size                     | superimposed | Sanyal, Retchless | |
 | Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
 | Edges and lines  | Contours                        | superimposed | Senaratne | Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
