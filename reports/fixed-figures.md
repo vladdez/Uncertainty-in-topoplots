@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V44. Figure S6: four records of the layout search missing](#v44) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V43. Figure S6: two uncited papers counted as “already cited”](#v43) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V42. Figure S6: C3 reads “the same kind of data”](#v42) | Supplement Figure S6, Table S5 | 21 Dec 2026 |
 | [Low]{.badge .sev-low} | [V41. Figure S3 (2D review): Islam & Brooks accuracy dot wrongly filled](#v41) | Supplement Figure S3 | 21 Dec 2026 |
@@ -62,6 +63,30 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V44. Figure S6: four records of the layout search missing {#v44}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figure S6 (layout flow chart) · **Fixed:** 23 Dec 2026
+:::
+
+**Problem.** The search of 3 December 2026 looked for three named papers but left no record of the
+result: Brus et al. (2013), Dunn (1989) and Nelson (2000). Retchless (2012), which Kinkeldey et al.
+(2014, p. 10) list as a direct comparison of adjacent and coincident views, was also missing. The
+list of the layout review is rebuilt from notes, so these four were never counted.
+
+**Fix.** All four screened from their abstracts and added to `data/literature_layout_candidates.csv`
+(you, 23 Dec 2026). Brus et al. 2013 and Dunn 1989 report no user study (C2). Nelson 2000 tested
+symbols in an abstract setting, without maps (C3). Retchless 2012 is a conference poster of the study
+published as Retchless & Brewer 2016 (C1). Figure S6 now reads 58 records and 5 excluded by abstract.
+The full texts sought and assessed, the 13 included publications, Figures S7 and S8 and Table S5 do
+not change.
+
+::: {layout-ncol=2}
+![Before](img/figure-s6-four-papers-before.png){fig-alt="Figure S6 before: 54 records, 40 from the web search, 2 from the 2D review, 1 excluded by abstract"}
+
+![After](img/figure-s6-four-papers-after.png){fig-alt="Figure S6 after: 58 records, 43 from the web search, 3 from the 2D review, 5 excluded by abstract (C1 2, C2 2, C3 1)"}
+:::
 
 ## V43. Figure S6: two uncited papers counted as “already cited” {#v43}
 

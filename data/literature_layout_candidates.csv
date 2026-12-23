@@ -39,6 +39,9 @@ kaye2012,Kaye et al.,2012,web search 3 Dec,full text,C2,Full text (22 Dec): guid
 kause2020,Kause et al.,2020,web search 3 Dec,full text,C3,"Full text (22 Dec): interviews with understandability and helpfulness ratings (24 participants), but one set of separate maps only; no superimposed map (pp. 3, 6-8)"
 lorenz2015,Lorenz et al.,2015,web search 3 Dec,full text,C3,"Full text (22 Dec): survey of four graph formats (scatter plot, histogram, pictograph, bubble plot) for one grid cell; no maps, no layout comparison (pp. 4-5)"
 libertini2021,Libertini et al.,2021,web search 3 Dec,full text (layout words),C3,"Compares kinds of borders. Not in the note of 3 Dec; first recorded on 17 Dec (table-layout.md, found online, not archived)"
+brus2013assessment,Brus et al.,2013,web search 3 Dec,abstract,C2,"Abstract (23 Dec; TA ČR registry record, full text not open): interpolation and uncertainty visualization of temperature series from Czech stations; no user study mentioned. Search 21 of 3 Dec, result not logged then"
+dunn1989dynamic,Dunn,1989,web search 3 Dec,abstract,C2,"Abstract (23 Dec; OpenAlex): procedures for interactive two-variable color mapping, shown with examples; no user study. Search 25 of 3 Dec, result not logged then"
+nelson2000designing,Nelson,2000,web search 3 Dec,abstract,C3,"Abstract (23 Dec; OpenAlex): speeded classification of bivariate symbols in an abstract setting; no maps, no juxtaposed condition. Search 40 of 3 Dec, result not logged then"
 wainer1980colormaps,Wainer & Francolini,1980,already cited,full text,include,Precedent: two maps vs one bivariate color map
 olson1981spectrally,Olson,1981,already cited,full text,include,Precedent: two maps vs one bivariate color map
 correll2018task,Correll et al.,2018,already cited,full text,include,Juxtaposed vs value-suppressing palette
@@ -53,3 +56,4 @@ strode2019operationalizing,Strode et al.,2019,already cited,full text (layout wo
 tennant2025human,Tennant & Randall,2025,already cited,full text (layout words),C2,Review
 courteille2025best,Courteille et al.,2025,2D review,full text,include,Adjacent maps vs grey dots on the map
 ristovski2019uncertainty,Ristovski et al.,2019,2D review,full text,include,Two images vs ring glyphs
+retchless2012mapping,Retchless,2012,2D review,abstract,C1,"AGU Fall Meeting poster (23 Dec); Kinkeldey 2014 lists it as a direct comparison (p. 10, reference p. 16); the study is published as Retchless & Brewer 2016"
