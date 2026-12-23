@@ -52,6 +52,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/studies/hullman2015hypothetical.pdf` | **current** | `786fb1df2c6a6db33beedf278de4af3ae6ffdd189dd8c04041b16d3c4cafdd00` |
 | `The Art of Uncertain Topoplots/papers/studies/islam2024visualizing.pdf` | **current** | `2f56ef6afe508bb066929f08f5cab641a506e82dbf43a66c415117d3b98015ff` |
 | `The Art of Uncertain Topoplots/papers/studies/kale2019hypothetical.pdf` | **current** | `f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7` |
+| `The Art of Uncertain Topoplots/papers/studies/kardos2007assessing.pdf` | **current** | `d3fa0f1437d658eb1c447fef4d7160d9464afe654f9715811fb424fc654035c7` |
 | `The Art of Uncertain Topoplots/papers/studies/kubicek2011thematic.pdf` | **current** | `9c493f5131ef3586668cf98909a8dd808d3f55ecf423c597f45166c7546a0b88` |
 | `The Art of Uncertain Topoplots/papers/studies/leitner2000guidelines.pdf` | **current** | `2b4a4a60c626995117e4365c72049ede0c135491425a1a1574d7f9be0178bc63` |
 | `The Art of Uncertain Topoplots/papers/studies/leonowicz2006two.pdf` | **current** | `c40685668b37f8ab82c4d694206e30fec700dc827bcb0f7a9960fe25b313a225` |

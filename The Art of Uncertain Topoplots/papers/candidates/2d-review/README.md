@@ -1,7 +1,7 @@
 # 2D uncertainty review: candidate PDFs
 
 Full texts for new candidates in `data/literature_2d_candidates.csv`. The included papers that the paper or supplement cites (Gebauer, Islam, Leitner, Ristovski,
-Srabanti and Courteille) moved to `papers/` on 21 December 2026, Clive on 22 December; Preston fails R2. When a paper is cited in `journal.typ`, move its PDF to `papers/` under its `refs.bib`
+Srabanti and Courteille) moved to `papers/` on 21 December 2026, Clive on 22 December, Kardos et al. 2007 on 23 December (first excluded under R3); Preston fails R2. When a paper is cited in `journal.typ`, move its PDF to `papers/` under its `refs.bib`
 key and record its source in `papers/README.md`.
 
 Papers excluded in the screening are in `excluded/` (21 December 2026); the folder holds only full texts that were downloaded. Included papers, further reports of included studies and papers not yet assessed stay here.
@@ -40,7 +40,6 @@ Papers excluded in the screening are in `excluded/` (21 December 2026); the fold
 | [kinkeldey2014evaluation](excluded/kinkeldey2014evaluation.pdf) | Publisher (Taylor & Francis), 11 pages including the download cover | Downloaded 18 December 2026 through the library · <https://doi.org/10.1080/15230406.2014.949868> |
 | [slocum2003evaluating](excluded/slocum2003evaluating.pdf) | Publisher (Taylor & Francis), 20 pages including the download cover | Downloaded 18 December 2026 through the library · <https://doi.org/10.1559/152304003322606210> |
 | [cliburn2002design](excluded/cliburn2002design.pdf) | Publisher (Elsevier, Computers & Graphics 26), 19 pages. A second, identical download was deleted | Downloaded 18 December 2026 through the library · <https://doi.org/10.1016/s0097-8493(02)00181-4> |
-| [kardos2007assessing](excluded/kardos2007assessing.pdf) | Publisher (Elsevier, CEUS 31), 16 pages | Downloaded 18 December 2026 through the library · <https://doi.org/10.1016/j.compenvurbsys.2005.07.007> |
 | [kardos2008exploring](excluded/kardos2008exploring.pdf) | Book chapter 6 (Springer), 28 pages | Downloaded 18 December 2026 through the library · <https://doi.org/10.1007/978-3-540-70970-1_6> |
 | [bearman2013using](excluded/bearman2013using.pdf) | Publisher (Wiley, Atmospheric Science Letters 14), 7 pages | Downloaded 18 December 2026 through the library · <https://doi.org/10.1002/asl2.443> |
 | [kinkeldey2017evaluating](kinkeldey2017evaluating.pdf) | Publisher (Taylor & Francis), 22 pages including the download cover. A review, not a candidate study: source of further candidates | Downloaded 18 December 2026 · <https://doi.org/10.1080/15230406.2015.1089792> |

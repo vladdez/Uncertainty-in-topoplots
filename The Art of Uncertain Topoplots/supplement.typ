@@ -238,12 +238,12 @@
   <correll2018task>, <gebauer2019uni>, <schneider2022effective>,
   <srabanti2022comparative>, <islam2024visualizing>, <courteille2025best>,
   <zhao2026evaluating>, <leitner2000guidelines>, <ristovski2019uncertainty>,
-  <clive2023visual>,
+  <clive2023visual>, <kardos2007assessing>,
 ) { cite(paper, form: none) }
 == Search, criteria and results
 
 @tab:lit-criteria gives the selection criteria and @fig:lit-flow the search and screening.
-@fig:lit-tasks summarizes the tasks and sample sizes of the 24 included studies,
+@fig:lit-tasks summarizes the tasks and sample sizes of the 25 included studies,
 @fig:lit-visualizations their task performance and @fig:lit-preferences their subjective
 ratings.
 
@@ -252,7 +252,7 @@ ratings.
   #figure(
     kind: table,
     caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-      Of 74 publications read in full, 22 met all six criteria. @fig:lit-flow shows how the
+      Of 74 publications read in full, 23 met all six criteria. @fig:lit-flow shows how the
       publications were found and screened. @fig:lit-tasks summarizes
       tasks and sample sizes, @fig:lit-visualizations task performance, and
       @fig:lit-preferences subjective ratings.],
@@ -292,7 +292,7 @@ ratings.
 
 #figure(
   image("figures/literature_tasks_figure.pdf", width: 246pt),
-  caption: [Tasks and sample sizes in 24 studies of uncertainty visualization in 2D
+  caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
     data selected according to @tab:lit-criteria. Dots indicate task types. Gray
     columns highlight those used in our study. Bars show sample sizes on a
     logarithmic scale.],
@@ -302,7 +302,7 @@ ratings.
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 21 studies that measured task performance, out of the 24
+  caption: [Comparison of the 21 studies that measured task performance, out of the 25
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error).#footnote[The arrow in "Lightness ↑" marks the
     direction: in Leitner and Buttenfield's study, lighter areas showed more certain data. With
@@ -320,9 +320,9 @@ ratings.
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the 12 studies that collected subjective ratings of the
+  caption: [Comparison of the 13 studies that collected subjective ratings of the
     visualizations, out
-    of the 24 selected according to @tab:lit-criteria. Each column represents one
+    of the 25 selected according to @tab:lit-criteria. Each column represents one
     rating question or scale. The usability column reflects the overall score on the
     ten-item System Usability Scale (SUS), the workload column the six subscales of the NASA
     Task Load Index (NASA-TLX). "Top

@@ -75,6 +75,7 @@ in the candidate READMEs.
 | --- | --- | --- |
 | [aerts2003testing](studies/aerts2003testing.pdf) | Publisher (Taylor & Francis) | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1559/152304003100011180> |
 | [clive2023visual](studies/clive2023visual.pdf) | Publisher (AMS, open access), 19 pages (was `candidates/2d-review/clive2023visual.pdf`) | Downloaded 18 December 2026 in the browser · <https://doi.org/10.1175/wcas-d-23-0010.1> |
+| [kardos2007assessing](studies/kardos2007assessing.pdf) | Publisher (Elsevier, CEUS 31), 16 pages (was `candidates/2d-review/excluded/kardos2007assessing.pdf`) | Downloaded 18 December 2026 through the library · <https://doi.org/10.1016/j.compenvurbsys.2005.07.007> |
 | [courteille2025best](studies/courteille2025best.pdf) | Publisher (Elsevier, CC BY 4.0), 15 pages (was `candidates/2d-review/courteille2025soil.pdf`) | In folder by 18 December 2026 · <https://doi.org/10.1016/j.geoderma.2025.117302> |
 | [edwards2001visualizing](studies/edwards2001visualizing.pdf) | Publisher (open-access journal) | <https://cartographicperspectives.org/index.php/journal/article/download/cp38-edwards-nelson/pdf> |
 | [evans1997dynamic](studies/evans1997dynamic.pdf) | Scan of the publisher pages with OCR (*Comput. Geosci.* 23(4), 409–422); figures print as black boxes | Downloaded in a browser, 7 December 2026; <https://doi.org/10.1016/S0098-3004(97)00011-3> |

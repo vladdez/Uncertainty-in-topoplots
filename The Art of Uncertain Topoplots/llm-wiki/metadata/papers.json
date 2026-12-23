@@ -2734,6 +2734,175 @@
           "reason": "Cited as an example of animated sequences of realizations (250 DEM configurations), contrasted with the animated symbols used here."
         }
       ]
+    },
+    {
+      "id": "kardos2007assessing",
+      "title": "Assessing Different Approaches to Visualise Spatial and Attribute Uncertainty in Socioeconomic Data Using the Hexagonal or Rhombus (HoR) Trustree",
+      "authors": "J. Kardos, G. L. Benwell and A. B. Moore",
+      "year": 2007,
+      "type": "article",
+      "venue": "Computers, Environment and Urban Systems, vol. 31, no. 1, pp. 91-106",
+      "doi": "10.1016/j.compenvurbsys.2005.07.007",
+      "topics": [
+        "uncertainty visualization",
+        "empirical evaluation",
+        "geospatial visualization"
+      ],
+      "keywords": [
+        "HoR trustree",
+        "hexagonal quadtree",
+        "hierarchical tessellation",
+        "TRUST",
+        "choropleth map",
+        "modifiable areal unit problem",
+        "attribute uncertainty",
+        "choropleth spatial boundary uncertainty",
+        "value-by-area map",
+        "transparent overlay",
+        "map adjacency",
+        "texture overlay",
+        "blinking areas",
+        "animation speed",
+        "census data",
+        "Dunedin",
+        "New Zealand",
+        "Monte Carlo simulation",
+        "detail metaphor",
+        "Internet survey",
+        "GIS users",
+        "usability rating",
+        "effectiveness rating"
+      ],
+      "summary": "Internet survey of six displays that show attribute and choropleth spatial boundary uncertainty of Dunedin City (New Zealand) 2001 census population with the HoR (hexagonal) trustree, a quadtree tessellation whose cells subdivide more where uncertainty is lower: attribute uncertainty is shown by cell size, boundary uncertainty by cell location. Attribute uncertainty was a relative error (standard deviation / mean) from Monte Carlo simulations of census and undercount error. Displays: (1) transparent trustree over the choropleth; (2) display 1 next to the plain choropleth ('map adjacency'); (3) a value-by-area trustree map (population classed on trustree cells) with the original areal unit boundaries overlain, which the authors call an emulation of texture overlay; (4) the value-by-area map without boundaries next to the choropleth; (5) the value-by-area map with boundaries next to the choropleth; (6) blinking between the value-by-area map and the choropleth at 12 user-selectable speeds (0.2-10 s). The survey was posted to 24 GIS list servers (mainly USA, some England); 61 complete responses, mostly from government and GIS backgrounds. For each display participants said whether it was usable; if so, they rated its ability to express attribute, spatial and overall uncertainty on a 1 (ineffective) to 5 (effective) scale; if not, they chose reasons. Results are descriptive percentages compared with a stated 5.7% margin of error; no significance tests between displays are reported.",
+      "catalog_blurb": "HoR (hexagonal) trustree for census uncertainty, six displays (overlay, map adjacency, value-by-area with or without boundaries, blinking); 61 GIS users rated usability and effectiveness online.",
+      "key_findings": [
+        "Share of the 61 participants who found each display usable: (1) overlay 58%, (2) overlay next to the choropleth 85%, (3) value-by-area with boundaries 80%, (4) value-by-area next to the choropleth 70%, (5) value-by-area with boundaries next to the choropleth 65%, (6) blinking 73% (text and Table 1).",
+        "Among those who found a display usable, the share rating its ability to express spatial / attribute uncertainty as 'moderate, good or excellent': (1) 80/74%, (2) 82/82% in the text but 82/72% in Table 1, (3) 85/85%, (4) 97/95%, (5) 83/88%, (6) 82/87%. Ratings of overall uncertainty and reasons for 'not usable' are shown only in Fig. 3.",
+        "Hypothesis verdicts (Table 1): H1 and H2 correct, H3, H4 and H6 partly correct, H5 disproved. Each of H2-H6 states that a display is more usable and effective than the previous one; the verdicts compare percentages, with a stated 5.7% margin of error at 95% confidence and no significance tests between displays.",
+        "The authors conclude that display 2 (map adjacency) was the most usable and most effective, display 3 (value-by-area with boundaries) second. Blinking, expected to rate best from earlier surveys, did not; the most popular blinking interval was 1-2 s.",
+        "All six displays were rated usable by more than half of the participants, unlike the methods in the authors' two earlier surveys. The authors note that displays further from the original areal unit boundaries were judged less usable."
+      ],
+      "limitations": [
+        "Opinion survey of 61 self-selected GIS users (mainly from list servers in the USA), one map and one dataset, with no task accuracy or response times. Every participant judged all six displays; the authors name a possible positive bias toward the early displays and the lack of comparison methods in the same survey. Verdicts rest on percentage differences of a few points without significance tests; how the 5.7% margin of error was computed is not stated. Consecutive displays often differ in more than one feature (for example display 2 vs 3 changes both the uncertainty encoding and the layout). The text and Table 1 disagree on display 2's attribute rating (82% vs 72%)."
+      ],
+      "findings": [
+        {
+          "claim": "Six visualisations derived from Fig. 2 correspond to six hypotheses, ordered so that blinking areas would rate best, followed by map adjacency and then texture overlay.",
+          "anchor": "p009-b009"
+        },
+        {
+          "claim": "Participants first said whether each display was usable; if usable, they rated it on a 1 (ineffective) to 5 (effective) scale for attribute, spatial and overall uncertainty, otherwise they chose reasons why not.",
+          "anchor": "p009-b002"
+        },
+        {
+          "claim": "Sixty one complete responses were received, mostly from participants working in government (38%) or GIS (14%); 85% self-assessed their GI experience as intermediate, advanced or expert.",
+          "anchor": "p010-b004"
+        },
+        {
+          "claim": "Table 1 gives usable shares of 58%, 85%, 80%, 70%, 65% and 73% for displays 1-6 and marks H1 and H2 correct, H3, H4 and H6 partly correct, H5 disproved.",
+          "anchor": "p012-b002"
+        },
+        {
+          "claim": "The results have a 5.7% margin of error at a 95% confidence interval, so H3 and H6 could statistically be fully correct and H5 partly correct.",
+          "anchor": "p012-b014"
+        },
+        {
+          "claim": "The authors conclude that Visualisation 2 (map adjacency) was the most usable and most effective, and Visualisation 3 second.",
+          "anchor": "p012-b016"
+        },
+        {
+          "claim": "Blinking areas were expected to perform well but did not, even with variable timing; the most popular interval was 1-2 s.",
+          "anchor": "p013-b003"
+        },
+        {
+          "claim": "The authors state that the displays were assessed in isolation, that early ratings may bias later ones, and that participants selected themselves.",
+          "anchor": "p013-b006"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Trustree diffuses choropleth boundaries; Internet survey of six trustree methods on 2001 New Zealand census data; map adjacency most usable and effective. Printed p. 91.",
+          "anchor": "p001-b007"
+        },
+        {
+          "label": "Introduction",
+          "description": "Hidden uncertainty of choropleth maps, MAUP, supermarket example, four aims, paper outline. Printed pp. 92-93.",
+          "anchor": "p002-b005"
+        },
+        {
+          "label": "Why the visualisation of uncertainty?",
+          "description": "Nine attribute uncertainty methods from the literature (adjacent maps, texture overlay, blurring, fog, squares, pixel mixture, saturation, sound, blinking, animation) and boundary uncertainty methods. Printed pp. 93-94.",
+          "anchor": "p003-b006"
+        },
+        {
+          "label": "The HoR quadtree and the attribute uncertainty value",
+          "description": "Region quadtree; relative error from Monte Carlo simulations of census and undercount error (Fig. 1). Printed pp. 94-95.",
+          "anchor": "p004-b005"
+        },
+        {
+          "label": "Adapting the quadtree to display uncertainty",
+          "description": "TRUST program, hexagons vs rhombi, four reasons for hierarchical tessellations, detail metaphor. Printed p. 96.",
+          "anchor": "p006-b002"
+        },
+        {
+          "label": "Extensions from the HoR trustree overlay",
+          "description": "Results of the two earlier surveys of nine methods; motivation to combine the trustree with top-rated methods. Printed pp. 96-97.",
+          "anchor": "p006-b008"
+        },
+        {
+          "label": "New HoR trustree visualisation techniques",
+          "description": "Map adjacency, value-by-area with overlaid boundaries (texture overlay), blinking at 12 speeds (Fig. 2). Printed pp. 97-98.",
+          "anchor": "p007-b004"
+        },
+        {
+          "label": "Survey design and hypotheses",
+          "description": "Internet survey, question sections, usable / 1-5 ratings / reasons, six hypotheses, 24 GIS list servers. Printed pp. 97-100.",
+          "anchor": "p009-b002"
+        },
+        {
+          "label": "Survey results",
+          "description": "61 participants and their backgrounds; results by hypothesis (Fig. 3, Table 1). Printed pp. 100-102.",
+          "anchor": "p010-b004"
+        },
+        {
+          "label": "Discussion of results",
+          "description": "5.7% margin of error; map adjacency first, value-by-area second; blinking below expectation; comparison with earlier surveys. Printed pp. 102-103.",
+          "anchor": "p012-b014"
+        },
+        {
+          "label": "Limitations of the survey",
+          "description": "Assessment in isolation, order bias, familiarity, self-selection, Internet response rates. Printed p. 103.",
+          "anchor": "p013-b006"
+        },
+        {
+          "label": "Limitations of the method and future work",
+          "description": "Distance from original boundaries vs usability, rigidity of the trustree, smoothed surfaces, breaklines, temporal uncertainty, non-expert decision makers. Printed pp. 103-104.",
+          "anchor": "p013-b008"
+        }
+      ],
+      "related": [
+        {
+          "paper": "maceachren1998reliability",
+          "reason": "Cited for adjacent maps (one map of the data, one of uncertainty), for map adjacency appealing to users, and as an example of a controlled survey design."
+        },
+        {
+          "paper": "evans1997dynamic",
+          "reason": "Cited for blinking areas and alternating uncertainty images (reliability of pixel class assignment); blinking was expected to perform well partly on this basis."
+        },
+        {
+          "paper": "aerts2003testing",
+          "reason": "Cited as prior research from which blinking areas were expected to perform well."
+        },
+        {
+          "paper": "maceachren1992visualizing",
+          "reason": "Cited for blurring of areas and obscuring fog as uncertainty visualisation methods."
+        },
+        {
+          "paper": "ehlschlaeger1997visualizing",
+          "reason": "Cited for animation of Monte Carlo realisations as an uncertainty visualisation method."
+        }
+      ]
     }
   ]
 }

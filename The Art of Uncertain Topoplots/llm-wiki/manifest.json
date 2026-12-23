@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-12-22T13:39:26+00:00",
+  "generated_at_utc": "2026-12-23T12:36:34+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -273,11 +273,11 @@
     },
     "The Art of Uncertain Topoplots/papers/README.md": {
       "source_id": "README",
-      "sha256": "9788ea70c5e480746e040cfe559f75de517eb63c5908ddc72147a5d03957b4f6",
-      "bytes": 14339,
+      "sha256": "7fbab497c2ad3039b59e6f03cb8b1cb43df9e393c16da50c51ec0b978f4192c3",
+      "bytes": 14448,
       "raw": "raw/README.md",
       "pages": 1,
-      "passages": 161,
+      "passages": 162,
       "format_version": 1
     },
     "The Art of Uncertain Topoplots/papers/statistics-software/bates2015lme4.pdf": {
@@ -543,6 +543,17 @@
       "passages": 66,
       "format_version": 1,
       "curated_sha256": "f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/studies/kardos2007assessing.pdf": {
+      "source_id": "kardos2007assessing",
+      "sha256": "d3fa0f1437d658eb1c447fef4d7160d9464afe654f9715811fb424fc654035c7",
+      "bytes": 1107696,
+      "raw": "raw/kardos2007assessing.md",
+      "pages": 16,
+      "passages": 128,
+      "format_version": 1,
+      "curated_sha256": "d3fa0f1437d658eb1c447fef4d7160d9464afe654f9715811fb424fc654035c7",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/studies/kubicek2011thematic.pdf": {

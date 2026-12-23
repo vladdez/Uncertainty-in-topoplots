@@ -201,6 +201,7 @@ Blur and texture,transparency,Transparency
 Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
 Blur and texture,chromatic,Chromatic aberration
+Blur and texture,tessellation,Tessellation (cell size)
 Dynamic,flicker,Flickering overlay
 Dynamic,toggle,Alternating maps
 Dynamic,surface_animated,Animated surface

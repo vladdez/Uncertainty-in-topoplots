@@ -231,7 +231,7 @@ collected 425 publications from the reference lists of four reviews @hullman2019
 et al. @hullman2019pursuit, and from web searches (#sref("fig:lit-flow")). After screening
 titles and abstracts, we read 74 in full and applied the criteria in
 #sref("tab:lit-criteria").
-#sref("fig:lit-tasks") summarizes the 24 studies from the 22 eligible publications. Following
+#sref("fig:lit-tasks") summarizes the 25 studies from the 23 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
 #sref("fig:lit-visualizations") shows task performance and
 #sref("fig:lit-preferences") shows how participants rated the visualizations.
@@ -328,14 +328,14 @@ uncertainty, and ask which designs they prefer.
       @maceachren2012semiotics
       @scholz2014uncertainty @islam2024visualizing],
     [@evans1997dynamic @blenkinsop200alternative @aerts2003testing
-      @maceachren2012semiotics],
+      @kardos2007assessing @maceachren2012semiotics],
     [3D], [@sterzik2025], [–], [@sterzik2025],
     table.hline(),
   )
   },
   kind: table,
-  caption: [Data and participants in 30 publications across data types, including
-    all 22 publications in #sref("fig:lit-tasks"). A publication can appear in
+  caption: [Data and participants in 31 publications across data types, including
+    all 23 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
   placement: auto,
 ) <tab:setting>

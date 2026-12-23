@@ -50,16 +50,16 @@ Open: C2 wording, "plus its uncertainty" or "plus a second quantity"? The second
 
 Code every study, then organize by design question.
 
-| Axis                | Values                                                                  | Our designs                                               | Status (22 Dec 2026) |
+| Axis                | Values                                                                  | Our designs                                               | Status (23 Dec 2026) |
 |---------------------|-------------------------------------------------------------------------|-----------------------------------------------------------|----------------------|
 | A1 Composition      | juxtaposed · superimposed · dynamic · text (none for the baseline)      | adjacent, interval triad · bivariate, markers · HOP animation · — | Done: by display, see [A1 by display](#a1-by-display) |
-| A2 Encoding         | Maps · Color · Symbols · Blur and texture · Dynamic · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 24 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Dynamic group also carry A1 |
-| A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 22 publications (1D and 3D only outside the review, R3) |
-| A4 Task             | Operation: retrieve · aggregate · compare · rank · search · count · decide; Target: value · uncertainty · both (after Kinkeldey et al. 2014, p. 7) | Task 1 (two-alternative forced choice, 2AFC): compare, value; Task 2 (selection on a grid): search, both | Done: `operation` and `target` in `literature_2d_outcomes.csv`, all 50 performance rows (A6 PT, PJ, DM) of 21 studies; subjective ratings stay with A6 (Aerts, Scholz and Courteille have none). See [A4 by task](#a4-by-task) |
-| A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 22 publications |
-| A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews | Done: Figure S2, all 24 studies (`type` in `literature_2d_outcomes.csv`; feedback and interview columns of `literature_2d_screening.csv`) |
+| A2 Encoding         | Maps · Color · Symbols · Blur and texture · Dynamic · Samples · Intervals · Distributions · Text · Baseline (as in Figures S3–S4) | adjacent, bivariate (Maps) · markers (Symbols) · animation (Samples, HOP) · interval triad (Intervals, lower and upper bounds) | Done: Figures S3–S4, every compared display of the 25 studies (`compared` in `literature_2d_outcomes.csv`; groups in `scripts/literature_split_figures.R`). Adjacent maps and the Dynamic group also carry A1 |
+| A3 Data             | 1D · 2D continuous · 2D discrete · 3D (as in Table 1)                   | 2D continuous                                             | Done: Table 1, all 23 publications (1D and 3D only outside the review, R3) |
+| A4 Task             | Operation: retrieve · aggregate · compare · rank · search · count · decide; Target: value · uncertainty · both (after Kinkeldey et al. 2014, p. 7) | Task 1 (two-alternative forced choice, 2AFC): compare, value; Task 2 (selection on a grid): search, both | Done: `operation` and `target` in `literature_2d_outcomes.csv`, all 50 performance rows (A6 PT, PJ, DM) of 21 studies; subjective ratings stay with A6 (Aerts, Kardos, Scholz and Courteille have none). See [A4 by task](#a4-by-task) |
+| A5 Participants     | lay people · students · domain-trained (as in Table 1)                  | domain-trained (EEG researchers)                          | Done: Table 1, all 23 publications |
+| A6 Measures         | perceptual task · subjective rating · open-ended feedback · expert interviews · probability judgment · decision-making (as in Figure S2) | perceptual task, subjective rating, open-ended feedback (survey); expert interviews | Done: Figure S2, all 25 studies (`type` in `literature_2d_outcomes.csv`; feedback and interview columns of `literature_2d_screening.csv`) |
 
-Status refers to the 24 included studies (22 publications) of the 2D review. Data origin (plan, "Later")
+Status refers to the 25 included studies (23 publications) of the 2D review. Data origin (plan, "Later")
 is coded only in the archive.
 
 Design questions: juxtaposed vs superimposed · Intervals vs Samples · static vs dynamic ·
@@ -84,7 +84,7 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 
 | Group            | Display                         | A1           | Studies | Basis |
 |------------------|---------------------------------|--------------|---------|-------|
-| Maps             | Adjacent maps                   | juxtaposed   | MacEachren 1998, Edwards, Aerts, Nadav-Greenberg, Kubíček, Viard, Senaratne, Retchless, Correll, Ristovski, Schneider, Courteille | |
+| Maps             | Adjacent maps                   | juxtaposed   | MacEachren 1998, Edwards, Aerts, Kardos, Nadav-Greenberg, Kubíček, Viard, Senaratne, Retchless, Correll, Ristovski, Schneider, Courteille | |
 | Maps             | Bivariate map (discrete)        | superimposed | Evans, MacEachren 1998, Retchless, Correll | |
 | Maps             | Bivariate map (continuous)      | superimposed | Kubíček, Retchless, Correll | |
 | Maps             | Value-suppressing palette       | superimposed | Correll, Islam | |
@@ -102,8 +102,9 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Blur and texture | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
 | Blur and texture | Contours                        | superimposed | Senaratne | |
 | Blur and texture | Chromatic aberration            | superimposed | Islam | |
+| Blur and texture | Tessellation (cell size)        | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row (you, 23 Dec 2026) |
 | Dynamic          | Flickering overlay              | dynamic      | Evans | |
-| Dynamic          | Alternating maps                | dynamic      | Aerts | |
+| Dynamic          | Alternating maps                | dynamic      | Aerts, Kardos | Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
 | Dynamic          | Animated surface                | dynamic      | Gebauer | |
 | Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |
 | Samples          | HOP                             | dynamic      | Blenkinsop, Srabanti, Zhao | |
