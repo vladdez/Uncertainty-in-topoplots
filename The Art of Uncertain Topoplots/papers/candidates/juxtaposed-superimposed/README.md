@@ -14,8 +14,10 @@ citation keys; numbers refer to the entries in the literature note.
 Papers excluded in the screening are in `excluded/` (21 December 2026); the folder holds only full texts that were downloaded. Included papers, further reports of included studies and papers not yet assessed stay here.
 
 Scope (7 December 2026): uncertainty visualization studies that compare juxtaposed with
-superimposed displays, or with a HOP (an animation of samples). Every paper below was
-checked against its full text on 7 December 2026, except the two added on 8 December.
+superimposed displays, or with a HOP (an animation of samples). The papers in the first two
+tables were checked against their full texts on 7 December 2026, except the two added on
+8 December and Peña-Araya et al., added on 21 December. The papers in the last table were
+first judged by their abstracts and read in full on 22 December 2026.
 
 ## Juxtaposed vs superimposed uncertainty displays
 
