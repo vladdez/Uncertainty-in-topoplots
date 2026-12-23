@@ -68,7 +68,8 @@ rule_text <- c(
   "R2 and R6" = "R2 and R6",
   "R3 and R6" = "R3 and R6",
   "R3 and R5" = "R3 and R5",
-  "R2 and R3" = "R2 and R3")
+  "R2 and R3" = "R2 and R3",
+  "R3 and R4" = "R3 and R4")
 reasons <- function(counts) {
   counts <- counts[order(-counts, names(counts))]
   # The reason without a rule goes first, then rules by count.
