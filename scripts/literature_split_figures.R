@@ -222,11 +222,12 @@ Samples,signature,HOP + band width
 Samples,ensemble,Static ensemble
 Samples,dot_map,Dot map
 Intervals,error_bars,Error bars
+Intervals,bound_maps,Lower and upper bounds
 Intervals,glyph,Bullseye
 Distributions,dist_plot,Distribution plot
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
-ours <- c("juxtaposed", "bivariate", "symbol_size", "hops")
+ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
 stopifnot(setequal(encodings$key, marks$key), !anyDuplicated(encodings$key))
 
 draw_outcome <- function(ratings, filename) {
