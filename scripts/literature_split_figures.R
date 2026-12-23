@@ -224,8 +224,7 @@ Intervals,error_bars,Error bars
 Intervals,glyph,Bullseye
 Distributions,box_plot,Box plot
 Distributions,dist_plot,Distribution plot
-Text,legend,Legend statement
-Text,text_label,Text label
+Text,text_label,Text
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
 stopifnot(setequal(encodings$key, marks$key), !anyDuplicated(encodings$key))
