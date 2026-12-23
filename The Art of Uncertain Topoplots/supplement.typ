@@ -1141,7 +1141,7 @@ the region labels used in the data. Participants saw the grid without labels.
     (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks",
       "sec:sensitivity", "tab:task1-hard-items"), body: part-quality),
   )),
-  (title: [Study materials], label: none, parts: (
+  (title: [Survey stimuli], label: none, parts: (
     (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
     (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
     (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
