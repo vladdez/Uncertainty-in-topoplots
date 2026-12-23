@@ -302,7 +302,9 @@ ratings.
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 21 studies that measured task performance, out of the 25
+  caption: [Comparison of the 19 studies that measured task performance#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
+    margin-of-error map. Both are adjacent maps, so neither of their two studies
+    compares two visualizations here.], out of the 25
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error).#footnote[In Leitner and Buttenfield's study, lighter areas showed more certain
     data. With
@@ -334,7 +336,9 @@ ratings.
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the 13 studies that collected subjective ratings of the
+  caption: [Comparison of the 11 studies that collected subjective ratings#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
+    margin-of-error map. Both are adjacent maps, so neither of their two studies
+    compares two visualizations here.] of the
     visualizations, out
     of the 25 selected according to @tab:lit-criteria. Each column represents one
     rating question or scale.#footnote[For Islam and Brooks, "Usable" is the overall score on the

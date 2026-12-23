@@ -180,7 +180,10 @@ marks <- do.call(rbind, lapply(seq_len(nrow(results)), function(i) {
   compared <- strsplit(r$compared, ";")[[1]]
   leaders <- strsplit(r$leaders, ";")[[1]]
   significant <- strsplit(r$significant, ";")[[1]]
-  stopifnot(length(compared) >= 2, !anyDuplicated(compared), all(leaders %in% compared),
+  # An outcome left with one visualization, such as Nadav-Greenberg's two kinds of adjacent
+  # maps (23 Dec 2026), compares nothing and is not drawn.
+  if (length(compared) < 2) return(NULL)
+  stopifnot( !anyDuplicated(compared), all(leaders %in% compared),
             all(significant %in% leaders), nzchar(r$test))
   data.frame(id = r$id, type = r$type, question = r$question,
              key = compared, lead = compared %in% leaders,
@@ -218,14 +221,12 @@ Samples,hist,HOP + bar height
 Samples,signature,HOP + band width
 Samples,ensemble,Static ensemble
 Samples,dot_map,Dot map
-Intervals,upper,Upper-bound map
-Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars
 Intervals,glyph,Bullseye
 Distributions,dist_plot,Distribution plot
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
-ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
+ours <- c("juxtaposed", "bivariate", "symbol_size", "hops")
 stopifnot(setequal(encodings$key, marks$key), !anyDuplicated(encodings$key))
 
 draw_outcome <- function(ratings, filename) {
