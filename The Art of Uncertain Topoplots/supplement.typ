@@ -323,9 +323,9 @@ ratings.
   caption: [Comparison of the 13 studies that collected subjective ratings of the
     visualizations, out
     of the 25 selected according to @tab:lit-criteria. Each column represents one
-    rating question or scale. The usability column reflects the overall score on the
+    rating question or scale.#footnote[The usability column reflects the overall score on the
     ten-item System Usability Scale (SUS), the workload column the six subscales of the NASA
-    Task Load Index (NASA-TLX). "Top
+    Task Load Index (NASA-TLX).] "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
