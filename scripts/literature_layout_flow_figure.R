@@ -44,12 +44,8 @@ stopifnot(nrow(sought) == nrow(assessed) + n_not_retrieved + n_pending,
           sum(found) == sum(title_out) + nrow(sought))
 
 ## Labels ------------------------------------------------------------------------
-rule_text <- c(
-  C1 = "C1: no peer-reviewed full text in English",
-  C2 = "C2: no task performance or ratings",
-  C3 = "C3: not the same kind of data in juxtaposed and superimposed maps",
-  C4 = "C4: no comparison of the two layouts",
-  C5 = "C5: no 2D data with uncertainty or two variables")
+# Rule codes only: Table S6 explains them right above the chart (23 Dec 2026), as in Figure S1.
+rule_text <- c(C1 = "C1", C2 = "C2", C3 = "C3", C4 = "C4", C5 = "C5")
 reasons <- function(counts) {
   counts <- counts[order(-counts, names(counts))]
   stopifnot(names(counts) %in% names(rule_text))
@@ -67,7 +63,7 @@ boxes <- list(
   title_out = c(paste0("Excluded by abstract: ", sum(title_out)), reasons(title_out)),
   sought_out = c(paste0("Full texts not retrieved: ", n_not_retrieved),
                  if (n_pending > 0) c("", paste0("Not yet assessed: ", n_pending))),
-  full_out = c(paste0("Excluded after reading the full text: ", sum(full_out)),
+  full_out = c(paste0("Excluded after full text: ", sum(full_out)),
                reasons(full_out)))
 
 bottom <- draw_flow(boxes, project_path("figures", "print", "literature_layout_flow_figure.pdf"))
