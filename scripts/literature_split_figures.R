@@ -210,7 +210,6 @@ Fill,hatching_fading,Pattern fading
 Fill,pattern_density,Pattern density
 Fill,dot_arrangement,Spots
 Dynamic,toggle,Alternating maps
-Dynamic,surface_animated,Animated surface
 Dynamic,probability_map,Interactive range
 Samples,hops,Hypothetical outcome plot (HOP)
 Samples,linkedgrey,HOP + greyscale

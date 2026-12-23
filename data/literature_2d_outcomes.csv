@@ -41,7 +41,6 @@ gebauer2019uni,S1,PT,Read the mean,retrieve,value,lightness;glyph,,,no differenc
 gebauer2019uni,S1,PT,Read the standard deviation,retrieve,uncertainty,lightness;glyph,lightness,lightness,lower error; p = .000005 (p. 3),p. 3
 gebauer2019uni,S1,PT,Compare means,compare,value,lightness;glyph,lightness,lightness,lower error; p = .0016 (p. 3),p. 3
 gebauer2019uni,S1,PT,Compare standard deviations,compare,uncertainty,lightness;glyph,lightness,lightness,lower error; p = .0016 (p. 3),p. 3
-gebauer2019uni,S1,PT,Six tasks with several modes,search;retrieve;compare,value;uncertainty,surface_animated;glyph,,,no difference; p = .19 to .95 (p. 4),p. 4 pie and ring glyphs grouped
 schneider2022effective,S1,PT,Read the rate,retrieve,value,juxtaposed;bound_maps;transparency_area;none,,,no leader,p. 11 no clear difference
 schneider2022effective,S1,PT,Read uncertainty,retrieve,uncertainty,juxtaposed;bound_maps;transparency_area,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
 schneider2022effective,S1,PT,Locate given rate and uncertainty,search,both,juxtaposed;bound_maps;transparency_area,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
