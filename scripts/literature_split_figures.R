@@ -321,6 +321,8 @@ draw_outcome <- function(ratings, filename) {
                stroke = 0.8, colour = red, fill = "white") +
     geom_text(data = rows, aes(summary_x, y, label = paste0(wins, "/", total)),
               size = txt, family = "Lato", colour = "grey20") +
+    annotate("text", x = 1, y = 0.25, hjust = 0, vjust = 0, size = txt, family = "Lato",
+             label = "Uncertainty visualization", colour = "grey35") +
     annotate("text", x = summary_x, y = 0.25, vjust = 0, size = txt, lineheight = 0.95,
              family = "Lato", label = if (ratings) "Winners /\nquestions" else "Winners /\nstudies", colour = "grey35") +
     annotate("point", x = 5, y = legend_y[c(1, 3)], size = c(2.3, 1.5),
