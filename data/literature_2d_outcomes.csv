@@ -25,12 +25,12 @@ sanyal2009user,S1,PT,Find maximum uncertainty,search,uncertainty,symbol_size;sat
 sanyal2009user,S1,PT,Count uncertainty features,count,uncertainty,symbol_size;saturation_marker;saturation;error_bars,saturation,saturation,better than all others; p <= .0083 (Table 1),Table 1 2D only
 sanyal2009user,S1,PT,Count data features,count,value,symbol_size;saturation_marker;saturation;error_bars,symbol_size,symbol_size,better than all others; p <= .0083 (Table 1),Table 1 2D only
 kubicek2011thematic,S1,PT,Find value and uncertainty,search,value;uncertainty;both,juxtaposed;bivariate_continuous,juxtaposed,,accuracy not tested (p. 8),Fig. 8 accuracy 64% versus 56%; descriptive
-viard2011adjacent,S1,PT,Find highest pressure,search,value,juxtaposed;transparency;none,,,no leader,Table 3 authors report near-ceiling performance
-viard2011adjacent,S1,DM,Compare two wells,compare,both,juxtaposed;transparency;none,,,no leader,Table 4 no preferred ordering of the three designs
-viard2011adjacent,S1,DM,Rank five wells,rank,both,juxtaposed;transparency;none,transparency;none,transparency;none,both better than separate maps; p = .0043 and p = .0002 (Table 6),Tables 5-6 both better than separate maps
+viard2011adjacent,S1,PT,Find highest pressure,search,value,juxtaposed;hatching_fading;none,,,no leader,Table 3 authors report near-ceiling performance
+viard2011adjacent,S1,DM,Compare two wells,compare,both,juxtaposed;hatching_fading;none,,,no leader,Table 4 no preferred ordering of the three designs
+viard2011adjacent,S1,DM,Rank five wells,rank,both,juxtaposed;hatching_fading;none,hatching_fading;none,hatching_fading;none,both better than separate maps; p = .0043 and p = .0002 (Table 6),Tables 5-6 both better than separate maps
 senaratne2012usability,S1,DM,Answer PM10 decision questions,decide,both,juxtaposed;contours,juxtaposed,,no test,Fig. 7 descriptive
 senaratne2012usability,S1,SR,Would use,,,juxtaposed;contours,contours,,no test,Fig. 8 five domain groups; descriptive multiple selection
-scholz2014uncertainty,S1,SR,Preference,,,fuzziness;lightness_marker;transparency;symbol_shape,fuzziness,,agreement on the whole ranking significant; p <= .005; pairs not tested (p. 7),p. 7 Table 1 valid rankings
+scholz2014uncertainty,S1,SR,Preference,,,fuzziness;lightness_marker;transparency_marker;symbol_shape,fuzziness,,agreement on the whole ranking significant; p <= .005; pairs not tested (p. 7),p. 7 Table 1 valid rankings
 retchless2016guide,S1,PT,Rank temperature change,rank,value,juxtaposed;pattern_density;dot_arrangement;symbol_size;bivariate;bivariate_continuous;none,,,no leader,pp. 12-13 most styles similar
 retchless2016guide,S1,PT,Rank certainty,rank,uncertainty,juxtaposed;pattern_density;dot_arrangement;symbol_size;bivariate;bivariate_continuous;none,juxtaposed,juxtaposed,better than all five color styles; p < .01; patterns not different (p. 14),pp. 13-14 lowest error; patterns not clearly worse
 retchless2016guide,S1,SR,Preference,,,pattern_density;dot_arrangement;symbol_size;bivariate;bivariate_continuous,dot_arrangement,,32% chose Spots; not tested (p. 14),Fig. 16 Spots; eight combined maps only
@@ -42,10 +42,10 @@ gebauer2019uni,S1,PT,Read the standard deviation,retrieve,uncertainty,lightness;
 gebauer2019uni,S1,PT,Compare means,compare,value,lightness;glyph,lightness,lightness,lower error; p = .0016 (p. 3),p. 3
 gebauer2019uni,S1,PT,Compare standard deviations,compare,uncertainty,lightness;glyph,lightness,lightness,lower error; p = .0016 (p. 3),p. 3
 gebauer2019uni,S1,PT,Six tasks with several modes,search;retrieve;compare,value;uncertainty,surface_animated;glyph,,,no difference; p = .19 to .95 (p. 4),p. 4 pie and ring glyphs grouped
-schneider2022effective,S1,PT,Read the rate,retrieve,value,juxtaposed;bound_maps;transparency;none,,,no leader,p. 11 no clear difference
-schneider2022effective,S1,PT,Read uncertainty,retrieve,uncertainty,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
-schneider2022effective,S1,PT,Locate given rate and uncertainty,search,both,juxtaposed;bound_maps;transparency,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
-schneider2022effective,S1,PJ,Compare forecasts at equal rates,compare,both,juxtaposed;bound_maps;transparency;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
+schneider2022effective,S1,PT,Read the rate,retrieve,value,juxtaposed;bound_maps;transparency_area;none,,,no leader,p. 11 no clear difference
+schneider2022effective,S1,PT,Read uncertainty,retrieve,uncertainty,juxtaposed;bound_maps;transparency_area,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11
+schneider2022effective,S1,PT,Locate given rate and uncertainty,search,both,juxtaposed;bound_maps;transparency_area,juxtaposed,juxtaposed,better than both others; 95% CIs exclude zero (p. 11),p. 11 uncertainty component
+schneider2022effective,S1,PJ,Compare forecasts at equal rates,compare,both,juxtaposed;bound_maps;transparency_area;none,bound_maps,,87.6% vs 85.9% without uncertainty: not significant; vs adjacent (26.7%) and transparency (13.8%) not tested directly (p. 11),p. 11 low rates only; correct answer defined on p. 5
 srabanti2022comparative,S1,PJ,Estimate a probability,retrieve,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
 srabanti2022comparative,S1,PJ,Find the most or least probable region,search,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 12),p. 12
 srabanti2022comparative,S1,PJ,Compare two regions,compare,both,dot_map;hops;probability_map,probability_map,probability_map,lower error than both others; p <= .01 (p. 13),p. 13

@@ -197,14 +197,16 @@ Color,lightness_marker,Lightness of markers
 Color,lightness_outline,Lightness of marker outlines
 Color,saturation,Saturation of areas
 Color,saturation_marker,Saturation of markers
+Color,transparency_area,Transparency of areas
+Color,transparency_marker,Transparency of markers
 Size,symbol_size,Marker size
 Size,tessellation,Hexagonal cell size
 Edges,fuzziness,Fuzziness
 Edges,symbol_shape,Shape angularity
 Edges,chromatic,Chromatic aberration
 Lines,contours,Contour thickness
-Fill,transparency,Transparency
 Fill,hatching,Hatching
+Fill,hatching_fading,Pattern fading
 Fill,pattern_density,Pattern density
 Fill,dot_arrangement,Spots
 Dynamic,toggle,Alternating maps
