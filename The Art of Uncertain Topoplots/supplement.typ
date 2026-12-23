@@ -318,7 +318,9 @@ ratings.
     together: a grid of black dots for high certainty, plain color, random white spots, and
     areas whited out, without the temperature color, for the lowest certainty. Srabanti et al.
     call the interactive range a Distribution Interaction Map (DIM): a slider sets a range of
-    values, and each region is colored by the probability that its value falls in it.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
+    values, and each region is colored by the probability that its value falls in it. In Evans's flickering map, the land-use map alternates four times a second
+    with a copy in which cells of at least 95% reliability are darker and more saturated, so
+    only these cells flicker.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
     although the term was introduced later @hullman2015hypothetical.]],
   placement: top,
   scope: "parent",
@@ -341,7 +343,9 @@ ratings.
     random white spots, and areas whited out, without the temperature color, for the lowest
     certainty. In alternating maps, the value map and the uncertainty map take turns in the
     same place: at four frames per second for Aerts et al., at a speed the viewer chose
-    (0.2–10 s) for Kardos et al.] A
+    (0.2–10 s) for Kardos et al. In Evans's flickering map, the land-use map alternates four times a second
+    with a copy in which cells of at least 95% reliability are darker and more saturated, so
+    only these cells flicker.] A
     column without a red dot had no clear leader.],
   placement: top,
   scope: "parent",
