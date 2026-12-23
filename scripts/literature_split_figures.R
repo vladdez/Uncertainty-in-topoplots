@@ -197,7 +197,7 @@ Color,lightness_marker,Lightness of markers
 Color,lightness_outline,Lightness of marker outlines
 Color,saturation,Saturation of areas
 Color,saturation_marker,Saturation of markers
-Size,symbol_size,Symbol size
+Size,symbol_size,Marker size
 Size,tessellation,Hexagonal cell size
 Edges and lines,contours,Contours
 Edges and lines,fuzziness,Fuzziness

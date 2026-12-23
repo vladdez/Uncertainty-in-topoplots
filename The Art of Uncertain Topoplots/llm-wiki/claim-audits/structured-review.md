@@ -93,7 +93,7 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Color            | Lightness of marker outlines    | superimposed | Edwards | Value of the outline, "focus" (p. 4); was "Circle outline" (you, 23 Dec 2026) |
 | Color            | Saturation of areas             | superimposed | Leitner, Clive, Sanyal | Sanyal: saturated to pale blue on the height surface (p. 5), was "Surface color" (you, 23 Dec 2026) |
 | Color            | Saturation of markers           | superimposed | Sanyal | Glyphs saturated to pale blue (p. 5); was "Marker color" (you, 23 Dec 2026) |
-| Size             | Symbol size                     | superimposed | Sanyal, Retchless | |
+| Size             | Marker size                     | superimposed | Sanyal, Retchless | Was "Symbol size" (you, 23 Dec 2026) |
 | Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
 | Edges and lines  | Contours                        | superimposed | Senaratne | Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
 | Edges and lines  | Fuzziness                       | superimposed | Scholz | |
