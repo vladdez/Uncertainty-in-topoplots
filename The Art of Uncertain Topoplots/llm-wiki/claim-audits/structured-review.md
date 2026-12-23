@@ -95,7 +95,7 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Color            | Saturation of markers           | superimposed | Sanyal | Glyphs saturated to pale blue (p. 5); was "Marker color" (you, 23 Dec 2026) |
 | Size             | Marker size                     | superimposed | Sanyal, Retchless | Was "Symbol size" (you, 23 Dec 2026) |
 | Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
-| Edges and lines  | Contours                        | superimposed | Senaratne | Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
+| Edges and lines  | Contour thickness               | superimposed | Senaratne | Uncertainty isolines over the PM10 raster, thicker for more uncertainty (p. 10, Fig. 3); was "Contours" (you, 23 Dec 2026). Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
 | Edges and lines  | Fuzziness                       | superimposed | Scholz | |
 | Edges and lines  | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
 | Edges and lines  | Chromatic aberration            | superimposed | Islam | |

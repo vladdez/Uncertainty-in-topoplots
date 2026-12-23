@@ -199,7 +199,7 @@ Color,saturation,Saturation of areas
 Color,saturation_marker,Saturation of markers
 Size,symbol_size,Marker size
 Size,tessellation,Hexagonal cell size
-Edges and lines,contours,Contours
+Edges and lines,contours,Contour thickness
 Edges and lines,fuzziness,Fuzziness
 Edges and lines,symbol_shape,Shape angularity
 Edges and lines,chromatic,Chromatic aberration
