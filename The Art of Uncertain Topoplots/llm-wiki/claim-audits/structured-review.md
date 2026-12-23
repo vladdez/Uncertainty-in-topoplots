@@ -107,7 +107,7 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Fill             | Spots                           | superimposed | Retchless | Retchless "Spots" (Fig. 11g, p. 11): black dot grid, plain, random white speckle, white-out; dots change order, lightness and presence together, so the row keeps the paper's name (you, 23 Dec 2026) |
 | Dynamic          | Alternating maps                | dynamic      | Evans, Aerts, Kardos | Evans ("Flickering overlay" until 23 Dec 2026, merged by you): land-use map and composite alternating at 4 frames/s. Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
 | Dynamic          | Animated surface                | dynamic      | Gebauer | |
-| Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |
+| Dynamic          | Interactive range              | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3); Srabanti's DIM; renamed "Interactive range" (you, 23 Dec 2026) |
 | Samples          | HOP                             | dynamic      | Blenkinsop, Srabanti, Zhao | |
 | Samples          | HOP + greyscale                 | dynamic      | Blenkinsop | |
 | Samples          | HOP + histogram                 | dynamic      | Blenkinsop | |
