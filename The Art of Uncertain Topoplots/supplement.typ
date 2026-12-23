@@ -319,7 +319,9 @@ ratings.
     Interaction Map (DIM): a slider sets a range of values, and each region is colored by the probability
     that its value falls in it.],
     flickering#footnote[In Evans's *flickering* map, the land-use map alternates four times a second with a copy in which cells
-    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a *bullseye*, the
+    of at least 95% reliability are darker and more saturated, so only these cells flicker.],
+    the static ensemble#footnote[Zhao et al.'s *static ensemble* shows ten random samples of the
+    data at once, as a grid of 2 × 5 small maps.] and the bullseye.#footnote[In a *bullseye*, the
     inner disc, ring and corners of each cell show mean − SD, mean and mean + SD. Gebauer and
     Linsen's multi-peak data used two variants: one bullseye slice per peak, or one ring per
     peak.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
