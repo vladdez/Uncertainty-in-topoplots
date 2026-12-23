@@ -189,20 +189,18 @@ Maps,bivariate_continuous,Bivariate map (continuous)
 Maps,vsup,Value-suppressing palette (VSUP)
 Color,lightness,Lightness
 Color,saturation,Saturation
-Color,symbol_color,Symbol color
+Color,symbol_color,Marker color
 Color,surface_color,Surface color
+Color,fill,Circle fill
+Color,outline,Circle outline
 Size,symbol_size,Symbol size
-Size,tessellation,Tessellation size
-Symbols,symbol_shape,Symbol shape
-Symbols,fill,Circle fill
-Symbols,outline,Circle outline
-Symbols,glyph,Circular glyph
+Size,tessellation,Hexagonal cell size
+Symbols,symbol_shape,Shape angularity
 Blur and texture,fuzziness,Fuzziness
 Blur and texture,transparency,Transparency
 Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
 Blur and texture,chromatic,Chromatic aberration
-Dynamic,flicker,Flickering overlay
 Dynamic,toggle,Alternating maps
 Dynamic,surface_animated,Animated surface
 Dynamic,probability_map,Interactive probability map
@@ -215,6 +213,7 @@ Samples,dot_map,Dot map
 Intervals,upper,Upper-bound map
 Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars
+Intervals,glyph,Bullseye
 Distributions,box_plot,Box plot
 Distributions,dist_plot,Distribution plot
 Text,legend,Legend statement

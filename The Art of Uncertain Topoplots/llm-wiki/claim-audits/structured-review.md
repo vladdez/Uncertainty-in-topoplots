@@ -90,21 +90,19 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Maps             | Value-suppressing palette       | superimposed | Correll, Islam | |
 | Color            | Lightness                       | superimposed | Leitner, Scholz | |
 | Color            | Saturation                      | superimposed | Leitner, Clive | |
-| Color            | Symbol color                    | superimposed | Sanyal, Courteille | |
+| Color            | Marker color                    | superimposed | Sanyal, Courteille | Was "Symbol color" (you, 23 Dec 2026) |
 | Color            | Surface color                   | superimposed | Sanyal, Gebauer | |
+| Color            | Circle fill                     | superimposed | Edwards | Fill value of the graduated circle (p. 4); moved from Symbols (you, 23 Dec 2026) |
+| Color            | Circle outline                  | superimposed | Edwards | Value of the outline, "focus" (p. 4); moved from Symbols (you, 23 Dec 2026) |
 | Size             | Symbol size                     | superimposed | Sanyal, Retchless | |
-| Size             | Tessellation size               | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size (you, 23 Dec 2026) |
-| Symbols          | Symbol shape                    | superimposed | Scholz | |
-| Symbols          | Circle fill                     | superimposed | Edwards | |
-| Symbols          | Circle outline                  | superimposed | Edwards | |
-| Symbols          | Circular glyph                  | superimposed | Gebauer, Ristovski | |
+| Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
+| Symbols          | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
 | Blur and texture | Fuzziness                       | superimposed | Scholz | |
 | Blur and texture | Transparency                    | superimposed | Scholz, Schneider | |
 | Blur and texture | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
 | Blur and texture | Contours                        | superimposed | Senaratne | |
 | Blur and texture | Chromatic aberration            | superimposed | Islam | |
-| Dynamic          | Flickering overlay              | dynamic      | Evans | |
-| Dynamic          | Alternating maps                | dynamic      | Aerts, Kardos | Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
+| Dynamic          | Alternating maps                | dynamic      | Evans, Aerts, Kardos | Evans ("Flickering overlay" until 23 Dec 2026, merged by you): land-use map and composite alternating at 4 frames/s. Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
 | Dynamic          | Animated surface                | dynamic      | Gebauer | |
 | Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |
 | Samples          | HOP                             | dynamic      | Blenkinsop, Srabanti, Zhao | |
@@ -116,6 +114,7 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Intervals        | Upper-bound map                 | juxtaposed   | Nadav-Greenberg | All bounds juxtaposed (decision); shown beside the median chart in every condition ([p. 6](../raw/nadavgreenberg2008uncertainty.md#page-006)) |
 | Intervals        | Lower and upper bounds          | juxtaposed   | Schneider | All bounds juxtaposed (decision); "adjacent displays showing the lowest and highest likelihoods" (Tennant & Randall 2025, [p. 6](../raw/tennant2025human.md#page-006)) |
 | Intervals        | Error bars                      | superimposed | Sanyal | |
+| Intervals        | Bullseye                        | superimposed | Gebauer, Ristovski | Inner disc µ − σ, ring µ, corners µ + σ on one color scale (Ristovski Fig. 3, p. 5); multi-peak variants with one slice or ring per peak (Gebauer Fig. 3, p. 4), footnote in Figure S3. Was "Circular glyph" under Symbols (you, 23 Dec 2026) |
 | Distributions    | Box plot                        | juxtaposed   | Nadav-Greenberg | "a box plot graph for each forecast location", beside the median chart ([pp. 6](../raw/nadavgreenberg2008uncertainty.md#page-006) and [8](../raw/nadavgreenberg2008uncertainty.md#page-008), Figure 4) |
 | Distributions    | Distribution plot               | superimposed | Ristovski | One plot per voxel in place of the image (Fig. 1, p. 2; panning "the image with the plots", [p. 10](../raw/ristovski2019uncertainty.md#page-010)) |
 | Text             | Legend statement                | text         | Edwards | "a verbal description of how data certainty varied across the mapped region" in the legend ([p. 8](../raw/edwards2001visualizing.md#page-008)) |

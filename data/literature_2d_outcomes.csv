@@ -1,6 +1,6 @@
 key,study,type,question,operation,target,compared,leaders,significant,test,source
-evans1997dynamic,S1,PT,Land cover and reliability,decide;aggregate,both,bivariate;flicker,,,no leader,Fig. 12 no clear advantage
-evans1997dynamic,S1,SR,Helpfulness,,,bivariate;flicker,,,no leader,Fig. 5 and text reverse the two nearly identical means
+evans1997dynamic,S1,PT,Land cover and reliability,decide;aggregate,both,bivariate;toggle,,,no leader,Fig. 12 no clear advantage
+evans1997dynamic,S1,SR,Helpfulness,,,bivariate;toggle,,,no leader,Fig. 5 and text reverse the two nearly identical means
 maceachren1998reliability,S1,PT,Read area values or reliability,retrieve,value;uncertainty,juxtaposed;texture;bivariate,,,no leader,p. 11
 maceachren1998reliability,S1,PT,Compare regional reliability,compare,uncertainty,juxtaposed;texture;bivariate,juxtaposed,juxtaposed,p = .011 as printed (p. 11),p. 11
 maceachren1998reliability,S1,SR,Readability,,,juxtaposed;texture;bivariate,juxtaposed;texture,juxtaposed;texture,both better than color merger; p < .001 (pp. 12-13),p. 13 both above integral color
