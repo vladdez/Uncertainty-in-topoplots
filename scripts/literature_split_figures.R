@@ -191,7 +191,8 @@ Color,lightness,Lightness
 Color,saturation,Saturation
 Color,symbol_color,Symbol color
 Color,surface_color,Surface color
-Symbols,symbol_size,Symbol size
+Size,symbol_size,Symbol size
+Size,tessellation,Tessellation size
 Symbols,symbol_shape,Symbol shape
 Symbols,fill,Circle fill
 Symbols,outline,Circle outline
@@ -201,7 +202,6 @@ Blur and texture,transparency,Transparency
 Blur and texture,texture,Texture or pattern
 Blur and texture,contours,Contours
 Blur and texture,chromatic,Chromatic aberration
-Blur and texture,tessellation,Tessellation (cell size)
 Dynamic,flicker,Flickering overlay
 Dynamic,toggle,Alternating maps
 Dynamic,surface_animated,Animated surface
