@@ -203,8 +203,8 @@ Edges,fuzziness,Fuzziness
 Edges,symbol_shape,Shape angularity
 Edges,chromatic,Chromatic aberration
 Lines,contours,Contour thickness
-Lines,hatching,Hatching
 Fill,transparency,Transparency
+Fill,hatching,Hatching
 Fill,pattern_density,Pattern density
 Fill,dot_arrangement,Spots
 Dynamic,toggle,Alternating maps
