@@ -312,14 +312,14 @@ ratings.
     means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
     counted. Several visualizations can be best in
-    one study. Footnotes explain spots#footnote[Retchless and Brewer's spots change order, lightness and presence together: a
+    one study. Footnotes explain spots#footnote[Retchless and Brewer's *spots* change order, lightness and presence together: a
     grid of black dots for high certainty, plain color, random white spots, and areas whited
     out, without the temperature color, for the lowest certainty.],
-    the interactive range#footnote[Srabanti et al. call it a Distribution Interaction Map
-    (DIM): a slider sets a range of values, and each region is colored by the probability
+    the interactive range#footnote[Srabanti et al. call the *interactive range* a Distribution
+    Interaction Map (DIM): a slider sets a range of values, and each region is colored by the probability
     that its value falls in it.],
-    flickering#footnote[Evans's land-use map alternates four times a second with a copy in which cells
-    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a bullseye, the
+    flickering#footnote[In Evans's *flickering* map, the land-use map alternates four times a second with a copy in which cells
+    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a *bullseye*, the
     inner disc, ring and corners of each cell show mean − SD, mean and mean + SD. Gebauer and
     Linsen's multi-peak data used two variants: one bullseye slice per peak, or one ring per
     peak.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
@@ -341,14 +341,14 @@ ratings.
     means that it was not significant or not tested. The last column counts winners among
     the questions that compared each visualization; only significant ones (#red-dot) are
     counted. One study can count several times. Several visualizations can be top rated for one question.
-    Footnotes explain spots#footnote[Retchless and Brewer's spots change order, lightness and presence together: a
+    Footnotes explain spots#footnote[Retchless and Brewer's *spots* change order, lightness and presence together: a
     grid of black dots for high certainty, plain color, random white spots, and areas whited
     out, without the temperature color, for the lowest certainty.],
-    alternating maps#footnote[The value map and the uncertainty map take turns in the same
+    alternating maps#footnote[In *alternating maps*, the value map and the uncertainty map take turns in the same
     place: at four frames per second for Aerts et al., at a speed the viewer chose (0.2–10 s)
     for Kardos et al.],
-    flickering#footnote[Evans's land-use map alternates four times a second with a copy in which cells
-    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a bullseye, the
+    flickering#footnote[In Evans's *flickering* map, the land-use map alternates four times a second with a copy in which cells
+    of at least 95% reliability are darker and more saturated, so only these cells flicker.] and the bullseye.#footnote[In a *bullseye*, the
     inner disc, ring and corners of each cell show mean − SD, mean and mean + SD.] A
     column without a red dot had no clear leader.],
   placement: top,
