@@ -96,12 +96,12 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Color            | Circle outline                  | superimposed | Edwards | Value of the outline, "focus" (p. 4); moved from Symbols (you, 23 Dec 2026) |
 | Size             | Symbol size                     | superimposed | Sanyal, Retchless | |
 | Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
-| Symbols          | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
-| Blur and texture | Fuzziness                       | superimposed | Scholz | |
-| Blur and texture | Transparency                    | superimposed | Scholz, Schneider | |
-| Blur and texture | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
-| Blur and texture | Contours                        | superimposed | Senaratne | |
-| Blur and texture | Chromatic aberration            | superimposed | Islam | |
+| Edges and lines  | Contours                        | superimposed | Senaratne | Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
+| Edges and lines  | Fuzziness                       | superimposed | Scholz | |
+| Edges and lines  | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
+| Edges and lines  | Chromatic aberration            | superimposed | Islam | |
+| Fill             | Transparency                    | superimposed | Scholz, Schneider | |
+| Fill             | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
 | Dynamic          | Alternating maps                | dynamic      | Evans, Aerts, Kardos | Evans ("Flickering overlay" until 23 Dec 2026, merged by you): land-use map and composite alternating at 4 frames/s. Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
 | Dynamic          | Animated surface                | dynamic      | Gebauer | |
 | Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |

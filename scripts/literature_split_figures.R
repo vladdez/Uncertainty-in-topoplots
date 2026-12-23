@@ -200,12 +200,12 @@ Color,fill,Circle fill
 Color,outline,Circle outline
 Size,symbol_size,Symbol size
 Size,tessellation,Hexagonal cell size
-Symbols,symbol_shape,Shape angularity
-Blur and texture,fuzziness,Fuzziness
-Blur and texture,transparency,Transparency
-Blur and texture,texture,Texture or pattern
-Blur and texture,contours,Contours
-Blur and texture,chromatic,Chromatic aberration
+Edges and lines,contours,Contours
+Edges and lines,fuzziness,Fuzziness
+Edges and lines,symbol_shape,Shape angularity
+Edges and lines,chromatic,Chromatic aberration
+Fill,transparency,Transparency
+Fill,texture,Texture or pattern
 Dynamic,toggle,Alternating maps
 Dynamic,surface_animated,Animated surface
 Dynamic,probability_map,Interactive probability map
