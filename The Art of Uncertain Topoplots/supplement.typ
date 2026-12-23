@@ -338,7 +338,8 @@ ratings.
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
     the questions that compared each visualization; only significant ones (#red-dot) are
-    counted. One study can count several times. Several visualizations can be top rated for one question.#footnote[Retchless and Brewer's spots change order,
+    counted. One study can count several times. Several visualizations can be top rated for one question.#footnote[In a bullseye, the inner disc, ring and corners of each
+    cell show mean − SD, mean and mean + SD. Retchless and Brewer's spots change order,
     lightness and presence together: a grid of black dots for high certainty, plain color,
     random white spots, and areas whited out, without the temperature color, for the lowest
     certainty. In alternating maps, the value map and the uncertainty map take turns in the
