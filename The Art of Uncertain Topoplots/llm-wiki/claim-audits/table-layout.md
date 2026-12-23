@@ -331,7 +331,7 @@ The result is mixed: large regions were noticed more often side by side; regions
 | Ondov et al. 2019 | in part | Two bar, slope or donut charts; no maps, no uncertainty |
 | Robertson et al. 2008 | in part | Trends over time; no uncertainty |
 | Blenkinsop et al. 2000; Scholz & Lu 2014; Koo et al. 2018 | searched for layout words | No comparison of the two layouts |
-| MacEachren 1992; Gleicher et al. 2011; Brodlie et al. 2012; Kinkeldey et al. 2014; Strode et al. 2019; Tennant et al. 2025; Kangas et al. 2023 | searched for layout words | Reviews or concepts, no new layout test |
+| MacEachren 1992; Brodlie et al. 2012; Kinkeldey et al. 2014; Strode et al. 2019; Tennant et al. 2025 | searched for layout words | Reviews or concepts, no new layout test |
 | Libertini et al. 2021 (found online, not archived) | searched for layout words | Compares kinds of borders |
 
 **Not checked:** Kunz et al. 2011 (natural hazards). Kinkeldey 2014 (p. 10) lists it as a direct comparison without a general difference. We do not have the PDF, and the server was down on 15 December. Retchless 2012, also in that list, has 274 participants like Retchless & Brewer 2016, so it is probably the same study.

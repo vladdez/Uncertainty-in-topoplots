@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V43. Figure S6: two uncited papers counted as “already cited”](#v43) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V42. Figure S6: C3 reads “the same kind of data”](#v42) | Supplement Figure S6, Table S5 | 21 Dec 2026 |
 | [Low]{.badge .sev-low} | [V41. Figure S3 (2D review): Islam & Brooks accuracy dot wrongly filled](#v41) | Supplement Figure S3 | 21 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V40. Figure S3: two results missing, six dots wrongly filled](#v40) | Supplement Figure S3 | 17 Dec 2026 |
@@ -61,6 +62,26 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V43. Figure S6: two uncited papers counted as “already cited” {#v43}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figure S6 (layout flow chart) · **Fixed:** 23 Dec 2026
+:::
+
+**Problem.** The box “Already cited in the paper: 14” included Gleicher et al. (2011) and Kangas et
+al. (2023). Neither is cited in the paper or the supplement; both PDFs were only in our library. Both
+were excluded under C2.
+
+**Fix.** Both removed from `data/literature_layout_candidates.csv` (you, 23 Dec 2026). Figure S6 now
+reads 54 records, 12 already cited, 53 full texts sought, 51 assessed, 38 excluded (C2 7 instead of 9).
+The 13 included publications, Figures S7 and S8 and Table S5 do not change.
+
+::: {layout-ncol=2}
+![Before](img/figure-s6-not-cited-before.png){fig-alt="Figure S6 before: 56 records, 14 already cited in the paper, 53 assessed, 40 excluded, 9 under C2"}
+
+![After](img/figure-s6-not-cited-after.png){fig-alt="Figure S6 after: 54 records, 12 already cited in the paper, 51 assessed, 38 excluded, 7 under C2"}
+:::
 
 ## V42. Figure S6: C3 reads “the same kind of data” {#v42}
 
