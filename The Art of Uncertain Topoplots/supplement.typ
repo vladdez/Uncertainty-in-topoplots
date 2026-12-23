@@ -7,11 +7,11 @@
   category: "Supplementary Material",
   title: [The Art of Uncertain Topoplots: Designing and Evaluating Uncertainty
     Visualizations for EEG/ERP Data],
-  abstract: [This supplement has six chapters: a review of studies of uncertainty
+  abstract: [This supplement has seven chapters: a review of studies of uncertainty
     visualization in 2D data, details of the expert interviews, a review of studies comparing
-    juxtaposed and superimposed maps, the data quality checks, the study materials, and the
-    task analysis (statistical models, Task~2 robustness, completion time, subjective ratings
-    and the codebook of the open-ended feedback).],
+    juxtaposed and superimposed maps, the data quality checks, the survey stimuli, the task
+    analysis (statistical models, Task~2 robustness, completion time and the codebook of the
+    open-ended feedback), and the subjective ratings.],
   authors: (
     (
       name: "Vladimir Mikheev",
@@ -96,7 +96,7 @@
 #let journal-numbers = json("journal-numbers.json")
 #let jref(key) = journal-numbers.at(key, default: "Figure ??")
 
-// The supplement is built from the parts below, grouped into six chapters in a fixed order
+// The supplement is built from the parts below, grouped into seven chapters in a fixed order
 // (chapters, near the end). scripts/compile-journal.ps1 writes the order in which the paper
 // first cites each label (supp-order.json); with follow-paper, the parts inside a chapter
 // are placed by the first citation of any of their labels. A part the paper does not cite
@@ -1055,9 +1055,8 @@ seven visualizations in the same order, with the basic topoplot last.
 ) <tab:rating-items>
 ]
 
+// Chapter 7 on its own (23 Dec 2026); its label sec:ratings-checks sits on the chapter heading.
 #let part-ratings = [
-== Subjective ratings <sec:ratings-checks>
-
 *Proportional odds.* A likelihood-ratio test rejected proportional odds for #nr.po_rejected
 of #nr.po_n items ($p$ from #nr.po_p_min to #nr.po_p_max): the visualizations differ in how
 ratings spread over the scale, not only in their location. We therefore report expected
@@ -1138,7 +1137,7 @@ the region labels used in the data. Participants saw the grid without labels.
 ) <fig:grid-labels>
 ]
 
-// Six chapters in a fixed order (22 Dec 2026). Inside a chapter, parts follow the paper.
+// Seven chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec). Inside a chapter, parts follow the paper.
 // A chapter's label, if any, sits on its heading; list it in one of its parts' labels too.
 #let chapters = (
   (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
@@ -1172,8 +1171,10 @@ the region labels used in the data. Participants saw the grid without labels.
     (labels: ("sec:task2-robustness", "fig:ppc", "sec:hit-miss", "tab:hit-rates"),
       body: [#part-task2-robustness #part-hit-miss]),
     (labels: ("sec:time-checks",), body: part-time),
-    (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
     (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
+  )),
+  (title: [Subjective ratings], label: "sec:ratings-checks", parts: (
+    (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
   )),
 )
 #let parts = chapters.map(c => c.parts).flatten()
