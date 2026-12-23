@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing](#v45) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V44. Figure S6: four records of the layout search missing](#v44) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V43. Figure S6: two uncited papers counted as “already cited”](#v43) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V42. Figure S6: C3 reads “the same kind of data”](#v42) | Supplement Figure S6, Table S5 | 21 Dec 2026 |
@@ -63,6 +64,29 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing {#v45}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figure S6 (layout flow chart) · **Fixed:** 23 Dec 2026
+:::
+
+**Problem.** Kinkeldey et al. (2014, p. 10) name Kardos et al. 2003, Kardos et al. 2007 and Alberti
+2013 among the studies that compare adjacent and coincident views. None of the three was in the list of
+the layout review. The 2D review had already found all three.
+
+**Fix.** All three added to `data/literature_layout_candidates.csv` (you, 23 Dec 2026). Kardos et al.
+2007 was read in full and is excluded under C3: its adjacent displays add a plain value map beside a
+combined map, so no map shows the uncertainty alone (pp. 97–99). It is included in the 2D review instead
+(you). Kardos et al. 2003 was not retrieved, and Alberti 2013 is a master's thesis (C1). Figure S6 now
+reads 61 records, 55 full texts sought, 3 not retrieved, 52 assessed and 39 excluded. The 13 included
+publications, Figures S7 and S8 and Table S5 do not change.
+
+::: {layout-ncol=2}
+![Before](img/figure-s6-kardos-before.png){fig-alt="Figure S6 before: 58 records, 3 from the 2D review, 53 full texts sought, 51 assessed"}
+
+![After](img/figure-s6-kardos-after.png){fig-alt="Figure S6 after: 61 records, 6 from the 2D review, 55 full texts sought, 3 not retrieved, 52 assessed, 39 excluded, 13 included"}
+:::
 
 ## V44. Figure S6: four records of the layout search missing {#v44}
 
