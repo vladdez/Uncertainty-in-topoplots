@@ -95,12 +95,14 @@ dynamic ("animation and/or user interaction"); text is a fourth value. Decided 2
 | Color            | Saturation of markers           | superimposed | Sanyal | Glyphs saturated to pale blue (p. 5); was "Marker color" (you, 23 Dec 2026) |
 | Size             | Marker size                     | superimposed | Sanyal, Retchless | Was "Symbol size" (you, 23 Dec 2026) |
 | Size             | Hexagonal cell size             | superimposed | Kardos | Transparent HoR trustree over the choropleth, or value-by-area trustree; cell size shows attribute uncertainty (Fig. 2, p. 98). New row; group Size with symbol size; "Tessellation size" became "Hexagonal cell size" (you, 23 Dec 2026) |
-| Edges and lines  | Contour thickness               | superimposed | Senaratne | Uncertainty isolines over the PM10 raster, thicker for more uncertainty (p. 10, Fig. 3); was "Contours" (you, 23 Dec 2026). Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
-| Edges and lines  | Fuzziness                       | superimposed | Scholz | |
-| Edges and lines  | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
-| Edges and lines  | Chromatic aberration            | superimposed | Islam | |
-| Fill             | Transparency                    | superimposed | Scholz, Schneider | |
-| Fill             | Texture or pattern              | superimposed | Leitner, MacEachren 1998, Viard, Retchless | |
+| Edges            | Fuzziness                       | superimposed | Scholz | Blurred symbol boundary |
+| Edges            | Shape angularity                | superimposed | Scholz | Circle, octagon, pentagon: more angular for more uncertainty (PDF p. 15, Map 3); was "Symbol shape" (you, 23 Dec 2026) |
+| Edges            | Chromatic aberration            | superimposed | Islam | "Color separated edges represent the amount of uncertainty" (p. 6). Group "Edges" (outline of a mark), "Lines" (line overlays) and "Fill" since 23 Dec 2026, were "Edges and lines" and "Fill" (you, 23 Dec 2026) |
+| Lines            | Contour thickness               | superimposed | Senaratne | Uncertainty isolines over the PM10 raster, thicker for more uncertainty (p. 10, Fig. 3); was "Contours" (you, 23 Dec 2026). Groups "Edges and lines" (uncertainty on the outline of a mark, or lines) and "Fill" (inside the fill) replace "Blur and texture" and "Symbols" (you, 23 Dec 2026) |
+| Lines            | Hatching                        | superimposed | MacEachren 1998 | Diagonal black-and-white lines only on unreliable areas (binary; Plate 1, p. 1552); part of "Texture or pattern" until 23 Dec 2026 (you, 23 Dec 2026) |
+| Fill             | Transparency                    | superimposed | Scholz, Schneider, Viard | Viard: grid pattern whose opacity grows with uncertainty, merged here from "Texture or pattern" (you, 23 Dec 2026) |
+| Fill             | Pattern density                 | superimposed | Leitner, Retchless | Leitner: finer or coarser texture; Retchless "Lines": denser, darker lines for lower certainty (Fig. 11f); from "Texture or pattern" (you, 23 Dec 2026) |
+| Fill             | Spots                           | superimposed | Retchless | Retchless "Spots" (Fig. 11g, p. 11): black dot grid, plain, random white speckle, white-out; dots change order, lightness and presence together, so the row keeps the paper's name (you, 23 Dec 2026) |
 | Dynamic          | Alternating maps                | dynamic      | Evans, Aerts, Kardos | Evans ("Flickering overlay" until 23 Dec 2026, merged by you): land-use map and composite alternating at 4 frames/s. Kardos: blinking between the value-by-area trustree and the plain choropleth (Fig. 2, p. 98) |
 | Dynamic          | Animated surface                | dynamic      | Gebauer | |
 | Dynamic          | Interactive probability map     | dynamic      | Srabanti | Interactive; "user interaction" in Kinkeldey 2017's dynamic (p. 3) |

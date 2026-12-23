@@ -199,12 +199,14 @@ Color,saturation,Saturation of areas
 Color,saturation_marker,Saturation of markers
 Size,symbol_size,Marker size
 Size,tessellation,Hexagonal cell size
-Edges and lines,contours,Contour thickness
-Edges and lines,fuzziness,Fuzziness
-Edges and lines,symbol_shape,Shape angularity
-Edges and lines,chromatic,Chromatic aberration
+Edges,fuzziness,Fuzziness
+Edges,symbol_shape,Shape angularity
+Edges,chromatic,Chromatic aberration
+Lines,contours,Contour thickness
+Lines,hatching,Hatching
 Fill,transparency,Transparency
-Fill,texture,Texture or pattern
+Fill,pattern_density,Pattern density
+Fill,dot_arrangement,Spots
 Dynamic,toggle,Alternating maps
 Dynamic,surface_animated,Animated surface
 Dynamic,probability_map,Interactive probability map

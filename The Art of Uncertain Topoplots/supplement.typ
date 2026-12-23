@@ -314,7 +314,9 @@ ratings.
     counted. Several visualizations can be best in
     one study.#footnote[In a bullseye, the inner disc, ring and corners of each cell show
     mean − SD, mean and mean + SD. Gebauer and Linsen's multi-peak data used two variants: one bullseye slice per peak, or
-    one ring per peak.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
+    one ring per peak. Retchless and Brewer's spots change order, lightness and presence
+    together: a grid of black dots for high certainty, plain color, random white spots, and
+    white for the lowest certainty.] A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
     although the term was introduced later @hullman2015hypothetical.]],
   placement: top,
   scope: "parent",
