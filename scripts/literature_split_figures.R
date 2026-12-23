@@ -284,9 +284,16 @@ draw_outcome <- function(ratings, filename) {
     authors$left <- edges[first]
     authors$right <- c(authors$left[-1], right)
     authors$x <- (authors$left + authors$right) / 2
-    heads$sub[heads$sub == "Usability (SUS)"] <- "Usability"
-    heads$sub[heads$sub == "Workload (NASA-TLX)"] <- "Workload"  # 22 Dec 2026
-    heads$label <- ifelse(heads$sub == "Better for a planning decision", "Preference", heads$sub)
+    # One short form for every column: adjectives, as Kardos's "Usable" (you, 23 Dec 2026).
+    # Workload has no adjective that keeps its meaning, so it stays a noun.
+    short <- c("Helpfulness" = "Helpful", "Readability" = "Readable",
+               "Pleasantness" = "Pleasant", "Preference" = "Preferred",
+               "Better for a planning decision" = "Preferred", "Usable" = "Usable",
+               "Usability (SUS)" = "Usable", "Effectiveness" = "Effective",
+               "Ease of use" = "Easy to use", "Clarity" = "Clear", "Would use" = "Would use",
+               "Workload (NASA-TLX)" = "Workload")
+    stopifnot(all(heads$sub %in% names(short)))
+    heads$label <- unname(short[heads$sub])
   }
   fig <- ggplot() +
     annotate("rect", xmin = 65, xmax = 496, ymin = shaded - 0.5, ymax = shaded + 0.5,
