@@ -76,6 +76,11 @@ studies$included <- studies$selection == "include"
 studies <- studies[order(match(studies$key, studies$key), !studies$included), ]
 n <- nrow(studies)
 studies$row <- seq_len(n)
+# Labels as in Figures S3 and S4 (you, 23 Dec 2026): first surname and year; the study
+# number only for publications with more than one row.
+studies$author_label <- paste(sub(" (et al[.]|& .*)$", "", studies$paper), studies$year)
+studies$study_label <- ifelse(studies$key %in% studies$key[duplicated(studies$key)],
+                              studies$study, "")
 task <- do.call(rbind, lapply(seq_len(n), function(i) {
   data.frame(row = i, key = strsplit(studies$tasks[i], ";")[[1]])
 }))
@@ -122,9 +127,9 @@ labels <- ggplot(studies) + rule + sum_line +
   geom_text(data = ours_n, aes(x = 1, y = row, label = study), hjust = 1,
             size = txt, family = "Lato") +
   geom_text(data = studies[studies$first, ],
-            aes(x = 0, y = row, label = paste0(paper, " (", year, ")"), family = I(author_font)),
+            aes(x = 0, y = row, label = author_label, family = I(author_font)),
             hjust = 0, size = txt) +
-  geom_text(aes(x = 1, y = row, label = study), hjust = 1, size = txt, family = "Lato",
+  geom_text(aes(x = 1, y = row, label = study_label), hjust = 1, size = txt, family = "Lato",
             colour = "grey35") +
   scale_x_continuous(limits = c(0, 1), expand = c(0, 0), position = "top") +
   y_scale + base + theme(axis.text.x.top = element_blank())
