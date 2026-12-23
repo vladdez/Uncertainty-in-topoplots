@@ -222,7 +222,6 @@ Intervals,upper,Upper-bound map
 Intervals,bound_maps,Lower and upper bounds
 Intervals,error_bars,Error bars
 Intervals,glyph,Bullseye
-Distributions,box_plot,Box plot
 Distributions,dist_plot,Distribution plot
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
