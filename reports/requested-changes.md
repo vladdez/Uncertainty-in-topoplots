@@ -10,6 +10,9 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R20. Figure S11 (posterior predictive check): gap between the panels](#r20) | Supplement Figure S11 | 25 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R19. Figure S12 (expected ratings): four panels in one row](#r19) | Supplement Figure S12 | 25 Dec 2026 |
+| [Done]{.badge .status-resolved} | [R18. Figure 7 (ratings): four panels in one row](#r18) | Paper Figure 7 | 25 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R17. Figure S1 (interview codes): labels as sentences, interview units recoded](#r17) | Supplement Figure S1, Interviews | 14 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R16. Figure S4 (posterior predictive check): "exact hits", smaller gaps, no corner mark](#r16) | Supplement Figure S4, Task 2 | 9 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R15. Figure S1 (interview codes): one mark, count bars, question first](#r15) | Supplement Figure S1, Interviews | 9 Dec 2026 |
@@ -29,6 +32,79 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R20. Figure S11 (posterior predictive check): gap between the panels {#r20}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S11 (`pages/task2.qmd`, `make_task2_peak_ppc_figure`) ·
+**Changed:** 25 Dec 2026
+:::
+
+**Request.** The two panels were too close to each other: their x axes nearly met at the "//" mark.
+
+**Change.** The share panel has 26 pt of space on its right. The code already set a gap, but the
+print margins overwrote it. The axis labels have real minus signs
+([V47](fixed-figures.md#v47)). The figure height and the values did not change.
+
+::: {layout-ncol=2}
+![Before](img/figure-s11-gap-before.png){fig-alt="Figure S11 before: the x axes of the two panels nearly touch at the double slash"}
+
+![After](img/figure-s11-gap-after.png){fig-alt="Figure S11 after: a clear gap between the share panel and the difference panel"}
+:::
+
+## R19. Figure S12 (expected ratings): four panels in one row {#r19}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S12 (`pages/subjective.qmd`) · **Changed:** 25 Dec 2026
+:::
+
+**Request.** The same layout as Figure 7 ([R18](#r18)), with the panel titles aligned. The spacing fixes of the same day are in
+[V46](fixed-figures.md#v46) and are part of the picture below.
+
+**Change.**
+
+- The four items stand side by side at full page width, with the visualization names once on the
+  left. The figure is 194 pt high instead of 345 pt.
+- The panels are lettered (a)–(d), and all titles take two lines, so they line up.
+- The verbal anchors of the scale ("very unhelpful", "very helpful") take two lines, because
+  "very unappealing" and "very appealing" would collide on one line.
+- The value labels sit slightly higher, so they do not touch the points.
+- The values did not change. The website keeps the 2 × 2 version.
+
+::: {layout-ncol=2}
+![Before](img/figure-s12-one-row-before.png){fig-alt="Figure S12 before: expected ratings of four items in a 2 by 2 grid, with visualization names on the left of each row"}
+
+![After](img/figure-s12-one-row-after.png){fig-alt="Figure S12 after: the four items in one row, with aligned two-line titles and two-line scale anchors"}
+:::
+
+## R18. Figure 7 (ratings): four panels in one row {#r18}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 7 (`pages/subjective.qmd`) · **Changed:** 25 Dec 2026
+:::
+
+**Request.** Fit the figure in one row. The 2 × 2 grid was tall, and every panel repeated the
+visualization names.
+
+**Change.**
+
+- The four items stand side by side at full page width. The visualization names appear once, on
+  the left, and one axis caption is centred under the row.
+- All panels share the same axis (−2 to +2). Text stays at 8 pt, tick and value labels at 7 pt.
+- The figure is one PDF (`figures/print/likert_contrast_figure.pdf`) instead of four panels
+  assembled in Typst, so the panel titles are now in Lato. The four panel PDFs were removed.
+- All panel titles take two lines, so they line up.
+- "Uncertainty markers" is written out, as in the text; "Unc. markers" was tried and gave each
+  panel only about 4% more width.
+- The picture below includes the fixes of the Wilke review of the same day
+  ([V46](fixed-figures.md#v46), [V47](fixed-figures.md#v47)).
+- The values did not change. The website keeps the 2 × 2 version.
+
+::: {layout-ncol=2}
+![Before](img/figure7-one-row-before.png){fig-alt="Figure 7 before: four rating panels in a 2 by 2 grid, each with its own visualization names"}
+
+![After](img/figure7-one-row-after.png){fig-alt="Figure 7 after: the four rating panels in one row, with the visualization names once on the left and one shared axis caption"}
+:::
 
 ## R17. Figure S1 (interview codes): labels as sentences, interview units recoded {#r17}
 

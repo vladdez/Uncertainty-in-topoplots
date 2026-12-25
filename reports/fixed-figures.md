@@ -8,6 +8,8 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V47. Figures 4, 7 and S11: hyphens instead of minus signs](#v47) | Paper Figures 4 and 7, supplement Figure S11 | 25 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [V46. Figures 7 and S12: value labels touched points and titles](#v46) | Paper Figure 7, supplement Figure S12 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing](#v45) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V44. Figure S6: four records of the layout search missing](#v44) | Supplement Figure S6 | 23 Dec 2026 |
 | [Low]{.badge .sev-low} | [V43. Figure S6: two uncited papers counted as “already cited”](#v43) | Supplement Figure S6 | 23 Dec 2026 |
@@ -64,6 +66,55 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V47. Figures 4, 7 and S11: hyphens instead of minus signs {#v47}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figures 4 and 7, supplement Figure S11 ·
+**Fixed:** 25 Dec 2026
+:::
+
+**Problem.** Tick and value labels used a hyphen ("-1.6", "-3 pp"), while the text and Figure 8 use a
+real minus sign. This is a matter of consistency, not a Wilke principle.
+
+**Fix.** The labels use `signed_text()` from `scripts/analysis_setup.R` (`pages/task1.qmd`,
+`pages/task2.qmd`, `pages/subjective.qmd`). The values did not change. The website figures follow at
+the next render.
+
+::: {layout-ncol=2}
+![Before](img/figure4-minus-before.png){fig-alt="Figure 4 before: differences written with hyphens, such as -3 pp"}
+
+![After](img/figure4-minus-after.png){fig-alt="Figure 4 after: differences written with real minus signs"}
+:::
+
+## V46. Figures 7 and S12: value labels touched points and titles {#v46}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Figures:** Paper Figure 7, supplement Figure S12 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** Found in the Wilke review of the one-row versions ([R18](requested-changes.md#r18),
+[R19](requested-changes.md#r19)). In Figure 7 some values ran into their points, such as −1.6 and −1.4
+in (a), and the small grey values were faint. In Figure S12 the values of the first row sat so close
+to the titles that they read as part of them. The Figure 7 caption did not explain the dashed line.
+Figure S12 shows pointwise intervals, and judging differences by whether such intervals overlap is
+unreliable (Wilke ch. 16).
+
+**Fix.** The values in Figure 7 sit higher, as in Figure S12. Both figures have 4 pt more space under
+the titles and are 4 pt taller. The grey values are darker (#6B6B6B); their points and bars keep the
+lighter grey. The Figure 7 caption adds "Dashed line: no difference. Intervals that cross it are not
+significant."; Figures 4 and 6 now have the same sentence. The Figure S12 caption points to Figure 7
+for the differences. The numbers did not change.
+
+::: {layout-ncol=2}
+![Figure 7 before](img/figure7-spacing-before.png){fig-alt="Figure 7 before: some values touch their points"}
+
+![Figure 7 after](img/figure7-spacing-after.png){fig-alt="Figure 7 after: values clear of the points, more space under the titles"}
+
+![Figure S12 before](img/figure-s12-spacing-before.png){fig-alt="Figure S12 before: first-row values close under the panel titles"}
+
+![Figure S12 after](img/figure-s12-spacing-after.png){fig-alt="Figure S12 after: space between the titles and the first row"}
+:::
 
 ## V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing {#v45}
 

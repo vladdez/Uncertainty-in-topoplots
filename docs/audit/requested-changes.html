@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,14 +42,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-f23fc50b85aa20d525edd74f5d91c01c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-d10ac74447c923ccbb6ea4a6fa6d1ed2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-25c416806a3eccf2629ba89676213896.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-d10ac74447c923ccbb6ea4a6fa6d1ed2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -251,7 +254,7 @@ ul.task-list li input[type="checkbox"] {
       <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
         <i class="bi bi-layout-text-sidebar-reverse"></i>
       </button>
-        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (17)</a></li></ol></nav>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (20)</a></li></ol></nav>
         <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
         </a>
       <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
@@ -395,13 +398,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed figures (54)</span></a>
+ <span class="menu-text">Fixed figures (56)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./requested-changes.html" class="sidebar-item-text sidebar-link active">
- <span class="menu-text">Requested changes (17)</span></a>
+ <span class="menu-text">Requested changes (20)</span></a>
   </div>
 </li>
       </ul>
@@ -433,7 +436,10 @@ ul.task-list li input[type="checkbox"] {
     <h2 id="toc-title">On this page</h2>
    
   <ul class="collapse">
-  <li><a href="#r17" id="toc-r17" class="nav-link active" data-scroll-target="#r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</a></li>
+  <li><a href="#r20" id="toc-r20" class="nav-link active" data-scroll-target="#r20">R20. Figure S11 (posterior predictive check): gap between the panels</a></li>
+  <li><a href="#r19" id="toc-r19" class="nav-link" data-scroll-target="#r19">R19. Figure S12 (expected ratings): four panels in one row</a></li>
+  <li><a href="#r18" id="toc-r18" class="nav-link" data-scroll-target="#r18">R18. Figure 7 (ratings): four panels in one row</a></li>
+  <li><a href="#r17" id="toc-r17" class="nav-link" data-scroll-target="#r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</a></li>
   <li><a href="#r16" id="toc-r16" class="nav-link" data-scroll-target="#r16">R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark</a></li>
   <li><a href="#r15" id="toc-r15" class="nav-link" data-scroll-target="#r15">R15. Figure S1 (interview codes): one mark, count bars, question first</a></li>
   <li><a href="#r14" id="toc-r14" class="nav-link" data-scroll-target="#r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</a></li>
@@ -457,7 +463,7 @@ ul.task-list li input[type="checkbox"] {
 <main class="content" id="quarto-document-content">
 
 
-<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (17)</a></li></ol></nav>
+<header id="title-block-header" class="quarto-title-block default"><nav class="quarto-page-breadcrumbs quarto-title-breadcrumbs d-none d-lg-block" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./figures-wilke.html">Visualization</a></li><li class="breadcrumb-item"><a href="./requested-changes.html">Requested changes (20)</a></li></ol></nav>
 <div class="quarto-title">
 <h1 class="title">Requested changes</h1>
 <p class="subtitle lead">Figure changes requested during the review that were not findings of the Wilke review</p>
@@ -490,101 +496,119 @@ ul.task-list li input[type="checkbox"] {
 <tbody>
 <tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
+<td><a href="#r20">R20. Figure S11 (posterior predictive check): gap between the panels</a></td>
+<td>Supplement Figure S11</td>
+<td>25 Dec 2026</td>
+</tr>
+<tr class="even">
+<td><span class="badge status-resolved">Done</span></td>
+<td><a href="#r19">R19. Figure S12 (expected ratings): four panels in one row</a></td>
+<td>Supplement Figure S12</td>
+<td>25 Dec 2026</td>
+</tr>
+<tr class="odd">
+<td><span class="badge status-resolved">Done</span></td>
+<td><a href="#r18">R18. Figure 7 (ratings): four panels in one row</a></td>
+<td>Paper Figure 7</td>
+<td>25 Dec 2026</td>
+</tr>
+<tr class="even">
+<td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</a></td>
 <td>Supplement Figure S1, Interviews</td>
 <td>14 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r16">R16. Figure S4 (posterior predictive check): “exact hits”, smaller gaps, no corner mark</a></td>
 <td>Supplement Figure S4, Task 2</td>
 <td>9 Dec 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r15">R15. Figure S1 (interview codes): one mark, count bars, question first</a></td>
 <td>Supplement Figure S1, Interviews</td>
 <td>9 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r14">R14. Figure 1 (paper teaser): bivariate colours on the symmetric legend range in (b) and (c)</a></td>
 <td>Paper Figure 1</td>
 <td>9 Dec 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r13">R13. Figure 1 (paper teaser): “Mean” label on the top map in (e)</a></td>
 <td>Paper Figure 1</td>
 <td>8 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r12">R12. Participant figure (paper Figure 2c): Brainstorm logo on white</a></td>
 <td>Sample, paper Figure 2</td>
 <td>8 Dec 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r11">R11. Figure 1 (paper teaser): larger maps in (e)</a></td>
 <td>Paper Figure 1</td>
 <td>4 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r10">R10. Figure 1 (paper teaser): thinner head outlines and contour lines</a></td>
 <td>Paper Figure 1</td>
 <td>4 Dec 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r9">R9. Figure 3b (Task 2 screenshot): mouse pointer, wider panel, closer grid, thicker grid lines</a></td>
 <td>Paper Figure 3</td>
 <td>4 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r8">R8. Figure 1 (paper teaser): hatching key, minus signs, legend text</a></td>
 <td>Paper Figure 1</td>
 <td>3 Dec 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r7">R7. Figure 1 (paper teaser): assembled in Typst, design names, HOP frames</a></td>
 <td>Paper Figure 1</td>
 <td>2 Dec 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r6">R6. Compact participant figure: own axis range per panel</a></td>
 <td>Sample, Figures page</td>
 <td>25 Nov 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r1">R1. Figure 1 (paper teaser): Lato, print width, labels, map size</a></td>
 <td>Paper Figure 1</td>
 <td>25 Nov 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r2">R2. Hit/miss key legends cut off</a></td>
 <td>Hit or miss (Makie)</td>
 <td>24 Nov 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r3">R3. Compact participant figure as the main figure</a></td>
 <td>Sample</td>
 <td>24 Nov 2026</td>
 </tr>
-<tr class="even">
+<tr class="odd">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r4">R4. Feedback figures: line spacing in axis labels</a></td>
 <td>Feedback</td>
 <td>24 Nov 2026</td>
 </tr>
-<tr class="odd">
+<tr class="even">
 <td><span class="badge status-resolved">Done</span></td>
 <td><a href="#r5">R5. Proportional-odds figure: text sizes and Lato</a></td>
 <td>Subjective</td>
@@ -592,6 +616,106 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 </tbody>
 </table>
+<section id="r20" class="level2">
+<h2 class="anchored" data-anchor-id="r20">R20. Figure S11 (posterior predictive check): gap between the panels</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> supplement Figure S11 (<code>pages/task2.qmd</code>, <code>make_task2_peak_ppc_figure</code>) · <strong>Changed:</strong> 25 Dec 2026</p>
+</div>
+<p><strong>Request.</strong> The two panels were too close to each other: their x axes nearly met at the “//” mark.</p>
+<p><strong>Change.</strong> The share panel has 26 pt of space on its right. The code already set a gap, but the print margins overwrote it. The axis labels have real minus signs (<a href="./fixed-figures.html#v47">V47</a>). The figure height and the values did not change.</p>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s11-gap-before.png" class="img-fluid figure-img" alt="Figure S11 before: the x axes of the two panels nearly touch at the double slash"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s11-gap-after.png" class="img-fluid figure-img" alt="Figure S11 after: a clear gap between the share panel and the difference panel"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="r19" class="level2">
+<h2 class="anchored" data-anchor-id="r19">R19. Figure S12 (expected ratings): four panels in one row</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> supplement Figure S12 (<code>pages/subjective.qmd</code>) · <strong>Changed:</strong> 25 Dec 2026</p>
+</div>
+<p><strong>Request.</strong> The same layout as Figure 7 (<a href="#r18">R18</a>), with the panel titles aligned. The spacing fixes of the same day are in <a href="./fixed-figures.html#v46">V46</a> and are part of the picture below.</p>
+<p><strong>Change.</strong></p>
+<ul>
+<li>The four items stand side by side at full page width, with the visualization names once on the left. The figure is 194 pt high instead of 345 pt.</li>
+<li>The panels are lettered (a)–(d), and all titles take two lines, so they line up.</li>
+<li>The verbal anchors of the scale (“very unhelpful”, “very helpful”) take two lines, because “very unappealing” and “very appealing” would collide on one line.</li>
+<li>The value labels sit slightly higher, so they do not touch the points.</li>
+<li>The values did not change. The website keeps the 2 × 2 version.</li>
+</ul>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s12-one-row-before.png" class="img-fluid figure-img" alt="Figure S12 before: expected ratings of four items in a 2 by 2 grid, with visualization names on the left of each row"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure-s12-one-row-after.png" class="img-fluid figure-img" alt="Figure S12 after: the four items in one row, with aligned two-line titles and two-line scale anchors"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section id="r18" class="level2">
+<h2 class="anchored" data-anchor-id="r18">R18. Figure 7 (ratings): four panels in one row</h2>
+<div class="finding-meta sev-low status-resolved">
+<p><strong>Figure:</strong> paper Figure 7 (<code>pages/subjective.qmd</code>) · <strong>Changed:</strong> 25 Dec 2026</p>
+</div>
+<p><strong>Request.</strong> Fit the figure in one row. The 2 × 2 grid was tall, and every panel repeated the visualization names.</p>
+<p><strong>Change.</strong></p>
+<ul>
+<li>The four items stand side by side at full page width. The visualization names appear once, on the left, and one axis caption is centred under the row.</li>
+<li>All panels share the same axis (−2 to +2). Text stays at 8 pt, tick and value labels at 7 pt.</li>
+<li>The figure is one PDF (<code>figures/print/likert_contrast_figure.pdf</code>) instead of four panels assembled in Typst, so the panel titles are now in Lato. The four panel PDFs were removed.</li>
+<li>All panel titles take two lines, so they line up.</li>
+<li>“Uncertainty markers” is written out, as in the text; “Unc. markers” was tried and gave each panel only about 4% more width.</li>
+<li>The picture below includes the fixes of the Wilke review of the same day (<a href="./fixed-figures.html#v46">V46</a>, <a href="./fixed-figures.html#v47">V47</a>).</li>
+<li>The values did not change. The website keeps the 2 × 2 version.</li>
+</ul>
+<div class="quarto-layout-panel" data-layout-ncol="2">
+<div class="quarto-layout-row">
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure7-one-row-before.png" class="img-fluid figure-img" alt="Figure 7 before: four rating panels in a 2 by 2 grid, each with its own visualization names"></p>
+<figcaption>Before</figcaption>
+</figure>
+</div>
+</div>
+<div class="quarto-layout-cell" style="flex-basis: 50.0%;justify-content: flex-start;">
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="img/figure7-one-row-after.png" class="img-fluid figure-img" alt="Figure 7 after: the four rating panels in one row, with the visualization names once on the left and one shared axis caption"></p>
+<figcaption>After</figcaption>
+</figure>
+</div>
+</div>
+</div>
+</div>
+</section>
 <section id="r17" class="level2">
 <h2 class="anchored" data-anchor-id="r17">R17. Figure S1 (interview codes): labels as sentences, interview units recoded</h2>
 <div class="finding-meta sev-low status-resolved">
