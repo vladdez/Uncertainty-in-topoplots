@@ -981,10 +981,11 @@ visualization: hit rates ranged from
 material gives the rates per visualization.
 
 #figure(
-  // Two PDFs at their own widths (504 pt together): (a) also holds the visualization
+  // Two PDFs at their own widths (504 pt with the gap): (a) also holds the visualization
   // names of both panels, so the data areas and x axes have the same scale.
   grid(
-    columns: (291fr, 213fr),
+    columns: (279fr, 201fr),
+    column-gutter: 24pt,
     image("figures/comparison_accuracy_contrast_panel.pdf", width: 100%),
     image("figures/detection_score_contrast_panel.pdf", width: 100%),
   ),

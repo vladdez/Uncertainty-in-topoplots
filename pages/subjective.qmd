@@ -725,14 +725,21 @@ stopifnot(identical(
 # the anchors take two lines to fit under the narrow panels.
 make_likert_estimate_row <- function() {
   s <- likert_figure_sizes(print = TRUE)
+  n_panels <- length(question_columns)
   panels <- lapply(seq_along(question_columns), function(i) {
     make_likert_estimate_plot(
       question_columns[i], show_labels = i == 1, print = TRUE, value_nudge = 0.43
     ) +
       labs(title = likert_row_titles[i]) +
-      theme(plot.title = element_text(
+      theme(
+        plot.title = element_text(
           face = "plain", vjust = 0, lineheight = 1, margin = margin(b = 8)
-        ))
+        ),
+        # Wide gap between the panels (audit V49); the first left margin holds the names.
+        plot.margin = margin(
+          5.5, if (i == n_panels) 5.5 else 11, 1, if (i == 1) s$label_space else 11
+        )
+      )
   })
   anchor_rows <- lapply(
     question_columns, make_likert_anchor_row, print = TRUE, stacked = TRUE
@@ -1012,22 +1019,29 @@ ggsave_st(
 # Print version (paper): the four items in one row at full journal width. The
 # visualization labels stand once, on the left; every panel has the same axis, and
 # one axis caption is centred under the row. clip = "off" keeps value labels at the
-# panel edge whole.
+# panel edge whole. The wide gap and the whole-number ticks keep neighbouring axes apart
+# (audit V49).
 make_likert_contrast_row <- function() {
+  n_panels <- length(question_columns)
   panels <- lapply(seq_along(question_columns), function(i) {
-    make_likert_contrast_plot(
+    suppressMessages(make_likert_contrast_plot(
       question_columns[i], show_labels = i == 1, print = TRUE, value_nudge = 0.43
     ) +
+      scale_x_continuous(
+        breaks = -2:2,
+        labels = function(x) ifelse(x == 0, "0", signed_text(x, 0)),
+        expand = expansion(mult = 0.04)
+      ) +
       coord_cartesian(
         xlim = c(-likert_contrast_limit, likert_contrast_limit),
         clip = "off"
-      ) +
+      )) +
       labs(title = likert_row_titles[i]) +
       theme(
         plot.title = element_text(
           face = "plain", vjust = 0, lineheight = 1, margin = margin(b = 8)
         ),
-        plot.margin = margin(2, 4, 2, 4)
+        plot.margin = margin(2, if (i == n_panels) 4 else 11, 2, if (i == 1) 4 else 11)
       )
   })
   wrap_plots(panels, nrow = 1) /

@@ -1260,12 +1260,10 @@ make_time_ratio_figure <- function(print = FALSE) {
                                     limits, titles[2], caption = FALSE) +
     theme(axis.text.y = element_blank())
   if (print) {
-    print_theme <- theme(
-      plot.title = element_text(face = "plain", margin = margin(b = 5)),
-      plot.margin = margin(2, 6, 2, 4)
-    )
-    task1_panel <- task1_panel + print_theme
-    task2_panel <- task2_panel + print_theme
+    # 18 pt on each side of the gap keeps the two x axes clearly apart (audit V49).
+    print_theme <- theme(plot.title = element_text(face = "plain", margin = margin(b = 5)))
+    task1_panel <- task1_panel + print_theme + theme(plot.margin = margin(2, 18, 2, 4))
+    task2_panel <- task2_panel + print_theme + theme(plot.margin = margin(2, 4, 2, 18))
   }
   (task1_panel | task2_panel) /
     basic_axis_caption("Ratio of geometric mean time to", size = s$caption) +

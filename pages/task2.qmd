@@ -1678,7 +1678,7 @@ ggsave_print(
 )
 
 # Journal panel, Figure 4b (audit V48). Without visualization names: they stand once, in panel (a).
-# Both panels have the same x range and a data area of 200 pt, so 1 pp has the same
+# Both panels have the same x range and a data area of 188 pt, so 1 pp has the same
 # length in both; keep the range, the area and the height equal in task1.qmd.
 detection_score_contrast_panel <- make_detection_score_contrast_figure(print = TRUE)
 figure4_limits <- c(-0.125, 0.075)
@@ -1709,8 +1709,8 @@ detection_score_contrast_panel[[1]] <- suppressMessages(
 )
 ggsave_print(
   project_path("figures", "print", "detection_score_contrast_panel.pdf"),
-  detection_score_contrast_panel + plot_layout(widths = grid::unit(200, "pt"), heights = c(1, 0.10)),
-  width = 213 / 72,
+  detection_score_contrast_panel + plot_layout(widths = grid::unit(188, "pt"), heights = c(1, 0.10)),
+  width = 201 / 72,
   height = 2.4
 )
 ```

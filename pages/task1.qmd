@@ -1097,7 +1097,7 @@ ggsave_print(
 )
 
 # Journal panel, Figure 4a (audit V48). The visualization names stand only here, so this file is wider than panel (b).
-# Both panels have the same x range and a data area of 200 pt, so 1 pp has the same
+# Both panels have the same x range and a data area of 188 pt, so 1 pp has the same
 # length in both; keep the range, the area and the height equal in task2.qmd.
 comparison_accuracy_contrast_panel <- make_comparison_accuracy_contrast_figure(print = TRUE)
 figure4_limits <- c(-0.125, 0.075)
@@ -1127,8 +1127,8 @@ comparison_accuracy_contrast_panel[[1]] <- suppressMessages(
 )
 ggsave_print(
   project_path("figures", "print", "comparison_accuracy_contrast_panel.pdf"),
-  comparison_accuracy_contrast_panel + plot_layout(widths = grid::unit(200, "pt"), heights = c(1, 0.10)),
-  width = 291 / 72,
+  comparison_accuracy_contrast_panel + plot_layout(widths = grid::unit(188, "pt"), heights = c(1, 0.10)),
+  width = 279 / 72,
   height = 2.4
 )
 ```
