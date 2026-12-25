@@ -981,13 +981,12 @@ visualization: hit rates ranged from
 material gives the rates per visualization.
 
 #figure(
+  // Two PDFs at their own widths (504 pt together): (a) also holds the visualization
+  // names of both panels, so the data areas and x axes have the same scale.
   grid(
-    columns: (1fr, 1fr),
-    gutter: 10pt,
-    [(a) Task~1: Pattern comparison
-      #image("figures/comparison_accuracy_contrast_figure.pdf", width: 100%)],
-    [(b) Task~2: Uncertainty integration
-      #image("figures/detection_score_contrast_figure.pdf", width: 100%)],
+    columns: (291fr, 213fr),
+    image("figures/comparison_accuracy_contrast_panel.pdf", width: 100%),
+    image("figures/detection_score_contrast_panel.pdf", width: 100%),
   ),
   caption: [Difference from the basic topoplot in accuracy (a, Task~1) and in expected
     detection score (b, Task~2), in percentage points, averaged over participants and
@@ -1033,16 +1032,9 @@ visualization showed this bias, from #nc.vistype_min for #lower(nc.vistype_min_n
 hits were rare.
 
 #figure(
-  grid(
-    columns: (1fr, 1fr),
-    gutter: 10pt,
-    [(a) Task~1: Pattern comparison
-      #image("figures/time_ratio_task1_figure.pdf", width: 100%)],
-    [(b) Task~2: Uncertainty integration
-      #image("figures/time_ratio_task2_figure.pdf", width: 100%)],
-  ),
+  image("figures/time_ratio_figure.pdf", width: 100%),
   caption: [Ratio of each visualization's geometric mean completion time to the basic
-    topoplot in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
+    topoplot (log axis) in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
     intervals. Dashed line: no difference. Intervals that cross it are not significant.],
   placement: top,
   scope: "parent",

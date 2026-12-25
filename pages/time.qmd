@@ -206,7 +206,8 @@ time_contrast_plot <- function(contrasts, estimates, print = FALSE, limits = NUL
   candidates <- c(0.5, 0.6, 0.7, 0.8, 0.9, 1, 1.1, 1.2, 1.3, 1.4, 1.5, 1.6, 1.8, 2)
   breaks <- candidates[candidates >= limits[1] & candidates <= limits[2]]
   plot <- ggplot(d, aes(x = ratio, y = vistype)) +
-    geom_vline(xintercept = 1, linetype = "dashed", linewidth = 0.6, colour = basic_accent) +
+    geom_vline(xintercept = 1, linetype = "dashed",
+               linewidth = if (print) s$line else 0.6, colour = basic_accent) +
     geom_errorbar(
       aes(xmin = lower_ci, xmax = upper_ci),
       orientation = "y",
@@ -1240,18 +1241,32 @@ time_accuracy_sensitivity %>%
 ```{r time-ratio-figure}
 #| include: false
 # Both tasks side by side on one x range, for the Summary page: the two ratio
-# figures above as panels. Saved to figures/ with a print PDF (full width).
+# figures above as panels. Saved to figures/ with a print PDF (full width), which is
+# Figure 6 of the paper (audit V48): visualization names once, on the left.
 make_time_ratio_figure <- function(print = FALSE) {
   s <- interval_figure_sizes(print)
   limits <- time_contrast_limits(
     task1_time_contrasts$lower_ci, task1_time_contrasts$upper_ci,
     task2_time_contrasts$lower_ci, task2_time_contrasts$upper_ci
   )
+  titles <- if (print) {
+    c("(a) Task 1: Pattern comparison", "(b) Task 2: Uncertainty integration")
+  } else {
+    c("Comparison task", "Detection task")
+  }
   task1_panel <- time_contrast_plot(task1_time_contrasts, time_estimates, print,
-                                    limits, "Comparison task", caption = FALSE)
+                                    limits, titles[1], caption = FALSE)
   task2_panel <- time_contrast_plot(task2_time_contrasts, task2_time_estimates, print,
-                                    limits, "Detection task", caption = FALSE) +
+                                    limits, titles[2], caption = FALSE) +
     theme(axis.text.y = element_blank())
+  if (print) {
+    print_theme <- theme(
+      plot.title = element_text(face = "plain", margin = margin(b = 5)),
+      plot.margin = margin(2, 6, 2, 4)
+    )
+    task1_panel <- task1_panel + print_theme
+    task2_panel <- task2_panel + print_theme
+  }
   (task1_panel | task2_panel) /
     basic_axis_caption("Ratio of geometric mean time to", size = s$caption) +
     plot_layout(heights = c(1, 0.10))
@@ -1272,26 +1287,7 @@ ggsave_print(
   project_path("figures", "print", "time_ratio_figure.pdf"),
   make_time_ratio_figure(print = TRUE),
   width = print_width[["full"]],
-  height = 2.6
-)
-
-# Journal panels: one column each, no title (journal.typ labels them "(a) Task 1"
-# and "(b) Task 2", like the accuracy figure), same x range in both.
-time_ratio_limits <- time_contrast_limits(
-  task1_time_contrasts$lower_ci, task1_time_contrasts$upper_ci,
-  task2_time_contrasts$lower_ci, task2_time_contrasts$upper_ci
-)
-ggsave_print(
-  project_path("figures", "print", "time_ratio_task1_figure.pdf"),
-  time_contrast_plot(task1_time_contrasts, time_estimates, print = TRUE, time_ratio_limits),
-  width = print_width[["column"]],
-  height = 2.5
-)
-ggsave_print(
-  project_path("figures", "print", "time_ratio_task2_figure.pdf"),
-  time_contrast_plot(task2_time_contrasts, task2_time_estimates, print = TRUE, time_ratio_limits),
-  width = print_width[["column"]],
-  height = 2.5
+  height = 2.4
 )
 ```
 

@@ -1095,6 +1095,42 @@ ggsave_print(
   width = print_width[["column"]],
   height = 2.5
 )
+
+# Journal panel, Figure 4a (audit V48). The visualization names stand only here, so this file is wider than panel (b).
+# Both panels have the same x range and a data area of 200 pt, so 1 pp has the same
+# length in both; keep the range, the area and the height equal in task2.qmd.
+comparison_accuracy_contrast_panel <- make_comparison_accuracy_contrast_figure(print = TRUE)
+figure4_limits <- c(-0.125, 0.075)
+stopifnot(
+  min(task1_basic_contrasts$lower_ci) > figure4_limits[1],
+  max(task1_basic_contrasts$upper_ci) < figure4_limits[2]
+)
+comparison_accuracy_contrast_panel[[1]] <- suppressMessages(
+  comparison_accuracy_contrast_panel[[1]] +
+    scale_x_continuous(
+      limits = figure4_limits,
+      breaks = c(-0.10, -0.05, 0, 0.05),
+      labels = function(x) ifelse(
+        abs(x) < 0.005,
+        "0 pp",
+        paste(signed_text(100 * x, 0), "pp")
+      ),
+      expand = expansion(mult = 0)
+    ) +
+    labs(title = "(a) Task 1: Pattern comparison") +
+    theme(
+      plot.title = element_text(
+        face = "plain", size = print_text$text, hjust = 0.5, margin = margin(b = 5)
+      ),
+      plot.margin = margin(2, 4, 2, 4)
+    )
+)
+ggsave_print(
+  project_path("figures", "print", "comparison_accuracy_contrast_panel.pdf"),
+  comparison_accuracy_contrast_panel + plot_layout(widths = grid::unit(200, "pt"), heights = c(1, 0.10)),
+  width = 291 / 72,
+  height = 2.4
+)
 ```
 
 ```{r task1-basic-contrast-table}

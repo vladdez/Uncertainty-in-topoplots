@@ -1676,6 +1676,43 @@ ggsave_print(
   width = print_width[["column"]],
   height = 2.5
 )
+
+# Journal panel, Figure 4b (audit V48). Without visualization names: they stand once, in panel (a).
+# Both panels have the same x range and a data area of 200 pt, so 1 pp has the same
+# length in both; keep the range, the area and the height equal in task1.qmd.
+detection_score_contrast_panel <- make_detection_score_contrast_figure(print = TRUE)
+figure4_limits <- c(-0.125, 0.075)
+stopifnot(
+  min(task2_basic_contrasts$lower_ci) > figure4_limits[1],
+  max(task2_basic_contrasts$upper_ci) < figure4_limits[2]
+)
+detection_score_contrast_panel[[1]] <- suppressMessages(
+  detection_score_contrast_panel[[1]] +
+    scale_x_continuous(
+      limits = figure4_limits,
+      breaks = c(-0.10, -0.05, 0, 0.05),
+      labels = function(x) ifelse(
+        abs(x) < 0.005,
+        "0 pp",
+        paste(signed_text(100 * x, 0), "pp")
+      ),
+      expand = expansion(mult = 0)
+    ) +
+    labs(title = "(b) Task 2: Uncertainty integration") +
+    theme(
+      axis.text.y = element_blank(),
+      plot.title = element_text(
+        face = "plain", size = print_text$text, hjust = 0.5, margin = margin(b = 5)
+      ),
+      plot.margin = margin(2, 4, 2, 4)
+    )
+)
+ggsave_print(
+  project_path("figures", "print", "detection_score_contrast_panel.pdf"),
+  detection_score_contrast_panel + plot_layout(widths = grid::unit(200, "pt"), heights = c(1, 0.10)),
+  width = 213 / 72,
+  height = 2.4
+)
 ```
 
 ## Exact-hit sensitivity analysis {#sensitivity-analysis-exact-peak-responses}
