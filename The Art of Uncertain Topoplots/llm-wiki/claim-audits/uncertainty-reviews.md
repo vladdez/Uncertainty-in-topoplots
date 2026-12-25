@@ -15,7 +15,7 @@ Status (updated 22 Dec 2026):
 
 "Studies screened": the review's list of studies is in the
 [candidate list](../../../data/literature_2d_candidates.csv) of the 2D review (§2.2: four
-reviews, 425 records). "New": in none of the other three reviews.
+reviews, 426 records). "New": in none of the other three reviews.
 
 ## Scoring
 

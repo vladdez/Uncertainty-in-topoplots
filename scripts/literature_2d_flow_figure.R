@@ -27,10 +27,13 @@ stopifnot(!duplicated(cand$key),
 
 ## Counts ------------------------------------------------------------------------
 # Sources: reference lists of the four reviews first (Kinkeldey 2017 since 22 Dec 2026), then papers citing Hullman et al.
-# 2019, then everything else (web searches, earlier selection, one citation chain).
+# 2019, then papers already cited in the paper (25 Dec 2026), then everything else (web
+# searches, earlier selection, one citation chain).
 reviews <- grepl("(^|; )(Hullman 2019|Kinkeldey 2014|Kinkeldey 2017|Tennant & Randall 2025)", cand$source)
 citing <- !reviews & grepl("cites Hullman 2019", cand$source)
-found <- c(reviews = sum(reviews), citing = sum(citing), other = sum(!reviews & !citing))
+cited <- cand$source == "already cited"
+found <- c(reviews = sum(reviews), citing = sum(citing), cited = sum(cited),
+           other = sum(!reviews & !citing & !cited))
 
 title_out <- cand[cand$first_pass == "exclude", ]
 title_out$why <- ifelse(title_out$rule == "", "none", title_out$rule)
@@ -77,7 +80,8 @@ boxes <- list(
   found = c(paste0("Records found: ", fmt(nrow(cand))),
             paste0("From four reviews: ", found[["reviews"]]),
             paste0("Citing Hullman et al.: ", found[["citing"]]),
-            paste0("Web search: ", found[["other"]])),
+            paste0("Web search: ", found[["other"]]),
+            paste0("Already cited: ", found[["cited"]])),
   full = paste0("Full texts sought: ", n_full),
   assessed = paste0("Full texts assessed: ", n_assessed),
   included = c(paste0("Included: ", n_included, " publications"),
