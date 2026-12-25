@@ -8,6 +8,9 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V52. Figures S7 and S8: names of the superimposed maps](#v52) | Supplement Figures S3, S4, S7 and S8, Table S3 | 25 Dec 2026 |
+| [Low]{.badge .sev-low} | [V51. Figures 4, 6, 7, S11 and S12: narrow word spaces, a cut-off letter](#v51) | Paper Figures 4, 6 and 7, supplement Figures S11 and S12 | 25 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [V50. Figures S2–S4, S7 and S8: labels and captions could mislead](#v50) | Supplement Figures S2–S4, S7 and S8 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V49. Figures 4, 6, 7 and S12: panels hard to tell apart](#v49) | Paper Figures 4, 6 and 7, supplement Figure S12 | 25 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b)](#v48) | Paper Figures 4 and 6 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V47. Figures 4, 7 and S11: hyphens instead of minus signs](#v47) | Paper Figures 4 and 7, supplement Figure S11 | 25 Dec 2026 |
@@ -68,6 +71,90 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V52. Figures S7 and S8: names of the superimposed maps {#v52}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figures S3, S4, S7 and S8, Table S3 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** You found that names such as "Ring glyphs" and "Pattern" say what is drawn, but not what shows
+the uncertainty. The same maps also had other names in Figures S3 and S4.
+
+**Fix.** Figures S7 and S8 now use the names of Figures S3 and S4, for example "Pattern fading" and "Contour
+thickness", and their captions point to Table S3, which explains them. Where a study tested several maps
+with the same result, one row names them together. Long names in the column "Juxtaposed" of Figure S7 run
+over two rows. No dot changed.
+
+"Bullseye" is now "Rings: mean ± SD" in all four figures and in Table S3. Neither paper calls its design a
+bullseye, and in medical imaging a bull's-eye plot is a map of the heart.
+
+::: {layout-ncol=2}
+![Figure S7 before](img/figure-s7-names-before.png){fig-alt="Figure S7 before: names such as Texture, Pattern and Ring glyphs"}
+
+![Figure S7 after](img/figure-s7-names-after.png){fig-alt="Figure S7 after: names as in Figures S3 and S4"}
+
+![Figure S8 before](img/figure-s8-names-before.png){fig-alt="Figure S8 before: names such as Contours and Ring glyphs"}
+
+![Figure S8 after](img/figure-s8-names-after.png){fig-alt="Figure S8 after: names as in Figures S3 and S4"}
+:::
+
+## V51. Figures 4, 6, 7, S11 and S12: narrow word spaces, a cut-off letter {#v51}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figures 4, 6 and 7, supplement Figures S11 and S12 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** The PDFs of these figures were drawn on a Mac, where R rounds the position of every letter to
+a whole point. Some word spaces were too narrow, for example in "−3 pp". At its true width, the axis
+label of Figure 4b also did not fit: its first letter was cut off.
+
+**Fix.** The figures were redrawn without rounding (R to SVG, Typst to PDF, text in Lato). Panel (b) of
+Figure 4 has a wider left margin, so its label is whole; the gap between the panels is the same. The
+values did not change. In the scripts, only the size of Figure 4b changed.
+
+::: {layout-ncol=2}
+![Figure 4 before](img/figure4-letters-before.png){fig-alt="Figure 4 before: narrow word spaces in the labels"}
+
+![Figure 4 after](img/figure4-letters-after.png){fig-alt="Figure 4 after: even word spaces, axis label of (b) whole"}
+
+![Figure S11 before](img/figure-s11-letters-before.png){fig-alt="Figure S11 before: narrow word spaces in the labels"}
+
+![Figure S11 after](img/figure-s11-letters-after.png){fig-alt="Figure S11 after: even word spaces"}
+:::
+
+## V50. Figures S2–S4, S7 and S8: labels and captions could mislead {#v50}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Figures:** Supplement Figures S2–S4, S7 and S8 · **Fixed:** 25 Dec 2026
+:::
+
+Found in a Wilke review of the five literature figures. No dot disagreed with the data.
+
+| Figure | Problem | Fix |
+|---|---|---|
+| S2 | Bars on a log axis: their lengths do not show the ratio of two sample sizes | Dots, with the same numbers beside them |
+| S2 | 27 rows for "25 studies" | The caption names the two extra interview studies and says how they are counted |
+| S3 | Leitner footnote: 71% vs 97% holds only for the park task | The airport task is added, where the order is reversed (50% vs 38%) |
+| S3, S4 | 19 and 11 studies, but S2 shows 21 and 13 | The captions say that Nadav-Greenberg's two studies are left out |
+| S3, S4 | Row order not explained; legend square darker than the rows; HOP footnote in the wrong place (S3); "Preferred" not explained for Courteille (S4) | Explained, matched, moved, explained |
+| S7 | All precedents stood under "Value only", but six of the nine needed both variables | The column has its own title there, "All tasks" |
+| S7 | "Report data for given point" meant two variables for Wainer, one for Leonowicz | "Report both variables at point", "Report both without legend" |
+| S8 | The rule for Olson's untested medians and the choice of ratings were not stated | A footnote gives the rule, the choice, and the results of the map that is left out |
+
+Two sentences of the paper that cite these figures claimed too much and were narrowed. Section 4 now says
+that only three uncertainty studies found a significant difference for tasks that needed both variables.
+The Discussion now says that all *significant* rating differences favored juxtaposed maps.
+
+::: {layout-ncol=2}
+![Figure S2 before](img/figure-s2-dots-before.png){fig-alt="Figure S2 before: sample sizes as bars on a log axis"}
+
+![Figure S2 after](img/figure-s2-dots-after.png){fig-alt="Figure S2 after: sample sizes as gray dots"}
+
+![Figure S7 before](img/figure-s7-all-tasks-before.png){fig-alt="Figure S7 before: precedents under the title Value only"}
+
+![Figure S7 after](img/figure-s7-all-tasks-after.png){fig-alt="Figure S7 after: precedents under their own title All tasks"}
+:::
 
 ## V49. Figures 4, 6, 7 and S12: panels hard to tell apart {#v49}
 
