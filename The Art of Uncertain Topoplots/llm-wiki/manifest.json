@@ -536,13 +536,13 @@
     },
     "The Art of Uncertain Topoplots/papers/studies/kale2019hypothetical.pdf": {
       "source_id": "kale2019hypothetical",
-      "sha256": "f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7",
-      "bytes": 917288,
+      "sha256": "0523a410730f576c9410a5926957c6ef51e85fbdda62efac332b66fbc59cdcf1",
+      "bytes": 972137,
       "raw": "raw/kale2019hypothetical.md",
       "pages": 11,
       "passages": 66,
       "format_version": 1,
-      "curated_sha256": "f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7",
+      "curated_sha256": "0523a410730f576c9410a5926957c6ef51e85fbdda62efac332b66fbc59cdcf1",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/studies/kardos2007assessing.pdf": {
@@ -726,13 +726,13 @@
     },
     "The Art of Uncertain Topoplots/papers/studies/sterzik2025.pdf": {
       "source_id": "sterzik2025",
-      "sha256": "9c0da12bc0def45a798fcfcd626fc46d62587420050b24b6bdfc68a38fb672a9",
-      "bytes": 5637220,
+      "sha256": "03db454246306693da5347408903e2ab2804596e1aa70e42a57f96ab65e7ffed",
+      "bytes": 5625714,
       "raw": "raw/sterzik2025.md",
       "pages": 15,
       "passages": 38,
       "format_version": 1,
-      "curated_sha256": "9c0da12bc0def45a798fcfcd626fc46d62587420050b24b6bdfc68a38fb672a9",
+      "curated_sha256": "03db454246306693da5347408903e2ab2804596e1aa70e42a57f96ab65e7ffed",
       "curation_status": "current"
     },
     "The Art of Uncertain Topoplots/papers/studies/viard2011adjacent.pdf": {

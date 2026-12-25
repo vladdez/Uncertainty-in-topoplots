@@ -51,7 +51,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/studies/gschwandtner2016visual.pdf` | **current** | `182274795897879c73573dcd23f20fb0c610e95e0ad6a3bf8f8e55dd82200f83` |
 | `The Art of Uncertain Topoplots/papers/studies/hullman2015hypothetical.pdf` | **current** | `786fb1df2c6a6db33beedf278de4af3ae6ffdd189dd8c04041b16d3c4cafdd00` |
 | `The Art of Uncertain Topoplots/papers/studies/islam2024visualizing.pdf` | **current** | `2f56ef6afe508bb066929f08f5cab641a506e82dbf43a66c415117d3b98015ff` |
-| `The Art of Uncertain Topoplots/papers/studies/kale2019hypothetical.pdf` | **current** | `f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7` |
+| `The Art of Uncertain Topoplots/papers/studies/kale2019hypothetical.pdf` | **current** | `0523a410730f576c9410a5926957c6ef51e85fbdda62efac332b66fbc59cdcf1` |
 | `The Art of Uncertain Topoplots/papers/studies/kardos2007assessing.pdf` | **current** | `d3fa0f1437d658eb1c447fef4d7160d9464afe654f9715811fb424fc654035c7` |
 | `The Art of Uncertain Topoplots/papers/studies/kubicek2011thematic.pdf` | **current** | `9c493f5131ef3586668cf98909a8dd808d3f55ecf423c597f45166c7546a0b88` |
 | `The Art of Uncertain Topoplots/papers/studies/leitner2000guidelines.pdf` | **current** | `2b4a4a60c626995117e4365c72049ede0c135491425a1a1574d7f9be0178bc63` |
@@ -68,7 +68,7 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/studies/scholz2014uncertainty.pdf` | **current** | `79cfef3b3d46cbe88bd2a285a6b703f8e0c1085799d1988b0caeba3120145f22` |
 | `The Art of Uncertain Topoplots/papers/studies/senaratne2012usability.pdf` | **current** | `62b68de2210e68cf6f32747c4dae9b42a7ed5f2150c7d2a8137dfd8e16d0f9d9` |
 | `The Art of Uncertain Topoplots/papers/studies/srabanti2022comparative.pdf` | **current** | `4311e414b285e5000a12b85e241b0ee11bcbdcaf5e616c20a1de4551bde4da73` |
-| `The Art of Uncertain Topoplots/papers/studies/sterzik2025.pdf` | **current** | `9c0da12bc0def45a798fcfcd626fc46d62587420050b24b6bdfc68a38fb672a9` |
+| `The Art of Uncertain Topoplots/papers/studies/sterzik2025.pdf` | **current** | `03db454246306693da5347408903e2ab2804596e1aa70e42a57f96ab65e7ffed` |
 | `The Art of Uncertain Topoplots/papers/studies/viard2011adjacent.pdf` | **current** | `d09b02672c0ac5dee8067c95246f7329049326f0bc80d63c34e4e654e6e0db60` |
 | `The Art of Uncertain Topoplots/papers/studies/wainer1980colormaps.pdf` | **current** | `3d2f9f89e6c995bebccaa14a11ecf78a18c56685357c2d082259e952ddb9be23` |
 | `The Art of Uncertain Topoplots/papers/studies/zhao2026evaluating.pdf` | **current** | `df943fe39882f1d931e0a1defdd93d180589acb01949025d2ee52bcf740001c8` |

@@ -2,7 +2,7 @@
 id: "kale2019hypothetical"
 title: "Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data"
 source_file: "The Art of Uncertain Topoplots/papers/studies/kale2019hypothetical.pdf"
-source_sha256: "f40907a100f4989511217a64e4e8e71d377a3c43ef4fc0890d07ce6eba1405c7"
+source_sha256: "0523a410730f576c9410a5926957c6ef51e85fbdda62efac332b66fbc59cdcf1"
 extraction_format: 1
 ---
 
