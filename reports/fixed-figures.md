@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V49. Figures 4, 6, 7 and S12: panels hard to tell apart](#v49) | Paper Figures 4, 6 and 7, supplement Figure S12 | 25 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b)](#v48) | Paper Figures 4 and 6 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V47. Figures 4, 7 and S11: hyphens instead of minus signs](#v47) | Paper Figures 4 and 7, supplement Figure S11 | 25 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V46. Figures 7 and S12: value labels touched points and titles](#v46) | Paper Figure 7, supplement Figure S12 | 25 Dec 2026 |
@@ -67,6 +68,40 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V49. Figures 4, 6, 7 and S12: panels hard to tell apart {#v49}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figures 4, 6 and 7, supplement Figure S12 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** You found the panels hard to tell apart. They were only about 8 to 14 pt apart, so the x axis
+of one panel almost ran into the next. In Figure 7, "+2.0" stood right beside "−2.0" of the next panel.
+
+**Fix.** The gap is now about 22 pt in the figures with four panels (7 and S12) and about 35 pt in those
+with two (4 and 6), where 22 pt looked hardly different. The axis of Figure 7 shows whole numbers (+2
+instead of +2.0). Both panels of Figure 4 still have the same scale. The values did not change.
+
+Gray panels and a thin line between the panels were also drafted. Gray made the open gray points of
+Figure 7 stand out less, and a line could be mistaken for another reference line beside the dashed one.
+
+::: {layout-ncol=2}
+![Figure 4 before](img/figure4-gap-before.png){fig-alt="Figure 4 before: two panels with a narrow gap"}
+
+![Figure 4 after](img/figure4-gap-after.png){fig-alt="Figure 4 after: two panels with a wide gap"}
+
+![Figure 6 before](img/figure6-gap-before.png){fig-alt="Figure 6 before: two panels with a narrow gap"}
+
+![Figure 6 after](img/figure6-gap-after.png){fig-alt="Figure 6 after: two panels with a wide gap"}
+
+![Figure 7 before](img/figure7-gap-before.png){fig-alt="Figure 7 before: four panels whose axis numbers nearly touch"}
+
+![Figure 7 after](img/figure7-gap-after.png){fig-alt="Figure 7 after: four panels with wider gaps and whole-number axes"}
+
+![Figure S12 before](img/figure-s12-gap-before.png){fig-alt="Figure S12 before: four panels with narrow gaps"}
+
+![Figure S12 after](img/figure-s12-gap-after.png){fig-alt="Figure S12 after: four panels with wider gaps"}
+:::
 
 ## V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b) {#v48}
 
