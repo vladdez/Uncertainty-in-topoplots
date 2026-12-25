@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Moderate]{.badge .sev-moderate} | [V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b)](#v48) | Paper Figures 4 and 6 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V47. Figures 4, 7 and S11: hyphens instead of minus signs](#v47) | Paper Figures 4 and 7, supplement Figure S11 | 25 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V46. Figures 7 and S12: value labels touched points and titles](#v46) | Paper Figure 7, supplement Figure S12 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing](#v45) | Supplement Figure S6 | 23 Dec 2026 |
@@ -66,6 +67,39 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b) {#v48}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Figures:** Paper Figures 4 and 6 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** Found in a Wilke review of both figures; you also asked to drop the repeated names. In
+Figure 4 the x axes of (a) and (b) had different ranges, so 1 pp was about 10% longer in (b) and the
+zero lines stood at different places. Both figures repeated the visualization names in (b), which took
+about a third of each panel. The panel titles were centred on the image instead of the data, in another
+font than Figure 7. In Figure 6 the dashed line was heavier than the intervals, and the caption did not
+mention the log axis.
+
+**Fix.** The names stand once, on the left. Both panels of Figure 4 run from −12.5 to +7.5 pp at the
+same scale; the panels of Figure 6 already shared one axis and now share its label. The measures of
+Figure 4 differ (accuracy, detection score), so each panel keeps its own axis label. Titles are in Lato,
+centred over the data. The dashed line of Figure 6 is as thin as in Figure 4, and its caption says "log
+axis". The values did not change. The value labels of Figure 4 stay rounded to whole percentage points:
+decimals would suggest more precision than the wide intervals support.
+
+Figure 6 is now the combined PDF `time_ratio_figure.pdf`; its two single-panel PDFs were removed. The
+one-column PDFs of Figure 4 stay, because the website links to them.
+
+::: {layout-ncol=2}
+![Figure 4 before](img/figure4-shared-names-before.png){fig-alt="Figure 4 before: visualization names in both panels, x axes with different ranges"}
+
+![Figure 4 after](img/figure4-shared-names-after.png){fig-alt="Figure 4 after: names once on the left, both x axes from -12.5 to +7.5 percentage points"}
+
+![Figure 6 before](img/figure6-shared-names-before.png){fig-alt="Figure 6 before: visualization names in both panels, thick dashed line"}
+
+![Figure 6 after](img/figure6-shared-names-after.png){fig-alt="Figure 6 after: names once on the left, thin dashed line, one shared axis label"}
+:::
 
 ## V47. Figures 4, 7 and S11: hyphens instead of minus signs {#v47}
 

@@ -260,7 +260,18 @@
     "text": "Findings move here from Figures vs Wilke once the figure is fixed. IDs keep their review numbers.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
+    ]
+  },
+  {
+    "objectID": "fixed-figures.html#v48",
+    "href": "fixed-figures.html#v48",
+    "title": "Fixed figures",
+    "section": "V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b)",
+    "text": "V48. Figures 4 and 6: different x axes in Figure 4, names repeated in (b)\n\nSeverity: Moderate · Figures: Paper Figures 4 and 6 · Fixed: 25 Dec 2026\n\nProblem. Found in a Wilke review of both figures; you also asked to drop the repeated names. In Figure 4 the x axes of (a) and (b) had different ranges, so 1 pp was about 10% longer in (b) and the zero lines stood at different places. Both figures repeated the visualization names in (b), which took about a third of each panel. The panel titles were centred on the image instead of the data, in another font than Figure 7. In Figure 6 the dashed line was heavier than the intervals, and the caption did not mention the log axis.\nFix. The names stand once, on the left. Both panels of Figure 4 run from −12.5 to +7.5 pp at the same scale; the panels of Figure 6 already shared one axis and now share its label. The measures of Figure 4 differ (accuracy, detection score), so each panel keeps its own axis label. Titles are in Lato, centred over the data. The dashed line of Figure 6 is as thin as in Figure 4, and its caption says “log axis”. The values did not change. The value labels of Figure 4 stay rounded to whole percentage points: decimals would suggest more precision than the wide intervals support.\nFigure 6 is now the combined PDF time_ratio_figure.pdf; its two single-panel PDFs were removed. The one-column PDFs of Figure 4 stay, because the website links to them.\n\n\n\n\n\n\nFigure 4 before\n\n\n\n\n\n\n\nFigure 4 after\n\n\n\n\n\n\n\n\n\nFigure 6 before\n\n\n\n\n\n\n\nFigure 6 after",
+    "crumbs": [
+      "Visualization",
+      "Fixed figures (57)"
     ]
   },
   {
@@ -271,7 +282,7 @@
     "text": "V47. Figures 4, 7 and S11: hyphens instead of minus signs\n\nSeverity: Low · Figures: Paper Figures 4 and 7, supplement Figure S11 · Fixed: 25 Dec 2026\n\nProblem. Tick and value labels used a hyphen (“-1.6”, “-3 pp”), while the text and Figure 8 use a real minus sign. This is a matter of consistency, not a Wilke principle.\nFix. The labels use signed_text() from scripts/analysis_setup.R (pages/task1.qmd, pages/task2.qmd, pages/subjective.qmd). The values did not change. The website figures follow at the next render.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -282,7 +293,7 @@
     "text": "V46. Figures 7 and S12: value labels touched points and titles\n\nSeverity: Moderate · Figures: Paper Figure 7, supplement Figure S12 · Fixed: 25 Dec 2026\n\nProblem. Found in the Wilke review of the one-row versions (R18, R19). In Figure 7 some values ran into their points, such as −1.6 and −1.4 in (a), and the small grey values were faint. In Figure S12 the values of the first row sat so close to the titles that they read as part of them. The Figure 7 caption did not explain the dashed line. Figure S12 shows pointwise intervals, and judging differences by whether such intervals overlap is unreliable (Wilke ch. 16).\nFix. The values in Figure 7 sit higher, as in Figure S12. Both figures have 4 pt more space under the titles and are 4 pt taller. The grey values are darker (#6B6B6B); their points and bars keep the lighter grey. The Figure 7 caption adds “Dashed line: no difference. Intervals that cross it are not significant.”; Figures 4 and 6 now have the same sentence. The Figure S12 caption points to Figure 7 for the differences. The numbers did not change.\n\n\n\n\n\n\nFigure 7 before\n\n\n\n\n\n\n\nFigure 7 after\n\n\n\n\n\n\n\n\n\nFigure S12 before\n\n\n\n\n\n\n\nFigure S12 after",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -293,7 +304,7 @@
     "text": "V45. Figure S6: three studies listed by Kinkeldey et al. 2014 missing\n\nSeverity: Low · Figures: Supplement Figure S6 (layout flow chart) · Fixed: 23 Dec 2026\n\nProblem. Kinkeldey et al. (2014, p. 10) name Kardos et al. 2003, Kardos et al. 2007 and Alberti 2013 among the studies that compare adjacent and coincident views. None of the three was in the list of the layout review. The 2D review had already found all three.\nFix. All three added to data/literature_layout_candidates.csv (you, 23 Dec 2026). Kardos et al. 2007 was read in full and is excluded under C3: its adjacent displays add a plain value map beside a combined map, so no map shows the uncertainty alone (pp. 97–99). It is included in the 2D review instead (you). Kardos et al. 2003 was not retrieved, and Alberti 2013 is a master’s thesis (C1). Figure S6 now reads 61 records, 55 full texts sought, 3 not retrieved, 52 assessed and 39 excluded. The 13 included publications, Figures S7 and S8 and Table S5 do not change.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -304,7 +315,7 @@
     "text": "V44. Figure S6: four records of the layout search missing\n\nSeverity: Low · Figures: Supplement Figure S6 (layout flow chart) · Fixed: 23 Dec 2026\n\nProblem. The search of 3 December 2026 looked for three named papers but left no record of the result: Brus et al. (2013), Dunn (1989) and Nelson (2000). Retchless (2012), which Kinkeldey et al. (2014, p. 10) list as a direct comparison of adjacent and coincident views, was also missing. The list of the layout review is rebuilt from notes, so these four were never counted.\nFix. All four screened from their abstracts and added to data/literature_layout_candidates.csv (you, 23 Dec 2026). Brus et al. 2013 and Dunn 1989 report no user study (C2). Nelson 2000 tested symbols in an abstract setting, without maps (C3). Retchless 2012 is a conference poster of the study published as Retchless & Brewer 2016 (C1). Figure S6 now reads 58 records and 5 excluded by abstract. The full texts sought and assessed, the 13 included publications, Figures S7 and S8 and Table S5 do not change.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -315,7 +326,7 @@
     "text": "V43. Figure S6: two uncited papers counted as “already cited”\n\nSeverity: Low · Figures: Supplement Figure S6 (layout flow chart) · Fixed: 23 Dec 2026\n\nProblem. The box “Already cited in the paper: 14” included Gleicher et al. (2011) and Kangas et al. (2023). Neither is cited in the paper or the supplement; both PDFs were only in our library. Both were excluded under C2.\nFix. Both removed from data/literature_layout_candidates.csv (you, 23 Dec 2026). Figure S6 now reads 54 records, 12 already cited, 53 full texts sought, 51 assessed, 38 excluded (C2 7 instead of 9). The 13 included publications, Figures S7 and S8 and Table S5 do not change.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -326,7 +337,7 @@
     "text": "V42. Figure S6: C3 reads “the same kind of data”\n\nSeverity: Low · Figures: Supplement Figure S6 (layout flow chart), Table S5 · Fixed: 21 Dec 2026\n\nProblem. Ristovski et al. (2019) showed each design with a different data set, to avoid a learning effect, so their two layouts never showed the same data, as C3 required.\nFix. C3 now reads “The same kind of data shown in juxtaposed maps and in a superimposed map” (you, 21 Dec 2026), with a footnote on Ristovski in Table S5; Section 4 says “on the same kind of data”. The exclusion boxes of Figure S6 use the new wording. No count changes: all 19 papers excluded under C3 lacked one of the two layouts.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -337,7 +348,7 @@
     "text": "V41. Figure S3 (2D review): Islam & Brooks accuracy dot wrongly filled\n\nSeverity: Low · Figures: Supplement Figure S3 (task performance by visualization) · Fixed: 21 Dec 2026\n\nProblem. The check of the six cited 2D-review papers against their new wiki records found that Islam & Brooks (2024) count as a significant win for chromatic aberration over VSUP. Their accuracy was higher (5.94 vs 5.42 of 8, t = 3.61), but their own left-tailed test (H0: chromatic aberration at least as accurate as VSUP) was not rejected, and they give no p-value. Our rule counts a dot as filled only when the authors’ own test shows the difference.\nFix. The dot is open; Chromatic aberration now has 0 of 1 winners. Data: data/literature_2d_outcomes.csv; evidence: llm-wiki/evidence/islam2024visualizing.md.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -348,7 +359,7 @@
     "text": "V40. Figure S3: two results missing, six dots wrongly filled\n\nSeverity: Moderate · Figures: Supplement Figure S3 (juxtaposed vs superimposed maps) · Fixed: 17 Dec 2026\n\nProblem. A second reading of all 40 results, without seeing the first coding, found:\n\nTwo results of MacEachren et al. (1998) were missing. Single regions looked less reliable when the uncertainty was in the same map; we count that as noticing it better. People saw fewer clusters on the whole map with mixed colors.\nSix dots of the same paper were filled, although one test covered three methods and no pair was tested.\nOne row of Table 5 in Wainer & Francolini (1980) is a misprint, and our test had used it.\n\nFix. Both results added and the six dots opened. The sums for “Uncertainty only” change from 5 : 1 to 5 : 3, and for “Value only” from 3 : 0 to 4 : 0. The misprinted row was recovered from their Tables 7 and 8: 40.3% errors without the legend instead of 38.9%. Its dot and p value stay.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -359,7 +370,7 @@
     "text": "V39. Figures S1–S3: no sums in S1, footnote marks inside the figures\n\nSeverity: Low · Figures: Supplement Figures S1, S2 and S3 · Fixed: 17 Dec 2026\n\nProblem. Figure S1 did not say how many studies used each task type. All three figures had small footnote numbers next to names and labels.\nFix. Figure S1 has a last row with the number of studies per task type and all participants. The footnote numbers stand only in the captions.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -370,7 +381,7 @@
     "text": "V38. Interview bar chart: category label cut off\n\nSeverity: Low · Figures: Interviews page, bar chart of the codes · Fixed: 16 Dec 2026\n\nProblem. The category “Uncertainty on other plots” has only one bar, so its three-line label was cut off at the top and bottom.\nFix. Labels may now extend beyond their row (strip.clip = \"off\"), as in the code matrix (V24).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -381,7 +392,7 @@
     "text": "V37. Small bivariate maps: colours did not match the legend\n\nSeverity: Low · Figures: Paper, small maps in Sections 4.3 and 4.4 · Fixed: 15 Dec 2026\n\nProblem. The small maps were drawn on 8 Dec, one day before the bivariate colours were corrected in Figure 1 (Bivariate colour range). They kept the old colours, shifted against the legend.\nFix. Redrawn with make_design_maps.jl (UnfoldMakie worktree), which uses the corrected colours.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -392,7 +403,7 @@
     "text": "V36. Figure 1f: HOP outcomes broke into patches\n\nSeverity: Low · Figures: Paper Figure 1, small HOP map (Section 4) · Fixed: 15 Dec 2026\n\nProblem. Each outcome added independent noise at every electrode, so the maps broke into small patches that real EEG does not show (see HOP outcomes).\nFix. The outcomes now come from resampled single trials of the same ERP, so neighbouring electrodes vary together. Their colour scale is ±8.8 µV instead of ±10.9 µV. The stimuli stay as they were; the paper says in Section 4 and in Limitations that Figure 1f is corrected. The caption no longer says that the panels show the designs as participants saw them. Script: make_figure1.jl in the UnfoldMakie worktree.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -403,7 +414,7 @@
     "text": "V35. Figure 8: strong colors from one or two comments\n\nSeverity: Low · Figures: Paper Figure 8, Open-ended feedback, Summary · Fixed: 15 Dec 2026\n\nProblem. 37 of 69 colored cells rested on one or two participants but looked as solid as cells with ten. The site’s table already treats such cells as too sparse to summarize.\nFix. Cells with one or two participants are grey and keep their dots. Learnability, which has only such cells, is left out; the feedback page says so, and its tab “Matrix (all themes and cells)” keeps the previous version (pages/feedback.qmd). The note under the matrix, cut off at the right on the site, now breaks into lines.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -414,7 +425,7 @@
     "text": "V34. Literature figure: Sterzik’s size encoding missing\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. Sterzik’s four rows had no dot under “Size, shape”, although their “sausages” encode uncertainty as tube radius (“The radius of the tube increases linearly with uncertainty”).\nFix. Size added to Sterzik S1–S4 (data/literature_studies.csv).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -425,7 +436,7 @@
     "text": "V33. Literature figure: error bars and interval plots in one column\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. One column, “Error bars, interval plots”, mixed two different families: error bars mark a range around a point, interval plots and CI bands draw the interval itself.\nFix. Two columns. Error bars: Sanyal; Correll & Gleicher S1–S3; Greis S1; Hullman; Gschwandtner; Kale S1. Interval plots, CI bands: Greis S1–S2 (line chart with CI), Gschwandtner (ambiguation), Fernandes (interval plot). Box plots count as distributions (data/literature_studies.csv, scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -436,7 +447,7 @@
     "text": "V32. Literature figure: column groups unnamed\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. The two matrices had no names; the reader had to infer that the left one lists technique families and the right one task types.\nFix. Bold headers “Technique family” and “Task type” above the slanted column names (scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -447,7 +458,7 @@
     "text": "V31. Literature figure: N axis title far above its axis\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. “N analyzed (log)” stood at the top of the figure, far above its tick labels, because patchwork aligned it with the tall slanted column headers of the other panels.\nFix. The N panel’s top axis is released from the alignment (patchwork::free()), so the title sits just above 10, 100, 1,000, centred over the axis (scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -458,7 +469,7 @@
     "text": "V30. Literature figure: our task types not marked\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. Only the technique families our designs use were grey. The task types our study used (perceptual tasks, ratings, open-ended feedback) were not marked.\nFix. Perceptual task, rating and qualitative feedback are grey and stand at the left of the task columns; the caption reads “grey columns are the families and task types our study used” (scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -469,7 +480,7 @@
     "text": "V29. Literature figure: CI map counted as an error bar\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. The column “Intervals, error bars” was grey, as if our CI map were an error bar. The CI map is three juxtaposed maps (lower bound, estimate, upper bound).\nFix. The CI map counts only under juxtaposed maps. The column, now “Error bars, interval plots”, is no longer grey and stands after the four grey columns (scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -480,7 +491,7 @@
     "text": "V28. Literature figure: our technique families scattered\n\nSeverity: Low · Figures: supplement Figure S1 · Fixed: 15 Dec 2026\n\nProblem. In the new literature figure, the five grey columns (the technique families our designs use) were spread among the other families.\nFix. The grey columns stand together at the left, in the order of Figure 1: juxtaposed maps, bivariate maps, size, intervals, HOPs (scripts/literature_studies_figure.R).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -491,7 +502,7 @@
     "text": "V27. Interview code matrix: interviewees called “participants”\n\nSeverity: Low · Figures: Interviews page, supplement Figure S2 · Fixed: 15 Dec 2026\n\nProblem. The bar column of the interview code matrix was headed “Participants”, the word the paper uses for the survey participants.\nFix. The header reads “Experts”, as the paper and the supplement now call the interviewees. Since 16 Dec 2026, the page text, the table and the axis of the bar chart say “experts” too.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -502,7 +513,7 @@
     "text": "V26. Figure 1a cut off the nose; grey background\n\nSeverity: Low · Figures: paper Figure 1 · Fixed: 3 Dec 2026\n\nProblem. In Figure 1a the voltage map was cropped, so the nose and the front electrodes were cut off, and the background was grey, unlike the stimuli.\nFix. The whole head shows, on white as in the stimuli (option adjacent_estimate_autolimitmargin; the stimuli are unchanged). Commits dcf1fa4, UnfoldMakie f185230.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -513,7 +524,7 @@
     "text": "V25. Figure 1: unequal map sizes; SE legends of (b) and (c) disagreed\n\nSeverity: Low · Figures: paper Figure 1 · Fixed: 1 Dec 2026\n\nProblem. The maps of (d) and (f) were smaller than those of (b) and (c). For the same data, the SE axis of (b) started at 2.0 and that of (c) at 2.1 (min–max vs quantile).\nFix. (d) and (f) match the map size of (b) and (c); both SE legends read 2.1 / 3.2 / 4.4. Commits ab78858, UnfoldMakie 8a8dab9, fb4bc2d.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -524,7 +535,7 @@
     "text": "V24. Interview code matrix: clipped strip labels\n\nSeverity: Low · Figures: Interviews page, supplement Figure S1 · Fixed: 1 Dec 2026\n\nProblem. The strip labels of the interview code matrix were cut off on the site.\nFix. The labels are complete, on the site and in the new supplement figure (7df3628).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -535,7 +546,7 @@
     "text": "V23. Paper and supplement figures were still site copies\n\nSeverity: Low · Figures: paper Figure 8, supplement figures · Fixed: 1 Dec 2026\n\nProblem. The feedback matrix (paper Figure 8) and several supplement figures were site PNGs or carried a site footer, against the rule that print figures are laid out for the page (as in V7).\nFix. Print PDFs at their final size (451328e, b06a227, 6f7f2a6, 14d2424; UnfoldMakie cc708ab).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -546,7 +557,7 @@
     "text": "V22. Centre-bias head map was clipped in the paper\n\nSeverity: Low · Figures: paper Figure 6 · Fixed: 1 Dec 2026\n\nProblem. The print PDF had no outer margin, so half of the head outline was cut off, and as a float Typst cropped it to fit the column.\nFix. 2 pt margins (also for the region-grid figure in the supplement), and the figure sits in the text flow (9eb8417).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -557,7 +568,7 @@
     "text": "V21. Print PDFs: text twice the intended size; 3 pt legend\n\nSeverity: Low · Figures: feedback matrix, centre-bias head map, hit-or-miss bands · Fixed: 26 Nov 2026\n\nProblem. In the print PDFs of large layouts, text came out at about twice the intended size, while the head-map legend was about 3 pt in the paper.\nFix. A helper print_like_png() keeps the print layout like the site PNG, and the head map is drawn at column width with 8/7 pt text (f5cf14d).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -568,7 +579,7 @@
     "text": "V20. Cut-off axes had no break marks\n\nSeverity: Low · Figures: Task 1 and Task 2 estimates, Task 2 PPC, Sample bars, hit/neighbour-hit bars · Fixed: 26 Nov 2026\n\nProblem. Percentage axes that did not start at zero looked like full axes.\nFix. Break marks on every truncated axis (ec8614d, e74a3a6, 5cc81d4; UnfoldMakie 9fb6bb6).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -579,7 +590,7 @@
     "text": "V19. Task 2 PPC table: differences in %, malformed minus signs\n\nSeverity: Low · Figures: Task 2 posterior predictive check table · Fixed: 25 Nov 2026\n\nProblem. The difference rows of the Task 2 PPC table were given in % instead of percentage points, and the minus signs were malformed. V10 had fixed the figure only.\nFix. Differences in pp with proper minus signs (33cadab).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -590,7 +601,7 @@
     "text": "V1. The seven visualizations appear in a different order in every figure\n\nSeverity: High (for the paper) · Fixed: 26 Nov 2026 · Figures: all pages and figures/ · Principle: ch. 21 “Use one visual language across compound panels”; ch. 29 “Keep semantics consistent”; ch. 6\n\nProblem.\n\nSorted by value: Task 1 accuracy, Task 2 score and the time estimates.\nFixed order with Basic first: the Likert estimate and contrast figures.\nAlphabetical with Basic last: the hit/miss bars, task2-peak-ppc-figure, task2-peak-contrast-figure and the time violins.\nRe-sorted inside every panel: the feedback figures.\n\nReaders have to find each condition again in every figure.\nFix. Choose one canonical order and use it everywhere: Basic first, then the six alternatives grouped by design family. Where sorting by value tells the story (ch. 6 allows “another story-relevant criterion”), keep Basic pinned and highlighted.\nResolution (26 Nov 2026). Every figure and table now uses one order: Basic topoplot, then the order of the paper’s Figure 1 (Adjacent plots, Bivariate corner, Bivariate range, Uncertainty markers, Confidence intervals, Animation).\n\nThe order is defined once, as vistype_order in scripts/analysis_setup.R; order_vistype() applies it, with Basic at the top in horizontal figures and first in tables and columns.\nIt covers the Task 1, Task 2, Time, Subjective, Feedback and Hit or miss pages and the publication figures in figures/. Basic keeps its blue accent (V6).\nFigures that were sorted by value now use the fixed order, including the Task 2 gradient plot (V9), the time violin (V16) and the Task 2 peak contrasts (V17d).\nThe hit/miss figures drawn with UnfoldMakie use the same order (T2_VISTYPES in plot_task2_hits_misses.jl, worktree commit de8f84c): columns run left to right and bar rows top to bottom.\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -601,7 +612,7 @@
     "text": "V3. Hit/miss “most correct / most missed” frames highlight noise and ties\n\nSeverity: High · Fixed: 25 Nov 2026 · Figures: figures/task2_hits_misses_stimulus_by_vistype.png, task2_hits_misses_pattern_by_vistype.png · Principle: ch. 16 (no differences without uncertainty); ch. 4 (keep the accent for real emphasis)\n\nProblem.\n\nRow P3_16 (checked): every panel has 0% hits, yet Confidence intervals is framed “Most correct in row” and Basic topoplot “Most missed in row”.\nRows MMN_1 and N170_12: one “most missed” panel is framed out of several tied at 0%.\nCell sizes: cells hold n = 7–26, so these winners are mostly noise.\nPattern grid: it singles out differences such as 16% vs 12%.\n\nFix.\n\nPreferred: remove the frames.\nOtherwise:\n\nname the metric (hit rate or mean score);\nskip rows where the extreme value is tied;\nprint n or an interval.\n\n\nThe plotting code is in the UnfoldMakie worktree (uncertainty_project/working/task2_results/plot_task2_hits_misses.jl).\nResolution (25 Nov 2026). The frames are removed (the preferred fix): no panel is marked as most correct or most missed, and the legend’s “Panels” block is gone. Each panel’s subtitle keeps its hit rate and n. In the plotting script the frames are behind one switch (T2_SHOW_MARKS = false), so they can be restored. The Hit or miss page text now says why no panel is singled out.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -612,7 +623,7 @@
     "text": "V17d. Task 2 peak contrasts: open circles, alphabetical order\n\nSeverity: Low · Figure: task2-peak-contrast-figure (Task 2) · Fixed: 25 Nov 2026\n\nProblem. Open circles and alphabetical order (ch. 25, V1). Part of the smaller issues (V17).\nFix. Same neutral encoding as V17c: a filled dark point and bar when the Dunnett-adjusted interval excludes zero, an open point with a grey bar when it includes zero; no red. Rows were first sorted like the Task 2 contrast figure on the same page; since 26 Nov 2026 all three panels use the canonical order (V1). In-figure caption: “Filled points: Dunnett-adjusted 95% confidence interval excludes zero; open grey points: interval includes zero.” The table above the figure still marks such intervals in dark red, like the other tables.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -623,7 +634,7 @@
     "text": "V17e. Task 2 score histogram looks like a comb\n\nSeverity: Low · Figure: task2-score-distribution (Task 2) · Fixed: 25 Nov 2026\n\nProblem. The 0.01-bin histogram looks like a comb (ch. 7–8). Part of the smaller issues (V17).\nFix. A cumulative distribution (ECDF) in a first tab, one step line per visualization, Basic topoplot in blue on top and the other six in greys, with a legend ordered like the lines near 100%; the histogram stays in a second tab. The six greys are hard to tell apart where the lines overlap; the figure mainly contrasts Basic with the rest.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter: cumulative distribution",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -634,7 +645,7 @@
     "text": "V17h. Sample charts: the same “1%” for different bars\n\nSeverity: Low · Figure: all-tools chart, full participant figure, continent chart (Sample) · Fixed: 25 Nov 2026\n\nProblem. Bars of different lengths carried the same “1%” label (for example 1.4% and 0.7%) (ch. 22). Part of the smaller issues (V17).\nFix. Values that round below 2% get one decimal (shared helper percent_label()): the all-tools chart now shows 1.3% and 0.7%, the full participant figure 1.4%, 1.3% and 0.7%, and the continent chart 1.4% for Oceania. The all-countries chart needed no change: it already merges the smallest countries into “1 respondent” and “2 respondents” rows.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -645,7 +656,7 @@
     "text": "V17i. Reduced figure: country labels larger than the rest\n\nSeverity: Low · Figure: reduced participant figure (Sample) · Fixed: 25 Nov 2026\n\nProblem. The country panel’s labels were larger than the other panels’ labels (ch. 21). Part of the smaller issues (V17).\nFix. The country panel’s axis labels now have the same size as the other panels (site version; the print version already used 8 pt throughout).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -656,7 +667,7 @@
     "text": "V14. Logo labels carry unequal visual weight\n\nSeverity: Moderate · Fixed: 25 Nov 2026 · Figures: participant-characteristics-icons-figure, -icons-compact, software-reduced-logos · Principle: ch. 29 “Add distinctiveness without sacrificing quick comprehension”; ch. 4, ch. 19\n\nProblem.\n\nThe logos differ in visual weight in ways unrelated to the data: multicolour MNE, the red BrainVision block, the dark Brainstorm block.\nSome logos are harder to read than plain names (“erplab”, the R logo with an asterisk).\n\nFix. Keep text labels for the journal, as in the reduced figure. The logo version can stay on the web as an extra.\nResolution (25 Nov 2026). The Sample page’s “Figure with icons” now opens with the compact layout (“(alternative)” dropped) and has a third tab with the same compact figure in plain text labels: country names, and “MATLAB (own code)” etc. for the “My own code in …” answers, so no asterisk is needed. The logo version stays on the web. Open: the exported print PDF (participant_characteristics_icons_compact.pdf) is still the logo version; switch it to text labels if this figure goes into the journal.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -667,7 +678,7 @@
     "text": "V17b. Rating contrast labels on the zero line\n\nSeverity: Low · Figure: rating contrast figure (Subjective, Figures page) · Fixed: 25 Nov 2026\n\nProblem. The value labels (“+0.1”, “0.0”, “+0.2”) were centred above each point and overlapped the dashed zero line (ch. 24). Part of the smaller issues (V17).\nFix. Each label sits beside its point on the side away from zero, as in the Task 1 and Task 2 contrast figures. PNG and print PDF re-exported. The after image also shows V17c.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -678,7 +689,7 @@
     "text": "V17c. Rating contrast figure: red for gains and losses alike\n\nSeverity: Low · Figure: rating contrast figure (Subjective, Figures page) · Fixed: 25 Nov 2026\n\nProblem. Red marked “interval excludes zero” for gains and losses alike. Red reads as “bad”, and colour was the only cue (ch. 20, ch. 4). Part of the smaller issues (V17).\nFix. Neutral encoding: a filled dark point, bar and label when the interval excludes zero; an open point with grey bar and label when it includes zero. No red; works in greyscale. Captions on the Subjective and Figures pages updated (“Filled points: interval excludes zero; open grey points: interval includes zero”).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -689,7 +700,7 @@
     "text": "V17f. Task 1 gradient plot: mean labels touch the band\n\nSeverity: Low · Figure: task1-descriptive-gradient-plot (Task 1) · Fixed: 25 Nov 2026\n\nProblem. The mean labels collided with the top of the band (ch. 24); the wrap of “Confidence intervals” was already fixed under V5. Part of the smaller issues (V17).\nFix. Each label’s baseline now sits clearly above its band and below the band of the row above it.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -700,7 +711,7 @@
     "text": "V17g. Sample experience chart: Beginner on top\n\nSeverity: Low · Figure: self-assessed level bar chart (Sample) · Fixed: 25 Nov 2026\n\nProblem. Beginner → Expert ran top to bottom, while the multipanel figures put Expert on top (ch. 21). Part of the smaller issues (V17).\nFix. Expert on top, as in the multipanel figures.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -711,7 +722,7 @@
     "text": "V11. Boxplots for 3–10 ordinal values\n\nSeverity: Moderate · Fixed: 25 Nov 2026 · Principle: ch. 9 “Show observations when smoothed group shapes may overstate evidence”\n\nProblem. The feedback figures draw boxplots for 3–10 values on a 5-point scale. A box suggests more distributional detail than the data hold.\nFix.\n\nShow the points with a median tick.\nAlternatively, use a theme × visualization matrix: diverging colour for the median intensity, with n printed in each cell (ch. 6, ch. 4).\nAlso:\n\nlighten the boxed strips (ch. 23);\nadd a reference line at 0 (ch. 23);\nenlarge the caption (ch. 24).\n\n\nResolution (25 Nov 2026). Both fixes were made, and the Feedback page shows them in tabs:\n\nTheme × visualization matrix (first tab). Colour: median of the participant-level medians, binned in half-point steps (9 colours, brown negative to green positive; blue stays the Basic accent). One dot per participant, growing as a square from the lower-right corner; “● 1 participant” in the legend; empty cells white. Other tabs keep variants for comparison: grey cut-off for 1–2 participants, all cells with n, dots centred under the value.\nPoints with a median tick instead of boxplots, a dashed reference line at 0, light grey strips and a larger caption. Cells with 1–2 participants keep faded points and get no tick, as they get no median in the table.\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter: points with median tick\n\n\n\n\n\n\n\n\nAfter: theme × visualization matrix",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -722,7 +733,7 @@
     "text": "V16. Time violin: alphabetical, rotated labels, no task in title\n\nSeverity: Moderate · Fixed: 25 Nov 2026 · Figure: task1-time-violin · Principle: ch. 6 “Turn bars horizontal when category labels are long”, “Order categories by a meaningful rule”; ch. 22\n\nProblem.\n\nThe violins are in alphabetical order.\nThe labels are rotated 35°.\nThe title does not name the task.\n\nFix.\n\nMake the violins horizontal, in the canonical order (V1).\nTitle the plot “Comparison task”.\n\nThe log scale is already right.\nResolution (25 Nov 2026). The violins are horizontal, so the labels read without rotation. Rows were first sorted by observed geometric mean (slowest at the top); since 26 Nov 2026 they use the canonical order (V1). The title is “Comparison task”, the geometric-mean line is now vertical (“Vertical line: observed geometric mean”), and the log scale is unchanged, now with a tick at 1 s (a log axis cannot show 0; the shortest trial is just under 1 s). Visualization names are larger than the tick numbers and the axis title (ch. 24).\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -733,7 +744,7 @@
     "text": "V15. Compact figure: nominal field on a sequential ramp\n\nSeverity: Moderate · Fixed: 25 Nov 2026 · Figure: participant-characteristics-icons-compact, panel A · Principle: ch. 4 “Use equal-prominence colors for unordered categories”\n\nProblem. Research field is a nominal variable, but it is coloured light to dark blue, which implies an order. Self-assessed level is ordered, so its ramp is fine.\nFix. Give field a qualitative palette, or a single colour with direct labels.\nResolution (25 Nov 2026). Research field is one flat mid-blue (#6BAED6, the bar colour of panels B and C), its segments separated by white gaps and named by their labels. Self-assessed level keeps its light-to-dark ramp, so only the ordered variable is shown as ordered. PNG and print PDF re-exported.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -744,7 +755,7 @@
     "text": "V8. No time contrast-vs-Basic figure\n\nSeverity: Moderate · Fixed: 25 Nov 2026 · Principle: ch. 16 “Plot uncertainty for the comparison you actually want to make”; ch. 3, ch. 17 (log axes start at 1)\n\nProblem. The time-estimate plots show intervals for levels and say they are “not for differences”. The Dunnett ratios exist only as tables.\nFix. Plot the ratios to Basic with Dunnett CIs on a log axis centred at 1.\nResolution (25 Nov 2026). Both tasks on the Time page now have a figure of the ratios to Basic topoplot with their Dunnett-adjusted 95% CIs, just above the ratio table. The axis is logarithmic (a ratio and its inverse lie equally far from 1) and covers only the intervals plus the reference line at 1, so it does not leave an empty half when all ratios lie above 1; dashed line at 1 in the Basic accent; rows in the order of the estimate figure above (slowest at the top); value labels on the side away from 1. Same style as the Task 1 contrast figure.\n\n\n\n\n\n\nComparison task\n\n\n\n\n\n\n\nDetection task",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -755,7 +766,7 @@
     "text": "V17a. Time-position checks: tiny ticks, no ribbon, linear axis\n\nSeverity: Low · Figures: time-position checks (Time page, both tasks) · Fixed: 24 Nov 2026\n\nProblem. The time-position checks had tiny tick labels, no 95% ribbon around the line, and a linear axis for geometric means (ch. 24, ch. 16, ch. 3). Part of the smaller issues (V17).\nFix. Larger ticks (V2), a 95% ribbon and a log time axis.\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -766,7 +777,7 @@
     "text": "V17j. Two typefaces across the figures\n\nSeverity: Low · Figures: all · Fixed: 24 Nov 2026\n\nProblem. The Makie figures used a Helvetica-like font and the R figures used Lato; each R chunk restated theme_classic() (ch. 21, ch. 28). Part of the smaller issues (V17).\nFix. plot_theme() sets Lato and replaces the 24 restated theme_classic() calls; the Makie figures use Lato (lato_fonts(), downloaded into a git-ignored cache). Figures are unchanged except the two Quality figures, now in Lato.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -777,7 +788,7 @@
     "text": "V10. One score, several names and units\n\nSeverity: Moderate · Principle: ch. 22 “Label quantitative axes … with variables and units”; ch. 21\n\nProblem. The same Task 2 score is described differently in different figures:\n\nThe gradient plot is titled “Detection task accuracy”, its axis says “score”, and its values are 0–1 decimals.\nThe model figures say “Detection task score” and use %.\ntask2-peak-ppc-figure labels a difference axis “%” where “pp” is meant.\n\nFix. Use one name and one unit for the score, and “pp” for differences. Define the fade beyond 95% in the gradient plots, e.g. “fades from 95% to 99.9% confidence” (ch. 16).\nResolution (24 Nov 2026). One name (“detection score”) and one unit (%) in every Task 2 figure, “pp” for differences.\n\nHistogram: axis “Detection score (0% = weakest region, 100% = strongest region)”; the in-figure title is removed (the caption is the title).\nGradient plot: axis “Detection score (mean of participant means)” in %.\nPPC figure: rebuilt as two panels; the share panel keeps %, the difference panel shows pp.\nFade defined: the gradient captions (Task 1 and Task 2) say the band is opaque inside the 95% interval and fades to transparent between 95% and 100% confidence.\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter\n\n\n\n\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -788,7 +799,7 @@
     "text": "V12. Hit/near-miss bars show no uncertainty\n\nSeverity: Moderate · Figure: figures/task2_hit_near_miss_by_vistype.png · Principle: ch. 16; ch. 19 (dot size)\n\nProblem.\n\nSome differences between bars are 2–5 pp, yet the bars carry no intervals.\nThe small orange and black dots on blue fills are hard to tell apart.\n\nFix.\n\nAdd Wilson 95% whiskers, or point the caption to the contrast models.\nSet a minimum dot size, or give the dots a white halo.\n\nResolution (24 Nov 2026).\n\nIntervals: every hit and near-hit bar has a Wilson 95% whisker (450 responses per bar for all patterns, 150 per pattern). The caption says they treat responses as independent, so they are somewhat too narrow; the models on the page account for participants and stimuli.\nDots: the hit/miss dots on the topoplots have a minimum size and a thicker white outline, so they stay visible on blue fills.\n\n\n\n\n\n\n\nBefore\n\n\n\n\n\n\n\nAfter",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -799,7 +810,7 @@
     "text": "V18. Orphaned figure files in pages/*_files\n\nSeverity: Low · Area: Project hygiene · Fixed: 24 Nov 2026\n\nProblem. Several tracked PNGs under pages/*_files/figure-html/ are referenced by no page and produced by no chunk:\n\nTask 1: unnamed-chunk-4/7/11/12;\nTask 2: task2-descriptive-plot-1, unnamed-chunk-9/10/11;\nSample: unnamed-chunk-6/8;\nSubjective: likert-basic-contrast-figure-1, unnamed-chunk-3-1.\n\nOne of them, Task 1 unnamed-chunk-4, is an old bar chart with ±1 SD error bars, a literal &lt;U+00B1&gt; in its caption, and bars cut off at 100%. It could be reused by mistake.\nFix. Check each file against the current chunks, then remove the stale ones with git rm. Not done: deleting files needs your go-ahead.\nResolution (24 Nov 2026). A check of every figure file found:\n\nPublished site (docs/pages/*_files/, tracked): no orphans; every PNG there is used by its page (Quarto cleans that folder on each render).\npages/*_files/: git-ignored render leftovers, not tracked (the “tracked” in the problem statement was wrong). 19 of them were used by no page, including the files listed above, two Quality figures left in sample_files/ and old time figures in task1_files/ and task2_files/. They were deleted; the 35 files that the current renders still use were kept.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -810,7 +821,7 @@
     "text": "V2. Text sizes are unbalanced at final size\n\nSeverity: High (for the journal) · Principle: ch. 24 “Judge text and mark balance at final reproduction size”\n\nProblem.\n\nLikert figures (figures/likert_estimate_figure.png, figures/likert_contrast_figure.png): panel titles are 50 pt and y labels 40 pt, but the 1–5 and ±2 tick numbers are tiny.\nTiny tick text elsewhere: the PPC and peak-contrast figures, the time-position plots, the feedback y axes and the feedback caption.\nSizes not as coded: exports use showtext at 96 dpi on 180-dpi devices, so the point sizes in the code are not the printed sizes.\n\nFix.\n\nExport at the journal column widths (about 3.5 in or 7 in).\nSet real point sizes: ticks 8–9 pt, labels 9–10 pt.\nDrop the dpi-ratio workaround for exports.\nAdd anchor labels to the rating axis (what 1 and 5 mean).\n\nResolution (24 Nov 2026).\n\nPrint sizes. The publication figures have print PDFs at the journal widths with real point sizes (8 pt text, 7 pt ticks), exported with cairo_pdf rather than the showtext dpi workaround (V7).\nWebsite figures rebalanced (sizes at the ~1100 px display width):\n\nTask 2 PPC figure: ticks about 9.5 → 13 px, panel titles, legend and caption larger.\nTask 2 peak-contrast figure: ticks about 8.7 → 13 px, panel titles and captions larger.\nTime-position checks: ticks and axis titles larger.\nFeedback figures: y ticks about 8.7 → 12 px; caption 14 → 22 (two lines); panel and axis titles 40 → 28.\nLikert figures: panel titles 50 → 36, tick numbers 20 → 28, labels 40 → 34.\n\nRating anchors. Every panel of the Likert estimate figure shows its 1–5 axis with the item’s anchors at the ends: very unhelpful / very helpful (comparison, detection), very unlikely / very likely (publication use), very unappealing / very appealing (aesthetics). Web and print (7 pt).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -821,7 +832,7 @@
     "text": "V7. Publication figures: 180-dpi PNG, in-figure titles and subtitles\n\nSeverity: Moderate (for the journal) · Figures: figures/comparison_accuracy*, detection_score*, likert_* · Principle: ch. 27 “Match vector or bitmap storage to figure complexity”, “Preserve a maximum-quality master”; ch. 22 “Give every figure one title in the location its medium expects”\n\nProblem.\n\nThe publication figures are 180-dpi PNGs.\nThey carry their own titles and subtitles. One subtitle, for example, defines the CI (“Dunnett-adjusted simultaneous 95% CIs”).\n\nFix.\n\nExport the ggplot figures as PDF or SVG (cairo_pdf, svglite).\nExport the Makie grids as PDF, or as PNG/TIFF at 300 dpi or more.\nAdd a title = FALSE switch for the exports and move the CI definition into the manuscript caption.\n\nThe Sample page already works this way.\nResolution (24 Nov 2026).\n\nPrint PDFs at the template’s widths. Every figure on the Figures page has a PDF in figures/ laid out at its print size (IEEE VGTC template: full width 504 pt = 7.0 in, one column 246 pt), with 8 pt text, 7 pt ticks and value labels, and Lato embedded: participant characteristics, both Likert figures (full width); comparison accuracy and its contrasts, detection score and its contrasts (one column). Helpers in scripts/analysis_setup.R: print_width, print_text, ggsave_print() (cairo_pdf); each figure is built by one function with a print switch, so the web PNG and the PDF come from the same code.\nNo in-figure titles. The titles and subtitles of the accuracy and detection figures are removed (web and print). Their definitions moved into figure captions, for example “Bars: Dunnett-adjusted simultaneous 95% confidence intervals for the six comparisons” (Task 2 contrast figure); the same text belongs in the manuscript captions.\nMakie grids. The four hit/miss figures also get print PDFs at 504 pt width (one narrower to stay under 9 in tall), with the smallest text at 7 pt and Lato.\nFigures page. Each figure shows its caption and a link to its print PDF.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -832,7 +843,7 @@
     "text": "V13. Country map is a choropleth of raw counts\n\nSeverity: Moderate · Figure: country-count-map · Principle: ch. 15 “Use choropleths primarily for densities, and check area bias”\n\nProblem. Russia, Canada, Australia, Brazil and China dominate the map visually with 1–6 participants each. Europe, at about two-thirds of the sample, is barely visible.\nFix. Use proportional symbols at the country centroids, or add a Europe inset, or drop the map in favour of the bar charts. The 6 bins and the equal-area projection are already good.\nResolution (24 Nov 2026). The Sample page’s map is now a tabset with two versions under “Map of participants by country”:\n\nShaded countries: the existing choropleth, unchanged.\nProportional symbols (country-count-symbol-map, also figures/country_work_participant_symbol_map.png): countries in grey, one blue circle per country of work whose area is proportional to the count. Each circle sits at the area-weighted centroid of the country’s mainland, computed in the equal-area projection, so Alaska or overseas territories do not pull it away.\nEurope inset: an enlarged Europe panel on the same circle scale, framed on the world map, with counts of 5 or more written in the circles (Germany 35, UK 13, Italy 9, …); the size legend sits under it.\nNo wasted space: the world map’s extent ignores specks near the antimeridian, and the column widths, row heights and figure height are computed from the maps’ aspect ratios (chunk country-symbol-map-geometry).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -843,7 +854,7 @@
     "text": "V5. Visualization names differ between figures\n\nSeverity: Moderate · Principle: ch. 21 (consistency); ch. 22 (unambiguous labels)\n\nProblem. The same visualizations appear under different names:\n\n“Bivariate corner” and “Bivariate corners”;\n“Confidence interval” and “Confidence intervals”;\n“Basic” and “Basic topoplot”;\n“Adjacent” and “Adjacent plots”.\n\nIn the Task 2 gradient plot, “Confidence intervals” also wraps onto two lines with a large gap.\nFix.\n\nUse one label vector (vistype_labels) for every R figure and the Makie exports.\nUse a short-name variant only where space requires it, and then use it everywhere.\n\nResolution (24 Nov 2026). Every R figure takes its names from the shared vistype_labels (Adjacent plots, Animation, Bivariate corner, Bivariate range, Confidence intervals, Uncertainty markers, Basic topoplot) through new helpers in scripts/analysis_setup.R: figure_vistype() gives the one-line name, or one word per line (stacked = TRUE) for narrow axes. Page-local label vectors with other spellings (for example “Bivariate corners” in the Task 1 contrast figure) are removed. Changed figures: Task 1 gradient, accuracy, contrast and hard-trials figures; Task 2 gradient, detection-score, contrast, PPC and peak-contrast figures; the time estimate and violin figures; the Likert labels; both feedback figures, whose codebook labels (Basic, Adjacent, Confidence interval, …) are mapped to the canonical names on the axis only (the coding data are unchanged). The Makie hit/miss figures already used the canonical names. Horizontal axes now use one-line names, which also removes the wrapped “Confidence intervals” gap in the Task 2 gradient plot.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -854,7 +865,7 @@
     "text": "V6. Basic topoplot is highlighted only in some figures\n\nSeverity: Moderate · Principle: ch. 4 “Make baseline colors recede behind highlights”; ch. 21\n\nProblem.\n\nThe blue Basic accent appears in the accuracy, score and Likert figures.\nIt is missing from the time estimates, the gradient plots, the PPC figure, the peak contrasts and the hit/miss bars.\n\nFix. Apply the same accent to Basic in every figure that shows all seven conditions.\nResolution (24 Nov 2026). Shared constants basic_accent (#377EB8) and basic_accent_fill (#B9D8F2) and helpers vistype_label_colours(), markdown_vistype() and basic_axis_caption() in scripts/analysis_setup.R.\n\nTime estimates (both tasks): blue axis label, point, interval and value, as in the accuracy figure.\nTime violin, both gradient plots, PPC figure: blue axis label; their marks keep their own colours (a blue line would not show on the blue gradient).\nPeak contrasts: caption “Difference (logit scale) from Basic topoplot” with Basic topoplot in blue, as in the main contrast figures.\nLikert figures: Basic and the zero lines now use the same blue (was #3B78B4).\nMakie hit/miss figures: Basic topoplot in blue in the bar chart’s labels and in the Basic column titles of the topoplot grids (re-run and copied to figures/).\n\nFigures without a Basic row (six-row contrast figures, Likert odds ratios) keep their blue zero line.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -865,7 +876,7 @@
     "text": "V4. Feedback panels re-sort the visualizations in each panel\n\nSeverity: High · Figures: a305-intensity-theme-figure, …-general-bivariates · Principle: ch. 21 “Order panels by a logical sequence”; ch. 6 (horizontal labels)\n\nProblem.\n\nEvery theme panel orders the visualizations differently, so Basic and the others move between panels.\nThe general-bivariates version also has rotated labels.\n\nFix.\n\nUse one fixed x order in all panels.\nKeep empty slots, so that columns line up vertically.\n\nResolution (24 Nov 2026). Both feedback figures now use one x axis for all panels (scales = \"fixed\", drop = FALSE), in the page’s visualization order (Basic first), with empty slots kept, so the columns line up. The axis labels are repeated in every panel and are horizontal in both versions; the eight-column general-bivariates version uses slightly smaller labels instead of rotated ones. Cause of the re-sorting: each panel took its x categories first from the boxplot layer, which skips sparse cells, and appended the rest. The boxplots for small cells remain (V11).",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
@@ -876,7 +887,7 @@
     "text": "V9. Task 2 gradient plot sorted by median, shows means\n\nSeverity: Moderate · Location: pages/task2.qmd:317–320 (task2_gradient_order uses arrange(median)) · Principle: ch. 6 “Order categories by a meaningful rule”\n\nProblem. The plot shows means but is ordered by medians. Bivariate corner (0.68) therefore sits above Basic (0.70).\nFix. Sort by mean_score.\nResolution (23 Nov 2026, F28). The rows are ordered by the mean of participant means, the value the figure shows, and the in-figure title is removed.",
     "crumbs": [
       "Visualization",
-      "Fixed figures (56)"
+      "Fixed figures (57)"
     ]
   },
   {
