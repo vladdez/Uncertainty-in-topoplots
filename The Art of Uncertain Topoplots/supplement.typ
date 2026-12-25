@@ -234,7 +234,7 @@
   #figure(
     kind: table,
     caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-      Of 74 publications read in full, 23 met all six criteria. @fig:lit-flow shows how the
+      Of 75 publications read in full, 23 met all six criteria. @fig:lit-flow shows how the
       publications were found and screened. @fig:lit-tasks summarizes
       tasks and sample sizes, @fig:lit-visualizations task performance, and
       @fig:lit-preferences subjective ratings.],
@@ -273,8 +273,8 @@
       caption: [Search and screening of studies of uncertainty visualization in 2D data,
         with the rules of @tab:lit-criteria. Publications came from the reference lists of
         four reviews @hullman2019pursuit @kinkeldey2014assess @kinkeldey2017evaluating
-        @tennant2025human, from papers citing Hullman et al. @hullman2019pursuit, and from
-        web searches.],
+        @tennant2025human, from papers citing Hullman et al. @hullman2019pursuit, from
+        web searches, and from those already cited in the paper.],
     ) <fig:lit-flow>],
     [#figure(
       image("figures/literature_tasks_figure.pdf", width: 246pt),
@@ -396,9 +396,9 @@
       [*Small multiples*], [Small-multiple distributions], [A small plot of the probability distribution replaces each voxel.], [@ristovski2019uncertainty],
       [], [Static ensemble], [Ten sampled maps shown at once, as a 2 × 5 grid.], [@zhao2026evaluating],
       table.hline(stroke: 0.3pt + luma(180)),
-      [*Intervals*], [Rings: mean ± SD], [Rings like a bullseye: the inner disc shows mean − SD, the ring the mean, and the corners mean + SD.], [@gebauer2019uni @ristovski2019uncertainty],
+      [*Intervals*], [Interval rings], [Rings like a bullseye: the inner disc shows mean − SD, the ring the mean, and the corners mean + SD.], [@gebauer2019uni @ristovski2019uncertainty],
       [], [Error bars], [Bars on a surface, longer for more uncertainty.], [@sanyal2009user],
-      [], [Lower and upper bounds], [Two maps of the lowest and highest likely values; their difference shows the uncertainty.], [@schneider2022effective],
+      [], [Interval heatmaps], [Two heatmaps, one of the lower and one of the upper bound (forecast ± 2 SD); their difference shows the uncertainty.], [@schneider2022effective],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Text*], [Text], [Words: a sentence in the legend, or a label such as "Confidence Low" at each area.], [@clive2023visual @edwards2001visualizing],
       table.hline(stroke: 0.3pt + luma(180)),

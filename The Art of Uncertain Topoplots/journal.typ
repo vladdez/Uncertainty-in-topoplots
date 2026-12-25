@@ -226,10 +226,10 @@ workstations @gillmann2021uncertainty.
 
 Previous studies have evaluated uncertainty visualizations using perceptual tasks,
 probability judgments, decision-making tasks, and subjective assessments. For 2D data, we
-collected 425 publications from the reference lists of four reviews @hullman2019pursuit
+collected 426 publications from the reference lists of four reviews @hullman2019pursuit
 @kinkeldey2014assess @kinkeldey2017evaluating @tennant2025human, from papers citing Hullman
-et al. @hullman2019pursuit, and from web searches (#sref("fig:lit-flow")). After screening
-titles and abstracts, we read 74 in full and applied the criteria in
+et al. @hullman2019pursuit, from web searches, and from those already cited in this paper
+(#sref("fig:lit-flow")). After screening titles and abstracts, we read 75 in full and applied the criteria in
 #sref("tab:lit-criteria").
 #sref("fig:lit-tasks") summarizes the 25 studies from the 23 eligible publications. Following
 Kinkeldey et al. @kinkeldey2014assess, we counted each participant group as one study.
@@ -549,16 +549,27 @@ voltage pattern and its uncertainty.
 == Confidence interval map (CI map)
 
 #design-map(image("figures/design_map_ci.pdf"))[
-A confidence interval map shows the estimate and the lower and upper bounds of an interval
-around it. Each is a separate map. The interval can have any width. For a 95% confidence
-interval, the bounds lie about 1.96 SE below and above the estimate. Viewers compare the
-maps. Large differences mean high SE. Small differences mean a precise estimate.
+A confidence interval (CI) map shows uncertainty as a range of plausible voltages, using three
+topoplots: the estimate and the lower and upper bounds of its confidence interval. The distance
+between the bounds depends on the SE and the chosen confidence level; for a 95% interval, they
+lie about 1.96 SE below and above the estimate. The SE itself is not drawn, so viewers must
+infer it from how much the color at a given location changes between the maps: the larger the
+change, the higher the uncertainty.
 
-This design has precedents in EEG and fMRI. For EEG, the R package `diegr` has a
-`plot_topo_mean()` function. It shows maps of the mean and of its lower and upper confidence
-bounds side by side @gerslova2026diegr. For fMRI, Engel and Burton proposed a similar
-display with three maps: the estimated activation and its lower and upper confidence bounds
-@engel2013confidence.
+Few studies of 2D data have tested interval displays, and none of these displays was
+consistently better than other uncertainty visualizations (#sref("fig:lit-visualizations")).
+Interval heatmaps, tested in one study about earthquake forecasts, show the lower and the upper
+bound as two separate maps. For reading the uncertainty, they were worse than adjacent maps
+@schneider2022effective. Interval rings, tested in two studies, show the lower bound, the
+estimate and the upper bound in one symbol. For reading the uncertainty, they were better than
+adjacent maps @ristovski2019uncertainty and worse than a map that shows uncertainty by lightness
+@gebauer2019uni.
+
+In neuroscience, CI maps are rare, and we found no study that tested them with users. For
+EEG, the R package `diegr` shows maps of the mean and of its lower and upper confidence bounds
+side by side @gerslova2026diegr. For fMRI, Engel and Burton proposed a similar display: a
+thresholded activation map with maps of the lower and upper confidence bounds
+@engel2013confidence. They tested two other designs with students, but left this one untested.
 
 In our study, the bounds were the mean minus one SE and the mean plus one SE. This is a 68%
 confidence interval. The three maps formed a triangle: the mean on top, the two bounds below
