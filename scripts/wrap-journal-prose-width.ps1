@@ -5,7 +5,7 @@ param(
 $ErrorActionPreference = "Stop"
 
 $projectRoot = Split-Path -Parent $PSScriptRoot
-$journalPath = Join-Path $projectRoot "The Art of Uncertain Topoplots\journal.typ"
+$journalPath = Join-Path $projectRoot "The Art of Uncertain Topoplots/journal.typ"
 
 if (-not (Test-Path -LiteralPath $journalPath -PathType Leaf)) {
   throw "journal.typ was not found at: $journalPath"

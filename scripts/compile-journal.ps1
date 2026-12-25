@@ -29,21 +29,26 @@ $supplementOutputPath = Join-Path $journalDirectory "supplement.pdf"
 # Standalone Typst, not the one bundled with Quarto: Typst 0.14 drops leading zeros from
 # article numbers in the bibliography ("e0142444" becomes "e142444").
 $minimumTypst = [version]"0.15.0"
-$typstCommand = Get-Command typst.exe -ErrorAction SilentlyContinue
+# Runs on Windows (Windows PowerShell or pwsh) and macOS (pwsh). $IsMacOS is unset, so false,
+# in Windows PowerShell.
+$installHint = if ($IsMacOS) { "brew install typst" } else { "winget install Typst.Typst" }
+$upgradeHint = if ($IsMacOS) { "brew upgrade typst" } else { "winget upgrade Typst.Typst" }
+$typstCommand = Get-Command typst -CommandType Application -ErrorAction SilentlyContinue |
+  Select-Object -First 1
 if ($null -eq $typstCommand) {
-  throw "Typst was not found on PATH. Install it with: winget install Typst.Typst"
+  throw "Typst was not found on PATH. Install it with: $installHint"
 }
 $typstPath = $typstCommand.Source
 $typstVersionText = (& $typstPath --version) -join " "
 if ($typstVersionText -notmatch "typst (\d+\.\d+\.\d+)" -or [version]$Matches[1] -lt $minimumTypst) {
-  throw "Typst $minimumTypst or newer is needed, found: $typstVersionText. Update it with: winget upgrade Typst.Typst"
+  throw "Typst $minimumTypst or newer is needed, found: $typstVersionText. Update it with: $upgradeHint"
 }
 
 # --- Figures: one source in Analysis/figures/print ------------------------------------------
 # Every image("figures/...") in journal.typ and supplement.typ is copied from figures/print
 # (made by the Quarto pages, the Julia scripts, or by hand) into the journal's figures
 # folder, only when it changed. Never edit the journal's copies.
-$printDirectory = Join-Path $projectRoot "figures\print"
+$printDirectory = Join-Path $projectRoot "figures/print"
 $journalFigures = Join-Path $journalDirectory "figures"
 New-Item -ItemType Directory -Force -Path $journalFigures | Out-Null
 $referenced = @(foreach ($document in @($journalPath, $supplementPath)) {

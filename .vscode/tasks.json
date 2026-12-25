@@ -13,6 +13,15 @@
         "-File",
         "${workspaceFolder}\\scripts\\compile-journal.ps1"
       ],
+      "osx": {
+        "command": "/opt/homebrew/bin/pwsh",
+        "args": [
+          "-NoProfile",
+          "-NonInteractive",
+          "-File",
+          "${workspaceFolder}/scripts/compile-journal.ps1"
+        ]
+      },
       "group": {
         "kind": "build",
         "isDefault": true
