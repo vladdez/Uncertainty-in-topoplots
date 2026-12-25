@@ -8,6 +8,7 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V53. Figures S3, S4, S7 and S8: names of the interval designs](#v53) | Supplement Figures S3, S4, S7 and S8, Table S3 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V52. Figures S7 and S8: names of the superimposed maps](#v52) | Supplement Figures S3, S4, S7 and S8, Table S3 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V51. Figures 4, 6, 7, S11 and S12: narrow word spaces, a cut-off letter](#v51) | Paper Figures 4, 6 and 7, supplement Figures S11 and S12 | 25 Dec 2026 |
 | [Moderate]{.badge .sev-moderate} | [V50. Figures S2–S4, S7 and S8: labels and captions could mislead](#v50) | Supplement Figures S2–S4, S7 and S8 | 25 Dec 2026 |
@@ -72,6 +73,32 @@ fixed. IDs keep their review numbers.
 
 : {.findings-table}
 
+## V53. Figures S3, S4, S7 and S8: names of the interval designs {#v53}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Supplement Figures S3, S4, S7 and S8, Table S3 · **Fixed:** 25 Dec 2026
+:::
+
+**Problem.** You found that "Lower and upper bounds" does not help to imagine the design, and that
+"Rings: mean ± SD" is hard to say.
+
+**Fix.** The two designs are now "Interval heatmaps" and "Interval rings", in the four figures, in Table S3
+and in Section 4.6 of the paper. Table S3 says which interval each one shows. "CI rings" would be wrong: the
+rings show the mean ± SD, and neither paper calls it a confidence interval. Our own design keeps the name "CI
+map", because it shows a 68% confidence interval. No dot changed.
+
+::: {layout-ncol=2}
+![Figure S3 before](img/figure-s3-intervals-before.png){fig-alt="Figure S3 before: rows Rings: mean ± SD and Lower and upper bounds"}
+
+![Figure S3 after](img/figure-s3-intervals-after.png){fig-alt="Figure S3 after: rows Interval rings and Interval heatmaps"}
+
+![Figure S7 before](img/figure-s7-intervals-before.png){fig-alt="Figure S7 before: Rings: mean ± SD and Lower and upper bounds"}
+
+![Figure S7 after](img/figure-s7-intervals-after.png){fig-alt="Figure S7 after: Interval rings and Interval heatmaps"}
+:::
+
+In Figures S4 and S8, only "Rings: mean ± SD" changed, to "Interval rings".
+
 ## V52. Figures S7 and S8: names of the superimposed maps {#v52}
 
 ::: {.finding-meta .sev-low .status-resolved}
@@ -86,7 +113,7 @@ thickness", and their captions point to Table S3, which explains them. Where a s
 with the same result, one row names them together. Long names in the column "Juxtaposed" of Figure S7 run
 over two rows. No dot changed.
 
-"Bullseye" is now "Rings: mean ± SD" in all four figures and in Table S3. Neither paper calls its design a
+"Bullseye" is now "Rings: mean ± SD" in all four figures and in Table S3 (later changed to "Interval rings", [V53](#v53)). Neither paper calls its design a
 bullseye, and in medical imaging a bull's-eye plot is a map of the heart.
 
 ::: {layout-ncol=2}

@@ -48,7 +48,7 @@ res$task_group[res$group == "precedent"] <- "value"
 # Studies by year, one row per task. kind = part of superimposed_type, checked below. value,
 # uncertainty, both = the L number of the result in that column. Empty "two" or "one" = same
 # as in the row above. "one" uses the row names of Figures S3 and S4, which Table S3 explains
-# (25 Dec 2026). Long names go on in the next row: "one smaller", "the legend", "bounds",
+# (25 Dec 2026). Long names go on in the next row: "one smaller", "the legend", "heatmaps",
 # "or of their outlines".
 rows <- read.csv(encoding = "UTF-8", na.strings = "", strip.white = TRUE, text = "
 group,kind,two,one,task,value,uncertainty,both
@@ -70,13 +70,13 @@ uncertainty,overlay,one smaller,\"Spots, marker size\",Rank seven regions,L52,L2
 uncertainty,color,,2 bivariate maps,Rank seven regions,L23,L25,
 uncertainty,color,,3 other bivariate maps,Rank seven regions,L51,L25,
 uncertainty,color,Two maps,\"Bivariate maps, VSUP\",Locate given data,,,L27
-uncertainty,symbol,Two maps,Rings: mean ± SD,Rank five points,L70,L71,
+uncertainty,symbol,Two maps,Interval rings,Rank five points,L70,L71,
 uncertainty,symbol,,,Report data for given point,L72,L73,
 uncertainty,color,Two maps,Transparency of areas,Report data for given point,L28,L29,
 uncertainty,color,,,Locate given data,,,L30
 uncertainty,color,,,Compare two points,,,L31
-uncertainty,color,Lower and upper,Transparency of areas,Report data for given point,L32,L33,
-uncertainty,color,bounds,,Locate given data,,,L34
+uncertainty,color,Interval,Transparency of areas,Report data for given point,L32,L33,
+uncertainty,color,heatmaps,,Locate given data,,,L34
 uncertainty,color,,,Compare two points,,,L35
 precedent,color,Two maps,Bivariate map (discrete),Report both variables at point,L38,,
 precedent,color,,,Report both without legend,L44,,

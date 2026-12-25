@@ -40,7 +40,7 @@ two <- c("map pair" = "Two maps, one smaller", "two maps" = "Two maps", "two one
 one <- c("texture overlay" = "Hatching", "color merger" = "Bivariate map (discrete)",
          "contour overlay" = "Contour thickness",
          "grey dots on the map" = "Lightness of markers",
-         "ring glyphs" = "Rings: mean ± SD",
+         "ring glyphs" = "Interval rings",
          "bivariate color, no note" = "Bivariate map (discrete)",
          "bivariate color, 3×3" = "Bivariate map (discrete)")
 stopifnot(setequal(res$rating, names(ratings)), res$juxtaposed %in% names(two),

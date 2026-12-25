@@ -224,8 +224,8 @@ Samples,dot_map,Dot map
 Small multiples,ensemble,Static ensemble
 Small multiples,dist_plot,Small-multiple distributions
 Intervals,error_bars,Error bars
-Intervals,bound_maps,Lower and upper bounds
-Intervals,glyph,Rings: mean ± SD
+Intervals,bound_maps,Interval heatmaps
+Intervals,glyph,Interval rings
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
