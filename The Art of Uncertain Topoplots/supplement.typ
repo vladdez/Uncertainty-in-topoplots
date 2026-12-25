@@ -1070,7 +1070,8 @@ proportional odds, reached the same conclusion (interval excluding zero or not) 
 #figure(
   image("figures/likert_estimate_figure.pdf", width: 100%),
   caption: [Expected rating of a typical participant for each item, with pointwise 95%
-    confidence intervals.],
+    confidence intervals. For differences from the basic topoplot, see #jref("fig:ratings")
+    of the main text.],
   // The print PDF is made for the full page width (pages/subjective.qmd); in one column
   // its text would shrink to half size.
   placement: top,

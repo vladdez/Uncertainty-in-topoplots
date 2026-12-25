@@ -1614,7 +1614,7 @@ make_detection_score_contrast_figure <- function(print = FALSE) {
       aes(hjust = side_away_from_zero(difference), label = ifelse(
         abs(difference) < 0.005,
         "0 pp",
-        sprintf("%+.0f pp", 100 * difference)
+        paste(signed_text(100 * difference, 0), "pp")
       )),
       nudge_y = 0.32,
       vjust = 0.5,
@@ -1630,7 +1630,7 @@ make_detection_score_contrast_figure <- function(print = FALSE) {
       labels = function(x) ifelse(
         abs(x) < 0.005,
         "0 pp",
-        sprintf("%+.0f pp", 100 * x)
+        paste(signed_text(100 * x, 0), "pp")
       ),
       breaks = scales::breaks_pretty(n = 5),
       expand = expansion(mult = 0.04)
@@ -1907,7 +1907,7 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
   difference_panel <- task2_peak_ppc_panel(
     "share_one_vs_basic",
     "Difference from Basic topoplot",
-    function(x) ifelse(abs(x) < 0.0005, "0 pp", sprintf("%+.0f pp", 100 * x)),
+    function(x) ifelse(abs(x) < 0.0005, "0 pp", paste(signed_text(100 * x, 0), "pp")),
     print = print
   ) +
     theme(axis.text.y = element_blank(), axis.line.y = element_blank())
@@ -1933,6 +1933,9 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
       legend.margin = margin(0, 0, 0, 0),
       plot.margin = margin(2, 4, 0, 2)
     )
+    # `&` also overwrites the gap set on the share panel above, so set it again:
+    # without it the two x axes nearly touch (you, 25 Dec 2026).
+    figure[[1]] <- figure[[1]] + theme(plot.margin = margin(2, 26, 0, 2))
   }
   figure
 }

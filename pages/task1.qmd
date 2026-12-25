@@ -1035,7 +1035,7 @@ make_comparison_accuracy_contrast_figure <- function(print = FALSE) {
       aes(hjust = side_away_from_zero(difference), label = ifelse(
         abs(difference) < 0.005,
         "0 pp",
-        sprintf("%+.0f pp", 100 * difference)
+        paste(signed_text(100 * difference, 0), "pp")
       )),
       nudge_y = 0.32,
       vjust = 0.5,
@@ -1051,7 +1051,7 @@ make_comparison_accuracy_contrast_figure <- function(print = FALSE) {
       labels = function(x) ifelse(
         abs(x) < 0.005,
         "0 pp",
-        sprintf("%+.0f pp", 100 * x)
+        paste(signed_text(100 * x, 0), "pp")
       ),
       breaks = scales::breaks_width(0.05),
       expand = expansion(mult = 0)

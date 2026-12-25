@@ -992,7 +992,7 @@ material gives the rates per visualization.
   caption: [Difference from the basic topoplot in accuracy (a, Task~1) and in expected
     detection score (b, Task~2), in percentage points, averaged over participants and
     stimuli. Bars: Dunnett-adjusted 95% confidence intervals for the six comparisons.
-    Dashed line: no difference.],
+    Dashed line: no difference. Intervals that cross it are not significant.],
   placement: top,
   scope: "parent",
 ) <fig:performance>
@@ -1043,7 +1043,7 @@ hits were rare.
   ),
   caption: [Ratio of each visualization's geometric mean completion time to the basic
     topoplot in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
-    intervals. Dashed line: no difference.],
+    intervals. Dashed line: no difference. Intervals that cross it are not significant.],
   placement: top,
   scope: "parent",
 ) <fig:time>
@@ -1065,21 +1065,10 @@ Adjacent plots (#rating("A304", "Adjacent plots")) and HOP
 #rating("A304", "Bivariate corners"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates") of the supplementary material.
 
 #figure(
-  grid(
-    columns: (1fr, 1fr),
-    column-gutter: 10pt,
-    row-gutter: 8pt,
-    [(a) Helpful for Task~1
-      #image("figures/likert_contrast_A301_figure.pdf", width: 100%)],
-    [(b) Helpful for Task~2
-      #image("figures/likert_contrast_A302_figure.pdf", width: 100%)],
-    [(c) Would use in publication or talk
-      #image("figures/likert_contrast_A303_figure.pdf", width: 100%)],
-    [(d) Aesthetically appealing
-      #image("figures/likert_contrast_A304_figure.pdf", width: 100%)],
-  ),
+  image("figures/likert_contrast_figure.pdf", width: 100%),
   caption: [Difference in expected rating from the basic topoplot for each item.
-    Dunnett-adjusted 95% confidence intervals; filled points: the interval excludes zero.],
+    Dunnett-adjusted 95% confidence intervals; filled points: the interval excludes zero.
+    Dashed line: no difference. Intervals that cross it are not significant.],
   placement: top,
   scope: "parent",
 ) <fig:ratings>
