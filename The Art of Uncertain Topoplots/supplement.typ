@@ -280,47 +280,54 @@
       image("figures/literature_tasks_figure.pdf", width: 246pt),
       caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
         data selected according to @tab:lit-criteria. Dots indicate task types. Gray
-        columns highlight those used in our study. Bars show sample sizes on a
-        logarithmic scale.],
+        columns highlight those used in our study. Two interview studies from the same
+        publications (Ristovski S3, Schneider S2) are listed in addition to the 25: the sums
+        count their dots but not their participants. Gray dots and numbers
+        show sample sizes (N) on a logarithmic scale.],
     ) <fig:lit-tasks>],
   )
 ])
 
 #figure(
   image("figures/literature_visualizations_figure.pdf", width: 100%),
-  caption: [Comparison of the 19 studies that measured task performance#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
-    margin-of-error map. Both are adjacent maps, so neither of their two studies
-    compares two visualizations here.], out of the 25
+  caption: [Comparison of visualizations in 19 of the 21 studies that measured task performance#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
+    margin-of-error map. Both are adjacent maps, so their two studies compare no two
+    visualizations here and are left out.], out of the 25
     selected according to @tab:lit-criteria. "Best" means the highest performance on at least
     one task (accuracy, score, or lowest error).#footnote[In Leitner and Buttenfield's study, lighter areas showed more certain
-    data. With
-    the reverse direction, darker for more certain, the same study found the fewest correct
-    choices of all its maps (71% vs 97%).] A filled red dot (#red-dot) means that the difference
+    data. In the easier of the two tasks, choosing a place for a park, the reverse direction,
+    darker for more certain, had the fewest correct choices of the six maps with uncertainty
+    (71% vs 97%). In the harder task, choosing a place for an airport, it had more correct
+    choices than lighter for more certain (50% vs 38%).] A filled red dot (#red-dot) means that the difference
     from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among the studies that
     compared each visualization; only significant ones (#red-dot) are
     counted. Several visualizations can be best in
-    one study. @tab:lit-glossary explains each visualization. A column without a red dot had no clear leader.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
-    although the term was introduced later @hullman2015hypothetical.]],
+    one study. Within each group, rows are ordered by the number of significant wins, then by the
+    number of studies. @tab:lit-glossary explains each visualization.#footnote[Blenkinsop et al. used a "random animation of possible outcomes." We count it as a HOP,
+    although the term was introduced later @hullman2015hypothetical.] A column without a red
+    dot had no clear leader.],
   placement: top,
   scope: "parent",
 ) <fig:lit-visualizations>
 
 #figure(
   image("figures/literature_preferences_figure.pdf", width: 100%),
-  caption: [Comparison of the 11 studies that collected subjective ratings#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
-    margin-of-error map. Both are adjacent maps, so neither of their two studies
-    compares two visualizations here.] of the
-    visualizations, out
+  caption: [Comparison of visualizations in 11 of the 13 studies that collected subjective ratings#footnote[Nadav-Greenberg et al. showed the median map next to an upper-bound map or a
+    margin-of-error map. Both are adjacent maps, so their two studies compare no two
+    visualizations here and are left out.], out
     of the 25 selected according to @tab:lit-criteria. Each column represents one
     rating question or scale.#footnote[For Islam and Brooks, "Usable" is the overall score on the
     ten-item System Usability Scale (SUS), "Workload" the six subscales of the NASA Task Load
-    Index (NASA-TLX).] "Top
+    Index (NASA-TLX). For Courteille et al., "Preferred" means better for a planning
+    decision.] "Top
     rated" means the highest rating or the most frequent choice. A filled red dot (#red-dot) means that
     the difference from at least one other visualization was significant; an open red dot (#red-ring)
     means that it was not significant or not tested. The last column counts winners among
     the questions that compared each visualization; only significant ones (#red-dot) are
     counted. One study can count several times. Several visualizations can be top rated for one question.
+    Within each group, rows are ordered by the number of significant wins, then by the number
+    of questions.
     @tab:lit-glossary explains each visualization. A
     column without a red dot had no clear leader.],
   placement: top,
@@ -389,7 +396,7 @@
       [*Small multiples*], [Small-multiple distributions], [A small plot of the probability distribution replaces each voxel.], [@ristovski2019uncertainty],
       [], [Static ensemble], [Ten sampled maps shown at once, as a 2 × 5 grid.], [@zhao2026evaluating],
       table.hline(stroke: 0.3pt + luma(180)),
-      [*Intervals*], [Bullseye], [Each cell shows mean − SD in the inner disc, the mean in the ring and mean + SD in the corners.], [@gebauer2019uni @ristovski2019uncertainty],
+      [*Intervals*], [Rings: mean ± SD], [Rings like a bullseye: the inner disc shows mean − SD, the ring the mean, and the corners mean + SD.], [@gebauer2019uni @ristovski2019uncertainty],
       [], [Error bars], [Bars on a surface, longer for more uncertainty.], [@sanyal2009user],
       [], [Lower and upper bounds], [Two maps of the lowest and highest likely values; their difference shows the uncertainty.], [@schneider2022effective],
       table.hline(stroke: 0.3pt + luma(180)),
@@ -463,7 +470,8 @@
   image("figures/literature_layout_figure.pdf", width: 100%),
   caption: [Comparison of task performance with juxtaposed maps (two maps side by side) and
     superimposed maps (both variables in one map) in 12 of the 13 publications selected
-    according to @tab:layout-criteria. Each row is one task; the position of the dot shows
+    according to @tab:layout-criteria. Superimposed maps are named as in @fig:lit-visualizations and
+    @fig:lit-preferences; @tab:lit-glossary explains them. Each row is one task; the position of the dot shows
     which layout was better. A filled dot (#grey-dot) means that the difference between the two layouts
     was tested; an open dot (#grey-ring) means that it was not tested directly. The sums count wins of each
     layout; only significant ones (#grey-dot) are counted. One study can count several
@@ -491,11 +499,16 @@
   image("figures/literature_ratings_figure.pdf", width: 100%),
   caption: [Comparison of subjective ratings of juxtaposed maps (two maps side by side)
     and superimposed maps (both variables in one map) in the six publications with such
-    ratings among the 13 selected according to @tab:layout-criteria. Each row is one subjective rating; the position of
+    ratings among the 13 selected according to @tab:layout-criteria. Superimposed maps are named as in @fig:lit-visualizations and
+    @fig:lit-preferences; @tab:lit-glossary explains them. Each row is one subjective rating; the position of
     the dot shows which layout was rated higher. A filled dot (#grey-dot) means that the difference between the two
     layouts was tested; an open dot (#grey-ring) means that it was not tested. The sums count how often
     each layout was rated higher; only significant differences (#grey-dot) are counted. One
-    study can count several times.],
+    study can count several times.#footnote[Olson reported medians without a test. We count a
+    difference of at least 2 points on the scale from 0 to 10. Of the 21 ratings, we show the five that
+    Leonowicz also asked. Olson also tested the superimposed map with an explanatory note,
+    which is not shown because the juxtaposed maps had none; with it, "Interesting method" and
+    "Unusual method" were rated higher for the superimposed map.]],
   placement: top,
   scope: "parent",
 ) <fig:lit-ratings>

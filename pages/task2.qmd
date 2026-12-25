@@ -1704,13 +1704,14 @@ detection_score_contrast_panel[[1]] <- suppressMessages(
       plot.title = element_text(
         face = "plain", size = print_text$text, hjust = 0.5, margin = margin(b = 5)
       ),
-      plot.margin = margin(2, 4, 2, 4)
+      # The axis caption is wider than the data area: the left margin keeps it whole.
+      plot.margin = margin(2, 4, 2, 16)
     )
 )
 ggsave_print(
   project_path("figures", "print", "detection_score_contrast_panel.pdf"),
   detection_score_contrast_panel + plot_layout(widths = grid::unit(188, "pt"), heights = c(1, 0.10)),
-  width = 201 / 72,
+  width = 213 / 72,
   height = 2.4
 )
 ```

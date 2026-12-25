@@ -36,12 +36,13 @@ ratings <- c("easy to read" = "Easy to read",
              "preferred" = "Preferred (ranking of designs)")
 two <- c("map pair" = "Two maps, one smaller", "two maps" = "Two maps", "two one-variable maps" = "Two maps",
          "separate map" = "Two maps")
-one <- c("texture overlay" = "Texture", "color merger" = "Mixed color",
-         "contour overlay" = "Contours",
-         "grey dots on the map" = "Gray dots",
-         "ring glyphs" = "Ring glyphs",
-         "bivariate color, no note" = "Bivariate color",
-         "bivariate color, 3×3" = "Bivariate color")
+# The row names of Figures S3 and S4; Table S3 explains them (25 Dec 2026).
+one <- c("texture overlay" = "Hatching", "color merger" = "Bivariate map (discrete)",
+         "contour overlay" = "Contour thickness",
+         "grey dots on the map" = "Lightness of markers",
+         "ring glyphs" = "Rings: mean ± SD",
+         "bivariate color, no note" = "Bivariate map (discrete)",
+         "bivariate color, 3×3" = "Bivariate map (discrete)")
 stopifnot(setequal(res$rating, names(ratings)), res$juxtaposed %in% names(two),
           res$superimposed %in% names(one), !duplicated(res$id),
           res$evidence %in% c("test", "indirect", "descriptive"))

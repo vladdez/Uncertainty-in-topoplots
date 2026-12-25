@@ -440,8 +440,9 @@ color for voltage and marker size for SE.
 Earlier studies that compared the two layouts on the same kind of data found no general
 winner
 (#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
-better for reading the value or the uncertainty alone, superimposed maps when a task needed
-both. In the uncertainty studies, all significant rating differences favored juxtaposed maps
+significantly better for reading the value or the uncertainty alone. For tasks that needed
+both, only three uncertainty studies found a significant difference, two of them in favor of
+superimposed maps. In the uncertainty studies, all significant rating differences favored juxtaposed maps
 (#sref("fig:lit-ratings")).
 
 The sixth design, a hypothetical outcome plot (HOP), animates a sequence of possible voltage
@@ -984,8 +985,8 @@ material gives the rates per visualization.
   // Two PDFs at their own widths (504 pt with the gap): (a) also holds the visualization
   // names of both panels, so the data areas and x axes have the same scale.
   grid(
-    columns: (279fr, 201fr),
-    column-gutter: 24pt,
+    columns: (279fr, 213fr),
+    column-gutter: 12pt,
     image("figures/comparison_accuracy_contrast_panel.pdf", width: 100%),
     image("figures/detection_score_contrast_panel.pdf", width: 100%),
   ),
@@ -1122,8 +1123,8 @@ Ratings and comments differed much more than performance. Designs that keep the 
 voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
 colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
 comparison and less appealing. The preferred designs are juxtaposed and the less liked ones
-superimposed; earlier uncertainty studies that compared the two layouts also found higher
-ratings for juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people
+superimposed; in earlier uncertainty studies, all significant rating differences also favored
+juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people
 do not always prefer what works best. Gradient plots were best for judging probabilities but
 liked least @gschwandtner2016visual. The forecast display rated highest in a survey
 performed worst in a farming game @greis2015investigating. Since accuracy hardly differed in

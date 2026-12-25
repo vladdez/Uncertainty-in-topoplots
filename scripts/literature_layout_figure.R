@@ -36,8 +36,8 @@ res <- res[res$measure != "time", ]
 performance <- c("accuracy", "agreement", "answers", "blank responses", "errors", "mismatch",
                  "proportion wrong", "rank error")
 stopifnot(setequal(res$measure, performance))
-# Precedents have no uncertainty, so all their results stand under "Value only" (16 Dec). In
-# the data, "both" means both variables for them.
+# Precedents have no uncertainty, so all their results stand in the first column (16 Dec),
+# under a title of their own, "All tasks" (25 Dec). In the data, "both" means both variables for them.
 res$task_group[res$group == "precedent"] <- "value"
 # No footnote marks in the figure: the notes stand in its caption, at the citations
 # (supplement.typ; 17 Dec).
@@ -47,39 +47,41 @@ res$task_group[res$group == "precedent"] <- "value"
 # with one value (also a small area with one color), region = an area with many values. "Data" = value or uncertainty, the column says which.
 # Studies by year, one row per task. kind = part of superimposed_type, checked below. value,
 # uncertainty, both = the L number of the result in that column. Empty "two" or "one" = same
-# as in the row above.
+# as in the row above. "one" uses the row names of Figures S3 and S4, which Table S3 explains
+# (25 Dec 2026). Long names go on in the next row: "one smaller", "the legend", "bounds",
+# "or of their outlines".
 rows <- read.csv(encoding = "UTF-8", na.strings = "", strip.white = TRUE, text = "
 group,kind,two,one,task,value,uncertainty,both
-uncertainty,overlay,\"Two maps, one smaller\",Texture,Report data for given point,L1,L4,
-uncertainty,overlay,,,Compare two regions,,L5,
+uncertainty,overlay,\"Two maps,\",Hatching,Report data for given point,L1,L4,
+uncertainty,overlay,one smaller,,Compare two regions,,L5,
 uncertainty,overlay,,,Locate extreme region,L46,L6,
-uncertainty,color,,Mixed color,Report data for given point,L1,L4,
+uncertainty,color,,Bivariate map (discrete),Report data for given point,L1,L4,
 uncertainty,color,,,Compare two regions,,L5,
 uncertainty,color,,,Locate extreme region,L46,L6,
-uncertainty,symbol,Small map in the legend,Circle fill or outline,Locate extremes from memory,L10,L11,
-uncertainty,symbol,,,Report data from memory,L12,L13,
-uncertainty,color,Two maps,Whitening,Locate given data,,,L20
-uncertainty,overlay,Two maps,Pattern,Locate maximum,L14,,
+uncertainty,symbol,Small map in,Lightness of markers,Locate extremes from memory,L10,L11,
+uncertainty,symbol,the legend,or of their outlines,Report data from memory,L12,L13,
+uncertainty,color,Two maps,Bivariate map (continuous),Locate given data,,,L20
+uncertainty,overlay,Two maps,Pattern fading,Locate maximum,L14,,
 uncertainty,overlay,,,Compare two points,,,L15
 uncertainty,overlay,,,Rank five points,,,L16
-uncertainty,overlay,Two maps,Contours,Make a decision,,,L21
-uncertainty,overlay,\"Two maps, one smaller\",Lines,Rank seven regions,L24,L26,
-uncertainty,overlay,,2 other patterns,Rank seven regions,L52,L26,
-uncertainty,color,,2 color styles,Rank seven regions,L23,L25,
-uncertainty,color,,3 other color styles,Rank seven regions,L51,L25,
-uncertainty,color,Two maps,Bivariate color,Locate given data,,,L27
-uncertainty,symbol,Two maps,Ring glyphs,Rank five points,L70,L71,
+uncertainty,overlay,Two maps,Contour thickness,Make a decision,,,L21
+uncertainty,overlay,\"Two maps,\",Pattern density,Rank seven regions,L24,L26,
+uncertainty,overlay,one smaller,\"Spots, marker size\",Rank seven regions,L52,L26,
+uncertainty,color,,2 bivariate maps,Rank seven regions,L23,L25,
+uncertainty,color,,3 other bivariate maps,Rank seven regions,L51,L25,
+uncertainty,color,Two maps,\"Bivariate maps, VSUP\",Locate given data,,,L27
+uncertainty,symbol,Two maps,Rings: mean ± SD,Rank five points,L70,L71,
 uncertainty,symbol,,,Report data for given point,L72,L73,
-uncertainty,color,Two maps,Transparency,Report data for given point,L28,L29,
+uncertainty,color,Two maps,Transparency of areas,Report data for given point,L28,L29,
 uncertainty,color,,,Locate given data,,,L30
 uncertainty,color,,,Compare two points,,,L31
-uncertainty,color,Lower + upper bounds,Transparency,Report data for given point,L32,L33,
-uncertainty,color,,,Locate given data,,,L34
+uncertainty,color,Lower and upper,Transparency of areas,Report data for given point,L32,L33,
+uncertainty,color,bounds,,Locate given data,,,L34
 uncertainty,color,,,Compare two points,,,L35
-precedent,color,Two maps,Bivariate color,Report data for given point,L38,,
-precedent,color,,,Report data without legend,L44,,
-precedent,color,Two maps,Bivariate color,Compare relationship strength,L40,,
-precedent,color,Two maps,Bivariate color,Report data for given point,L47,,
+precedent,color,Two maps,Bivariate map (discrete),Report both variables at point,L38,,
+precedent,color,,,Report both without legend,L44,,
+precedent,color,Two maps,Bivariate map (discrete),Compare relationship strength,L40,,
+precedent,color,Two maps,Bivariate map (discrete),Report data for given point,L47,,
 precedent,color,,,Report data for given region,L48,,
 precedent,color,,,Report data for whole map,L41,,
 precedent,color,,,Report relationship at point,L49,,
@@ -120,7 +122,7 @@ panel_gap <- 3.5
 panel_w <- 3 * slot_w
 x_left <- 5  # padding: text starts here, the lines run over the full width
 x_two <- 91.5
-x_one <- 168
+x_one <- 150
 x_task <- 237.5
 x_n <- full - 3 * panel_w - 2 * panel_gap - 3
 x_panel <- full - 3 * panel_w - 2 * panel_gap +
@@ -253,6 +255,9 @@ fig <- ggplot() +
   lab(mean(x_panel) + panel_w / 2, y_head - 21.5, "Which was better when the task needed \u2026",
       colour = "grey35") +
   lab(x_panel + panel_w / 2, y_head - 11, unname(tasks), colour = "grey15",
+      fontface = "bold") +
+  # Six of the nine precedent tasks need both variables, so "Value only" does not fit here.
+  lab(x_panel[["value"]] + panel_w / 2, heads$y[2], "All tasks", colour = "grey15",
       fontface = "bold") +
   lapply(x_panel + 0.5 * slot_w, two_maps, y = y_head) +
   lab(x_panel + 1.5 * slot_w, y_head, "n.d.", colour = "grey35") +

@@ -143,13 +143,14 @@ task_panel <- ggplot(task, aes(x, row)) +
   scale_x_continuous(limits = c(0.5, length(tasks) + 0.5), breaks = seq_along(tasks),
                      labels = tasks, position = "top", expand = c(0, 0)) +
   y_scale + base
+# Dots, not bars: a bar on a log axis has no true zero, so its length would mislead.
 n_panel <- ggplot(bind_rows(studies, ours_n), aes(y = row)) + rule + sum_line +
   annotate("text", x = 1, y = y_sum, label = total, hjust = 0, size = txt, family = "Lato",
            fontface = "bold") +
-  geom_segment(aes(x = 1, xend = n, yend = row), linewidth = 2.2, colour = "grey60") +
-  geom_text(aes(x = n * 1.2, label = n_label), hjust = 0, size = txt, family = "Lato",
+  geom_point(aes(x = n), size = 1.6, colour = "grey50") +
+  geom_text(aes(x = n * 1.8, label = n_label), hjust = 0, size = txt, family = "Lato",
             colour = "grey20") +
-  scale_x_log10(limits = c(1, 12000), breaks = c(10, 1000),
+  scale_x_log10(limits = c(1, 20000), breaks = c(10, 1000),
                 labels = c("10", "1,000"), position = "top", expand = c(0, 0)) +
   y_scale + base + labs(x = "N (log)") +
   theme(axis.title.x.top = element_text(size = print_text$small, hjust = 0.5),
@@ -224,7 +225,7 @@ Small multiples,ensemble,Static ensemble
 Small multiples,dist_plot,Small-multiple distributions
 Intervals,error_bars,Error bars
 Intervals,bound_maps,Lower and upper bounds
-Intervals,glyph,Bullseye
+Intervals,glyph,Rings: mean ± SD
 Text,text_label,Text
 Baseline,none,No uncertainty shown")
 ours <- c("juxtaposed", "bound_maps", "bivariate", "symbol_size", "hops")
@@ -329,7 +330,7 @@ draw_outcome <- function(ratings, filename) {
              colour = c(red, "grey45")) +
     annotate("point", x = 5, y = legend_y[2], size = 1.9, shape = 21, stroke = 0.8,
              colour = red, fill = "white") +
-    annotate("rect", xmin = 1.5, xmax = 8.5, ymin = -2.55, ymax = -1.85, fill = "grey85") +
+    annotate("rect", xmin = 1.5, xmax = 8.5, ymin = -2.55, ymax = -1.85, fill = shade) +
     annotate("text", x = 15, y = legend_y, hjust = 0, size = txt,
              family = "Lato", label = legend) +
     scale_x_continuous(limits = c(0, 504), expand = c(0, 0)) +
