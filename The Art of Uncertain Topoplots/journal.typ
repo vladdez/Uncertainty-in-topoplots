@@ -139,7 +139,7 @@ only to conventional ERP waveform plots (88%, 187) @mikheev2024art.
 
 Conventional topoplots generally show the estimated voltage without an accompanying measure
 of its precision. There is no established visual convention for integrating uncertainty into
-these maps. Although there are some software solutions for representation of uncertaint in
+these maps. Although there are some software solutions for representation of uncertainty in
 EEG visualization @gerslova2026diegr.
 
 Showing uncertainty could help researchers distinguish regions with relatively stable
@@ -195,8 +195,8 @@ uncertainty in visualization research and its limited adoption in practice
 although authors generally acknowledged the value of communicating uncertainty, direct
 uncertainty depiction was routinely omitted @hullman2020why.
 #sref("tab:uncertainty-reporting") of the supplementary material summarizes this observation
-with evidence from neuroscience, ecosystem science, geospatial mapping, and visualization
-software.
+with evidence from neuroscience, ecosystem science, geospatial mapping, data journalism, and
+visualization software.
 
 Limited software support is one practical reason why uncertainty visualizations may remain
 uncommon. Although many uncertainty visualization techniques have been proposed, they are
@@ -442,7 +442,8 @@ winner
 (#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
 significantly better for reading the value or the uncertainty alone. For tasks that needed
 both, only three uncertainty studies found a significant difference, two of them in favor of
-superimposed maps. In the uncertainty studies, all significant rating differences favored juxtaposed maps
+superimposed maps. In the uncertainty studies, all significant rating differences favored
+juxtaposed maps
 (#sref("fig:lit-ratings")).
 
 The sixth design, a hypothetical outcome plot (HOP), animates a sequence of possible voltage
@@ -549,27 +550,28 @@ voltage pattern and its uncertainty.
 == Confidence interval map (CI map)
 
 #design-map(image("figures/design_map_ci.pdf"))[
-A confidence interval (CI) map shows uncertainty as a range of plausible voltages, using three
-topoplots: the estimate and the lower and upper bounds of its confidence interval. The distance
-between the bounds depends on the SE and the chosen confidence level; for a 95% interval, they
-lie about 1.96 SE below and above the estimate. The SE itself is not drawn, so viewers must
-infer it from how much the color at a given location changes between the maps: the larger the
-change, the higher the uncertainty.
+A confidence interval (CI) map shows uncertainty as a range of plausible voltages, using
+three topoplots: the estimate and the lower and upper bounds of its confidence interval. The
+distance between the bounds depends on the SE and the chosen confidence level; for a 95%
+interval, they lie about 1.96 SE below and above the estimate. The SE itself is not drawn,
+so viewers must infer it from how much the color at a given location changes between the
+maps: the larger the change, the higher the uncertainty.
 
 Few studies of 2D data have tested interval displays, and none of these displays was
 consistently better than other uncertainty visualizations (#sref("fig:lit-visualizations")).
-Interval heatmaps, tested in one study about earthquake forecasts, show the lower and the upper
-bound as two separate maps. For reading the uncertainty, they were worse than adjacent maps
-@schneider2022effective. Interval rings, tested in two studies, show the lower bound, the
-estimate and the upper bound in one symbol. For reading the uncertainty, they were better than
-adjacent maps @ristovski2019uncertainty and worse than a map that shows uncertainty by lightness
-@gebauer2019uni.
+Interval heatmaps, tested in one study about earthquake forecasts, show the lower and the
+upper bound as two separate maps. For reading the uncertainty, they were worse than adjacent
+maps @schneider2022effective. Interval rings, tested in two studies, show the lower bound,
+the estimate and the upper bound in one symbol. For reading the uncertainty, they were
+better than adjacent maps @ristovski2019uncertainty and worse than a map that shows
+uncertainty by lightness @gebauer2019uni.
 
 In neuroscience, CI maps are rare, and we found no study that tested them with users. For
-EEG, the R package `diegr` shows maps of the mean and of its lower and upper confidence bounds
-side by side @gerslova2026diegr. For fMRI, Engel and Burton proposed a similar display: a
-thresholded activation map with maps of the lower and upper confidence bounds
-@engel2013confidence. They tested two other designs with students, but left this one untested.
+EEG, the R package `diegr` shows maps of the mean and of its lower and upper confidence
+bounds side by side @gerslova2026diegr. For fMRI, Engel and Burton proposed a similar
+display: a thresholded activation map with maps of the lower and upper confidence bounds
+@engel2013confidence. They tested two other designs with students, but left this one
+untested.
 
 In our study, the bounds were the mean minus one SE and the mean plus one SE. This is a 68%
 confidence interval. The three maps formed a triangle: the mean on top, the two bounds below
@@ -582,19 +584,19 @@ confidence interval. The three maps formed a triangle: the mean on top, the two 
 A hypothetical outcome plot (HOP) shows uncertainty as an animated sequence of plausible
 outcomes, each drawn at random from the distribution given by the estimate and its SE
 @hullman2015hypothetical. In a topoplot, the animation can look like voltage changing over
-time, but the order of the outcomes carries no meaning. Viewers infer the uncertainty from how
-much the color at a given location varies across outcomes: stable regions have a low SE, and
-flickering regions a high SE.
+time, but the order of the outcomes carries no meaning. Viewers infer the uncertainty from
+how much the color at a given location varies across outcomes: stable regions have a low SE,
+and flickering regions a high SE.
 
-The benefit of HOPs depends on the task, and the evidence is stronger for one-dimensional data
-than for maps. With one-dimensional data, HOPs made it easier than error bars to judge the
-order of two or three uncertain quantities @hullman2015hypothetical and to tell trends apart
-@kale2019hypothetical, but harder to read the mean of a high-variance distribution
+The benefit of HOPs depends on the task, and the evidence is stronger for one-dimensional
+data than for maps. With one-dimensional data, HOPs made it easier than error bars to judge
+the order of two or three uncertain quantities @hullman2015hypothetical and to tell trends
+apart @kale2019hypothetical, but harder to read the mean of a high-variance distribution
 @hullman2015hypothetical. For maps, a systematic review found little evidence that animated
-displays work better than static ones @kinkeldey2014assess. In two later studies, HOPs were the
-best design for some tasks: locating a region whose values vary together @zhao2026evaluating
-and estimating the mean of a region @srabanti2022comparative. For reading probabilities, an
-interactive map was better @srabanti2022comparative.
+displays work better than static ones @kinkeldey2014assess. In two later studies, HOPs were
+the best design for some tasks: locating a region whose values vary together
+@zhao2026evaluating and estimating the mean of a region @srabanti2022comparative. For
+reading probabilities, an interactive map was better @srabanti2022comparative.
 
 In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
@@ -1133,9 +1135,9 @@ Ratings and comments differed much more than performance. Designs that keep the 
 voltage map intact, adjacent plots and the CI map, were preferred. Designs that change its
 colors or cover it, the bivariate maps and uncertainty markers, were rated less helpful for
 comparison and less appealing. The preferred designs are juxtaposed and the less liked ones
-superimposed; in earlier uncertainty studies, all significant rating differences also favored
-juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people
-do not always prefer what works best. Gradient plots were best for judging probabilities but
+superimposed; in earlier uncertainty studies, all significant rating differences also
+favored juxtaposed maps (#sref("fig:lit-ratings")). Other studies also found that people do
+not always prefer what works best. Gradient plots were best for judging probabilities but
 liked least @gschwandtner2016visual. The forecast display rated highest in a survey
 performed worst in a farming game @greis2015investigating. Since accuracy hardly differed in
 our study, these preferences likely reflect familiarity, reading effort and legend

@@ -18,6 +18,7 @@ Publication years are shown explicitly in the Study column and match the records
 | Yanai et al. (2021) | Supported | The 42% mean and 54% below-half result refer to the fraction of uncertainty sources judged applicable that papers quantified. |
 | Mikheev et al. (2024) | Supported | This is a self-reported practitioner-survey result rather than a direct publication audit, and error bars are only one uncertainty representation. |
 | Jain et al. (2026) | Supported | The two percentages describe different outcomes: visual integration in maps (3/66) and complete omission from the papers (26/66). |
+| Hullman (2020), added 26 Dec 2026 | Supported | 14 of the 449 visualizations intended for inference (3.1%), not of all 612. A one-month audit (February 2019) of publishers chosen by the author, reported in the introduction ([PDF p. 1](../raw/hullman2020why.md#page-001)). Not a scientific domain, so the caption now says "across domains". |
 | Petek et al. (2026) | Supported as a reproducible project calculation | The paper presents an 18-row tool-comparison table. The value 13/18 is obtained by counting rows marked `×` for all five tools; it is not stated as “72%” in the prose. |
 
 ## Cell-level evidence matrix

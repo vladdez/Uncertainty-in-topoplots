@@ -388,9 +388,7 @@
       [], [Alternating maps], [The value map and the uncertainty map take turns in the same place.], [@aerts2003testing @kardos2007assessing],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Samples*], [Hypothetical outcome plot (HOP)], [An animation of possible outcomes; the more the colors change, the more uncertain.], [@blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating],
-      [], [HOP + lightness], [A HOP linked to a gray-scale image of membership in one class.], [@blenkinsop200alternative],
-      [], [HOP + bar height], [A HOP linked to stacked bars of class memberships for a pixel and its neighbors.], [@blenkinsop200alternative],
-      [], [HOP + band width], [A HOP linked to a line chart of the spectral signature, whose bands show the spread of memberships.], [@blenkinsop200alternative],
+      [], [HOP + static visualization], [A HOP with a second, static visualization of the same data, shown separately: a gray-scale map of certainty, stacked bars, or a line chart with uncertainty bands.], [@blenkinsop200alternative],
       [], [Dot map], [Dots at random positions fill each region; each dot is one sample, colored by its value.], [@srabanti2022comparative],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Small multiples*], [Small-multiple distributions], [A small plot of the probability distribution replaces each voxel.], [@ristovski2019uncertainty],
@@ -549,11 +547,16 @@
     in the Asia-Pacific region],
     [Only 3 of 66 studies (4.5%) visually integrated uncertainty into their maps;
     26 studies (39%) did not report uncertainty at all.],
+    [Data journalism and public statistics],
+    [Hullman (2020) @hullman2020why],
+    [Publication audit: 121 online articles; 612 visualizations],
+    [Of the 449 visualizations presenting data intended for inference, only 14 (3%) showed
+    uncertainty.],
     [Visualization software],
     [Petek et al. (2026) @petek2026general],
     [Software comparison: 5 visualization tools: Matplotlib, ggplot2, ggdist, Seaborn,
     and ggdibbler;
-    18 example uncertainty visualization ],
+    18 example uncertainty visualizations],
     [Only 3 of the 18 visualizations had a tool that both quantified and drew the
      uncertainty; for 2 more, tools drew it but users had to quantify it. For the
      remaining 13 (72%), users had to do both themselves.],
@@ -561,7 +564,7 @@
     // best symbol ◦ = 2 (binary heat map, bivariate means); × for all tools = 13.
   ),
   caption: [Representative evidence of incomplete uncertainty reporting and
-    visualization across scientific domains and limited software support.],
+    visualization across domains and limited software support.],
   kind: table,
   placement: top,
   scope: "parent",

@@ -217,9 +217,7 @@ Dynamic,toggle,Alternating maps
 Dynamic,flicker,Flickering
 Dynamic,probability_map,Interactive range
 Samples,hops,Hypothetical outcome plot (HOP)
-Samples,linkedgrey,HOP + lightness
-Samples,hist,HOP + bar height
-Samples,signature,HOP + band width
+Samples,hop_static,HOP + static visualization
 Samples,dot_map,Dot map
 Small multiples,ensemble,Static ensemble
 Small multiples,dist_plot,Small-multiple distributions
