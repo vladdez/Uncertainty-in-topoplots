@@ -579,23 +579,22 @@ confidence interval. The three maps formed a triangle: the mean on top, the two 
 == Hypothetical outcome plot (HOP)
 
 #design-map(image("figures/design_map_hop.pdf"))[
-Hypothetical outcome plots (HOPs) show uncertainty as a sequence of frames
-@hullman2015hypothetical. Each frame shows one plausible outcome, given the estimate and its
-uncertainty. The frames are not points in time. The color scale stays the same across
-frames. Regions that look alike in every frame are stable. Regions that change a lot are
-uncertain.
+A hypothetical outcome plot (HOP) shows uncertainty as an animated sequence of plausible
+outcomes, each drawn at random from the distribution given by the estimate and its SE
+@hullman2015hypothetical. In a topoplot, the animation can look like voltage changing over
+time, but the order of the outcomes carries no meaning. Viewers infer the uncertainty from how
+much the color at a given location varies across outcomes: stable regions have a low SE, and
+flickering regions a high SE.
 
-HOPs helped in some one-dimensional tasks, but these benefits may not transfer to spatial
-fields such as topoplots. Their benefit depends on the task. HOPs made ordering judgments of
-two or three uncertain quantities much more accurate. For single quantities, results were
-mixed: for the mean of a high-variance distribution, HOPs were less accurate than error bars
-and violin plots @hullman2015hypothetical. The most favorable results came from
-one-dimensional data, such as ordering judgments and trend discrimination
-@hullman2015hypothetical @kale2019hypothetical. For maps, a systematic review found no
-consistent advantage of animated over static displays @kinkeldey2014assess. In a study of 2D
-fields, participants located a target region more accurately when the possible outcomes were
-animated as a HOP than when they were shown side by side. Side by side, however, they
-noticed larger target regions more often @zhao2026evaluating.
+The benefit of HOPs depends on the task, and the evidence is stronger for one-dimensional data
+than for maps. With one-dimensional data, HOPs made it easier than error bars to judge the
+order of two or three uncertain quantities @hullman2015hypothetical and to tell trends apart
+@kale2019hypothetical, but harder to read the mean of a high-variance distribution
+@hullman2015hypothetical. For maps, a systematic review found little evidence that animated
+displays work better than static ones @kinkeldey2014assess. In two later studies, HOPs were the
+best design for some tasks: locating a region whose values vary together @zhao2026evaluating
+and estimating the mean of a region @srabanti2022comparative. For reading probabilities, an
+interactive map was better @srabanti2022comparative.
 
 In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
 at every electrode was drawn independently from a normal distribution with the estimated
