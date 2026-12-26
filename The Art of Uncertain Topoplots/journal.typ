@@ -1149,13 +1149,16 @@ used. HOP divided participants, and its value depends on the medium.
 == Reading the Edge of a Topoplot
 
 The center bias has two possible explanations, which our study cannot separate. Participants
-may have avoided the edge regardless of the data: people who mark cells in an empty grid
-also prefer internal cells to those at the edge @falk2009subjective, and similar edge
-avoidance occurs when people guess the answers to multiple-choice tests
-@barhillel2015position. Or, as EEG researchers, they may have discounted maxima at the rim.
-This may be sensible, because values there are extrapolated beyond the outermost electrodes.
-Designs could make this explicit, for example by marking the extrapolated area. Future
-studies of topoplot reading should balance target positions between the center and the rim.
+may have avoided the edge regardless of the data. In one study, people marked cells in an
+empty 5 × 5 grid, for example to guess where another player had hidden a ship, and generally
+preferred the inner cells to those at the edge @falk2009subjective. In a similar game with
+four boxes in a row, most players searched in one of the two middle boxes
+@barhillel2015position. Neither game showed a heatmap or other data, but our participants
+may have done the same when they were unsure where the peak was. The other explanation is
+that, as EEG researchers, they discounted maxima at the rim. This may be sensible, because
+values there are extrapolated beyond the outermost electrodes. Designs could make this
+explicit, for example by marking the extrapolated area. Future studies of topoplot reading
+should balance target positions between the center and the rim.
 
 == Recommendations
 
