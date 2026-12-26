@@ -17,6 +17,8 @@ Check this page before relying on a summary. `current` means the curated record 
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/ondov2019face.pdf` | **current** | `7d62cb9dbc98cf08610dc0377e8705012a404c52b8b98f7067425ff421428fde` |
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/robertson2008effectiveness.pdf` | **current** | `5777b71c9581e5f9b4b28691f80a52feea1b9c0611315c8f1f97eb925303fe31` |
 | `The Art of Uncertain Topoplots/papers/candidates/juxtaposed-superimposed/excluded/senaratne2013usability.pdf` | **current** | `ca2477af7b0b688d8149e9cbc7fed468b5e8b2649ba1051351dc5d0f2933883b` |
+| `The Art of Uncertain Topoplots/papers/centerbias/barhillel2015position.pdf` | **current** | `ec1eac37db2fee7512ecb70a564366b6a9df3d74e6c13f73c9f92085ef7fa329` |
+| `The Art of Uncertain Topoplots/papers/centerbias/falk2009subjective.pdf` | **current** | `16710697ce4a2548ce97aab3c2d0d49692b963885c9176b773f0d1aae5962d85` |
 | `The Art of Uncertain Topoplots/papers/design-methods/lam2012seven.pdf` | **current** | `117c2915a5f8721830cef146fdfd8f4b3a7e1018a63495168df139fc5d511c0e` |
 | `The Art of Uncertain Topoplots/papers/design-methods/sedlmair2012design.pdf` | **current** | `9a52296dac31671ee1b837ebf8ac5524dc3d9313ea35b27568ff0bcf2a83d5a8` |
 | `The Art of Uncertain Topoplots/papers/eeg/allen2012data.pdf` | **current** | `e545e35740ae9103c4395f08c38123a5c4f092dd9da6ddd7c2f546c6628d0bdd` |

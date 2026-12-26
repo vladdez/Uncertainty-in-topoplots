@@ -2903,6 +2903,153 @@
           "reason": "Cited for animation of Monte Carlo realisations as an uncertainty visualisation method."
         }
       ]
+    },
+    {
+      "id": "falk2009subjective",
+      "title": "Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses",
+      "year": 2009,
+      "type": "article",
+      "topics": [
+        "center bias",
+        "empirical evaluation",
+        "decision making"
+      ],
+      "keywords": [
+        "edge avoidance",
+        "center bias",
+        "hide-and-seek",
+        "subjective randomness",
+        "grid choice",
+        "position effects"
+      ],
+      "summary": "Three experiments on how people choose locations or symbols under competitive, cooperative, random, indefinite and aesthetic instructions. In empty 5x5 grids, participants in all conditions preferred internal cells to the margins, with corners sometimes an exception. Relevant to the center bias in our click task as evidence of a default avoidance of edges in 2D choice; no data were displayed in the grids.",
+      "catalog_blurb": "People marking cells in an empty 5x5 grid prefer internal cells to the margins.",
+      "key_findings": [
+        "Under random instructions, internal cells received .58 (three marks) and .92 (one mark) of the choices, against .36 expected by chance.",
+        "The authors report the preference for the internal part, barring the corners in some cases, in all conditions of both grid experiments."
+      ],
+      "limitations": [
+        "The grids were empty: the study shows a default preference, not how people locate a peak in displayed data."
+      ],
+      "findings": [
+        {
+          "claim": "Preference for the internal part of the frame at the expense of the margins, barring corners in some cases, is shared by all conditions of Experiments 1 and 2.",
+          "anchor": "p034-b003"
+        },
+        {
+          "claim": "Under random instructions, noncorner margin cells received .28 and .04 of the marks, against .48 expected by chance.",
+          "anchor": "p066-b008"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Question, tasks and main result.",
+          "anchor": "p003-b003"
+        },
+        {
+          "label": "Earlier studies of location choice",
+          "description": "Dots in polygons and chords in a circle: avoidance of the periphery.",
+          "anchor": "p006-b002"
+        },
+        {
+          "label": "Experiment 1",
+          "description": "Three marks in a 5x5 grid.",
+          "anchor": "p014-b002"
+        },
+        {
+          "label": "Experiment 2",
+          "description": "One mark in a 5x5 grid.",
+          "anchor": "p020-b006"
+        },
+        {
+          "label": "Internal versus marginal cells",
+          "description": "Discussion of edge avoidance across studies.",
+          "anchor": "p034-b003"
+        },
+        {
+          "label": "Table 14",
+          "description": "Shares of internal, margin and corner cells.",
+          "anchor": "p066-b002"
+        }
+      ],
+      "related": [
+        {
+          "paper": "barhillel2015position",
+          "reason": "Review that classifies this grid task among other position effects in choice."
+        }
+      ]
+    },
+    {
+      "id": "barhillel2015position",
+      "title": "Position Effects in Choice From Simultaneous Displays: A Conundrum Solved",
+      "year": 2015,
+      "type": "article",
+      "topics": [
+        "center bias",
+        "literature review",
+        "decision making"
+      ],
+      "keywords": [
+        "edge aversion",
+        "middle bias",
+        "position effects",
+        "simultaneous choice",
+        "reachability",
+        "multiple-choice tests"
+      ],
+      "summary": "Narrative review of position effects in choice from options shown together. Middle options are favored in many tasks, but not all: menus and ballots favor the edges or the first position. The review attributes the middle bias to at least three different principles. Relevant to the center bias in our click task as a general account of edge aversion and of its dependence on the task.",
+      "catalog_blurb": "Review: edge aversion in choice is common but depends on the task.",
+      "key_findings": [
+        "Middle bias is explained by at least three principles: reachability, representativeness, and being felt to be a better hiding place.",
+        "Position effects depend on the choice architecture and the task; menus show an edge advantage, multiple-choice tests show edge aversion."
+      ],
+      "limitations": [
+        "Narrative review without a systematic search or pooled estimates; choices from data displays such as maps are not covered."
+      ],
+      "findings": [
+        {
+          "claim": "In a 5x5 grid (Falk et al. 2009), respondents by and large preferred the ordinary middle cells to the ordinary edge cells.",
+          "anchor": "p012-b002"
+        },
+        {
+          "claim": "The same effect can have different causes in different tasks.",
+          "anchor": "p013-b002"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Aim and inconsistent findings.",
+          "anchor": "p001-b005"
+        },
+        {
+          "label": "Figure 1",
+          "description": "Classification of simultaneous choice and typical effects.",
+          "anchor": "p004-b007"
+        },
+        {
+          "label": "Roulette bets",
+          "description": "Central versus edge positions on the betting table.",
+          "anchor": "p007-b002"
+        },
+        {
+          "label": "Games of 5-by-5 positions",
+          "description": "Falk et al. 2009.",
+          "anchor": "p011-b002"
+        },
+        {
+          "label": "Solving the conundrum",
+          "description": "Causes of the middle bias and limits of the account.",
+          "anchor": "p013-b002"
+        }
+      ],
+      "related": [
+        {
+          "paper": "falk2009subjective",
+          "reason": "Primary study of the 5x5 grid task summarized in this review."
+        }
+      ]
     }
   ]
 }

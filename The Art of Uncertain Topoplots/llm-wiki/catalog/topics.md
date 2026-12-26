@@ -45,6 +45,11 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Uncertainty in Geographic Data on Bivariate Maps: An Examination of Visualization Preference and Decision Making](../summaries/scholz2014uncertainty.md) (2014) — Preference and decision evidence for four bivariate uncertainty-map encodings.
 
+## center bias
+
+- [Position Effects in Choice From Simultaneous Displays: A Conundrum Solved](../summaries/barhillel2015position.md) (2015) — Review: edge aversion in choice is common but depends on the task.
+- [Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses](../summaries/falk2009subjective.md) (2009) — People marking cells in an empty 5x5 grid prefer internal cells to the margins.
+
 ## climate and ecology
 
 - [Bivariate Colour Maps for Visualizing Climate Data](../summaries/teuling2011bivariate.md) (2011) — Constructing bivariate color legends for multivariate climate maps.
@@ -72,6 +77,8 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [How Visual Design of Severe Weather Outlooks Can Affect Communication and Decision-Making](../summaries/clive2023visual.md) (2023) — Weather outlook maps, 417 public users, three between-group experiments: composite vs panel vs animated days; outlines vs shapes and text vs saturation for forecast confidence; weather and confidence icons.
 - [Investigating Representation Alternatives for Communicating Uncertainty to Non-experts](../summaries/greis2015investigating.md) (2015) — Survey and small experiment on uncertainty communication to non-experts.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
+- [Position Effects in Choice From Simultaneous Displays: A Conundrum Solved](../summaries/barhillel2015position.md) (2015) — Review: edge aversion in choice is common but depends on the task.
+- [Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses](../summaries/falk2009subjective.md) (2009) — People marking cells in an empty 5x5 grid prefer internal cells to the margins.
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
 - [The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting](../summaries/nadavgreenberg2008uncertainty.md) (2008) — Median map plus a juxtaposed upper-bound map, margin-of-error map or box plots for wind forecasts; students (N = 26) and forecasters (N = 9).
 - [Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making](../summaries/fernandes2018uncertainty.md) (2018) — Large incentivized study of uncertainty displays for transit decisions.
@@ -105,6 +112,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
 - [Spectrally Encoded Two-Variable Maps](../summaries/olson1981spectrally.md) (1981) — Four experiments on how readers interpret and evaluate spectrally encoded two-variable maps.
+- [Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses](../summaries/falk2009subjective.md) (2009) — People marking cells in an empty 5x5 grid prefer internal cells to the margins.
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
 - [The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting](../summaries/nadavgreenberg2008uncertainty.md) (2008) — Median map plus a juxtaposed upper-bound map, margin-of-error map or box plots for wind forecasts; students (N = 26) and forecasters (N = 9).
 - [Thematic Uncertainty Visualization Usability: Comparison of Basic Methods](../summaries/kubicek2011thematic.md) (2011) — User comparison of basic thematic-map uncertainty encodings.
@@ -180,6 +188,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review](../summaries/tennant2025human.md) (2025) — Recent scoping review of human evidence for geospatial uncertainty displays.
 - [In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation](../summaries/hullman2019pursuit.md) (2019) — Evaluation taxonomy derived from 86 uncertainty-visualization papers.
+- [Position Effects in Choice From Simultaneous Displays: A Conundrum Solved](../summaries/barhillel2015position.md) (2015) — Review: edge aversion in choice is common but depends on the task.
 - [Visual comparison for information visualization](../summaries/gleicher2011visual.md) (2011) — Juxtaposition / superposition / explicit-encoding taxonomy of comparison designs, illustrated by a survey of 111 InfoVis systems.
 
 ## medical visualization

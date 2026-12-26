@@ -11,6 +11,7 @@ into topic folders (plan: `todo/PLAN-papers-restructure.md`):
 | `statistics-software/` | Statistics, R packages, plotting software and survey method |
 | `design-methods/` | Visualization design and study methodology |
 | `ai-tools/` | AI and transcription tools named in the disclosure |
+| `centerbias/` | Sources on center bias and edge avoidance in choice, cited in "Reading the Edge of a Topoplot" |
 | `uncited/` | PDFs kept for reference that the paper does not cite (you, 21 Dec 2026); move one to its topic folder when it is cited |
 | `candidates/` | Full texts from the literature searches that the paper does not cite |
 
@@ -149,6 +150,15 @@ outcomes"), is a textbook and is kept only locally, not in this repository.
 | File | Source |
 | --- | --- |
 | [ehlschlaeger1997visualizing](uncertainty-methods/ehlschlaeger1997visualizing.pdf) | Downloaded by the user through university access (Elsevier, <https://doi.org/10.1016/S0098-3004(97)00005-8>); renamed from "Visualizing spatial data uncertainty using animation.pdf" |
+
+## Center bias (26 December 2026)
+
+Found for the center-bias note (`llm-wiki/claim-audits/center-bias.md`) and cited in "Reading the Edge of a Topoplot".
+
+| File | Version | Source |
+| --- | --- | --- |
+| [falk2009subjective](centerbias/falk2009subjective.pdf) | Accepted manuscript, 78 pages (*JEP: Human Perception and Performance* 35(1), 203–224) | <https://openaccess.city.ac.uk/id/eprint/17790/1/XHP-Falk20070866-RR.pdf> · <https://doi.org/10.1037/0096-1523.35.1.203> |
+| [barhillel2015position](centerbias/barhillel2015position.pdf) | Publisher (Sage), 15 pages (*Perspectives on Psychological Science* 10(4), 419–433) | <http://ratio.huji.ac.il/sites/default/files/publications/dp678JournalVer.pdf> (author's institute; via the Internet Archive) · <https://doi.org/10.1177/1745691615588092> |
 
 ## Missing papers found online (17 December 2026)
 

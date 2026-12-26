@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-12-23T12:36:34+00:00",
+  "generated_at_utc": "2026-12-26T00:10:32+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -28,6 +28,15 @@
       "format_version": 1,
       "curated_sha256": "5f53476327a291241d81be5e505aab20c079bb891c3c657e0aa11c58668e5200",
       "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/README.md": {
+      "source_id": "README",
+      "sha256": "ff2cfe6db1a08d6a516a6c4610366a7fe2aeef098a3eb090c8f1d59f5abd5a35",
+      "bytes": 15370,
+      "raw": "raw/README.md",
+      "pages": 1,
+      "passages": 172,
+      "format_version": 1
     },
     "The Art of Uncertain Topoplots/papers/ai-tools/anthropic2026opus55.pdf": {
       "source_id": "anthropic2026opus55",
@@ -150,6 +159,28 @@
       "curated_sha256": "ca2477af7b0b688d8149e9cbc7fed468b5e8b2649ba1051351dc5d0f2933883b",
       "curation_status": "current"
     },
+    "The Art of Uncertain Topoplots/papers/centerbias/barhillel2015position.pdf": {
+      "source_id": "barhillel2015position",
+      "sha256": "ec1eac37db2fee7512ecb70a564366b6a9df3d74e6c13f73c9f92085ef7fa329",
+      "bytes": 721485,
+      "raw": "raw/barhillel2015position.md",
+      "pages": 15,
+      "passages": 61,
+      "format_version": 1,
+      "curated_sha256": "ec1eac37db2fee7512ecb70a564366b6a9df3d74e6c13f73c9f92085ef7fa329",
+      "curation_status": "current"
+    },
+    "The Art of Uncertain Topoplots/papers/centerbias/falk2009subjective.pdf": {
+      "source_id": "falk2009subjective",
+      "sha256": "16710697ce4a2548ce97aab3c2d0d49692b963885c9176b773f0d1aae5962d85",
+      "bytes": 555100,
+      "raw": "raw/falk2009subjective.md",
+      "pages": 78,
+      "passages": 510,
+      "format_version": 1,
+      "curated_sha256": "16710697ce4a2548ce97aab3c2d0d49692b963885c9176b773f0d1aae5962d85",
+      "curation_status": "current"
+    },
     "The Art of Uncertain Topoplots/papers/design-methods/lam2012seven.pdf": {
       "source_id": "lam2012seven",
       "sha256": "117c2915a5f8721830cef146fdfd8f4b3a7e1018a63495168df139fc5d511c0e",
@@ -270,15 +301,6 @@
       "format_version": 1,
       "curated_sha256": "2e518cf5609009086464610191f9fc820114c7e5182180d25e2350c8895bead6",
       "curation_status": "current"
-    },
-    "The Art of Uncertain Topoplots/papers/README.md": {
-      "source_id": "README",
-      "sha256": "7fbab497c2ad3039b59e6f03cb8b1cb43df9e393c16da50c51ec0b978f4192c3",
-      "bytes": 14448,
-      "raw": "raw/README.md",
-      "pages": 1,
-      "passages": 162,
-      "format_version": 1
     },
     "The Art of Uncertain Topoplots/papers/statistics-software/bates2015lme4.pdf": {
       "source_id": "bates2015lme4",

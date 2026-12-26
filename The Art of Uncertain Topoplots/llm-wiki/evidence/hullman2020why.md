@@ -43,14 +43,6 @@ topics: ["uncertainty omission", "practitioner attitudes", "workflow barriers"]
 **Claim:** Respondents commonly acknowledged ethical or informational value in uncertainty while also describing audience, convention, workflow, and signal-obfuscation reasons for omitting it.  
 **Quantitative detail:** 90 survey respondents; 13 interviewees.  
 **Evidence:** [PDF p. 1](../raw/hullman2020why.md#p001-b002) (passage); [PDF p. 4](../raw/hullman2020why.md#p004-b001) (passage); [PDF p. 6](../raw/hullman2020why.md#p006-b001) (passage)
-<a id="claim-hullman-online-audit"></a>
-
-### hullman-online-audit
-
-**Type:** `empirical_finding`  
-**Claim:** Few visualizations published online by leading data-journalism, social-science-survey and economic-estimate publishers showed uncertainty. The audit is reported briefly in the introduction, without a coding protocol.  
-**Quantitative detail:** 612 visualizations from 121 articles (February 2019); 449 (73%) presented data intended for inference; 14 of these (3%) portrayed uncertainty visually, as explicit quantifications or as raw data.  
-**Evidence:** [PDF p. 1](../raw/hullman2020why.md#page-001) (passage)
 <a id="claim-hullman-reference-model"></a>
 
 ### hullman-reference-model
@@ -59,6 +51,14 @@ topics: ["uncertainty omission", "practitioner attitudes", "workflow barriers"]
 **Claim:** The paper proposes that authors depict uncertainty in a way aligned with the inference process they actually use, described as reference-model visualization.  
 **Quantitative detail:** Not applicable.  
 **Evidence:** [PDF p. 9](../raw/hullman2020why.md#p009-b001) (passage)
+<a id="claim-hullman-online-audit"></a>
+
+### hullman-online-audit
+
+**Type:** `empirical_finding`  
+**Claim:** Few visualizations published online by leading data-journalism, social-science-survey and economic-estimate publishers showed uncertainty. The audit is reported briefly in the introduction, without a coding protocol.  
+**Quantitative detail:** 612 visualizations from 121 articles (February 2019); 449 (73%) presented data intended for inference; 14 of these (3%) portrayed uncertainty visually, as explicit quantifications or as raw data.  
+**Evidence:** [PDF p. 1](../raw/hullman2020why.md#p001-b003) (passage)
 
 
 ## Conclusions

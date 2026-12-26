@@ -201,7 +201,8 @@
       "methods": {"design": "Qualitative mixed-methods inquiry using an online survey and semi-structured interviews with open coding.", "sample": "90 authors who regularly create visualizations for others and 13 influential visualization designers; 11 interviews were professionally transcribed and two were not recorded.", "conditions": "Questions concerned definitions, practices, audience assumptions, benefits, and reasons for omission.", "measurements": "Coded themes and selected descriptive response frequencies.", "analysis": "Open coding and interpretive thematic synthesis; recruitment stopped when rationales appeared to converge.", "refs": ["p001-b002", "p002-b001", "p003-b001"]},
       "claims": [
         {"id": "hullman-omission-tension", "type": "empirical_finding", "text": "Respondents commonly acknowledged ethical or informational value in uncertainty while also describing audience, convention, workflow, and signal-obfuscation reasons for omitting it.", "quantitative": "90 survey respondents; 13 interviewees.", "refs": [{"anchor": "p001-b002", "kind": "passage"}, {"anchor": "p004-b001", "kind": "passage"}, {"anchor": "p006-b001", "kind": "passage"}]},
-        {"id": "hullman-reference-model", "type": "author_interpretation", "text": "The paper proposes that authors depict uncertainty in a way aligned with the inference process they actually use, described as reference-model visualization.", "quantitative": "Not applicable.", "refs": [{"anchor": "p009-b001", "kind": "passage"}]}
+        {"id": "hullman-reference-model", "type": "author_interpretation", "text": "The paper proposes that authors depict uncertainty in a way aligned with the inference process they actually use, described as reference-model visualization.", "quantitative": "Not applicable.", "refs": [{"anchor": "p009-b001", "kind": "passage"}]},
+        {"id": "hullman-online-audit", "type": "empirical_finding", "text": "Few visualizations published online by leading data-journalism, social-science-survey and economic-estimate publishers showed uncertainty. The audit is reported briefly in the introduction, without a coding protocol.", "quantitative": "612 visualizations from 121 articles (February 2019); 449 (73%) presented data intended for inference; 14 of these (3%) portrayed uncertainty visually, as explicit quantifications or as raw data.", "refs": [{"anchor": "p001-b003", "kind": "passage"}]}
       ],
       "conclusions": [{"text": "Improving uncertainty communication requires addressing practitioners' real constraints and implicit inference models, not only inventing additional encodings.", "refs": ["p009-b001"]}],
       "limitations": [{"text": "Convenience and purposive samples do not estimate population prevalence; the author presents this as an initial inquiry and stopped recruitment after perceived thematic convergence.", "source": "authors", "refs": ["p002-b001"]}],
@@ -5291,6 +5292,250 @@
         "animated uncertainty",
         "preference",
         "expertise"
+      ]
+    },
+    {
+      "id": "falk2009subjective",
+      "source_type": "three choice experiments",
+      "research_questions": [
+        {
+          "text": "Which locations or symbols do people choose when asked to act randomly, compete, cooperate, please themselves or just choose, and do their choices converge?",
+          "refs": [
+            "p003-b003",
+            "p012-b004"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Compares the same grid and string choices under five kinds of instructions and shows shared default preferences, including avoidance of the margins.",
+          "refs": [
+            "p003-b003",
+            "p034-b003"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Three experiments: three marks in a 5x5 grid, one mark in a 5x5 grid, and completing a five-symbol binary string.",
+        "sample": "Grid experiments: 1,676 participants (Experiment 1) and 386 (Experiment 2).",
+        "conditions": "Competitive, cooperative, random, indefinite and aesthetic instructions; hiders and seekers in the first two. The grids were empty.",
+        "measurements": "Cells marked by each participant.",
+        "analysis": "Choice frequencies per cell compared with chance and between conditions.",
+        "refs": [
+          "p012-b004",
+          "p014-b002",
+          "p020-b006"
+        ]
+      },
+      "claims": [
+        {
+          "id": "falk-internal-preference",
+          "type": "empirical_finding",
+          "text": "Participants preferred the internal part of the grid at the expense of the margins in all conditions of both grid experiments, barring the corners in some cases.",
+          "quantitative": "Cell frequencies are in Figures 3 and 6 (images). Shares are tabulated only for the random condition; see falk-random-shares.",
+          "refs": [
+            {
+              "anchor": "p034-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p021-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "falk-random-shares",
+          "type": "empirical_finding",
+          "text": "Under random instructions, internal cells were chosen more often than chance and noncorner margin cells less often.",
+          "quantitative": "Internal / noncorner margins / corners: chance .36/.48/.16; Experiment 1 .58/.28/.14 (750 marks); Experiment 2 .92/.04/.04 (51 marks).",
+          "refs": [
+            {
+              "anchor": "p066-b002",
+              "kind": "table",
+              "label": "Table 14"
+            },
+            {
+              "anchor": "p066-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p066-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p034-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "falk-circle-periphery",
+          "type": "descriptive_documentation",
+          "text": "The authors cite Lacey (1962) and Nickerson (2005), whose participants drew random chords in a circle that were longer on average than random processes produce, that is, they relatively avoided the periphery.",
+          "quantitative": "Not reported here; secondary citation.",
+          "refs": [
+            {
+              "anchor": "p006-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "Adjacent and peripheral locations are relatively avoided, possibly because of default preferences that affect choices under all conditions.",
+          "refs": [
+            "p038-b006"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The grids were empty, so the study shows a default preference; it does not test how people locate a maximum in displayed data.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p014-b002"
+          ]
+        },
+        {
+          "text": "The archived file is the accepted manuscript, not the published article; check wording and page numbers against the journal version. The cell frequencies in the figures are images. The grid experiments, the discussion of edges and Table 14 were read for this record; Experiment 3 was only skimmed.",
+          "source": "source_quality_note",
+          "refs": [
+            "p066-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "edge avoidance",
+        "location choice",
+        "subjective randomness"
+      ]
+    },
+    {
+      "id": "barhillel2015position",
+      "source_type": "narrative review",
+      "research_questions": [
+        {
+          "text": "Why do some choices from options shown together favor the middle and others the edges?",
+          "refs": [
+            "p001-b005"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Classifies simultaneous choices by whether they are interactive and whether items need processing, and assigns a typical position effect to each class.",
+          "refs": [
+            "p004-b007"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Narrative review of position effects in choice from simultaneous displays.",
+        "sample": "Studies known to the author; no systematic search reported.",
+        "conditions": "Choices from three or more options; Likert-type scales excluded.",
+        "measurements": "Position effects as reported by the reviewed studies.",
+        "analysis": "Conceptual classification; no pooled estimates.",
+        "refs": [
+          "p004-b007",
+          "p004-b008"
+        ]
+      },
+      "claims": [
+        {
+          "id": "barhillel-middle-causes",
+          "type": "author_interpretation",
+          "text": "The middle bias derives from at least three principles: middle positions are more reachable, more representative, and felt to be better hiding places.",
+          "quantitative": "Middle-bias examples outnumber edge-advantage examples by about 2 to 1 in the article.",
+          "refs": [
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "barhillel-task-dependence",
+          "type": "author_interpretation",
+          "text": "Position effects depend on the choice architecture, the dynamics of the task and psychological principles: menus show an edge advantage, multiple-choice tests show edge aversion.",
+          "quantitative": "Not reported.",
+          "refs": [
+            {
+              "anchor": "p013-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b007",
+              "kind": "figure",
+              "label": "Fig. 1"
+            }
+          ]
+        },
+        {
+          "id": "barhillel-roulette",
+          "type": "descriptive_documentation",
+          "text": "In casino roulette data, spatially central positions of the betting table got more bets than edge positions; the review attributes this to representativeness and reachability together.",
+          "quantitative": "3.6% versus 2.5% of bets per position (10 central, 26 edge positions).",
+          "refs": [
+            {
+              "anchor": "p007-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "barhillel-grid",
+          "type": "descriptive_documentation",
+          "text": "In the 5x5 grid of Falk et al. (2009), respondents in all seven conditions by and large preferred the eight ordinary middle cells to the 12 ordinary edge cells.",
+          "quantitative": "Not reported here; see falk2009subjective.",
+          "refs": [
+            {
+              "anchor": "p012-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The same position effect may have different causes in different tasks, so edge aversion in one task does not explain it in another.",
+          "refs": [
+            "p013-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The author names findings that the account does not explain or explains only ad hoc.",
+          "source": "authors",
+          "refs": [
+            "p013-b002"
+          ]
+        },
+        {
+          "text": "Choices of a location in a data display, such as a map or topoplot, are not covered.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p004-b008"
+          ]
+        },
+        {
+          "text": "The two-column text is interleaved in the extraction; check quotations on the PDF. PDF pages 1-15 are printed pp. 419-433.",
+          "source": "source_quality_note",
+          "refs": [
+            "p013-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "edge avoidance",
+        "position effects",
+        "choice"
       ]
     }
   ]
