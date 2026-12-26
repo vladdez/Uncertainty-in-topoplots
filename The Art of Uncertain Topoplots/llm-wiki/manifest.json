@@ -5,7 +5,7 @@
     "The Art of Uncertain Topoplots/papers",
     "The Art of Uncertain Topoplots/llm-wiki/handbooks"
   ],
-  "generated_at_utc": "2026-12-26T00:10:32+00:00",
+  "generated_at_utc": "2026-12-26T00:19:57+00:00",
   "files": {
     "The Art of Uncertain Topoplots/llm-wiki/handbooks/gelman2020regression.pdf": {
       "source_id": "gelman2020regression",
@@ -31,8 +31,8 @@
     },
     "The Art of Uncertain Topoplots/papers/README.md": {
       "source_id": "README",
-      "sha256": "ff2cfe6db1a08d6a516a6c4610366a7fe2aeef098a3eb090c8f1d59f5abd5a35",
-      "bytes": 15370,
+      "sha256": "95f69bcfa44676c4f210b884e467b3a445054be7555490b68cd09445b85599e1",
+      "bytes": 15367,
       "raw": "raw/README.md",
       "pages": 1,
       "passages": 172,

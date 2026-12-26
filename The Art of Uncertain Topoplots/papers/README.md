@@ -11,7 +11,7 @@ into topic folders (plan: `todo/PLAN-papers-restructure.md`):
 | `statistics-software/` | Statistics, R packages, plotting software and survey method |
 | `design-methods/` | Visualization design and study methodology |
 | `ai-tools/` | AI and transcription tools named in the disclosure |
-| `centerbias/` | Sources on center bias and edge avoidance in choice, cited in "Reading the Edge of a Topoplot" |
+| `centerbias/` | Sources on center bias and edge avoidance in choice. Falk 2009 is cited in "Reading the Edge of a Topoplot"; Bar-Hillel 2015 is not cited |
 | `uncited/` | PDFs kept for reference that the paper does not cite (you, 21 Dec 2026); move one to its topic folder when it is cited |
 | `candidates/` | Full texts from the literature searches that the paper does not cite |
 
@@ -153,7 +153,7 @@ outcomes"), is a textbook and is kept only locally, not in this repository.
 
 ## Center bias (26 December 2026)
 
-Found for the center-bias note (`llm-wiki/claim-audits/center-bias.md`) and cited in "Reading the Edge of a Topoplot".
+Found for the center-bias note (`llm-wiki/claim-audits/center-bias.md`).
 
 | File | Version | Source |
 | --- | --- | --- |

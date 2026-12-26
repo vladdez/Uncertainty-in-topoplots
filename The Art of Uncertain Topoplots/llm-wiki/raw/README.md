@@ -2,7 +2,7 @@
 id: "README"
 title: "README.md"
 source_file: "The Art of Uncertain Topoplots/papers/README.md"
-source_sha256: "ff2cfe6db1a08d6a516a6c4610366a7fe2aeef098a3eb090c8f1d59f5abd5a35"
+source_sha256: "95f69bcfa44676c4f210b884e467b3a445054be7555490b68cd09445b85599e1"
 extraction_format: 1
 ---
 
@@ -64,7 +64,7 @@ extraction_format: 1
 
 <a id="line-0014"></a>
 
-`L0014` | `centerbias/` | Sources on center bias and edge avoidance in choice, cited in "Reading the Edge of a Topoplot" |
+`L0014` | `centerbias/` | Sources on center bias and edge avoidance in choice. Falk 2009 is cited in "Reading the Edge of a Topoplot"; Bar-Hillel 2015 is not cited |
 
 <a id="line-0015"></a>
 
@@ -632,7 +632,7 @@ extraction_format: 1
 
 <a id="line-0156"></a>
 
-`L0156` Found for the center-bias note (`llm-wiki/claim-audits/center-bias.md`) and cited in "Reading the Edge of a Topoplot".
+`L0156` Found for the center-bias note (`llm-wiki/claim-audits/center-bias.md`).
 
 <a id="line-0157"></a>
 
