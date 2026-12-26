@@ -1152,8 +1152,8 @@ The center bias has two possible explanations, which our study cannot separate. 
 may have avoided the edge regardless of the data. In one study, people marked cells in an
 empty 5 × 5 grid and generally preferred the inner cells to those at the edge, whether or
 not they were playing against someone @falk2009subjective. The other explanation is that, as
-EEG researchers, they did not trust peaks at the edge of the head, because the values there
-are not measured but estimated from the nearest electrodes. Designs could show this, for
+EEG researchers, they did not trust peaks at the edge of the head, because the values beyond
+the outermost electrodes are not measured but estimated. Designs could show this, for
 example by marking the estimated area. Future studies of topoplot reading should balance
 target positions between the center and the rim.
 
