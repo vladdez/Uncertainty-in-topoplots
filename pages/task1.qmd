@@ -2086,12 +2086,10 @@ task1_class_accuracy |>
   )
 ```
 
-- **Effect on the results.** The trials with these targets are spread evenly over the
-  visualizations
-  (`r min(task1_hard_vistype_counts$n)`–`r max(task1_hard_vistype_counts$n)` per
-  visualization), and the model's target and distractor terms absorb how hard each image
-  is. So they make the data noisier but do not favour any visualization, and they stay
-  in the primary analysis.
+- **Effect on the results.** Each visualization had
+  `r min(task1_hard_vistype_counts$n)`–`r max(task1_hard_vistype_counts$n)` trials with
+  these targets. They stay in the primary analysis; the
+  [refit without them](#task1-hard-refit) shows what changes.
 - **For the manuscript.** The Stimuli section should say that some single-participant
   MMN and N170 maps look alike, which makes MMN–N170 pairs harder.
 

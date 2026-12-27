@@ -1866,7 +1866,7 @@ task2_peak_ppc_rows <- rev(levels(task2_peak_ppc$vistype))
 
 # Sizes: the site PNG is balanced at the ~1100 px display width of this 11-in figure
 # (audit V2: tick labels close to the panel titles); the print PDF is laid out at the
-# supplement's full width with 8 pt text, 7 pt tick labels (see print_width).
+# supplement's column width with 8 pt text, 7 pt tick labels (see print_width).
 task2_peak_ppc_sizes <- function(print = FALSE) {
   if (print) {
     list(base = print_text$text, axis = print_text$small, axis_y = print_text$text,
@@ -1900,7 +1900,12 @@ task2_peak_ppc_panel <- function(stat, title, x_labels, print = FALSE) {
     ) +
     scale_fill_manual(
       values = c(`TRUE` = "#333333", `FALSE` = "#B2182B"),
-      labels = c(`TRUE` = "Inside 95% interval", `FALSE` = "Outside 95% interval"),
+      # Print: short labels fit one column; the caption names the 95% interval.
+      labels = if (print) {
+        c(`TRUE` = "Inside interval", `FALSE` = "Outside interval")
+      } else {
+        c(`TRUE` = "Inside 95% interval", `FALSE` = "Outside 95% interval")
+      },
       limits = c("FALSE", "TRUE"),
       name = "Observed"
     ) +
@@ -1930,7 +1935,8 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
   s <- task2_peak_ppc_sizes(print)
   share_panel <- task2_peak_ppc_panel(
     "share_one",
-    "Share of exact hits",
+    # Print: one column wide, so both titles take two lines.
+    if (print) "Share of\nexact hits" else "Share of exact hits",
     scales::label_percent(accuracy = 1),
     print = print
   ) +
@@ -1944,8 +1950,11 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
   # y axis shared with the share panel: no tick labels here.
   difference_panel <- task2_peak_ppc_panel(
     "share_one_vs_basic",
-    "Difference from Basic topoplot",
-    function(x) ifelse(abs(x) < 0.0005, "0 pp", paste(signed_text(100 * x, 0), "pp")),
+    if (print) "Difference from\nBasic topoplot (pp)" else "Difference from Basic topoplot",
+    function(x) {
+      if (print) return(ifelse(abs(x) < 0.0005, "0", signed_text(100 * x, 0)))
+      ifelse(abs(x) < 0.0005, "0 pp", paste(signed_text(100 * x, 0), "pp"))
+    },
     print = print
   ) +
     theme(axis.text.y = element_blank(), axis.line.y = element_blank())
@@ -1973,7 +1982,7 @@ make_task2_peak_ppc_figure <- function(print = FALSE, caption = !print) {
     )
     # `&` also overwrites the gap set on the share panel above, so set it again:
     # without it the two x axes nearly touch (you, 25 Dec 2026).
-    figure[[1]] <- figure[[1]] + theme(plot.margin = margin(2, 26, 0, 2))
+    figure[[1]] <- figure[[1]] + theme(plot.margin = margin(2, 14, 0, 2))
   }
   figure
 }
@@ -1988,12 +1997,12 @@ ggsave_st(
   device = ragg::agg_png, bg = "white"
 )
 
-# Print version for the supplement: full width, without the caption line.
+# Print version for the supplement: one column, without the caption line.
 ggsave_print(
   project_path("figures", "print", "task2_peak_ppc_figure.pdf"),
   make_task2_peak_ppc_figure(print = TRUE),
-  width = print_width[["full"]],
-  height = 2.6
+  width = print_width[["column"]],
+  height = 2.35
 )
 ```
 

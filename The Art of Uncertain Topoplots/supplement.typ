@@ -54,6 +54,7 @@
 #let nq = num.quality
 #let nr = num.subjective
 #let nt = num.task1
+#let nfr = num.flagged_refit
 #assert(
   nq.n_participants == nt.n_participants and nq.n_participants == nr.n_participants,
   message: "numbers.json sections come from different samples; re-render the pages",
@@ -72,7 +73,7 @@
 #let h2 = nt.hard_targets.at(1)
 #let refit-effect = if nt.without_hard_any_excludes_zero [at least one interval
   excludes zero] else if float("0" + nt.overall_p_without) < 0.05 [the overall test becomes
-  significant; all six intervals still include zero] else [no conclusion changes]
+  significant, but no single comparison does] else [no conclusion changes]
 #let n2 = num.task2
 #let nh = num.hit_miss
 #let ntm = num.time
@@ -718,10 +719,19 @@ after artifact rejection, so its SE is itself very noisy.
 
 #let part-quality = [
 // The chapter heading, labeled sec:quality-checks, comes from chapters below.
-The checks below were not planned in advance. The participant thresholds follow Leiner
-@leiner2019too; the item-level check was added after inspecting the data. We excluded no
-participant and no trial: every check served as a sensitivity analysis, and the primary
-analyses use all data. @tab:quality-summary summarizes the checks.
+#assert(
+  nr.quality_n_changed == 0 and not nt.without_hard_any_excludes_zero
+    and nfr.task1.n_changed == 0 and nfr.task2.n_changed == 0,
+  message: "Sensitivity results changed; update the first sentence of Data quality",
+)
+Leaving out doubtful data did not change which comparisons with the basic topoplot
+were significant, in the ratings or in either task. The doubtful data came from
+#nq.n_flagged_word participants, who completed the questionnaire unusually fast or gave the same
+rating to every rating item, and from two Task 1 stimuli that participants got wrong more often
+than right. One result did change: without the two stimuli, the overall test of visualization
+in Task 1 became significant (@sec:sensitivity). None of
+these checks was planned in advance, and we added the check for hard stimuli after inspecting
+the data. We excluded no participant or trial because of the checks (@tab:quality-summary).
 
 #figure(
   kind: table,
@@ -735,83 +745,95 @@ analyses use all data. @tab:quality-summary summarizes the checks.
       stroke: 0.4pt + luma(210),
 
       table.header(
-        [*Check*], [*Criterion*], [*Flagged*], [*Action and effect*],
+        [*Quality check*], [*Criterion for flagging*], [*Flagged cases*], [*Decision*],
       ),
 
-      [Too fast], [Relative speed index above #nq.speed_cutoff @leiner2019too],
-      [#nq.n_speeders participants],
-      table.cell(rowspan: 2)[Kept. Ratings re-analyzed without all #nq.n_flagged:
+      [Participants who completed the whole questionnaire unusually fast], [Speed index, averaged over all pages, above #nq.speed_cutoff (1 is typical speed) @leiner2019too],
+      [#nq.n_speeders of #nq.n_participants participants],
+      table.cell(rowspan: 2)[Kept. Ratings and both tasks re-analyzed without these
+        #nq.n_flagged participants:
         #if nr.quality_n_changed == 0 [no conclusion changes] else [#nr.quality_n_changed
         of #nr.quality_n_contrasts intervals change] (@sec:sensitivity)],
 
-      [Same rating everywhere], [Same rating on all #nq.n_rating_items rating items],
-      [#nq.n_straight_liners participants],
+      [Participants who gave the same rating to every rating item], [Same rating on all #nq.n_rating_items rating items],
+      [#nq.n_straight_liners of #nq.n_participants participants],
 
-      [Answer key (Task 1)], [Correct option, files and scoring consistent],
-      [#nt.n_key_failures of #nt.n_trials trials], [None needed],
+      [Mistakes we made in scoring Task 1 answers], [Wrong image file recorded for an option, wrong option stored as correct, or answer scored wrongly],
+      [#nt.n_key_failures of #nt.n_trials trials], [No action needed],
 
-      [Target below chance (Task 1)], [Target matched correctly in less than 50% of
-        trials], [#nt.hard_targets.len() images (#nt.n_hard_trials trials)],
+      [Task 1 stimuli that participants got wrong more often than right], [Correct answers in less than
+        50% of trials (guessing level)], [#nt.hard_targets.len() of 30 stimuli (#nt.n_hard_trials of #nt.n_trials trials)],
       [Kept. Exploratory refit without them: #refit-effect (@tab:task1-hard-items)],
     )
   },
   caption: [
-    Data quality checks. No participant or trial was excluded.
+    Data quality checks. No participant or trial was excluded because of these checks.
   ],
 ) <tab:quality-summary>
 
 == Participant-level checks
 
-*Too fast.* SoSci Survey's relative speed index (TIME_RSI) @leiner2019too divides, on each
-page, the median time of all participants by the participant's own time, caps the value at
-3, and averages over pages; 1 means typical speed. Following Leiner @leiner2019too, we
-flagged indices above #nq.speed_cutoff. #cap(nq.n_speeders_word) participants exceeded
-this threshold (#nq.speed_index_min–#nq.speed_index_max\; median of all participants
-#nq.speed_index_median_all). Speed is not a valid indicator of carelessness in tasks that
-test knowledge or skill, because experts are faster @leiner2019too, so we treated the flag
-only as a hint. #if nq.speeders_above_chance [All #nq.n_speeders_word participants
-performed above chance in both tasks] else [Not all of them performed above chance in both
-tasks] (Task 1: #nq.speeders_task1_min_number–#nq.speeders_task1_max correct, chance 50%; Task 2:
+*Participants who completed the whole questionnaire unusually fast.* #cap(nq.n_speeders_word) participants completed the questionnaire unusually fast, #if nq.speeders_above_chance [but
+all of them performed above chance in both tasks] else [and not all of them performed above
+chance in both tasks] (Task 1: #nq.speeders_task1_min_number–#nq.speeders_task1_max correct, chance 50%; Task 2:
 mean scores #nq.speeders_task2_min–#nq.speeders_task2_max, random clicking
-#nq.task2_chance).
+#nq.task2_chance). SoSci Survey's relative speed index (TIME_RSI) @leiner2019too divides, on each
+page, the median time of all participants by the participant's own time, caps the value at
+3, and averages over all pages of the questionnaire, including both tasks and the ratings; 1 means typical speed. Following Leiner @leiner2019too, we
+flagged indices above #nq.speed_cutoff. The flagged participants had indices of
+#nq.speed_index_min–#nq.speed_index_max (median of all participants:
+#nq.speed_index_median_all). Leiner @leiner2019too warns that speed does
+not indicate carelessness when a questionnaire asks for facts or knowledge, because experts
+answer faster. The same may hold for our tasks, so we treated the flag only as a hint.
 
-*Same rating everywhere.* #cap(nq.n_straight_liners_word) participants gave the same rating
-(#nq.straight_liner_values, respectively) to all #nq.n_rating_items subjective rating
-items, a pattern known as straight-lining @leiner2019too.
+*Participants who gave the same rating to every rating item.* #cap(nq.n_straight_liners_word) participants gave the same rating
+to all #nq.n_rating_items rating items: one always chose #nq.straight_liner_values.split(" and ").at(0), the
+other always #nq.straight_liner_values.split(" and ").at(1). This pattern is known as straight-lining @leiner2019too.
 
 == Item-level checks <sec:item-checks>
 
-*Answer key.* In #if nt.n_key_failures == 0 [all] else [all but #nt.n_key_failures of the]
-#nt.n_trials Task 1 trials, the correct option was the target image, its file belonged to
-the target's ERP class, the other option was the logged distractor, and the recorded answer
-matched the scoring.
+*Mistakes we made in scoring Task 1 answers.* We found #if nt.n_key_failures == 0 [none] else [#nt.n_key_failures]. In
+#if nt.n_key_failures == 0 [all] else [all but #nt.n_key_failures of the] #nt.n_trials trials, the
+recorded image files, the stored correct option and the score agreed.
 
-*Target images below chance.* Two MMN target images were matched correctly less often than
-chance: #h1.stimulus (#h1.accuracy, $n = #h1.n$) and #h2.stimulus (#h2.accuracy,
-$n = #h2.n$). The difficulty was specific to N170 distractors: against an N170 distractor,
-these targets were matched correctly in #h1.vs_n170 and #h2.vs_n170 of trials, against a
-P3 distractor in #h1.vs_p3 and #h2.vs_p3. The same asymmetry appeared, more mildly, for all
-MMN targets (#nt.mmn_vs_n170 correct against N170 and #nt.mmn_vs_p3 against P3
-distractors). Both images are single-participant maps with a low voltage range (color
+*Task 1 stimuli that participants got wrong more often than right.* For two MMN stimuli, participants chose the wrong map more often than the right one,
+mainly when the wrong map was an N170 map: #h1.stimulus (#h1.accuracy correct, $n = #h1.n$) and #h2.stimulus (#h2.accuracy correct, $n = #h2.n$). #if nt.n_key_failures == 0 [We found no scoring mistakes that could explain this.] Against an N170 distractor, participants chose the right map in #h1.vs_n170 and #h2.vs_n170 of trials, but in
+#h1.vs_p3 and #h2.vs_p3 against a P3 distractor. The same asymmetry appeared, more mildly, for all
+MMN stimuli (#nt.mmn_vs_n170 correct against N170 and #nt.mmn_vs_p3 against P3
+distractors). Both stimuli have a low voltage range (color
 scales of ±1.5 and ±1.7 µV) and a lateral rather than posterior positivity, whereas
-several N170 variations resemble the MMN template. The trials with these targets were
-spread evenly over the seven visualizations (#nt.hard_trials_per_vis_min–#nt.hard_trials_per_vis_max
-per visualization), so they add noise but do not favor any visualization.
+several N170 stimuli resemble the MMN target map. Each visualization had
+#nt.hard_trials_per_vis_min–#nt.hard_trials_per_vis_max trials with these stimuli.
+@sec:sensitivity repeats the Task 1 analysis without them.
 
 == Sensitivity analyses <sec:sensitivity>
 
-*Without flagged participants.* Without the #nq.n_flagged_word flagged participants, the
+*Ratings without the flagged participants.* Without the #nq.n_flagged_word flagged participants, the
 subjective-rating contrasts against the basic topoplot changed by at most
-#nr.quality_max_shift scale points, and #if nr.quality_n_changed == 0 [none of the
-#nr.quality_n_contrasts intervals changed] else [#nr.quality_n_changed of the
-#nr.quality_n_contrasts intervals changed] its position relative to zero.
+#nr.quality_max_shift scale points, and #if nr.quality_n_changed == 0 [none] else [#nr.quality_n_changed] of the
+#nr.quality_n_contrasts comparisons became or stopped being significant.
 
-*Without the hard target images.* In an exploratory refit without the #nt.n_hard_trials
-trials whose target was #h1.stimulus or #h2.stimulus, the Task 1 estimates are shown in
-@tab:task1-hard-items; #if nt.without_hard_any_excludes_zero [at least one
-Dunnett-adjusted interval excludes zero] else [all six Dunnett-adjusted intervals still
-include zero]. The overall test of visualization changed from #p-eq(nt.overall_p_all)
-to #p-eq(nt.overall_p_without). Because the two images were identified after inspecting
+#assert(
+  nfr.n_participants == nq.n_participants - nq.n_flagged
+    and nfr.task1.n_significant == 0 and nfr.task2.n_significant == 0
+    and not nfr.task1.overall_significant and not nfr.task2.overall_significant,
+  message: "Refit without flagged participants changed; update the paragraph on both tasks",
+)
+*Tasks 1 and 2 without the flagged participants.* Without the #nq.n_flagged_word flagged participants,
+no comparison with the basic topoplot was significant in either task, as in the primary
+analyses. The differences from the basic topoplot changed by at most #nfr.task1.max_shift percentage
+points in Task 1 and #nfr.task2.max_shift in Task 2. The overall test of visualization also
+remained non-significant (Task 1: #p-eq(nfr.task1.overall_p)\; Task 2: #p-eq(nfr.task2.overall_p)).
+
+#assert(
+  float("0" + nt.overall_p_all) >= 0.05 and float("0" + nt.overall_p_without) < 0.05,
+  message: "Task 1 refit changed; update the paragraph on the hard stimuli",
+)
+*Task 1 without the two hard stimuli.* Without the two hard stimuli, still no comparison
+with the basic topoplot was significant, although the overall test became significant. This
+exploratory refit left out the #nt.n_hard_trials trials in which #h1.stimulus or
+#h2.stimulus was the correct map (@tab:task1-hard-items). The overall test of visualization changed from #p-eq(nt.overall_p_all)
+to #p-eq(nt.overall_p_without). Because the two stimuli were identified after inspecting
 the data, this refit does not replace the primary analysis.
 
 #figure(
@@ -828,7 +850,7 @@ the data, this refit does not replace the primary analysis.
       table.header(
         table.cell(rowspan: 2, align: bottom)[*Visualization*],
         table.cell(colspan: 2, align: center)[*All trials*],
-        table.cell(colspan: 2, align: center)[*Without hard trials*],
+        table.cell(colspan: 2, align: center)[*Without hard stimuli*],
         [*Diff. [95% CI]*], [*$p$*],
         [*Diff. [95% CI]*], [*$p$*],
       ),
@@ -841,11 +863,8 @@ the data, this refit does not replace the primary analysis.
     )
   },
   caption: [
-    Task 1 accuracy difference from the basic topoplot, in percentage points, on all trials
-    and without the #nt.n_hard_trials trials whose target was #h1.stimulus or
-    #h2.stimulus (exploratory). Intervals are Dunnett-adjusted simultaneous 95% CIs for the
-    six comparisons; $p$ values are adjusted in the same way. CI map: confidence interval
-    map; HOP: hypothetical outcome plot.
+    Task 1 accuracy difference from the basic topoplot in percentage points, with and
+    without the two hard stimuli. Intervals and $p$ values are Dunnett-adjusted.
   ],
 ) <tab:task1-hard-items>
 ]
@@ -942,6 +961,8 @@ participant, target and distractor only.
 ]
 
 #let part-task2-robustness = [
+// Keeps the two headings with their text (they were left alone at the column end).
+#colbreak(weak: true)
 == Task~2
 
 === Robustness <sec:task2-robustness>
@@ -973,13 +994,10 @@ reproduce exact peaks, which is why the two-part model is reported.]
 
 #figure(
   image("figures/task2_peak_ppc_figure.pdf", width: 100%),
-  caption: [Posterior predictive check of exact hits in Task~2 (clicks on the region with the
-    true peak). Blue: median and 95% interval of #n2.ppc.n_sim data sets simulated from the
-    primary model; dots: observed values. A red dot lies outside the interval: the model does
-    not reproduce that value; it is not a significant difference.],
-  // Print PDF at the full page width (pages/task2.qmd, ggsave_print).
-  placement: top,
-  scope: "parent",
+  caption: [Posterior predictive check of exact hits in Task~2. Blue: median and 95%
+    interval of #n2.ppc.n_sim simulated data sets; dots: observed values. A red dot marks a
+    value that the model does not reproduce, not a significant difference.],
+  // Print PDF, one column (pages/task2.qmd, ggsave_print).
 ) <fig:ppc>
 ]
 
@@ -1023,13 +1041,6 @@ a border region relative to an interior region with the same score.
 all pages kept, or with a 1.5 × IQR rule within each visualization, #if ntm.sensitivity_n_changed == 0 [left every comparison with the basic topoplot unchanged] else [changed the result for #ntm.sensitivity_n_changed comparison#if ntm.sensitivity_n_changed > 1 [s]
 with the basic topoplot: #ntm.sensitivity_changes.map(r => [#lower(r.vistype) in
 #r.task (main rule: #r.cap\; all pages kept: #r.all\; IQR rule: #r.iqr)]).join("; ")].
-
-*Time and accuracy (Task~1).* Within participants, a trial that took twice the usual time
-had an odds ratio of #ntm.time_accuracy.log_time_within.odds_ratio for a correct answer (95% CI
-#ntm.time_accuracy.log_time_within.lower to #ntm.time_accuracy.log_time_within.upper).
-Between participants, twice the typical completion time gave an odds ratio of
-#ntm.time_accuracy.log_time_between_c.odds_ratio (#ntm.time_accuracy.log_time_between_c.lower
-to #ntm.time_accuracy.log_time_between_c.upper). These are associations, not effects of time.
 ]
 
 #let part-rating-items = [
@@ -1073,17 +1084,17 @@ seven visualizations in the same order, with the basic topoplot last.
 ) <tab:rating-items>
 ]
 
-// Chapter 7 on its own (23 Dec 2026); its label sec:ratings-checks sits on the chapter heading.
+// First section of chapter 7; the open-ended feedback (part-feedback) follows it.
 #let part-ratings = [
-*Proportional odds.* A likelihood-ratio test rejected proportional odds for #nr.po_rejected
-of #nr.po_n items ($p$ from #nr.po_p_min to #nr.po_p_max): the visualizations differ in how
-ratings spread over the scale, not only in their location. We therefore report expected
-ratings, which stay within #nr.max_raw_model_difference scale points of the raw means
-(@fig:rating-estimates), rather than odds ratios.
+== Ratings <sec:ratings-checks>
 
-*Linear mixed model.* A linear mixed model of the 1--5 ratings, which does not assume
-proportional odds, reached the same conclusion (interval excluding zero or not) for
-#nr.lmm_agree of #nr.lmm_n comparisons with the basic topoplot.
+*Proportional odds.* A likelihood-ratio test rejected proportional odds for #nr.po_rejected
+of #nr.po_n items ($p$ from #nr.po_p_min to #nr.po_p_max). We therefore report
+expected ratings (@fig:rating-estimates) instead of odds ratios. They stay within
+#nr.max_raw_model_difference scale points of the raw means.
+
+*Linear mixed model.* A linear mixed model, which does not assume proportional odds, led to
+the same conclusion for #nr.lmm_agree of #nr.lmm_n comparisons with the basic topoplot.
 
 #figure(
   image("figures/likert_estimate_figure.pdf", width: 100%),
@@ -1100,33 +1111,34 @@ proportional odds, reached the same conclusion (interval excluding zero or not) 
 #let part-feedback = [
 == Open-ended feedback <sec:feedback-codebook>
 
-The coding produced #nf.n_units meaning units from #nf.n_participants_coded participants. A
-unit that evaluates several visualizations counts once for each, giving #nf.n_rows coded rows.
-@tab:codebook lists the #nf.n_themes themes.
+The coding produced #nf.n_units meaning units from #nf.n_participants_coded participants. @tab:codebook lists
+the #nf.n_themes themes.
 
 #figure(
   kind: table,
   tbl(table(
-    columns: (0.8fr, 2fr),
+    columns: (auto, 1fr),
     align: left,
-    inset: (x: 4pt, y: 3pt),
+    inset: (x: 4pt, y: 2.5pt),
     stroke: 0.4pt + luma(210),
     table.header([*Theme*], [*Definition*]),
     ..nf.codebook.map(r => (r.Theme, r.Explanation)).flatten(),
   )),
   caption: [Codebook of the open-ended feedback.],
+  // Full width: one line per theme, so that both feedback tables fit on one page.
+  placement: top,
+  scope: "parent",
 ) <tab:codebook>
 
-Suggestions for changing a design are not evaluations, so they were not coded.
-@tab:suggestions lists those that #nf.n_participants_suggestions participants made in the two
-free-text questions of the survey.
+Suggestions for changing a design were not coded. @tab:suggestions lists those of
+#nf.n_participants_suggestions participants.
 
 #figure(
   kind: table,
   tbl(table(
     columns: (0.8fr, 2.4fr, 0.7fr),
     align: (left, left, right),
-    inset: (x: 4pt, y: 3pt),
+    inset: (x: 4pt, y: 2.5pt),
     stroke: 0.4pt + luma(210),
     table.header([*Design*], [*Suggestion*], [*Participants*]),
     ..nf.suggestions.map(r => r.Design).dedup().map(d => {
@@ -1178,7 +1190,8 @@ the region labels used in the data. Participants saw the grid without labels.
 ) <fig:grid-labels>
 ]
 
-// Seven chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec). Inside a chapter, parts follow the paper.
+// Seven chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec,
+// with the open-ended feedback since 27 Dec). Inside a chapter, parts follow the paper.
 // A chapter's label, if any, sits on its heading; list it in one of its parts' labels too.
 #let chapters = (
   (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
@@ -1206,16 +1219,17 @@ the region labels used in the data. Participants saw the grid without labels.
     (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
     (labels: ("sec:rating-items", "tab:rating-items"), body: part-rating-items),
   )),
-  (title: [Task analysis], label: none, parts: (
+  (title: [Analysis of Tasks 1 and 2], label: none, parts: (
     (labels: ("sec:models", "tab:model-specs", "tab:image-term"), body: part-models),
     // One Task 2 section: robustness and hit rates (part-task2-robustness opens it).
     (labels: ("sec:task2-robustness", "fig:ppc", "sec:hit-miss", "tab:hit-rates"),
       body: [#part-task2-robustness #part-hit-miss]),
     (labels: ("sec:time-checks",), body: part-time),
-    (labels: ("sec:feedback-codebook", "tab:codebook", "tab:suggestions"), body: part-feedback),
   )),
-  (title: [Subjective ratings], label: "sec:ratings-checks", parts: (
-    (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),
+  (title: [Subjective ratings and open-ended feedback], label: none, parts: (
+    // One part, so that the ratings stay first, as in the paper's Results.
+    (labels: ("sec:ratings-checks", "fig:rating-estimates", "sec:feedback-codebook",
+      "tab:codebook", "tab:suggestions"), body: [#part-ratings #part-feedback]),
   )),
 )
 #let parts = chapters.map(c => c.parts).flatten()

@@ -635,8 +635,7 @@ and were excluded. Of the #ns.n_started_after_launch records started in this per
 We screened for careless responding with two checks that were not planned in advance:
 unusually fast completion (relative speed index above #nq.speed_cutoff @leiner2019too;
 #nq.n_speeders_word participants) and the same rating on all #nq.n_rating_items rating items
-(#nq.n_straight_liners_word participants). We kept all participants and repeated the rating
-analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed == 0 [no
+(#nq.n_straight_liners_word participants). We kept all participants and repeated the rating, Task 1 and Task 2 analyses without the #nq.n_flagged_word flagged ones; #if nr.quality_n_changed == 0 [no
 conclusion changed] else [#nr.quality_n_changed of #nr.quality_n_contrasts comparisons
 changed] (#sref("sec:quality-checks") and #sref("tab:quality-summary")).
 
@@ -826,7 +825,9 @@ were harder than others (#sref("tab:image-term")).
 _Completion time and ratings._ Completion times were skewed, because some trials took much
 longer than most. We therefore analyzed log time with a linear model that included trial
 position, and report ratios of geometric means, which such long trials affect less than
-ordinary means. Ratings were analyzed with cumulative link models.
+ordinary means. To relate time to accuracy in Task~1, we added each participant's mean log
+time and each trial's deviation from it to the accuracy model. Ratings were analyzed with
+cumulative link models.
 
 _Comparisons._ For each outcome, we first tested the overall effect of design with a
 likelihood-ratio test and then compared each design with the basic topoplot, adjusting for
@@ -858,8 +859,8 @@ three themes were added ("Mistaken for time course", "Confusing scale direction"
 "Visual clutter"), two were narrowed ("Accessibility" to "Color blindness accessibility" and
 "Space/scalability" to "Space on the page"), and five were given plainer names. Comments
 that named a reason why a design is easy or hard were coded under that reason. The affected
-units were reassigned. The codebook is given in
-#sref("sec:feedback-codebook") and #sref("tab:codebook"), and the suggestions in #sref("tab:suggestions").
+units were reassigned. The codebook and the suggestions are given in
+#sref("sec:feedback-codebook").
 
 = Results
 
@@ -1026,6 +1027,18 @@ in Task~1
  and #ntm.task2.longer_min to #ntm.task2.longer_max longer in Task~2. Bivariate corners was
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
 #sym.times#ntm.task2.slowest_ratio). Only one comparison, marker size in Task~1, depended on the outlier rule (#sref("sec:time-checks")).
+
+#let time-within = ntm.time_accuracy.log_time_within
+#let time-between = ntm.time_accuracy.log_time_between_c
+#assert(
+  time-within.excludes_one and float(time-within.odds_ratio) < 1 and not time-between.excludes_one,
+  message: "Time and accuracy changed; update Completion Time",
+)
+In Task~1, participants were less often correct on trials that took them longer than usual:
+twice the usual time went with an odds ratio of #time-within.odds_ratio for a correct answer
+(95% CI #time-within.lower to #time-within.upper). Longer times may therefore reflect harder
+trials. Participants who were slower overall were not clearly more or less accurate
+(#time-between.odds_ratio, #time-between.lower to #time-between.upper).
 
 // Layout before number order (you, 15 Dec 2026): defined before its text, this figure fits on
 // the page of the Center Bias section. It is then Figure 5 and completion time Figure 6,

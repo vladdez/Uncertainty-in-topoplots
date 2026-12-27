@@ -124,8 +124,9 @@ rsi_check <- list(
 ```
 
 Two checks flag participants who may not have answered carefully. Flagged participants
-are **kept** in all main analyses; the [Subjective evaluation](subjective.qmd) page
-repeats the rating contrasts without them as a sensitivity analysis.
+are **kept** in all main analyses. As a sensitivity analysis, both tasks are repeated
+without them [below](#without-flagged), and the ratings on the
+[Subjective evaluation](subjective.qmd) page.
 
 - **Too fast:** `r nrow(speeders)` participants have a speed index above
   `r speed_cutoff`.
@@ -314,6 +315,69 @@ rating_variety |>
 
 The blue bar holds the participants flagged for giving the same rating everywhere.
 
+## Tasks 1 and 2 without the flagged participants {#without-flagged}
+
+```{r flagged-refit}
+#| include: false
+#| cache: false
+# Refits the primary models of both tasks (about 30 s) and stops if the fits on all
+# participants do not reproduce the published numbers.
+flagged_refit <- new.env()
+source(project_path("scripts", "flagged_participants_sensitivity.R"), local = flagged_refit)
+refit <- flagged_refit$result
+write_manuscript_numbers("flagged_refit", refit)
+
+refit_p <- \(p) { x <- p_text(p); if (startsWith(x, "<")) x else paste("=", x) }
+refit_changed <- refit$task1$n_changed + refit$task2$n_changed
+refit_overall_changed <-
+  (flagged_refit$task1_all$p < .05) != (flagged_refit$task1_kept$p < .05) ||
+  (flagged_refit$task2_all$p < .05) != (flagged_refit$task2_kept$p < .05)
+refit_interval <- \(d) sprintf(
+  "%s [%s, %s]", signed_text(100 * d$difference),
+  signed_text(100 * d$lower), signed_text(100 * d$upper)
+)
+refit_rows <- function(all, kept, task) {
+  stopifnot(identical(all$contrasts$vistype, kept$contrasts$vistype))
+  tibble::tibble(
+    task = task, vistype = all$contrasts$vistype,
+    diff_all = refit_interval(all$contrasts), p_all = p_text(all$contrasts$p_adjusted),
+    diff_kept = refit_interval(kept$contrasts), p_kept = p_text(kept$contrasts$p_adjusted)
+  ) |>
+    arrange(order_vistype(vistype)) |>
+    mutate(vistype = table_vistype(vistype))
+}
+```
+
+`r if (refit_changed == 0 && !refit_overall_changed) "Leaving out the flagged participants changes no conclusion in either task." else "Leaving out the flagged participants changes at least one result (see the table)."`
+The primary models of [Task 1](task1.qmd) and [Task 2](task2.qmd) were fitted again
+without the `r length(flagged_ids)` flagged participants, on `r refit$n_participants`
+participants and `r refit$task1$n_trials` trials per task.
+
+- **Overall test of visualization.** Task 1: *p* `r refit_p(flagged_refit$task1_all$p)`
+  with all participants, *p* `r refit_p(flagged_refit$task1_kept$p)` without the flagged
+  ones. Task 2: *p* `r refit_p(flagged_refit$task2_all$p)` and
+  *p* `r refit_p(flagged_refit$task2_kept$p)`.
+- **Comparisons with Basic topoplot.** `r refit_changed` of 12 comparisons became or
+  stopped being significant. The differences moved by at most `r refit$task1$max_shift`
+  percentage points in Task 1 and `r refit$task2$max_shift` in Task 2.
+
+```{r flagged-refit-table}
+#| echo: false
+#| cache: false
+bind_rows(
+  refit_rows(flagged_refit$task1_all, flagged_refit$task1_kept, "Task 1 accuracy"),
+  refit_rows(flagged_refit$task2_all, flagged_refit$task2_kept, "Task 2 score")
+) |>
+  kable_grouped(
+    c("Task", "Visualization", "Difference [95% CI]", "p", "Difference [95% CI]", "p"),
+    setNames(c(2, 2, 2), c(" ", "All participants", "Without flagged participants")),
+    c("l", "l", "r", "r", "r", "r")
+  )
+```
+
+Differences from Basic topoplot in percentage points, with Dunnett-adjusted simultaneous
+95% intervals and *p* values for the six comparisons in each task.
+
 ## Summary of the quality-control results
 
 ```{r quality-summary-text}
@@ -346,8 +410,10 @@ straight_liners_above_chance <- all(
   `r sprintf("%.2f", min(straight_liner_values$task2_score))`–`r sprintf("%.2f", max(straight_liner_values$task2_score))`.
   `r if (straight_liners_above_chance) "All of them are above chance in both tasks." else "Not all of them are above chance in both tasks (see the table)."`
 - **What was done.** No participant was excluded: all flagged participants are kept in
-  every main analysis. The [Subjective evaluation](subjective.qmd) page repeats the
-  rating contrasts without them as a sensitivity analysis.
+  every main analysis. Both tasks were repeated without them
+  ([above](#without-flagged)), and so were the ratings
+  ([Subjective evaluation](subjective.qmd)).
+  `r if (refit_changed == 0 && !refit_overall_changed) "No conclusion about Task 1 or Task 2 changed." else "At least one Task 1 or Task 2 result changed."`
 
 ```{r manuscript-numbers-quality}
 #| include: false

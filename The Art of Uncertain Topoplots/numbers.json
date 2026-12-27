@@ -773,6 +773,31 @@
       }
     }
   },
+  "flagged_refit": {
+    "n_participants": 145,
+    "task1": {
+      "n_trials": "3,045",
+      "overall_chi": "11.9",
+      "overall_df": 6,
+      "overall_p": ".064",
+      "overall_significant": false,
+      "n_changed": 0,
+      "n_significant": 0,
+      "min_p": ".173",
+      "max_shift": "0.3"
+    },
+    "task2": {
+      "n_trials": "3,045",
+      "overall_chi": "8.8",
+      "overall_df": 6,
+      "overall_p": ".184",
+      "overall_significant": false,
+      "n_changed": 0,
+      "n_significant": 0,
+      "min_p": ".400",
+      "max_shift": "0.3"
+    }
+  },
   "hit_miss": {
     "n_participants": 153,
     "image_term": {

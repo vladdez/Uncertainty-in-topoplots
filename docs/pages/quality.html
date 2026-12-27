@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -74,10 +77,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8dccdcbb03bb7b7d2c84fc59fef643f4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0ddde8ee33b47d576fc337749e490c78.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -107,7 +110,7 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 }</script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -229,6 +232,7 @@ window.Quarto = {
   <ul>
   <li><a href="#too-fast-the-speed-index-time_rsi" id="toc-too-fast-the-speed-index-time_rsi" class="nav-link active" data-scroll-target="#too-fast-the-speed-index-time_rsi">Too fast: the speed index (TIME_RSI)</a></li>
   <li><a href="#same-rating-everywhere" id="toc-same-rating-everywhere" class="nav-link" data-scroll-target="#same-rating-everywhere">Same rating everywhere</a></li>
+  <li><a href="#without-flagged" id="toc-without-flagged" class="nav-link" data-scroll-target="#without-flagged">Tasks 1 and 2 without the flagged participants</a></li>
   <li><a href="#summary-of-the-quality-control-results" id="toc-summary-of-the-quality-control-results" class="nav-link" data-scroll-target="#summary-of-the-quality-control-results">Summary of the quality-control results</a></li>
   </ul>
 </nav>
@@ -255,7 +259,7 @@ window.Quarto = {
 </header>
 
 
-<p>Two checks flag participants who may not have answered carefully. Flagged participants are <strong>kept</strong> in all main analyses; the <a href="../pages/subjective.html">Subjective evaluation</a> page repeats the rating contrasts without them as a sensitivity analysis.</p>
+<p>Two checks flag participants who may not have answered carefully. Flagged participants are <strong>kept</strong> in all main analyses. As a sensitivity analysis, both tasks are repeated without them <a href="#without-flagged">below</a>, and the ratings on the <a href="../pages/subjective.html">Subjective evaluation</a> page.</p>
 <ul>
 <li><strong>Too fast:</strong> 6 participants have a speed index above
 <ol start="2" type="1">
@@ -538,13 +542,141 @@ window.Quarto = {
 </div>
 <p>The blue bar holds the participants flagged for giving the same rating everywhere.</p>
 </section>
+<section id="without-flagged" class="level2">
+<h2 class="anchored" data-anchor-id="without-flagged">Tasks 1 and 2 without the flagged participants</h2>
+<p>Leaving out the flagged participants changes no conclusion in either task. The primary models of <a href="../pages/task1.html">Task 1</a> and <a href="../pages/task2.html">Task 2</a> were fitted again without the 8 flagged participants, on 145 participants and 3,045 trials per task.</p>
+<ul>
+<li><strong>Overall test of visualization.</strong> Task 1: <em>p</em> = .057 with all participants, <em>p</em> = .064 without the flagged ones. Task 2: <em>p</em> = .200 and <em>p</em> = .184.</li>
+<li><strong>Comparisons with Basic topoplot.</strong> 0 of 12 comparisons became or stopped being significant. The differences moved by at most 0.3 percentage points in Task 1 and 0.3 in Task 2.</li>
+</ul>
+<div class="cell">
+<div class="cell-output-display">
+<table class="table table-striped table-hover table-sm caption-top small">
+<thead>
+<tr class="header">
+<th colspan="2" style="text-align: center;" data-quarto-table-cell-role="th"></th>
+<th colspan="2" data-quarto-table-cell-role="th" style="text-align: center; border-bottom: 1px solid #adb5bd;">All participants</th>
+<th colspan="2" data-quarto-table-cell-role="th" style="text-align: center; border-bottom: 1px solid #adb5bd;">Without flagged participants</th>
+</tr>
+<tr class="even">
+<th style="text-align: left;" data-quarto-table-cell-role="th">Task</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Visualization</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Difference [95% CI]</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">p</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">Difference [95% CI]</th>
+<th style="text-align: right;" data-quarto-table-cell-role="th">p</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">Adjacent plots</td>
+<td style="text-align: right;">−2.5 [−8.4, +3.3]</td>
+<td style="text-align: right;">.728</td>
+<td style="text-align: right;">−2.8 [−8.9, +3.3]</td>
+<td style="text-align: right;">.680</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">Bivariate corners</td>
+<td style="text-align: right;">−4.4 [−10.5, +1.7]</td>
+<td style="text-align: right;">.234</td>
+<td style="text-align: right;">−4.7 [−10.8, +1.5]</td>
+<td style="text-align: right;">.206</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">Bivariate range</td>
+<td style="text-align: right;">−5.2 [−11.4, +0.9]</td>
+<td style="text-align: right;">.116</td>
+<td style="text-align: right;">−4.9 [−11.1, +1.3]</td>
+<td style="text-align: right;">.173</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">Marker size</td>
+<td style="text-align: right;">−3.5 [−9.5, +2.6]</td>
+<td style="text-align: right;">.461</td>
+<td style="text-align: right;">−3.3 [−9.4, +2.8]</td>
+<td style="text-align: right;">.529</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">CI map</td>
+<td style="text-align: right;">+0.2 [−5.6, +6.0]</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">+0.4 [−5.5, +6.3]</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 1 accuracy</td>
+<td style="text-align: left;">HOP</td>
+<td style="text-align: right;">+0.6 [−5.2, +6.4]</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">+0.7 [−5.2, +6.6]</td>
+<td style="text-align: right;">.999</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">Adjacent plots</td>
+<td style="text-align: right;">+1.6 [−3.1, +6.4]</td>
+<td style="text-align: right;">.888</td>
+<td style="text-align: right;">+1.7 [−3.1, +6.6]</td>
+<td style="text-align: right;">.870</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">Bivariate corners</td>
+<td style="text-align: right;">−3.2 [−8.2, +1.7]</td>
+<td style="text-align: right;">.350</td>
+<td style="text-align: right;">−3.1 [−8.3, +2.0]</td>
+<td style="text-align: right;">.400</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">Bivariate range</td>
+<td style="text-align: right;">+0.6 [−4.1, +5.3]</td>
+<td style="text-align: right;">.999</td>
+<td style="text-align: right;">+0.9 [−4.0, +5.9]</td>
+<td style="text-align: right;">.992</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">Marker size</td>
+<td style="text-align: right;">−0.4 [−5.2, +4.4]</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">−0.2 [−5.1, +4.7]</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+<tr class="odd">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">CI map</td>
+<td style="text-align: right;">+1.5 [−3.2, +6.1]</td>
+<td style="text-align: right;">.929</td>
+<td style="text-align: right;">+1.8 [−3.0, +6.6]</td>
+<td style="text-align: right;">.856</td>
+</tr>
+<tr class="even">
+<td style="text-align: left;">Task 2 score</td>
+<td style="text-align: left;">HOP</td>
+<td style="text-align: right;">−0.5 [−5.3, +4.3]</td>
+<td style="text-align: right;">1.000</td>
+<td style="text-align: right;">−0.4 [−5.4, +4.5]</td>
+<td style="text-align: right;">1.000</td>
+</tr>
+</tbody>
+</table>
+</div>
+</div>
+<p>Differences from Basic topoplot in percentage points, with Dunnett-adjusted simultaneous 95% intervals and <em>p</em> values for the six comparisons in each task.</p>
+</section>
 <section id="summary-of-the-quality-control-results" class="level2">
 <h2 class="anchored" data-anchor-id="summary-of-the-quality-control-results">Summary of the quality-control results</h2>
 <ul>
 <li><strong>Flagged participants.</strong> 8 of 153 participants: 6 with a speed index above 2 and 2 who gave the same rating to all 28 rating items (no participant is flagged by both checks).</li>
 <li><strong>Too fast.</strong> The fast participants answered 67%–90% of the Task 1 trials correctly (chance 50%) and had Task 2 mean scores of 0.57–0.78 (random click 0.39). All of them are above chance in both tasks: fast, but not guessing.</li>
 <li><strong>Same rating everywhere.</strong> The constant ratings were 3 and 5. These participants answered 48%–67% of the Task 1 trials correctly and had Task 2 mean scores of 0.56–0.71. Not all of them are above chance in both tasks (see the table).</li>
-<li><strong>What was done.</strong> No participant was excluded: all flagged participants are kept in every main analysis. The <a href="../pages/subjective.html">Subjective evaluation</a> page repeats the rating contrasts without them as a sensitivity analysis.</li>
+<li><strong>What was done.</strong> No participant was excluded: all flagged participants are kept in every main analysis. Both tasks were repeated without them (<a href="#without-flagged">above</a>), and so were the ratings (<a href="../pages/subjective.html">Subjective evaluation</a>). No conclusion about Task 1 or Task 2 changed.</li>
 </ul>
 
 
