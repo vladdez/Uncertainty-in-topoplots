@@ -64,7 +64,7 @@ website:
           - href: fixed-figures.md
             text: "Fixed figures (62)"
           - href: requested-changes.md
-            text: "Requested changes (20)"
+            text: "Requested changes (21)"
       - section: "Paper"
         contents:
           - href: limitations.md

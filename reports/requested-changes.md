@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R21. Figure 8 (open-ended feedback): one bar per participant](#r21) | Paper Figure 8, Open-ended feedback, Summary | 27 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R20. Figure S11 (posterior predictive check): gap between the panels](#r20) | Supplement Figure S11 | 25 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R19. Figure S12 (expected ratings): four panels in one row](#r19) | Supplement Figure S12 | 25 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R18. Figure 7 (ratings): four panels in one row](#r18) | Paper Figure 7 | 25 Dec 2026 |
@@ -32,6 +33,34 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R21. Figure 8 (open-ended feedback): one bar per participant {#r21}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** paper Figure 8 (`pages/feedback.qmd`, `make_a305_bars`) · **Changed:** 27 Dec 2026
+:::
+
+**Request.** Make the figure compact; it took almost half a page.
+
+**Change.**
+
+- Each cell is one line with one bar per participant, sorted and coloured from −2 (dark brown) to
+  +2 (dark green). Before, each cell had five rows of dots on the colour of the median.
+- The number after the bars is how many participants commented.
+- The figure is 3.1 inches high instead of 4.6.
+- All 16 themes are shown. The rule for cells with one or two participants
+  ([V35](fixed-figures.md#v35)) is no longer needed, because no median is shown. "Space on the
+  page", which that rule left out, is back.
+- The caption is shorter. The rule that comments on bivariate maps in general count for both
+  bivariate designs moved to a footnote in Section 6.5.
+- The codes did not change. The earlier matrix stays on the
+  [feedback page](https://vladdez.github.io/Uncertainty-in-topoplots/pages/feedback.html) as a tab.
+
+::: {layout-ncol=2}
+![Before](img/figure8-compact-before.png){fig-alt="Figure 8 before: matrix of 15 themes by seven visualizations, with cells coloured by the median and five rows of dots in each cell"}
+
+![After](img/figure8-compact-after.png){fig-alt="Figure 8 after: table of 16 themes by seven visualizations, with one line of coloured bars and a count in each cell"}
+:::
 
 ## R20. Figure S11 (posterior predictive check): gap between the panels {#r20}
 

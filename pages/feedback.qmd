@@ -722,9 +722,103 @@ intensity"
 
 ::: {.panel-tabset}
 
+### Bars (one per participant)
+
+The version in the paper (Figure 8). Each bar is one participant, coloured by their median intensity and sorted from negative to positive; the number is how many participants commented. Half-point medians go to the whole point towards 0. The next tabs show the same data as matrices.
+
+```{r a305-intensity-bars}
+#| cache: false
+#| fig-width: 15
+#| fig-height: 6.6
+#| out-width: 100%
+#| fig-alt: "Table of evaluation themes by visualization type. Each cell holds one small bar per participant, sorted from strongly negative (dark brown) to strongly positive (dark green), followed by the number of participants. The longest rows are for how easy the bivariate maps are to understand, and they are mostly dark brown."
+# Figure 8 of the paper since 27 Dec 2026 (3.1 in high; the matrix in the next tab needed 4.6 in).
+make_a305_bars <- function(print = FALSE) {
+  # Site sizes are nominal, see make_a305_intensity_matrix().
+  sz <- if (print) {
+    list(text = 7.5, legend = 7, n = 5.5, line = 0.2, key = 7, lineheight = 0.95)
+  } else {
+    list(text = 28, legend = 26, n = 21, line = 0.4, key = 15, lineheight = 0.5)
+  }
+  vis_levels <- figure_vistype(codebook_vistype)
+  bars <- a305_participant_theme |>
+    mutate(
+      vis = match(figure_vistype(codebook_vistype[as.character(visualization)]), vis_levels),
+      value = trunc(median_intensity)
+    ) |>
+    arrange(vis, theme, value) |>
+    group_by(vis, theme) |>
+    mutate(k = row_number()) |>
+    ungroup()
+  stopifnot(!anyNA(bars$vis), nrow(bars) == nrow(a305_participant_theme))
+  # Most discussed theme on top.
+  theme_levels <- bars |> count(theme) |> arrange(n, desc(theme)) |> pull(theme)
+  # Column width in bars: the fullest cell, its number and a gap.
+  column <- max(bars$k) + 6
+  bars <- bars |>
+    mutate(x = (vis - 1) * column + k, y = match(theme, theme_levels),
+           value = factor(value, levels = -2:2))
+  totals <- bars |> group_by(vis, y) |> summarise(x = max(x), n = n(), .groups = "drop")
+  starts <- (seq_along(vis_levels) - 1) * column + 0.5
+  rules <- tidyr::expand_grid(x = starts, y = seq_along(theme_levels) - 0.5)
+  ggplot(bars) +
+    geom_segment(data = rules, aes(x, y, xend = x + column - 3, yend = y),
+                 colour = "grey90", linewidth = sz$line) +
+    geom_tile(aes(x, y, fill = value), width = 0.82, height = 0.62) +
+    geom_text(data = totals, aes(x + 1.1, y, label = n), hjust = 0,
+              size = sz$n / ggplot2::.pt, colour = "grey35", family = "Lato") +
+    scale_x_continuous(
+      position = "top", breaks = starts,
+      # Two lines in print, where the columns are narrower than the longest names.
+      labels = if (print) sub(" ", "\n", vis_levels) else vis_levels,
+      limits = c(0.4, length(vis_levels) * column - 2.5), expand = c(0, 0)
+    ) +
+    scale_y_continuous(
+      breaks = seq_along(theme_levels), labels = theme_levels,
+      limits = c(0.45, length(theme_levels) + 0.5), expand = c(0, 0)
+    ) +
+    scale_fill_manual(
+      values = c("-2" = "#A6611A", "-1" = "#DFB98A", "0" = "#D9D9D9",
+                 "1" = "#80CDC1", "2" = "#018571"),
+      labels = c("\u22122 strongly negative", "\u22121", "0", "+1", "+2 strongly positive"),
+      drop = FALSE, name = "One bar = one participant"
+    ) +
+    theme_void(base_family = "Lato", base_size = sz$text) +
+    theme(
+      axis.text.y = element_text(size = sz$text, hjust = 1, margin = margin(r = 4)),
+      axis.text.x.top = element_text(
+        size = sz$text, lineheight = sz$lineheight, hjust = 0, vjust = 0, margin = margin(b = 3),
+        colour = vistype_label_colours(codebook_vistype, other = "#222222")
+      ),
+      legend.position = "bottom",
+      legend.title = element_text(size = sz$legend),
+      legend.text = element_text(size = sz$legend, margin = margin(l = 2, r = 5)),
+      legend.key.size = grid::unit(sz$key, "pt"),
+      legend.margin = margin(t = 2),
+      plot.margin = margin(1, 2, 1, 1)
+    )
+}
+a305_bars <- make_a305_bars()
+a305_bars
+
+# Copies for the Summary page (PNG) and the paper (PDF, true size at full journal width).
+ggsave_st(
+  project_path("figures", "site", "a305_intensity_distribution_figure.png"),
+  a305_bars,
+  width = 15, height = 6.6, units = "in", dpi = 180,
+  device = ragg::agg_png, bg = "white"
+)
+ggsave_print(
+  project_path("figures", "print", "a305_intensity_distribution_figure.pdf"),
+  make_a305_bars(print = TRUE),
+  width = print_width[["full"]],
+  height = 3.1
+)
+```
+
 ### Matrix (distribution)
 
-The version in the paper (Figure 8). Cells with one or two participants are white with grey dots. The next tab colours every cell and also shows themes with only such cells.
+Figure 8 of the paper until 27 December 2026. Cell colour is the median across participants. Cells with one or two participants are white with grey dots. The next tab colours every cell and also shows themes with only such cells.
 
 ```{r a305-intensity-matrix-distribution}
 #| cache: false
@@ -739,35 +833,11 @@ a305_matrix_summary <- a305_intensity_summary |>
   group_by(theme) |>
   filter(!all(sparse)) |>
   ungroup()
-# Themes left out; the captions of the paper and the summary page name them.
-a305_themes_not_shown <- setdiff(
-  as.character(a305_intensity_summary$theme), as.character(a305_matrix_summary$theme)
-)
 a305_intensity_distribution <- make_a305_intensity_matrix(
   a305_matrix_summary, cutoff = TRUE, dots = TRUE, values = FALSE,
   dot_rows = TRUE, participants = a305_participant_theme
 )
 a305_intensity_distribution
-
-# Copies for the Summary page: PNG, and a vector PDF at the same layout size
-# (text scales with the figure when it is placed at full width).
-ggsave_st(
-  project_path("figures", "site", "a305_intensity_distribution_figure.png"),
-  a305_intensity_distribution,
-  width = 15, height = 12.9, units = "in", dpi = 180,
-  device = ragg::agg_png, bg = "white"
-)
-# Print version for the paper (Figure 8): laid out at the journal's full width with its
-# own sizes (30 Nov 2026; was the 15-in layout shrunk to 7 in, text about 5 pt).
-ggsave_print(
-  project_path("figures", "print", "a305_intensity_distribution_figure.pdf"),
-  make_a305_intensity_matrix(
-    a305_matrix_summary, cutoff = TRUE, dots = TRUE, values = FALSE,
-    dot_rows = TRUE, participants = a305_participant_theme, print = TRUE
-  ),
-  width = print_width[["full"]],
-  height = 4.6 # 15 themes; 4.9 with 16
-)
 ```
 
 ### Matrix (all themes and cells)
@@ -1554,8 +1624,6 @@ write_manuscript_numbers("feedback", list(
     paste(a305_detail_numbers$Theme, a305_detail_numbers$Detail, sep = " | ")
   ),
   suggestions = purrr::transpose(as.list(a305_suggestion_counts)),
-  n_themes_not_shown = length(a305_themes_not_shown),
-  themes_not_shown = I(a305_themes_not_shown),
   n_participants_suggestions = n_distinct(a305_suggestions$CASE),
   n_rows = nrow(a305_content_analysis),
   n_themes = nrow(a305_codebook),

@@ -117,6 +117,11 @@
   bibliography: bibliography("refs.bib"),
 )
 
+// Less white space around figures and tables than the template (caption gap 10pt, and
+// 1.5em between a figure at the top of a page and what follows).
+#set figure(gap: 6pt)
+#set place(clearance: 0.8em)
+
 = Introduction
 
 Scientific estimates are often accompanied by uncertainty, but representing uncertainty for
@@ -950,7 +955,7 @@ units were reassigned. The codebook is given in
     and nf.bivariate.at("Learnability").positive > nf.bivariate.at("Learnability").negative
     and fcell("Preference | CI map").positive == fcell("Preference | CI map").n
     and fsug("Marker size", "Reverse the scale") == calc.max(..nf.suggestions.map(r => r.n))
-    and nf.themes_not_shown.len() == 1
+    
     and fcell("Medium compatibility | HOP").negative * 2 > fcell("Medium compatibility | HOP").n,
   message: "Feedback directions or cells changed; update Open-ended Feedback",
 )
@@ -1085,9 +1090,10 @@ the voltage and its SE, which the basic topoplot cannot do. Adjacent plots (#rat
 
 Of the #nf.n_participants_total participants, #nf.n_participants_feedback gave open-ended
 feedback, and #nf.n_participants_coded of them commented on a specific design
-(@fig:feedback). We counted one entry per participant, visualization and theme. Comments on
-bivariate maps in general, made by #nf.n_participants_general participants, count for both
-bivariate designs. The feedback was mostly positive for adjacent plots
+(@fig:feedback). We counted one
+entry per participant, visualization and theme.#footnote[Comments on bivariate maps in
+general, made by #nf.n_participants_general participants, count for both bivariate designs.]
+The feedback was mostly positive for adjacent plots
 (#fdir("Adjacent plots").positive positive and #fdir("Adjacent plots").negative negative
 entries), the CI map (#fdir("CI map").positive and #fdir("CI map").negative) and the basic
 topoplot
@@ -1121,10 +1127,7 @@ show reliable electrodes (#nword(fsug("Marker size", "Reverse the scale")) parti
 
 #figure(
   image("figures/a305_intensity_distribution_figure.pdf", width: 100%),
-  caption: [Open-ended feedback by theme and visualization. Each dot is one participant, in
-    the row of their median evaluation intensity (+2 at the top, −2 at the bottom); cell
-    color is the median across participants. White cells with gray dots have only one or two participants, so the median
-    intensity is not shown. Comments on bivariate maps in general count for both bivariate designs. The theme "#nf.themes_not_shown.first()" is not shown, because no design had more than two comments on it.],
+  caption: [Open-ended feedback by theme and visualization. Each bar is one participant, colored by the median intensity of their comments on that theme. Numbers: participants who commented.],
   placement: top,
   scope: "parent",
 ) <fig:feedback>
@@ -1231,7 +1234,8 @@ scale.
     table.hline(stroke: 0.5pt),
     [Basic topoplot],
     [Uncertainty shown elsewhere; quick pattern comparison],
-    [- Fastest
+    [- Fastest in both tasks
+
      - Easy to understand],
     [- Shows no uncertainty],
     [–],
@@ -1240,7 +1244,7 @@ scale.
     [Default for papers and reports],
     [- Easy to understand
      - Voltage and SE both visible],
-    [- Slower; two maps to compare
+    [- Slower in both tasks; two maps
      - Unreliable regions can stand out],
     [- Reverse the SE color scale (#fsug("Adjacent plots", "Reverse"))
      - Add a third map: SNR (#fsug("Adjacent plots", "Add a third"))],
@@ -1248,10 +1252,12 @@ scale.
     [Bivariate corners],
     [Not recommended],
     [- Look liked by some],
-    [- Hardest to understand; slowest
+    [- Slowest in both tasks
+     - Hardest to understand
+
      - Colors hard to match to legend
 
-     - Doubts about color blindness],
+     - Hard to make colorblind-friendly],
     table.cell(rowspan: 2)[For both bivariate maps:
      - Show next to a voltage map (#fsug("Bivariate maps", "Show them"))
      - Use more distinct colors (#fsug("Bivariate maps", "Use very distinct"))],
@@ -1262,7 +1268,7 @@ scale.
      - Voltage and SE in one map],
     [- Hard to understand
      - Changes the voltage colors
-     - Doubts about color blindness],
+     - Hard to make colorblind-friendly],
     table.hline(stroke: 0.25pt + luma(200)),
     [Marker size],
     [When one map must keep the voltage colors],
