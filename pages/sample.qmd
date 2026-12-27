@@ -1359,7 +1359,7 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
   # Site sizes are nominal (drawn at 96/180 by showtext); print sizes are true pt.
   s <- if (print) {
     list(base = print_text$text, question = print_text$text, ticks = print_text$small,
-         segment = print_text$small / ggplot2::.pt, margin = margin(3, 42, 3, 3),
+         segment = print_text$small / ggplot2::.pt, margin = margin(1, 42, 3, 16),
          rect_line = 0.4, tag = print_text$text,
          country = print_text$text, software = print_text$text, lineheight = 0.9)
   } else {
@@ -1423,7 +1423,7 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
     scale_y_continuous(
       breaks = seq_along(levels(composition$question)),
       labels = levels(composition$question),
-      expand = expansion(add = 0.5)
+      expand = expansion(add = if (print) c(0.45, 0.37) else 0.5)
     ) +
     labs(x = "Percent of respondents", y = NULL) +
     coord_cartesian(clip = "off") +
@@ -1431,6 +1431,7 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
     theme(
       axis.text.y = element_text(size = s$question, face = "bold"),
       axis.text.x = element_text(size = s$ticks),
+      axis.title.x = element_text(size = s$ticks),
       axis.ticks.y = element_blank(),
       axis.line.y = element_blank(),
       plot.margin = s$margin
@@ -1487,6 +1488,19 @@ make_participant_characteristics_icons_compact <- function(print = FALSE, icons 
       size = s$software, lineheight = if (print) s$lineheight else 0.7
     ))
 
+  # Print: (a)-(c) sit on the first line of their panel instead of a line of their own
+  # (28 Dec 2026). A numeric position reserves no space for the tag; negative x values
+  # reach into the left margin of the figure.
+  if (print) {
+    tag_at <- \(x, y, vjust) theme(
+      plot.tag = element_text(hjust = 0, vjust = vjust, size = s$tag, face = "plain"),
+      plot.tag.position = c(x, y)
+    )
+    p_composition <- p_composition + tag_at(-0.03045, 0.7957, 0.5)
+    p_country <- p_country + tag_at(-0.062, 1, 1)
+    p_software <- p_software + tag_at(0, 1, 1)
+  }
+
   p_composition /
     (p_country + p_software) +
     plot_layout(heights = c(0.42, 1.58)) +
@@ -1526,9 +1540,9 @@ if (isTRUE(params$export_artifacts)) {
     project_path("figures", "print", "participant_characteristics_icons_compact.pdf"),
     make_participant_characteristics_icons_compact(print = TRUE),
     width = print_width[["full"]],
-    # 4.8 in (was 5.6): the figure took more than half a page in the paper (30 Nov 2026);
-    # below about 4.6 in the two-line software logos in C run into each other.
-    height = 4.8
+    # 4.4 in (was 4.8): the part labels no longer take two lines of their own
+    # (28 Dec 2026). Much lower, the two-line software logos in (c) run into each other.
+    height = 4.4
   )
 }
 ```
