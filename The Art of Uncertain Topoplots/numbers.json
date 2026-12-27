@@ -34,6 +34,10 @@
         "Explanation": "Suitability for print, papers, presentations, screens, or animation."
       },
       {
+        "Theme": "Mistaken for time course",
+        "Explanation": "Whether the animation is mistaken for voltage changing over time, instead of possible outcomes at one time point."
+      },
+      {
         "Theme": "Preference",
         "Explanation": "An explicit choice, ranking, liking, or dislike."
       },
@@ -52,12 +56,16 @@
       {
         "Theme": "Task suitability",
         "Explanation": "Usefulness for a particular analytical or comparison task."
+      },
+      {
+        "Theme": "Wrong scale direction",
+        "Explanation": "Whether the uncertainty scale runs the wrong way, so that unreliable regions stand out instead of reliable ones."
       }
     ],
     "n_units": 283,
     "n_recoded": 13,
     "n_rows": 297,
-    "n_themes": 13,
+    "n_themes": 15,
     "n_participants_total": 153,
     "n_participants_coded": 71,
     "n_participants_with_entries": 61,
@@ -89,7 +97,7 @@
       {
         "vistype": "HOP",
         "positive": 16,
-        "negative": 20,
+        "negative": 22,
         "direction": "mixed"
       },
       {
@@ -120,16 +128,9 @@
         "at_minus2": 6,
         "at_plus2": 0
       },
-      "Information integration | Adjacent plots": {
-        "n": 5,
-        "negative": 1,
-        "positive": 4,
-        "at_minus2": 0,
-        "at_plus2": 1
-      },
       "Information integration | Uncertainty markers": {
-        "n": 8,
-        "negative": 5,
+        "n": 7,
+        "negative": 4,
         "positive": 2,
         "at_minus2": 0,
         "at_plus2": 0
@@ -170,10 +171,10 @@
         "at_plus2": 1
       },
       "Interpretability | Uncertainty markers": {
-        "n": 8,
-        "negative": 5,
+        "n": 5,
+        "negative": 2,
         "positive": 3,
-        "at_minus2": 2,
+        "at_minus2": 1,
         "at_plus2": 2
       },
       "Interpretability | CI map": {
@@ -184,8 +185,8 @@
         "at_plus2": 4
       },
       "Interpretability | HOP": {
-        "n": 13,
-        "negative": 9,
+        "n": 10,
+        "negative": 6,
         "positive": 4,
         "at_minus2": 5,
         "at_plus2": 4
@@ -203,6 +204,13 @@
         "positive": 3,
         "at_minus2": 5,
         "at_plus2": 1
+      },
+      "Mistaken for time course | HOP": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 2,
+        "at_plus2": 0
       },
       "Preference | Adjacent plots": {
         "n": 7,
@@ -224,6 +232,13 @@
         "positive": 4,
         "at_minus2": 0,
         "at_plus2": 3
+      },
+      "Wrong scale direction | Uncertainty markers": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
       }
     }
   },
@@ -386,11 +401,18 @@
     "hit_chance": "1.6%",
     "stimulus_hit_min": "1%",
     "stimulus_hit_max": "70%",
+    "same_regions": {
+      "no_se": "21%",
+      "one_drawn": "11%",
+      "n_stimuli_higher": 29,
+      "p": ".001"
+    },
     "centre": {
       "n_stimuli": 30,
       "peak_border_stimuli": 26,
       "border_region_share": "34%",
       "border_click_share": "36%",
+      "border_click_expected": "64%",
       "ratio": "0.23",
       "lower": "0.19",
       "upper": "0.28",

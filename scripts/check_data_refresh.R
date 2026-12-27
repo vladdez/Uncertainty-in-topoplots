@@ -154,7 +154,8 @@ allowed_themes <- c(
   "Accessibility", "Aesthetics", "Information integration", "Informativeness",
   "Interpretability", "Learnability", "Legend/color mapping",
   "Medium compatibility", "Preference", "Reading effort", "SNR visibility",
-  "Space/scalability", "Task suitability"
+  "Space/scalability", "Task suitability", "Mistaken for time course",
+  "Wrong scale direction"
 )
 allowed_intensity <- c("-2", "-1", "0", "+1", "+2")
 invalid <- coded |>

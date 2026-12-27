@@ -79,6 +79,14 @@ Theme codebook:
 - `Task suitability`: usefulness for a particular analytical or comparison
   task.
 
+Themes added on 26 December 2026, after the first coding with the 13 themes above. The 12
+matching rows were moved to them by `scripts/recode_a305_new_themes.R`:
+
+- `Mistaken for time course`: whether the animation is mistaken for voltage
+  changing over time, instead of possible outcomes at one time point.
+- `Wrong scale direction`: whether the uncertainty scale runs the wrong way, so that
+  unreliable regions stand out instead of reliable ones.
+
 Read the responses from `A305_01` in `data/data_uncertain_topoplots_deidentified.csv`. Save the
 completed table to the `A305 content analysis` worksheet in
 `data/a305_content_analysis.xlsx`.

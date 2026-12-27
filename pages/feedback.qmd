@@ -106,6 +106,8 @@ The coders used the neutral code 0 for only `r a305_n_zero` of `r a305_n_units` 
 
 ### Theme codebook
 
+Two themes, Mistaken for time course and Wrong scale direction, were added after the first coding (26 December 2026), because the original 13 themes had no place for these recurring reasons. The 12 matching rows were moved to them (`scripts/recode_a305_new_themes.R`); wording and intensity stayed as coded.
+
 ```{r a305-theme-codebook}
 #| echo: false
 
@@ -119,11 +121,13 @@ a305_codebook <- tribble(
   "Learnability", "Whether interpretation becomes easier with exposure or practice.",
   "Legend/color mapping", "Clarity and intuitiveness of colors, scales, and their legends.",
   "Medium compatibility", "Suitability for print, papers, presentations, screens, or animation.",
+  "Mistaken for time course", "Whether the animation is mistaken for voltage changing over time, instead of possible outcomes at one time point.",
   "Preference", "An explicit choice, ranking, liking, or dislike.",
   "Reading effort", "Time, attention, or cognitive effort required to extract information.",
   "SNR visibility", "How clearly signal-to-noise ratio or uncertainty can be identified.",
   "Space/scalability", "Figure size, visual density, or ability to accommodate multiple plots.",
-  "Task suitability", "Usefulness for a particular analytical or comparison task."
+  "Task suitability", "Usefulness for a particular analytical or comparison task.",
+  "Wrong scale direction", "Whether the uncertainty scale runs the wrong way, so that unreliable regions stand out instead of reliable ones."
 )
 a305_codebook |>
   knitr::kable(
@@ -273,8 +277,8 @@ stopifnot(
 # brown (negative) to green (positive); blue
 # stays the Basic topoplot accent. Rows: themes by number of participant entries,
 # most at the top. Empty (white) cells: no comments.
-# cutoff = TRUE: cells with a305_sparse_max_n or fewer participants are grey and
-# not summarised, as in the table below. dots = TRUE: each participant is one
+# cutoff = TRUE: cells with a305_sparse_max_n or fewer participants are white
+# with grey dots and not summarised, as in the table below. dots = TRUE: each participant is one
 # small dot in the cell instead of "n = k".
 # Text sizes are nominal: showtext draws them at 96/180 (see analysis_setup.R).
 format_intensity <- function(x) {
@@ -292,7 +296,7 @@ format_intensity <- function(x) {
 intensity_bins <- seq(2, -2, by = -0.5)
 intensity_bin_labels <- format_intensity(intensity_bins)
 intensity_bin_colours <- setNames(
-  scales::div_gradient_pal("#A6611A", "#F5F5F5", "#018571")(
+  scales::div_gradient_pal("#A6611A", "#E2E2E2", "#018571")(
     scales::rescale(intensity_bins, from = c(-2, 2))
   ),
   intensity_bin_labels
@@ -363,6 +367,20 @@ dot_rows_key <- function(example = c(2, 4, 1, 3, 1), dot_size = 2.4, font_size =
       )
     )
   }
+}
+
+# Legend key of the dots: a plain dot, or for the grey dot a miniature of the white outlined
+# cell with the dot inside (cells with too few participants for a median).
+sparse_cell_key <- function(data, params, size) {
+  dot <- ggplot2::draw_key_point(data, params, size)
+  if (!identical(data$fill, "#A3A3A3")) return(dot)
+  grid::grobTree(
+    grid::rectGrob(
+      width = grid::unit(1, "npc"), height = grid::unit(1, "snpc"),
+      gp = grid::gpar(fill = "white", col = "#A3A3A3", lwd = 0.8)
+    ),
+    dot
+  )
 }
 
 make_a305_intensity_matrix <- function(summary, cutoff = TRUE, dots = FALSE,
@@ -461,7 +479,7 @@ n = ", n_participants)
     # One dot per participant in the row of their own median intensity (+2 at
     # the top, -2 at the bottom), dots right-aligned, so each cell shows the
     # distribution behind its median. A participant with two comments of
-    # different intensity can have a half-point median (3 cases); the dot goes
+    # different intensity can have a half-point median; the dot goes
     # to the row of the whole point towards 0.
     dot_data <- participants |>
       mutate(
@@ -483,6 +501,13 @@ n = ", n_participants)
     stopifnot(nrow(dot_data) == sum(summary$n_participants))
   }
 
+  # Grey dots: cells with too few participants for a median (cutoff = TRUE).
+  dot_label <- c(
+    "1 participant", paste0("Intensity is not shown\nif n \u2264 ", a305_sparse_max_n)
+  )
+  dot_data <- dot_data |>
+    left_join(distinct(cells, x, y, sparse_dot = grey), by = c("x", "y"))
+
   ggplot(cells, aes(x, y)) +
     # show.legend = TRUE: every bin keeps its swatch, also when no cell falls
     # into it (ggplot2 >= 3.5 otherwise shows only the bins present).
@@ -491,7 +516,10 @@ n = ", n_participants)
       show.legend = c(fill = TRUE, shape = FALSE)
     ) +
     geom_tile(
-      data = \(d) filter(d, grey), fill = "#E6E6E6", colour = "white", linewidth = sz$tile_line
+      # Not summarised: a white cell with a thin outline and grey dots, so it cannot be read
+      # as the grey of a median of 0 (user, 26 Dec 2026; the cell was grey before).
+      data = \(d) filter(d, grey), fill = "white", colour = "#D0D0D0",
+      linewidth = sz$tile_line / 2, width = 0.97, height = 0.93
     ) +
     geom_text(
       aes(label = cell_text, colour = dark),
@@ -503,11 +531,15 @@ n = ", n_participants)
     # The dot is mapped to a constant so that it gets its own legend key.
     geom_point(
       data = dot_data,
-      aes(dot_x, dot_y, shape = "1 participant"),
-      fill = "#222222", colour = "white", stroke = sz$dot_stroke,
-      size = sz$dot
+      aes(dot_x, dot_y, shape = if (cutoff) dot_label[sparse_dot + 1L] else dot_label[1]),
+      fill = if (cutoff) c("#222222", "#A3A3A3")[dot_data$sparse_dot + 1L] else "#222222",
+      colour = "white", stroke = sz$dot_stroke,
+      size = sz$dot, key_glyph = sparse_cell_key
     ) +
-    scale_shape_manual(values = c(`1 participant` = 21), name = NULL) +
+    scale_shape_manual(
+      values = setNames(rep(21, if (cutoff) 2 else 1), dot_label[if (cutoff) 1:2 else 1]),
+      breaks = dot_label[if (cutoff) 1:2 else 1], name = NULL
+    ) +
     # Legend only: a layer without positions, mapped to a constant so that the
     # second dot key (fullest cell, or how the rows read) gets its own entry
     # under "1 participant".
@@ -532,8 +564,12 @@ n = ", n_participants)
       },
       # Same key width as the key below, so the two labels line up.
       shape = guide_legend(
-        order = 2, override.aes = list(size = sz$key_dot, stroke = sz$key_stroke),
-        theme = theme(legend.key.width = grid::unit(if (print) 0.3 else key_width, "cm"))
+        order = 2, ncol = 1,
+        override.aes = list(
+          size = sz$key_dot, stroke = sz$key_stroke,
+          fill = if (cutoff) c("#222222", "#A3A3A3") else "#222222"
+        ),
+        theme = theme(legend.key.width = grid::unit(if (print) 0.42 else key_width, "cm"))
       ),
       alpha = guide_legend(
         order = 3,
@@ -575,11 +611,14 @@ intensity"
       caption = paste0(
         "Colour: median of participant-level median intensities (−2 strongly negative, +2 strongly positive).\n",
         if (dot_rows) {
-          "Dots: participants, in the row of their own median intensity (top +2, bottom −2; the 3 half-point medians go to the whole point towards 0)."
+          paste0(
+            "Dots: participants, in the row of their own median intensity (top +2, bottom −2; half-point medians, n = ",
+            sum(participants$median_intensity %% 1 != 0), ", go to the whole point towards 0)."
+          )
         } else if (dots) "Dots: participants." else "n: participants.",
         "
 ",
-        if (cutoff) paste0("Grey: ", a305_sparse_max_n, " or fewer participants, not summarised. ") else "",
+        if (cutoff) paste0("White with grey dots: ", a305_sparse_max_n, " or fewer participants, not summarised. ") else "",
         "Empty: no comments."
       )
     ) +
@@ -624,16 +663,17 @@ intensity"
 
 ### Matrix (distribution)
 
-The version in the paper (Figure 8). Cells with one or two participants are grey; the theme
+The version in the paper (Figure 8). Cells with one or two participants are white with grey dots; the theme
 Learnability, which has only such cells, is left out. The next tab shows every theme and cell.
 
 ```{r a305-intensity-matrix-distribution}
 #| cache: false
 #| fig-width: 15
-#| fig-height: 11.2
+#| fig-height: 12.9
 #| out-width: 100%
-#| fig-alt: "Matrix of evaluation themes by visualization type; cells with three or more participants are coloured by the binned median evaluation intensity, cells with one or two are grey; each cell shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned, so the spread of opinions is visible."
-# Since 15 Dec 2026 (audit V35): cells with a305_sparse_max_n or fewer participants are grey,
+#| fig-alt: "Matrix of evaluation themes by visualization type; cells with three or more participants are coloured by the binned median evaluation intensity, cells with one or two are white with grey dots; each cell shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned, so the spread of opinions is visible."
+# Since 15 Dec 2026 (audit V35): cells with a305_sparse_max_n or fewer participants are not
+# summarised (white, grey dots),
 # and themes with only such cells are left out. The next tab keeps the previous version.
 a305_matrix_summary <- a305_intensity_summary |>
   group_by(theme) |>
@@ -654,7 +694,7 @@ a305_intensity_distribution
 ggsave_st(
   project_path("figures", "site", "a305_intensity_distribution_figure.png"),
   a305_intensity_distribution,
-  width = 15, height = 11.2, units = "in", dpi = 180,
+  width = 15, height = 12.9, units = "in", dpi = 180,
   device = ragg::agg_png, bg = "white"
 )
 # Print version for the paper (Figure 8): laid out at the journal's full width with its
@@ -666,7 +706,7 @@ ggsave_print(
     dot_rows = TRUE, participants = a305_participant_theme, print = TRUE
   ),
   width = print_width[["full"]],
-  height = 4.3
+  height = 4.9
 )
 ```
 
@@ -678,9 +718,9 @@ rests on one or two participants.
 ```{r a305-intensity-matrix-distribution-all}
 #| cache: false
 #| fig-width: 15
-#| fig-height: 12
+#| fig-height: 13.8
 #| out-width: 100%
-#| fig-alt: "Matrix of all 13 evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned."
+#| fig-alt: "Matrix of all 15 evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned."
 make_a305_intensity_matrix(
   a305_intensity_summary, cutoff = FALSE, dots = TRUE, values = FALSE,
   dot_rows = TRUE, participants = a305_participant_theme
@@ -692,7 +732,7 @@ make_a305_intensity_matrix(
 ```{r a305-intensity-matrix-dots-square}
 #| cache: false
 #| fig-width: 15
-#| fig-height: 12
+#| fig-height: 13.8
 #| out-width: 100%
 #| fig-alt: "Matrix of evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity, with one small dot per participant growing as a square from its lower-right corner and no printed values."
 make_a305_intensity_matrix(

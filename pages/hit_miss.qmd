@@ -593,6 +593,18 @@ centre_border_effect <- function(d) {
 }
 centre_all <- centre_border_effect(centre_counts)
 
+# Share of all clicks the border regions would receive if a region's score mattered but
+# its place did not: the choice model above with the border effect set to zero. Each set
+# keeps its number of clicks. (The score-only model below cannot answer this: its score
+# curve is fitted to the clicks that already avoid the border.)
+centre_no_border_share <- local({
+  m <- glm(n ~ set + poly(score, 3) + border, family = quasipoisson, data = centre_counts)
+  weight <- exp(predict(m, type = "link") - coef(m)[["borderTRUE"]] * centre_counts$border)
+  set <- centre_counts$set
+  expected <- weight / ave(weight, set, FUN = sum) * ave(centre_counts$n, set, FUN = sum)
+  sum(expected[centre_counts$border]) / sum(expected)
+})
+
 # Expected clicks if only the score mattered: the same choice model without the
 # border term. Observed / expected per region, pooled over all stimulus x
 # visualization sets, is what the head map below shows.
@@ -757,7 +769,7 @@ ggsave_print(
 ```
 
 - **Where the peaks were** (descriptive): `r sum(centre_peaks$border)` of the `r nrow(centre_peaks)` peak regions lie on the border, in `r n_distinct(centre_peaks$stimulus[centre_peaks$border])` of the 30 stimuli. Border regions held `r centre_pct(centre_ring_table$peaks[centre_ring_table$ring == "Outer (border)"])` of the peaks but received only `r centre_pct(sum(centre_counts$n[centre_counts$border]) / sum(centre_counts$n))` of the clicks, about their share of the grid (`r centre_pct(mean(region_geometry$border))`); the centre ring, which holds no peak, received `r centre_pct(centre_ring_table$clicks[centre_ring_table$ring == "Centre"])`.
-- **Border regions are chosen less than their score predicts** (choice model, exploratory): for regions with the same score, a border region received `r sprintf("%.2f", centre_all$ratio)` times as many clicks as an interior one (95% CI `r sprintf("%.2f", centre_all$lower)`–`r sprintf("%.2f", centre_all$upper)`; the interval allows for the overdispersion of the clicks, a factor of `r sprintf("%.1f", centre_all$dispersion)`).
+- **Border regions are chosen less than their score predicts** (choice model, exploratory): for regions with the same score, a border region received `r sprintf("%.2f", centre_all$ratio)` times as many clicks as an interior one (95% CI `r sprintf("%.2f", centre_all$lower)`–`r sprintf("%.2f", centre_all$upper)`; the interval allows for the overdispersion of the clicks, a factor of `r sprintf("%.1f", centre_all$dispersion)`). With the border effect set to zero, the same model expects `r centre_pct(centre_no_border_share)` of all clicks on border regions, against the `r centre_pct(sum(centre_counts$n[centre_counts$border]) / sum(centre_counts$n))` observed.
 - **Every visualization shows it** (table below), most strongly `r table_vistype(centre_by_vistype$vistype[which.min(centre_by_vistype$ratio)])` and least `r table_vistype(centre_by_vistype$vistype[which.max(centre_by_vistype$ratio)])`.
 - **Hit rate by peak location** (descriptive): `r centre_pct(centre_hit_by_location$hit[centre_hit_by_location$peak_border])` when the peak is on the border (`r centre_hit_by_location$stimuli[centre_hit_by_location$peak_border]` stimuli) and `r centre_pct(centre_hit_by_location$hit[!centre_hit_by_location$peak_border])` when it is inside (`r centre_hit_by_location$stimuli[!centre_hit_by_location$peak_border]` stimuli). With so few inner peaks this difference is not tested.
 
@@ -776,6 +788,66 @@ centre_by_vistype |>
 ```
 
 **Interpretation.** Two explanations fit these data, and the study cannot separate them. Participants may avoid the edge of the map, as viewers tend to look at the centre of an image. Or, as EEG researchers, they may distrust maxima at the edge of a topoplot, where the values are extrapolated beyond the outermost electrodes. Either way, the centre bias likely explains much of why exact hits were rare, because most peaks were on the border. That the peaks lay mostly on the border is a property of the 30 stimuli and limits how far the hit rates generalize.
+
+## Same regions across designs (exploratory) {#same-regions}
+
+```{r same-regions}
+#| include: false
+#| cache: false
+# Did participants click the same regions in different designs? Agreement: share of
+# click pairs (same stimulus, two different visualizations, so two different
+# participants) on the same region. Groups: the SE itself is drawn (adjacent, bivariate,
+# markers) or not (basic; CI map and HOP show it only indirectly). The groups were formed
+# after looking at the clicks, so this is exploratory. Test: visualization labels
+# shuffled among the clicks of each stimulus.
+no_se_drawn <- c("basic", "triple_CI", "animation")
+same_clicks <- centre_counts |>
+  filter(n > 0) |>
+  transmute(stimulus = as.character(stimulus), vistype = as.character(vistype), region, n) |>
+  tidyr::uncount(n)
+same_stimulus <- factor(same_clicks$stimulus)
+same_region <- factor(same_clicks$region)
+same_region_pairs <- function(vistype) {
+  counts <- table(same_stimulus, same_region, vistype)
+  drawn <- !dimnames(counts)[[3]] %in% no_se_drawn
+  # Number of pairs = product of the click counts; inside the no-SE group only pairs
+  # from two different visualizations (all pairs minus those within one visualization).
+  pairs <- function(x) {
+    a <- rowSums(x[, !drawn, drop = FALSE])
+    list(no_se = (a^2 - rowSums(x[, !drawn, drop = FALSE]^2)) / 2,
+         one_drawn = a * rowSums(x[, drawn, drop = FALSE]))
+  }
+  same <- pairs(matrix(counts, ncol = dim(counts)[3]))
+  all <- pairs(apply(counts, c(1, 3), sum))
+  by_stimulus <- lapply(same, \(p) rowSums(matrix(p, nrow = nlevels(same_stimulus))))
+  list(
+    share = c(no_se = sum(same$no_se) / sum(all$no_se),
+              one_drawn = sum(same$one_drawn) / sum(all$one_drawn)),
+    higher = by_stimulus$no_se / all$no_se > by_stimulus$one_drawn / all$one_drawn
+  )
+}
+same_regions_observed <- same_region_pairs(same_clicks$vistype)
+same_regions <- same_regions_observed$share
+same_regions_by_stimulus <- same_regions_observed$higher
+set.seed(1)
+same_regions_shuffled <- replicate(1000, {
+  -diff(same_region_pairs(ave(same_clicks$vistype, same_stimulus, FUN = sample))$share)
+})
+same_regions_p <- (1 + sum(same_regions_shuffled >= -diff(same_regions))) / 1001
+stopifnot(nrow(same_clicks) == nrow(hit_miss), same_regions_p < .01)
+```
+
+This analysis was not planned. The basic topoplot shows no SE, yet scores were similar with
+every design. Did participants click the same places? For each stimulus, we compared the
+clicks of all participants who saw it in different designs. With Basic topoplot, CI map and
+HOP, `r scales::percent(same_regions[["no_se"]], 1)` of all pairs of clicks fell on the same
+region. When one click of the pair came from a design that draws the SE itself (Adjacent
+plots, both bivariate maps, Uncertainty markers), `r scales::percent(same_regions[["one_drawn"]], 1)`
+did. The first share was higher in `r sum(same_regions_by_stimulus)` of
+`r length(same_regions_by_stimulus)` stimuli (shuffle test, *p* = `r sprintf("%.3f", same_regions_p)`).
+
+**Interpretation.** Drawing the SE changed where participants clicked, but not how well they
+scored. With CI map and HOP they probably followed the voltage, as with Basic topoplot.
 
 ## Summary of the hit-or-miss results
 
@@ -983,6 +1055,7 @@ hm_centre_vis <- centre_by_vistype |>
     vistype = table_vistype(as.character(vistype)),
     ratio = sprintf("%.2f", ratio), lower = sprintf("%.2f", lower), upper = sprintf("%.2f", upper)
   )
+hm_p_same <- sub("^0", "", sprintf("%.3f", same_regions_p))
 write_manuscript_numbers("hit_miss", list(
   n_participants = n_distinct(hit_miss$ID),
   image_term = hm_image_term,
@@ -1003,11 +1076,18 @@ write_manuscript_numbers("hit_miss", list(
   hit_chance = hm_pct(mean(hit_miss$chance_hit), 0.1),
   stimulus_hit_min = hm_pct(min(stimulus_hits$hit)),
   stimulus_hit_max = hm_pct(max(stimulus_hits$hit)),
+  same_regions = list(
+    no_se = hm_pct(same_regions[["no_se"]]),
+    one_drawn = hm_pct(same_regions[["one_drawn"]]),
+    n_stimuli_higher = sum(same_regions_by_stimulus),
+    p = hm_p_same
+  ),
   centre = list(
     n_stimuli = n_distinct(centre_counts$stimulus),
     peak_border_stimuli = centre_peak_stimuli,
     border_region_share = hm_pct(mean(region_geometry$border)),
     border_click_share = hm_pct(sum(centre_counts$n[centre_counts$border]) / sum(centre_counts$n)),
+    border_click_expected = hm_pct(centre_no_border_share),
     ratio = sprintf("%.2f", centre_all$ratio),
     lower = sprintf("%.2f", centre_all$lower),
     upper = sprintf("%.2f", centre_all$upper),

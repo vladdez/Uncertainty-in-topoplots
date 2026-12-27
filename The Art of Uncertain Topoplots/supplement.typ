@@ -71,7 +71,8 @@
 #let h1 = nt.hard_targets.at(0)
 #let h2 = nt.hard_targets.at(1)
 #let refit-effect = if nt.without_hard_any_excludes_zero [at least one interval
-  excludes zero] else [no conclusion changes]
+  excludes zero] else if float("0" + nt.overall_p_without) < 0.05 [the overall test becomes
+  significant; all six intervals still include zero] else [no conclusion changes]
 #let n2 = num.task2
 #let nh = num.hit_miss
 #let ntm = num.time
@@ -279,7 +280,8 @@
     [#figure(
       image("figures/literature_tasks_figure.pdf", width: 246pt),
       caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
-        data selected according to @tab:lit-criteria. Dots indicate task types. Gray
+        data selected according to @tab:lit-criteria. Following Kinkeldey et al.
+        @kinkeldey2014assess, each participant group counts as one study. Dots indicate task types. Gray
         columns highlight those used in our study. Two interview studies from the same
         publications (Ristovski S3, Schneider S2) are listed in addition to the 25: the sums
         count their dots but not their participants. Gray dots and numbers
@@ -554,8 +556,8 @@
     uncertainty.],
     [Visualization software],
     [Petek et al. (2026) @petek2026general],
-    [Software comparison: 5 visualization tools: Matplotlib, ggplot2, ggdist, Seaborn,
-    and ggdibbler;
+    [Software comparison: 5 visualization tools: Matplotlib, _ggplot2_, _ggdist_, Seaborn,
+    and _ggdibbler_;
     18 example uncertainty visualizations],
     [Only 3 of the 18 visualizations had a tool that both quantified and drew the
      uncertainty; for 2 more, tools drew it but users had to quantify it. For the
@@ -808,7 +810,7 @@ subjective-rating contrasts against the basic topoplot changed by at most
 trials whose target was #h1.stimulus or #h2.stimulus, the Task 1 estimates are shown in
 @tab:task1-hard-items; #if nt.without_hard_any_excludes_zero [at least one
 Dunnett-adjusted interval excludes zero] else [all six Dunnett-adjusted intervals still
-include zero]. The overall test of visualization type changed from #p-eq(nt.overall_p_all)
+include zero]. The overall test of visualization changed from #p-eq(nt.overall_p_all)
 to #p-eq(nt.overall_p_without). Because the two images were identified after inspecting
 the data, this refit does not replace the primary analysis.
 
@@ -852,8 +854,8 @@ the data, this refit does not replace the primary analysis.
 == Statistical models <sec:models>
 
 @tab:model-specs lists the models. Every comparison with the basic topoplot used
-`emmeans` @lenth2026emmeans with Dunnett adjustment for the six comparisons. The overall test
-of visualization type was a likelihood-ratio test against the same model without it. For
+_emmeans_ @lenth2026emmeans with Dunnett adjustment for the six comparisons. The overall test
+of visualization was a likelihood-ratio test against the same model without it. For
 accuracy, detection score and hits, estimates average over the random intercepts (a new
 participant, stimulus and image) at the middle trial position and over the three ERP
 patterns. For ratings, estimates are expected ratings for a typical participant.
@@ -866,20 +868,20 @@ patterns. For ratings, estimates are expected ratings for a typical participant.
     inset: (x: 4pt, y: 3.5pt),
     stroke: 0.4pt + luma(210),
     table.header([*Outcome*], [*Model*], [*Fixed effects*], [*Random intercepts*]),
-    [Task~1 accuracy], [Logistic (lme4, glmmTMB)], [Visualization, pattern, trial position],
+    [Task~1 accuracy], [Logistic (_lme4_, _glmmTMB_)], [Visualization, pattern, trial position],
     [Participant, target stimulus, distractor stimulus],
-    [Task~2 detection score], [Ordered beta (glmmTMB)], [Visualization, pattern, trial position],
+    [Task~2 detection score], [Ordered beta (_glmmTMB_)], [Visualization, pattern, trial position],
     [Participant, stimulus, image (stimulus × visualization)],
-    [Exact hit; hit or neighbor hit; hit or runner-up hit], [Logistic (glmmTMB)],
+    [Exact hit; hit or neighbor hit; hit or runner-up hit], [Logistic (_glmmTMB_)],
     [Visualization, pattern, trial position], [Participant, stimulus, image],
-    [Completion time (log seconds)], [Linear (lme4)], [Visualization, trial position],
+    [Completion time (log seconds)], [Linear (_lme4_)], [Visualization, trial position],
     [Participant],
-    [Ratings (four items)], [Cumulative link (ordinal)], [Visualization], [Participant],
+    [Ratings (four items)], [Cumulative link (_ordinal_)], [Visualization], [Participant],
     [Center bias (exploratory)], [Quasi-Poisson on clicks per region], [Region score (cubic),
       border region], [Fixed intercept per stimulus × visualization],
   )),
-  caption: [Model specifications. Software: R @rcoreteam2026r with lme4 @bates2015lme4,
-    glmmTMB @brooks2017glmmtmb, ordinal @christensen2026ordinal and emmeans
+  caption: [Model specifications. Software: R @rcoreteam2026r with _lme4_ @bates2015lme4,
+    _glmmTMB_ @brooks2017glmmtmb, _ordinal_ @christensen2026ordinal and _emmeans_
     @lenth2026emmeans.],
 ) <tab:model-specs>
 
@@ -887,7 +889,7 @@ patterns. For ratings, estimates are expected ratings for a typical participant.
 visualization) was seen by about 15 participants. Some images were harder than others, so
 their answers are not independent. @tab:image-term compares the Task~2 models with and
 without an intercept per image. The intercept improved the fit of every model, and no
-overall test of visualization type remained significant once it was included.
+overall test of visualization remained significant once it was included.
 
 #let image-rows = (n2.image_term, nh.image_term.Hit, nh.image_term.at("Hit or neighbour hit"))
 #assert(
@@ -920,14 +922,14 @@ overall test of visualization type remained significant once it was included.
     lrt(nh.image_term.at("Hit or neighbour hit").overall_with),
   )),
   caption: [Task~2 models without and with an intercept per image. Image SD on the logit
-    scale. Overall test: likelihood-ratio test of visualization type.],
+    scale. Overall test: likelihood-ratio test of visualization.],
 ) <tab:image-term>
 
 *Task~1 needs no intercept per image.* Adding the same term (target stimulus ×
 visualization) to the Task~1 model did not improve it: AIC #nt.image_term.aic_without →
 #nt.image_term.aic_with, image SD #nt.image_term.image_sd against #nt.image_term.stimulus_sd
 for the stimulus, $chi^2 (#nt.image_term.term_df) = #nt.image_term.term_chi$,
-$p = #nt.image_term.term_p$. The overall test of visualization type changed only from
+$p = #nt.image_term.term_p$. The overall test of visualization changed only from
 $chi^2 (#nt.overall_df) = #nt.overall_chi$, #p-eq(nt.overall_p_all) to
 $chi^2 (#nt.image_term.overall_df_with) = #nt.image_term.overall_chi_with$,
 #p-eq(nt.image_term.overall_p_with). The Task~1 model therefore keeps intercepts for

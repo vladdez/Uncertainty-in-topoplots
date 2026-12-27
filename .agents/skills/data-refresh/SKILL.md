@@ -77,7 +77,7 @@ Exit: every free-text value is either mapped or deliberately `NA`.
 ## 3. Code new open-ended feedback (A305)
 
 Follow `data/a305_content_analysis_prompt.md` exactly: fixed visualization
-labels, fixed 13-theme codebook, intensity -2..+2, participant wording kept
+labels, fixed 15-theme codebook, intensity -2..+2, participant wording kept
 verbatim (typo corrections only), one row per meaning unit. `Meaning unit` is
 stored as `("excerpt")` with straight quotes and apostrophes only (no curly
 quotes).

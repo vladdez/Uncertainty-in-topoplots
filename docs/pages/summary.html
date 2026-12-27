@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.9.38">
+<meta name="generator" content="quarto-1.10.18">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,10 +12,13 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
-code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: min(4vw, 1.5em);}
-div.column{flex: auto; overflow-x: auto;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -39,10 +42,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-8dccdcbb03bb7b7d2c84fc59fef643f4.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-0ddde8ee33b47d576fc337749e490c78.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -413,8 +416,8 @@ ul.task-list li input[type="checkbox"] {
 <div class="publication-figures">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../figures/site/a305_intensity_distribution_figure.png" class="img-fluid figure-img" alt="Matrix of 12 evaluation themes by seven visualizations. Cells with three or more participants are coloured by the median intensity, cells with one or two are grey; each holds one dot per participant in five rows from +2 to −2. Bivariate corners interpretability is a single row of dots at −2; HOP interpretability has dots both at −2 and at +2."></p>
-<figcaption>Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. Grey cells: one or two participants, not summarised. Empty cells: no comments. See also <a href="../pages/feedback.html#evaluation-intensity-by-theme-and-visualization-type">all themes and cells</a>.</figcaption>
+<p><img src="../figures/site/a305_intensity_distribution_figure.png" class="img-fluid figure-img" alt="Matrix of 14 evaluation themes by seven visualizations. Cells with three or more participants are coloured by the median intensity, cells with one or two are white with grey dots; each holds one dot per participant in five rows from +2 to −2. Bivariate corners interpretability is a single row of dots at −2; HOP interpretability has dots both at −2 and at +2."></p>
+<figcaption>Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. White cells with grey dots: one or two participants, not summarised. Empty cells: no comments. See also <a href="../pages/feedback.html#evaluation-intensity-by-theme-and-visualization-type">all themes and cells</a>.</figcaption>
 </figure>
 </div>
 <div class="print-pdf">
@@ -422,9 +425,11 @@ ul.task-list li input[type="checkbox"] {
 </div>
 </div>
 <ul>
-<li><strong>Descriptive:</strong> 71 participants commented. Feedback was mostly positive for Adjacent plots (29 positive, 4 negative) and CI map (22, 4), mixed for Uncertainty markers (21, 30) and HOP (16, 20), and mostly negative for Bivariate corners (10, 30). By theme: <!-- feedback: Summary; counts: feedback page, distribution matrix -->
+<li><strong>Descriptive:</strong> 71 participants commented. Feedback was mostly positive for Adjacent plots (29 positive, 4 negative) and CI map (22, 4), mixed for Uncertainty markers (21, 30) and HOP (16, 22), and mostly negative for Bivariate corners (10, 30). By theme: <!-- feedback: Summary; counts: feedback page, distribution matrix -->
 <ul>
-<li><em>Interpretability:</em> nearly unanimous for two designs. 10 of the 11 participants who discussed Bivariate corners gave the strongest negative rating, and all 7 who discussed Adjacent plots were positive. HOP split opinion: 9 negative, 4 strongly positive.</li>
+<li><em>Interpretability:</em> nearly unanimous for two designs. The comments of 10 of the 11 participants who discussed Bivariate corners were coded as strongly negative, and all 7 who discussed Adjacent plots were positive. HOP split opinion: 6 negative, 4 strongly positive.</li>
+<li><em>Mistaken for time course:</em> 5 participants said that the HOP animation looks like voltage changing over time.</li>
+<li><em>Wrong scale direction:</em> 5 participants found it misleading that the largest uncertainty markers show the least reliable electrodes.</li>
 <li><em>Preference:</em> Adjacent plots (6 of 7) and CI map (6 of 6) were preferred.</li>
 <li><em>Aesthetics:</em> 13 of the 14 participants who discussed the look of Uncertainty markers were negative.</li>
 <li><em>Medium compatibility</em> (suitability for print, papers and talks): 7 of the 11 participants who discussed HOP were negative, but its ratings spanned the whole scale.</li>
@@ -492,27 +497,27 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td>Bivariate range</td>
-<td>Single compact map that keeps the cool–warm polarity</td>
+<td>Single compact map that keeps the cool–warm polarity; more positive than negative comments</td>
 <td>Rated less helpful for comparison and less appealing; lowest Task 1 estimate†</td>
-<td>Only when space allows one map; prefer it to the corner version</td>
+<td>When one map must show where the SNR is high; prefer it to the corner version</td>
 </tr>
 <tr class="odd">
 <td>Uncertainty markers</td>
 <td>Keeps the voltage colours; most hits or neighbour hits†; rated helpful for detection</td>
 <td>Rated least appealing; markers cover the map; less helpful for comparison</td>
-<td>Exploratory analysis of where an effect is reliable</td>
+<td>When one map must keep the voltage colours unchanged</td>
 </tr>
 <tr class="even">
 <td>CI map</td>
 <td>Highest rating for comparison†; rated more likely to be used in publications; mostly positive comments</td>
 <td>Three maps; shows ±1 SE, which must be stated</td>
-<td>Papers and teaching where the range of plausible maps matters</td>
+<td>When the range of plausible maps matters</td>
 </tr>
 <tr class="odd">
 <td>HOP</td>
 <td>Rated more appealing; helpful for detection</td>
-<td>Does not suit print; comments found it hard to interpret and unsuited to papers</td>
-<td>Talks, web pages and teaching, not print</td>
+<td>Cannot be printed; can be mistaken for a time course; some comments found it hard to interpret</td>
+<td>Talks and presentations</td>
 </tr>
 </tbody>
 </table>
