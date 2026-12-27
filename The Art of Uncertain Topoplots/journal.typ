@@ -823,9 +823,10 @@ pattern, the trial position and random intercepts for the stimuli. The Task~2 mo
 additional random intercept for each image (one stimulus in one design), because some images
 were harder than others (#sref("tab:image-term")).
 
-_Completion time and ratings._ Completion time was analyzed with a linear model of log time
-that included trial position, so we report ratios of geometric means. Ratings were analyzed
-with cumulative link models.
+_Completion time and ratings._ Completion times were skewed, because some trials took much
+longer than most. We therefore analyzed log time with a linear model that included trial
+position, and report ratios of geometric means, which such long trials affect less than
+ordinary means. Ratings were analyzed with cumulative link models.
 
 _Comparisons._ For each outcome, we first tested the overall effect of design with a
 likelihood-ratio test and then compared each design with the basic topoplot, adjusting for
@@ -1052,7 +1053,7 @@ hits were rare.
 #figure(
   image("figures/time_ratio_figure.pdf", width: 100%),
   caption: [Ratio of each visualization's geometric mean completion time to the basic
-    topoplot (log axis) in Task~1 (a) and Task~2 (b). Bars: Dunnett-adjusted 95% confidence
+    topoplot (log axis) in Task~1 (a) and Task~2 (b). The basic topoplot took #ntm.task1.basic_time s in Task~1 and #ntm.task2.basic_time s in Task~2. Bars: Dunnett-adjusted 95% confidence
     intervals. Dashed line: no difference. Intervals that cross it are not significant.],
   placement: top,
   scope: "parent",
@@ -1244,7 +1245,7 @@ scale.
     [Default for papers and reports],
     [- Easy to understand
      - Voltage and SE both visible],
-    [- Slower in both tasks; two maps
+    [- Two maps to compare
      - Unreliable regions can stand out],
     [- Reverse the SE color scale (#fsug("Adjacent plots", "Reverse"))
      - Add a third map: SNR (#fsug("Adjacent plots", "Add a third"))],
@@ -1302,7 +1303,7 @@ scale.
   )
   },
   kind: table,
-  caption: [When to use each design, based on completion times, ratings and feedback. In parentheses: participants suggesting the change.],
+  caption: [When to use each design, based on completion times, ratings and feedback. All uncertainty designs were slower than the basic topoplot in both tasks. In parentheses: participants suggesting the change.],
   placement: top,
   scope: "parent",
 ) <tab:recommendations>
