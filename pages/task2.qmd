@@ -692,7 +692,7 @@ summary(model_task2_base)$coefficients$cond |>
       vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
       vistypetriple_CI = "CI map vs Basic topoplot",
-      vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
+      vistypeuncert_markers = "Marker size vs Basic topoplot",
       .default = term
     ),
     estimate = Estimate,
@@ -804,7 +804,7 @@ summary(model_task2)$coefficients$cond |>
       vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
       vistypetriple_CI = "CI map vs Basic topoplot",
-      vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
+      vistypeuncert_markers = "Marker size vs Basic topoplot",
       .default = term
     ),
     estimate = Estimate,

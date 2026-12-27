@@ -17,11 +17,11 @@ recode <- tibble::tribble(
   790, "Animation", "intuitive interpretation is changes over time", "Interpretability", time,
   1481, "Animation", "easily confused with information varying over time", "Interpretability", time,
   2700, "Animation", "looks like a time-course at first notice", "Interpretability", time,
-  244, "Uncertainty markers", "counterintuitive that the most salient", "Interpretability", direction,
-  324, "Uncertainty markers", "larger means less relevant", "Interpretability", direction,
-  686, "Uncertainty markers", "the marker scale should be reversed", "Legend/color mapping", direction,
-  1782, "Uncertainty markers", "Intuitively I would want to see the opposite", "Interpretability", direction,
-  2313, "Uncertainty markers", "also distracting because a high SE", "Information integration", direction,
+  244, "Marker size", "counterintuitive that the most salient", "Interpretability", direction,
+  324, "Marker size", "larger means less relevant", "Interpretability", direction,
+  686, "Marker size", "the marker scale should be reversed", "Legend/color mapping", direction,
+  1782, "Marker size", "Intuitively I would want to see the opposite", "Interpretability", direction,
+  2313, "Marker size", "also distracting because a high SE", "Information integration", direction,
   2313, "Adjacent", "also distracting because a high SE", "Information integration", direction,
   381, "Adjacent", "inverting the SE colormap", "Legend/color mapping", direction
 )

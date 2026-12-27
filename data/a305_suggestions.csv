@@ -1,0 +1,28 @@
+CASE,Design,Suggestion,Question
+381,Adjacent plots,"Reverse the SE color scale, so that reliable regions stand out",A305
+609,Adjacent plots,"Reverse the SE color scale, so that reliable regions stand out",A305
+2313,Adjacent plots,"Reverse the SE color scale, so that reliable regions stand out",A305
+205,Adjacent plots,Add a third map that shows the SNR,A305
+2767,Adjacent plots,Add a third map that shows the SNR,A305
+679,Bivariate maps,Show them next to a conventional voltage map,A305
+686,Bivariate maps,Show them next to a conventional voltage map,A305
+229,Bivariate maps,"Use very distinct, for example complementary, colors",A305
+324,Marker size,Reverse the scale: larger or thicker markers for lower SE,A305
+610,Marker size,Reverse the scale: larger or thicker markers for lower SE,A305
+686,Marker size,Reverse the scale: larger or thicker markers for lower SE,A305
+1782,Marker size,Reverse the scale: larger or thicker markers for lower SE,A305
+2313,Marker size,Reverse the scale: larger or thicker markers for lower SE,A305
+324,Marker size,"Change the marker type or color, for example one size with color for SE",A305
+610,Marker size,"Change the marker type or color, for example one size with color for SE",A305
+686,Marker size,"Change the marker type or color, for example one size with color for SE",A305
+545,Marker size,Scale the markers with the SNR instead of the SE,A305
+213,CI map,Make the mean map larger than the two bounds,A305
+826,CI map,Make the mean map larger than the two bounds,A305
+1157,CI map,Make the mean map larger than the two bounds,A305
+1782,CI map,"Place the maps in one row from low to high, or animate them",A305
+790,HOP,Slow the animation down,A305
+244,New displays,Show the SNR in a single map,A306
+229,New displays,Show the SE with transparency,A306
+2769,New displays,Show the SE with dashed contour lines,A306
+324,New displays,"Show another measure, such as standard deviation, effect size or p-value",A305
+2867,New displays,"Show another measure, such as standard deviation, effect size or p-value",A306

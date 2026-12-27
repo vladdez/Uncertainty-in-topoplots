@@ -57,7 +57,18 @@ a305_n_rows <- nrow(a305_content_analysis)
 # once to General bivariates. The corrections are merged into the workbook; the
 # list with a reason per unit is data/a305_coding_corrections.csv in commit
 # 182d840. Fixed count: later participants were coded under the rules directly.
-a305_n_recoded <- 13L
+# Plus 3 units (CASE 870 and 1157) and 17 units (scripts/recode_a305_audit.R) found on 27 Dec
+# 2026, each about bivariate maps in general but coded to one variant.
+a305_n_recoded <- 33L
+# Units removed or added on 27 Dec 2026 (recode_a305_space_clutter.R, recode_a305_audit.R).
+a305_n_removed <- 11L
+a305_n_added <- 14L
+# Participants who commented but named no design, so nothing is coded.
+a305_n_no_design <- readr::read_csv(
+  project_path("data", "a305_excluded_ids.csv"), show_col_types = FALSE
+) |>
+  filter(reason == "names no design", !CASE %in% a305_content_analysis$CASE) |>
+  nrow()
 stopifnot(
   n_distinct(a305_content_analysis$unit_id[
     a305_content_analysis$Visualization == "General bivariates"
@@ -92,7 +103,7 @@ Participant comments are presented in two groups. Select an **Expand** button to
 
 `ID` links every unit to its original A305 response; it is the participant ID used on all pages. The downloadable workbook identifies participants by the survey's record number (`CASE`), which does not change between data exports. Participant wording is retained as closely as possible; themes and intensities are interpretive codes. Use the search box or column filters to explore the table.
 
-References to bivariate plots without an identified variant are coded as `General bivariates`; a unit is coded to both Bivariate corner and Bivariate range only when the response names both variants (IDs `r paste(a305_both_variants_ids, collapse = " and ")`). Proposed redesigns are included only when they express an evaluation of the displayed visualization; suggestions alone are not assigned an intensity.
+References to bivariate plots without an identified variant are coded as `General bivariates`. In the figures and counts without a General bivariates column, these comments count for both bivariate maps. A unit is coded to both Bivariate corner and Bivariate range only when the response names both variants (IDs `r paste(a305_both_variants_ids, collapse = " and ")`). Proposed redesigns are included only when they express an evaluation of the displayed visualization; suggestions alone are not assigned an intensity.
 
 ::: {.callout-warning}
 ## Coding is not yet validated
@@ -106,28 +117,37 @@ The coders used the neutral code 0 for only `r a305_n_zero` of `r a305_n_units` 
 
 ### Theme codebook
 
-Two themes, Mistaken for time course and Wrong scale direction, were added after the first coding (26 December 2026), because the original 13 themes had no place for these recurring reasons. The 12 matching rows were moved to them (`scripts/recode_a305_new_themes.R`); wording and intensity stayed as coded.
+Two themes, Mistaken for time course and Confusing scale direction (first called Wrong scale direction), were added after the first coding (26 December 2026), because the original 13 themes had no place for these recurring reasons. The 12 matching rows were moved to them (`scripts/recode_a305_new_themes.R`); wording and intensity stayed as coded.
+
+The theme Accessibility was narrowed to Color blindness accessibility (27 December 2026). Three of its ten rows were about how easy a visualization is to understand and moved to Interpretability (`scripts/recode_a305_color_blindness.R`).
+
+The theme Space/scalability was split (27 December 2026): six rows about the space a design needs are now Space on the page, and six comments about crowded maps, five of them from other themes, are now Visual clutter. One comment on the bivariate maps in general was moved from Bivariate range to General bivariates, and one unit was removed because it does not say which designs it means (`scripts/recode_a305_space_clutter.R`). Information integration was renamed Voltage and SE both visible (`scripts/recode_a305_voltage_se.R`). Interpretability is now Easy to understand, Informativeness is Enough information and Task suitability is Usefulness; three rows moved from the second to the third (`scripts/recode_a305_plain_names.R`). Legend/color mapping is now Colors easy to read (`scripts/recode_a305_clear_colors.R`).
+
+Rule for comments that call a design easy or hard: if the comment names a reason, the reason is coded (for example, Colors easy to read or Visual clutter). Easy to understand and Reading effort are for comments without a reason. Nine rows were moved to follow this rule (27 December 2026, `scripts/recode_a305_reasons.R`).
+
+All codes were then checked once more against the full responses (27 December 2026, `scripts/recode_a305_audit.R`): `r a305_n_added` units were added because they had been missed or split from another unit, and units that named no design, were only suggestions or were misread were removed.
 
 ```{r a305-theme-codebook}
 #| echo: false
 
 a305_codebook <- tribble(
   ~Theme, ~Explanation,
-  "Accessibility", "Usability across color vision, devices, or other viewer needs.",
   "Aesthetics", "Visual attractiveness, cleanliness, or perceived ugliness.",
-  "Information integration", "How well multiple quantities are combined without obscuring one another.",
-  "Informativeness", "Amount or usefulness of information communicated.",
-  "Interpretability", "Ease or difficulty of understanding what the visualization means.",
+  "Color blindness accessibility", "Whether people with color blindness can read the visualization.",
+  "Colors easy to read", "Whether the colors can be told apart and it is clear what they mean, including the legend.",
+  "Confusing scale direction", "Whether the direction of the uncertainty scale is confusing, because unreliable regions stand out instead of reliable ones.",
+  "Easy to understand", "Whether it is easy or hard to understand what the visualization shows, when no reason is given.",
+  "Enough information", "Whether the visualization shows the information readers need, or leaves something important out.",
   "Learnability", "Whether interpretation becomes easier with exposure or practice.",
-  "Legend/color mapping", "Clarity and intuitiveness of colors, scales, and their legends.",
   "Medium compatibility", "Suitability for print, papers, presentations, screens, or animation.",
   "Mistaken for time course", "Whether the animation is mistaken for voltage changing over time, instead of possible outcomes at one time point.",
   "Preference", "An explicit choice, ranking, liking, or dislike.",
-  "Reading effort", "Time, attention, or cognitive effort required to extract information.",
+  "Reading effort", "Time, attention, or cognitive effort required to extract information, when no reason is given.",
   "SNR visibility", "How clearly signal-to-noise ratio or uncertainty can be identified.",
-  "Space/scalability", "Figure size, visual density, or ability to accommodate multiple plots.",
-  "Task suitability", "Usefulness for a particular analytical or comparison task.",
-  "Wrong scale direction", "Whether the uncertainty scale runs the wrong way, so that unreliable regions stand out instead of reliable ones."
+  "Space on the page", "How much space the design needs in a paper or figure (positive: little, negative: a lot).",
+  "Usefulness", "Whether the visualization is useful, in general or for a particular task.",
+  "Visual clutter", "Whether too much is drawn inside one map, so that it looks crowded or busy.",
+  "Voltage and SE both visible", "Whether voltage and SE can both be seen, without one hiding the other."
 )
 a305_codebook |>
   knitr::kable(
@@ -178,9 +198,32 @@ a305_content_analysis |>
   )
 ```
 
+### Suggestions
+
+Suggestions for changing a design are not evaluations, so they are not in the codes above. They are listed here, from both free-text questions (`data/a305_suggestions.csv`). One participant can appear in several rows.
+
+```{r a305-suggestions}
+#| echo: false
+#| cache: false
+a305_suggestions <- readr::read_csv(
+  project_path("data", "a305_suggestions.csv"), show_col_types = FALSE
+)
+stopifnot(all(a305_suggestions$CASE %in% data$CASE), !anyDuplicated(a305_suggestions))
+a305_suggestion_counts <- a305_suggestions |>
+  mutate(across(c(Design, Suggestion), forcats::fct_inorder)) |>
+  count(Design, Suggestion, name = "n") |>
+  arrange(Design, desc(n)) |>
+  mutate(across(c(Design, Suggestion), as.character))
+a305_suggestion_counts |>
+  knitr::kable(
+    format = "html", col.names = c("Design", "Suggestion", "Participants"),
+    table.attr = kable_table_attributes
+  )
+```
+
 ## Evaluation intensity by theme and visualization type
 
-This descriptive analysis gives each participant at most one value within each visualization–theme combination. It therefore avoids treating multiple meaning units from the same participant as independent observations. Comments coded as `General bivariates` are retained in the original dataset but excluded here because they do not identify one of the seven visualization types.
+This descriptive analysis gives each participant at most one value within each visualization–theme combination. It therefore avoids treating multiple meaning units from the same participant as independent observations. Comments coded as `General bivariates` are about both bivariate maps, so here they count for both Bivariate corners and Bivariate range (`r n_distinct(a305_content_analysis$ID[a305_content_analysis$Visualization == "General bivariates"])` participants). The figure with a separate General bivariates column shows them on their own.
 
 A unit that evaluates several visualizations (`r nrow(a305_shared_units)` units) counts once in each of those visualizations, because it is an evaluation of each, but it is never counted twice within one visualization. Comparisons across visualizations are therefore not independent where a participant evaluated several visualizations in one statement.
 
@@ -196,7 +239,7 @@ visualization_order <- c(
   "Adjacent",
   "Bivariate corner",
   "Bivariate range",
-  "Uncertainty markers",
+  "Marker size",
   "Confidence interval",
   "Animation"
 )
@@ -207,8 +250,25 @@ visualization_order_with_general_bivariates <- append(
   after = 4
 )
 
+# Comments on the bivariate maps in general: with a "General bivariates" level they keep their
+# own column; without it (the paper's figure and all counts) they count for both bivariate
+# designs, because they are about both (27 Dec 2026).
+count_general_for_both <- function(coded) {
+  general <- filter(coded, Visualization == "General bivariates")
+  bind_rows(
+    filter(coded, Visualization != "General bivariates"),
+    mutate(general, Visualization = "Bivariate corner"),
+    mutate(general, Visualization = "Bivariate range")
+  )
+}
+
 summarise_a305_participant_theme <- function(visualization_levels) {
-  a305_content_analysis |>
+  coded <- if ("General bivariates" %in% visualization_levels) {
+    a305_content_analysis
+  } else {
+    count_general_for_both(a305_content_analysis)
+  }
+  coded |>
     transmute(
       participant = ID,
       visualization = factor(Visualization, levels = visualization_levels),
@@ -262,7 +322,7 @@ codebook_vistype <- c(
   Adjacent = "adjacent",
   `Bivariate corner` = "bivariate_corner",
   `Bivariate range` = "bivariate_range",
-  `Uncertainty markers` = "uncert_markers",
+  `Marker size` = "uncert_markers",
   `Confidence interval` = "triple_CI",
   Animation = "animation"
 )
@@ -495,9 +555,10 @@ n = ", n_participants)
       ) |>
       mutate(row_value = trunc(median_intensity)) |>
       group_by(x, y, row_value) |>
-      mutate(k = row_number()) |>
+      # Rows with more than 11 dots are set closer (dots overlap), so they stay in the cell.
+      mutate(k = row_number(), step = pmin(0.09, 0.9 / pmax(n() - 1, 1))) |>
       ungroup() |>
-      mutate(dot_x = x + 0.44 - (k - 1) * 0.09, dot_y = y + row_value * 0.18)
+      mutate(dot_x = x + 0.44 - (k - 1) * step, dot_y = y + row_value * 0.18)
     stopifnot(nrow(dot_data) == sum(summary$n_participants))
   }
 
@@ -663,8 +724,7 @@ intensity"
 
 ### Matrix (distribution)
 
-The version in the paper (Figure 8). Cells with one or two participants are white with grey dots; the theme
-Learnability, which has only such cells, is left out. The next tab shows every theme and cell.
+The version in the paper (Figure 8). Cells with one or two participants are white with grey dots. The next tab colours every cell and also shows themes with only such cells.
 
 ```{r a305-intensity-matrix-distribution}
 #| cache: false
@@ -679,9 +739,9 @@ a305_matrix_summary <- a305_intensity_summary |>
   group_by(theme) |>
   filter(!all(sparse)) |>
   ungroup()
-# The text above names the only omitted theme (the paper does not, user, 15 Dec 2026).
-stopifnot(
-  setdiff(a305_intensity_summary$theme, a305_matrix_summary$theme) == "Learnability"
+# Themes left out; the captions of the paper and the summary page name them.
+a305_themes_not_shown <- setdiff(
+  as.character(a305_intensity_summary$theme), as.character(a305_matrix_summary$theme)
 )
 a305_intensity_distribution <- make_a305_intensity_matrix(
   a305_matrix_summary, cutoff = TRUE, dots = TRUE, values = FALSE,
@@ -706,7 +766,7 @@ ggsave_print(
     dot_rows = TRUE, participants = a305_participant_theme, print = TRUE
   ),
   width = print_width[["full"]],
-  height = 4.9
+  height = 4.6 # 15 themes; 4.9 with 16
 )
 ```
 
@@ -720,7 +780,7 @@ rests on one or two participants.
 #| fig-width: 15
 #| fig-height: 13.8
 #| out-width: 100%
-#| fig-alt: "Matrix of all 15 evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned."
+#| fig-alt: "Matrix of all 16 evaluation themes by visualization type; every cell with comments is coloured by the binned median evaluation intensity and shows one dot per participant in five rows, from +2 at the top to -2 at the bottom, right-aligned."
 make_a305_intensity_matrix(
   a305_intensity_summary, cutoff = FALSE, dots = TRUE, values = FALSE,
   dot_rows = TRUE, participants = a305_participant_theme
@@ -1155,7 +1215,7 @@ if (!is.null(a305_agreement)) {
 #| cache: false
 # Every number below comes from objects computed above (participant-level
 # entries: one median intensity per participant, visualization and theme;
-# General bivariates excluded). Descriptive only: no test is run on these codes.
+# General bivariates count for both bivariate designs). Descriptive only: no test is run on these codes.
 a305_summary_label <- function(x) {
   unname(table_vistype(codebook_vistype[as.character(x)]))
 }
@@ -1450,13 +1510,53 @@ a305_cell_numbers <- a305_participant_theme |>
     at_minus2 = sum(value == -2), at_plus2 = sum(value == 2),
     .groups = "drop"
   ) |>
-  filter(n >= 5) |>
   mutate(key = paste(theme, a305_summary_label(visualization), sep = " | "))
+# Participants per theme for the two bivariate maps together (each participant once).
+a305_bivariate_numbers <- a305_content_analysis |>
+  filter(Visualization %in% c("Bivariate corner", "Bivariate range", "General bivariates")) |>
+  group_by(Theme, ID) |>
+  summarise(
+    value = median(as.numeric(gsub("+", "", `Evaluation intensity`, fixed = TRUE))),
+    .groups = "drop"
+  ) |>
+  group_by(Theme) |>
+  summarise(n = n(), negative = sum(value < 0), positive = sum(value > 0))
+# What exactly was said within a theme (data/a305_details.csv, read from the comments). Every
+# participant listed there must have a code in that theme.
+a305_details <- readr::read_csv(
+  project_path("data", "a305_details.csv"), show_col_types = FALSE
+)
+stopifnot(
+  nrow(anti_join(a305_details, a305_content_analysis, by = c("CASE", "Theme"))) == 0,
+  !anyDuplicated(a305_details)
+)
+# Every participant with a Marker size clutter code is in the details file.
+stopifnot(setequal(
+  a305_details$CASE[a305_details$Theme == "Visual clutter"],
+  a305_content_analysis$CASE[a305_content_analysis$Theme == "Visual clutter" &
+    a305_content_analysis$Visualization == "Marker size"]
+))
+a305_detail_numbers <- count(a305_details, Theme, Detail)
 write_manuscript_numbers("feedback", list(
   # Supplement: codebook and unit counts.
   codebook = purrr::transpose(as.list(a305_codebook)),
   n_units = a305_n_units,
   n_recoded = a305_n_recoded,
+  n_removed = a305_n_removed,
+  n_added = a305_n_added,
+  n_participants_feedback = n_distinct(a305_content_analysis$ID) + a305_n_no_design,
+  bivariate = setNames(
+    purrr::transpose(as.list(select(a305_bivariate_numbers, n, negative, positive))),
+    a305_bivariate_numbers$Theme
+  ),
+  details = setNames(
+    as.list(a305_detail_numbers$n),
+    paste(a305_detail_numbers$Theme, a305_detail_numbers$Detail, sep = " | ")
+  ),
+  suggestions = purrr::transpose(as.list(a305_suggestion_counts)),
+  n_themes_not_shown = length(a305_themes_not_shown),
+  themes_not_shown = I(a305_themes_not_shown),
+  n_participants_suggestions = n_distinct(a305_suggestions$CASE),
   n_rows = nrow(a305_content_analysis),
   n_themes = nrow(a305_codebook),
   # Coded at all (the page's count) vs with at least one entry on a specific
@@ -1464,6 +1564,10 @@ write_manuscript_numbers("feedback", list(
   n_participants_total = nrow(data),
   n_participants_coded = n_distinct(a305_content_analysis$ID),
   n_participants_with_entries = n_distinct(a305_participant_theme$participant),
+  # Commented on the bivariate maps in general (counted for both bivariate designs).
+  n_participants_general = n_distinct(
+    a305_content_analysis$ID[a305_content_analysis$Visualization == "General bivariates"]
+  ),
   direction = purrr::transpose(as.list(a305_summary_direction |>
     transmute(vistype = a305_summary_label(visualization), positive, negative, direction))),
   cells = setNames(

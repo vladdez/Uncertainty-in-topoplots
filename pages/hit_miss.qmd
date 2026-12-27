@@ -842,7 +842,7 @@ every design. Did participants click the same places? For each stimulus, we comp
 clicks of all participants who saw it in different designs. With Basic topoplot, CI map and
 HOP, `r scales::percent(same_regions[["no_se"]], 1)` of all pairs of clicks fell on the same
 region. When one click of the pair came from a design that draws the SE itself (Adjacent
-plots, both bivariate maps, Uncertainty markers), `r scales::percent(same_regions[["one_drawn"]], 1)`
+plots, both bivariate maps, Marker size), `r scales::percent(same_regions[["one_drawn"]], 1)`
 did. The first share was higher in `r sum(same_regions_by_stimulus)` of
 `r length(same_regions_by_stimulus)` stimuli (shuffle test, *p* = `r sprintf("%.3f", same_regions_p)`).
 

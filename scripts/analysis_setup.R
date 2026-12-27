@@ -149,7 +149,7 @@ vistype_labels <- c(
   bivariate_corner = "Bivariate corners",
   bivariate_range = "Bivariate range",
   triple_CI = "CI map",
-  uncert_markers = "Uncertainty\nmarkers",
+  uncert_markers = "Marker\nsize",
   basic = "Basic topoplot"
 )
 

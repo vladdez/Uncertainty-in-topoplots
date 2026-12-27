@@ -64,7 +64,7 @@
   animation: "HOP",
   triple_CI: "CI map",
   adjacent: "Adjacent plots",
-  uncert_markers: "Uncertainty markers",
+  uncert_markers: "Marker size",
   bivariate_corner: "Bivariate corners",
   bivariate_range: "Bivariate range",
 )
@@ -1116,6 +1116,28 @@ unit that evaluates several visualizations counts once for each, giving #nf.n_ro
   )),
   caption: [Codebook of the open-ended feedback.],
 ) <tab:codebook>
+
+Suggestions for changing a design are not evaluations, so they were not coded.
+@tab:suggestions lists those that #nf.n_participants_suggestions participants made in the two
+free-text questions of the survey.
+
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (0.8fr, 2.4fr, 0.7fr),
+    align: (left, left, right),
+    inset: (x: 4pt, y: 3pt),
+    stroke: 0.4pt + luma(210),
+    table.header([*Design*], [*Suggestion*], [*Participants*]),
+    ..nf.suggestions.map(r => r.Design).dedup().map(d => {
+      let rows = nf.suggestions.filter(r => r.Design == d)
+      (table.cell(rowspan: rows.len(), d),
+        ..rows.map(r => (r.Suggestion, str(r.n))).flatten())
+    }).flatten(),
+  )),
+  caption: [Changes that participants suggested, by design. One participant can appear in
+    several rows.],
+) <tab:suggestions>
 ]
 
 #let part-grid = [
@@ -1190,7 +1212,7 @@ the region labels used in the data. Participants saw the grid without labels.
     (labels: ("sec:task2-robustness", "fig:ppc", "sec:hit-miss", "tab:hit-rates"),
       body: [#part-task2-robustness #part-hit-miss]),
     (labels: ("sec:time-checks",), body: part-time),
-    (labels: ("sec:feedback-codebook", "tab:codebook"), body: part-feedback),
+    (labels: ("sec:feedback-codebook", "tab:codebook", "tab:suggestions"), body: part-feedback),
   )),
   (title: [Subjective ratings], label: "sec:ratings-checks", parts: (
     (labels: ("sec:ratings-checks", "fig:rating-estimates"), body: part-ratings),

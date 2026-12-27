@@ -2,32 +2,32 @@
   "feedback": {
     "codebook": [
       {
-        "Theme": "Accessibility",
-        "Explanation": "Usability across color vision, devices, or other viewer needs."
-      },
-      {
         "Theme": "Aesthetics",
         "Explanation": "Visual attractiveness, cleanliness, or perceived ugliness."
       },
       {
-        "Theme": "Information integration",
-        "Explanation": "How well multiple quantities are combined without obscuring one another."
+        "Theme": "Color blindness accessibility",
+        "Explanation": "Whether people with color blindness can read the visualization."
       },
       {
-        "Theme": "Informativeness",
-        "Explanation": "Amount or usefulness of information communicated."
+        "Theme": "Colors easy to read",
+        "Explanation": "Whether the colors can be told apart and it is clear what they mean, including the legend."
       },
       {
-        "Theme": "Interpretability",
-        "Explanation": "Ease or difficulty of understanding what the visualization means."
+        "Theme": "Confusing scale direction",
+        "Explanation": "Whether the direction of the uncertainty scale is confusing, because unreliable regions stand out instead of reliable ones."
+      },
+      {
+        "Theme": "Easy to understand",
+        "Explanation": "Whether it is easy or hard to understand what the visualization shows, when no reason is given."
+      },
+      {
+        "Theme": "Enough information",
+        "Explanation": "Whether the visualization shows the information readers need, or leaves something important out."
       },
       {
         "Theme": "Learnability",
         "Explanation": "Whether interpretation becomes easier with exposure or practice."
-      },
-      {
-        "Theme": "Legend/color mapping",
-        "Explanation": "Clarity and intuitiveness of colors, scales, and their legends."
       },
       {
         "Theme": "Medium compatibility",
@@ -43,166 +43,461 @@
       },
       {
         "Theme": "Reading effort",
-        "Explanation": "Time, attention, or cognitive effort required to extract information."
+        "Explanation": "Time, attention, or cognitive effort required to extract information, when no reason is given."
       },
       {
         "Theme": "SNR visibility",
         "Explanation": "How clearly signal-to-noise ratio or uncertainty can be identified."
       },
       {
-        "Theme": "Space/scalability",
-        "Explanation": "Figure size, visual density, or ability to accommodate multiple plots."
+        "Theme": "Space on the page",
+        "Explanation": "How much space the design needs in a paper or figure (positive: little, negative: a lot)."
       },
       {
-        "Theme": "Task suitability",
-        "Explanation": "Usefulness for a particular analytical or comparison task."
+        "Theme": "Usefulness",
+        "Explanation": "Whether the visualization is useful, in general or for a particular task."
       },
       {
-        "Theme": "Wrong scale direction",
-        "Explanation": "Whether the uncertainty scale runs the wrong way, so that unreliable regions stand out instead of reliable ones."
+        "Theme": "Visual clutter",
+        "Explanation": "Whether too much is drawn inside one map, so that it looks crowded or busy."
+      },
+      {
+        "Theme": "Voltage and SE both visible",
+        "Explanation": "Whether voltage and SE can both be seen, without one hiding the other."
       }
     ],
-    "n_units": 283,
-    "n_recoded": 13,
-    "n_rows": 297,
-    "n_themes": 15,
+    "n_units": 286,
+    "n_recoded": 33,
+    "n_removed": 11,
+    "n_added": 14,
+    "n_participants_feedback": 71,
+    "bivariate": {
+      "Aesthetics": {
+        "n": 7,
+        "negative": 2,
+        "positive": 5
+      },
+      "Color blindness accessibility": {
+        "n": 6,
+        "negative": 6,
+        "positive": 0
+      },
+      "Colors easy to read": {
+        "n": 14,
+        "negative": 12,
+        "positive": 2
+      },
+      "Easy to understand": {
+        "n": 31,
+        "negative": 24,
+        "positive": 4
+      },
+      "Enough information": {
+        "n": 7,
+        "negative": 1,
+        "positive": 6
+      },
+      "Learnability": {
+        "n": 6,
+        "negative": 2,
+        "positive": 4
+      },
+      "Medium compatibility": {
+        "n": 1,
+        "negative": 1,
+        "positive": 0
+      },
+      "Preference": {
+        "n": 8,
+        "negative": 3,
+        "positive": 5
+      },
+      "Reading effort": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0
+      },
+      "SNR visibility": {
+        "n": 6,
+        "negative": 0,
+        "positive": 6
+      },
+      "Space on the page": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1
+      },
+      "Usefulness": {
+        "n": 6,
+        "negative": 1,
+        "positive": 5
+      },
+      "Visual clutter": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0
+      },
+      "Voltage and SE both visible": {
+        "n": 7,
+        "negative": 3,
+        "positive": 4
+      }
+    },
+    "details": {
+      "Colors easy to read | hard to match to the legend": 6,
+      "Colors easy to read | too many or too bright": 3,
+      "Medium compatibility | suits talks or presentations": 4,
+      "Visual clutter | crowded or messy": 4,
+      "Visual clutter | would be with more electrodes": 1
+    },
+    "suggestions": [
+      {
+        "Design": "Adjacent plots",
+        "Suggestion": "Reverse the SE color scale, so that reliable regions stand out",
+        "n": 3
+      },
+      {
+        "Design": "Adjacent plots",
+        "Suggestion": "Add a third map that shows the SNR",
+        "n": 2
+      },
+      {
+        "Design": "Bivariate maps",
+        "Suggestion": "Show them next to a conventional voltage map",
+        "n": 2
+      },
+      {
+        "Design": "Bivariate maps",
+        "Suggestion": "Use very distinct, for example complementary, colors",
+        "n": 1
+      },
+      {
+        "Design": "Marker size",
+        "Suggestion": "Reverse the scale: larger or thicker markers for lower SE",
+        "n": 5
+      },
+      {
+        "Design": "Marker size",
+        "Suggestion": "Change the marker type or color, for example one size with color for SE",
+        "n": 3
+      },
+      {
+        "Design": "Marker size",
+        "Suggestion": "Scale the markers with the SNR instead of the SE",
+        "n": 1
+      },
+      {
+        "Design": "CI map",
+        "Suggestion": "Make the mean map larger than the two bounds",
+        "n": 3
+      },
+      {
+        "Design": "CI map",
+        "Suggestion": "Place the maps in one row from low to high, or animate them",
+        "n": 1
+      },
+      {
+        "Design": "HOP",
+        "Suggestion": "Slow the animation down",
+        "n": 1
+      },
+      {
+        "Design": "New displays",
+        "Suggestion": "Show another measure, such as standard deviation, effect size or p-value",
+        "n": 2
+      },
+      {
+        "Design": "New displays",
+        "Suggestion": "Show the SNR in a single map",
+        "n": 1
+      },
+      {
+        "Design": "New displays",
+        "Suggestion": "Show the SE with transparency",
+        "n": 1
+      },
+      {
+        "Design": "New displays",
+        "Suggestion": "Show the SE with dashed contour lines",
+        "n": 1
+      }
+    ],
+    "n_themes_not_shown": 1,
+    "themes_not_shown": ["Space on the page"],
+    "n_participants_suggestions": 19,
+    "n_rows": 305,
+    "n_themes": 16,
     "n_participants_total": 153,
-    "n_participants_coded": 71,
-    "n_participants_with_entries": 61,
+    "n_participants_coded": 69,
+    "n_participants_with_entries": 69,
+    "n_participants_general": 39,
     "direction": [
       {
-        "vistype": "Adjacent plots",
-        "positive": 29,
-        "negative": 4,
-        "direction": "mostly positive"
-      },
-      {
         "vistype": "CI map",
-        "positive": 22,
-        "negative": 4,
+        "positive": 25,
+        "negative": 3,
         "direction": "mostly positive"
       },
       {
-        "vistype": "Basic topoplot",
-        "positive": 12,
+        "vistype": "Adjacent plots",
+        "positive": 30,
         "negative": 5,
         "direction": "mostly positive"
       },
       {
-        "vistype": "Bivariate range",
-        "positive": 19,
-        "negative": 10,
-        "direction": "mixed"
+        "vistype": "Basic topoplot",
+        "positive": 14,
+        "negative": 5,
+        "direction": "mostly positive"
       },
       {
         "vistype": "HOP",
-        "positive": 16,
-        "negative": 22,
+        "positive": 19,
+        "negative": 21,
         "direction": "mixed"
       },
       {
-        "vistype": "Uncertainty markers",
-        "positive": 21,
-        "negative": 30,
+        "vistype": "Bivariate range",
+        "positive": 37,
+        "negative": 49,
+        "direction": "mixed"
+      },
+      {
+        "vistype": "Marker size",
+        "positive": 20,
+        "negative": 32,
         "direction": "mixed"
       },
       {
         "vistype": "Bivariate corners",
-        "positive": 10,
-        "negative": 30,
+        "positive": 29,
+        "negative": 66,
         "direction": "mostly negative"
       }
     ],
     "cells": {
+      "Aesthetics | Basic topoplot": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Aesthetics | Adjacent plots": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
       "Aesthetics | Bivariate corners": {
-        "n": 6,
+        "n": 7,
         "negative": 2,
-        "positive": 4,
+        "positive": 5,
         "at_minus2": 1,
+        "at_plus2": 3
+      },
+      "Aesthetics | Bivariate range": {
+        "n": 3,
+        "negative": 1,
+        "positive": 2,
+        "at_minus2": 0,
         "at_plus2": 2
       },
-      "Aesthetics | Uncertainty markers": {
-        "n": 14,
-        "negative": 13,
-        "positive": 1,
+      "Aesthetics | Marker size": {
+        "n": 11,
+        "negative": 11,
+        "positive": 0,
         "at_minus2": 6,
         "at_plus2": 0
       },
-      "Information integration | Uncertainty markers": {
-        "n": 7,
-        "negative": 4,
+      "Aesthetics | CI map": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Aesthetics | HOP": {
+        "n": 2,
+        "negative": 0,
         "positive": 2,
         "at_minus2": 0,
         "at_plus2": 0
       },
-      "Informativeness | Uncertainty markers": {
+      "Color blindness accessibility | Bivariate corners": {
         "n": 5,
-        "negative": 1,
-        "positive": 4,
-        "at_minus2": 0,
-        "at_plus2": 1
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 5,
+        "at_plus2": 0
       },
-      "Interpretability | Basic topoplot": {
+      "Color blindness accessibility | Bivariate range": {
+        "n": 6,
+        "negative": 6,
+        "positive": 0,
+        "at_minus2": 5,
+        "at_plus2": 0
+      },
+      "Colors easy to read | Bivariate corners": {
+        "n": 13,
+        "negative": 12,
+        "positive": 1,
+        "at_minus2": 9,
+        "at_plus2": 0
+      },
+      "Colors easy to read | Bivariate range": {
+        "n": 7,
+        "negative": 5,
+        "positive": 2,
+        "at_minus2": 5,
+        "at_plus2": 0
+      },
+      "Confusing scale direction | Adjacent plots": {
+        "n": 2,
+        "negative": 2,
+        "positive": 0,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Confusing scale direction | Marker size": {
+        "n": 6,
+        "negative": 6,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Easy to understand | Basic topoplot": {
         "n": 5,
         "negative": 0,
         "positive": 5,
         "at_minus2": 0,
         "at_plus2": 4
       },
-      "Interpretability | Adjacent plots": {
-        "n": 7,
+      "Easy to understand | Adjacent plots": {
+        "n": 8,
         "negative": 0,
-        "positive": 7,
+        "positive": 8,
         "at_minus2": 0,
         "at_plus2": 6
       },
-      "Interpretability | Bivariate corners": {
-        "n": 11,
-        "negative": 11,
-        "positive": 0,
-        "at_minus2": 10,
-        "at_plus2": 0
-      },
-      "Interpretability | Bivariate range": {
-        "n": 8,
-        "negative": 4,
-        "positive": 4,
-        "at_minus2": 3,
+      "Easy to understand | Bivariate corners": {
+        "n": 28,
+        "negative": 26,
+        "positive": 1,
+        "at_minus2": 20,
         "at_plus2": 1
       },
-      "Interpretability | Uncertainty markers": {
-        "n": 5,
-        "negative": 2,
-        "positive": 3,
-        "at_minus2": 1,
+      "Easy to understand | Bivariate range": {
+        "n": 26,
+        "negative": 19,
+        "positive": 6,
+        "at_minus2": 14,
         "at_plus2": 2
       },
-      "Interpretability | CI map": {
-        "n": 8,
+      "Easy to understand | Marker size": {
+        "n": 6,
         "negative": 1,
-        "positive": 6,
+        "positive": 5,
+        "at_minus2": 1,
+        "at_plus2": 3
+      },
+      "Easy to understand | CI map": {
+        "n": 9,
+        "negative": 1,
+        "positive": 7,
         "at_minus2": 1,
         "at_plus2": 4
       },
-      "Interpretability | HOP": {
+      "Easy to understand | HOP": {
         "n": 10,
         "negative": 6,
         "positive": 4,
         "at_minus2": 5,
         "at_plus2": 4
       },
-      "Legend/color mapping | Bivariate corners": {
-        "n": 6,
-        "negative": 6,
+      "Enough information | Basic topoplot": {
+        "n": 3,
+        "negative": 3,
         "positive": 0,
-        "at_minus2": 4,
+        "at_minus2": 3,
+        "at_plus2": 0
+      },
+      "Enough information | Adjacent plots": {
+        "n": 2,
+        "negative": 0,
+        "positive": 2,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Enough information | Bivariate corners": {
+        "n": 7,
+        "negative": 1,
+        "positive": 6,
+        "at_minus2": 0,
+        "at_plus2": 2
+      },
+      "Enough information | Bivariate range": {
+        "n": 6,
+        "negative": 1,
+        "positive": 5,
+        "at_minus2": 0,
+        "at_plus2": 2
+      },
+      "Enough information | Marker size": {
+        "n": 3,
+        "negative": 1,
+        "positive": 2,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Enough information | CI map": {
+        "n": 2,
+        "negative": 0,
+        "positive": 2,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Enough information | HOP": {
+        "n": 2,
+        "negative": 1,
+        "positive": 1,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Learnability | Bivariate corners": {
+        "n": 6,
+        "negative": 1,
+        "positive": 4,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Learnability | Bivariate range": {
+        "n": 4,
+        "negative": 0,
+        "positive": 3,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Medium compatibility | Bivariate corners": {
+        "n": 1,
+        "negative": 1,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Medium compatibility | Bivariate range": {
+        "n": 1,
+        "negative": 1,
+        "positive": 0,
+        "at_minus2": 1,
         "at_plus2": 0
       },
       "Medium compatibility | HOP": {
-        "n": 11,
-        "negative": 7,
+        "n": 10,
+        "negative": 6,
         "positive": 3,
-        "at_minus2": 5,
+        "at_minus2": 4,
         "at_plus2": 1
       },
       "Mistaken for time course | HOP": {
@@ -212,32 +507,270 @@
         "at_minus2": 2,
         "at_plus2": 0
       },
-      "Preference | Adjacent plots": {
-        "n": 7,
+      "Preference | Basic topoplot": {
+        "n": 3,
         "negative": 0,
-        "positive": 6,
+        "positive": 3,
         "at_minus2": 0,
-        "at_plus2": 5
+        "at_plus2": 2
+      },
+      "Preference | Adjacent plots": {
+        "n": 9,
+        "negative": 0,
+        "positive": 8,
+        "at_minus2": 0,
+        "at_plus2": 6
+      },
+      "Preference | Bivariate corners": {
+        "n": 6,
+        "negative": 3,
+        "positive": 3,
+        "at_minus2": 2,
+        "at_plus2": 1
+      },
+      "Preference | Bivariate range": {
+        "n": 6,
+        "negative": 1,
+        "positive": 5,
+        "at_minus2": 1,
+        "at_plus2": 2
+      },
+      "Preference | Marker size": {
+        "n": 4,
+        "negative": 1,
+        "positive": 2,
+        "at_minus2": 1,
+        "at_plus2": 1
       },
       "Preference | CI map": {
-        "n": 6,
+        "n": 9,
         "negative": 0,
-        "positive": 6,
+        "positive": 9,
         "at_minus2": 0,
-        "at_plus2": 5
+        "at_plus2": 6
       },
       "Preference | HOP": {
-        "n": 5,
+        "n": 8,
         "negative": 1,
-        "positive": 4,
+        "positive": 7,
         "at_minus2": 0,
-        "at_plus2": 3
+        "at_plus2": 4
       },
-      "Wrong scale direction | Uncertainty markers": {
+      "Reading effort | Adjacent plots": {
+        "n": 3,
+        "negative": 2,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Reading effort | Bivariate corners": {
         "n": 5,
         "negative": 5,
         "positive": 0,
         "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Reading effort | Bivariate range": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Reading effort | Marker size": {
+        "n": 4,
+        "negative": 1,
+        "positive": 3,
+        "at_minus2": 1,
+        "at_plus2": 2
+      },
+      "Reading effort | CI map": {
+        "n": 2,
+        "negative": 0,
+        "positive": 2,
+        "at_minus2": 0,
+        "at_plus2": 2
+      },
+      "Reading effort | HOP": {
+        "n": 1,
+        "negative": 1,
+        "positive": 0,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "SNR visibility | Basic topoplot": {
+        "n": 2,
+        "negative": 2,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "SNR visibility | Adjacent plots": {
+        "n": 4,
+        "negative": 1,
+        "positive": 3,
+        "at_minus2": 1,
+        "at_plus2": 2
+      },
+      "SNR visibility | Bivariate corners": {
+        "n": 4,
+        "negative": 0,
+        "positive": 4,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "SNR visibility | Bivariate range": {
+        "n": 6,
+        "negative": 0,
+        "positive": 6,
+        "at_minus2": 0,
+        "at_plus2": 2
+      },
+      "SNR visibility | CI map": {
+        "n": 2,
+        "negative": 0,
+        "positive": 2,
+        "at_minus2": 0,
+        "at_plus2": 2
+      },
+      "SNR visibility | HOP": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Space on the page | Basic topoplot": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Space on the page | Bivariate range": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Space on the page | Marker size": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Space on the page | CI map": {
+        "n": 2,
+        "negative": 2,
+        "positive": 0,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Usefulness | Basic topoplot": {
+        "n": 4,
+        "negative": 0,
+        "positive": 4,
+        "at_minus2": 0,
+        "at_plus2": 3
+      },
+      "Usefulness | Adjacent plots": {
+        "n": 4,
+        "negative": 0,
+        "positive": 3,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Usefulness | Bivariate corners": {
+        "n": 4,
+        "negative": 1,
+        "positive": 3,
+        "at_minus2": 1,
+        "at_plus2": 1
+      },
+      "Usefulness | Bivariate range": {
+        "n": 4,
+        "negative": 1,
+        "positive": 3,
+        "at_minus2": 1,
+        "at_plus2": 1
+      },
+      "Usefulness | Marker size": {
+        "n": 5,
+        "negative": 1,
+        "positive": 4,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Usefulness | CI map": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Usefulness | HOP": {
+        "n": 2,
+        "negative": 1,
+        "positive": 1,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Visual clutter | Bivariate corners": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 4,
+        "at_plus2": 0
+      },
+      "Visual clutter | Bivariate range": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 4,
+        "at_plus2": 0
+      },
+      "Visual clutter | Marker size": {
+        "n": 5,
+        "negative": 5,
+        "positive": 0,
+        "at_minus2": 0,
+        "at_plus2": 0
+      },
+      "Voltage and SE both visible | Adjacent plots": {
+        "n": 4,
+        "negative": 0,
+        "positive": 4,
+        "at_minus2": 0,
+        "at_plus2": 1
+      },
+      "Voltage and SE both visible | Bivariate corners": {
+        "n": 5,
+        "negative": 3,
+        "positive": 2,
+        "at_minus2": 3,
+        "at_plus2": 0
+      },
+      "Voltage and SE both visible | Bivariate range": {
+        "n": 7,
+        "negative": 3,
+        "positive": 4,
+        "at_minus2": 3,
+        "at_plus2": 1
+      },
+      "Voltage and SE both visible | Marker size": {
+        "n": 8,
+        "negative": 5,
+        "positive": 2,
+        "at_minus2": 1,
+        "at_plus2": 0
+      },
+      "Voltage and SE both visible | CI map": {
+        "n": 1,
+        "negative": 0,
+        "positive": 1,
+        "at_minus2": 0,
         "at_plus2": 0
       }
     }
@@ -306,7 +839,7 @@
         "n": 459
       },
       {
-        "vistype": "Uncertainty markers",
+        "vistype": "Marker size",
         "hit": "18%",
         "neighbour": "31%",
         "runner": "37%",
@@ -359,7 +892,7 @@
         "upper": "0.48"
       },
       {
-        "vistype": "Uncertainty markers",
+        "vistype": "Marker size",
         "ratio": "0.12",
         "lower": "0.07",
         "upper": "0.22"
@@ -419,7 +952,7 @@
       "ratio_below_one": true,
       "all_vistypes_below_one": true,
       "vistype_min": "0.12",
-      "vistype_min_name": "Uncertainty markers",
+      "vistype_min_name": "Marker size",
       "vistype_max": "0.51",
       "vistype_max_name": "Bivariate corners"
     }
@@ -468,7 +1001,7 @@
         "n_lower": 3,
         "clear": [
           {
-            "vistype": "Uncertainty markers",
+            "vistype": "Marker size",
             "higher": false,
             "difference": "−0.64"
           },
@@ -496,7 +1029,7 @@
             "difference": "+1.78"
           },
           {
-            "vistype": "Uncertainty markers",
+            "vistype": "Marker size",
             "higher": true,
             "difference": "+1.40"
           },
@@ -567,7 +1100,7 @@
             "difference": "−0.93"
           },
           {
-            "vistype": "Uncertainty markers",
+            "vistype": "Marker size",
             "higher": false,
             "difference": "−1.00"
           }
@@ -633,7 +1166,7 @@
     "comparison": [
       {
         "vistype": "animation",
-        "all": "+0.6 [−5.1, +6.4]",
+        "all": "+0.6 [−5.2, +6.4]",
         "p_all": "1.000",
         "without": "−0.1 [−5.8, +5.7]",
         "p_without": "1.000"
@@ -648,28 +1181,28 @@
       {
         "vistype": "adjacent",
         "all": "−2.5 [−8.4, +3.3]",
-        "p_all": ".733",
+        "p_all": ".728",
         "without": "−3.7 [−9.6, +2.2]",
         "p_without": ".358"
       },
       {
         "vistype": "uncert_markers",
-        "all": "−3.5 [−9.5, +2.5]",
-        "p_all": ".453",
+        "all": "−3.5 [−9.5, +2.6]",
+        "p_all": ".461",
         "without": "−4.2 [−10.3, +1.9]",
         "p_without": ".287"
       },
       {
         "vistype": "bivariate_corner",
         "all": "−4.4 [−10.5, +1.7]",
-        "p_all": ".238",
+        "p_all": ".234",
         "without": "−5.6 [−11.7, +0.6]",
         "p_without": ".093"
       },
       {
         "vistype": "bivariate_range",
-        "all": "−5.2 [−11.3, +0.8]",
-        "p_all": ".118",
+        "all": "−5.2 [−11.4, +0.9]",
+        "p_all": ".116",
         "without": "−6.0 [−12.2, +0.2]",
         "p_without": ".059"
       }
@@ -760,7 +1293,7 @@
     "sensitivity_changes": [
       {
         "task": "Task 1",
-        "vistype": "Uncertainty markers",
+        "vistype": "Marker size",
         "cap": "slower",
         "all": "slower",
         "iqr": "not clearly different"

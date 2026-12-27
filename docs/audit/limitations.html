@@ -515,7 +515,7 @@ ul.task-list li input[type="checkbox"] {
 </tr>
 <tr class="even">
 <td><strong>Marker scale.</strong> Ring size scaled per map: SE varies 2.1-fold, rings 4-fold.</td>
-<td>Uncertainty markers</td>
+<td>Marker size</td>
 <td>Moderate</td>
 <td><a href="#marker-scale">Below</a></td>
 </tr>
@@ -989,7 +989,7 @@ Offset for every stimulus
 </section>
 <section id="marker-scale" class="level2">
 <h2 class="anchored" data-anchor-id="marker-scale">Marker scale</h2>
-<p><strong>Problem.</strong> In the uncertainty-markers design, ring size was scaled per map, from its smallest to its largest SE. The same ring size could therefore stand for different SEs in different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies 2.1-fold, but the largest ring is four times as wide as the smallest.</p>
+<p><strong>Problem.</strong> In the marker-size design, ring size was scaled per map, from its smallest to its largest SE. The same ring size could therefore stand for different SEs in different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies 2.1-fold, but the largest ring is four times as wide as the smallest.</p>
 <p>The code sets the ring diameter to 10 + 30 × (SE − min) / (max − min) pixels and its line width to a quarter of the diameter. The smallest SE of every map therefore gets a 10-pixel ring and the largest a 40-pixel ring, whatever the two SEs are, and the line thickens with the ring. A ring proportional to SE would grow only as much as the SE does:</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
@@ -1020,7 +1020,7 @@ Offset for every stimulus
 <td>SE axis of the colours</td>
 </tr>
 <tr class="odd">
-<td>Uncertainty markers</td>
+<td>Marker size</td>
 <td>ring size</td>
 </tr>
 <tr class="even">

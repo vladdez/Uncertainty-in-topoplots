@@ -45,7 +45,7 @@ Ideas for showing uncertainty on topoplots,Q9,Adjacent uncertainty map,A second 
 Ideas for showing uncertainty on topoplots,Q9,Interval maps,"Maps of the lower and upper interval bounds, with or without the estimate.",Confidence intervals
 Ideas for showing uncertainty on topoplots,Q9,Transparency or saturation,"Uncertainty lowers opacity or saturation, so uncertain areas fade.",Bivariate corner and range
 Ideas for showing uncertainty on topoplots,Q9,Masking or graying out,"Uncertain or non-significant areas are hidden, grayed out or outlined.",
-Ideas for showing uncertainty on topoplots,Q9,Texture or glyph overlay,"Dots, crosses, grain or a grid laid over uncertain areas.",Uncertainty markers
+Ideas for showing uncertainty on topoplots,Q9,Texture or glyph overlay,"Dots, crosses, grain or a grid laid over uncertain areas.",Marker size
 Ideas for showing uncertainty on topoplots,Q9,Per-channel plots,"A waveform, interval or violin per channel instead of a map.",
 Ideas for showing uncertainty on topoplots,Q9,Distributions of maps,"Many maps (participants, quantiles, samples), browsed interactively or animated.",Animation
 Ideas for showing uncertainty on topoplots,Q9,3D or interactive display,A rotatable 3D head or other interaction.,

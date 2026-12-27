@@ -87,6 +87,41 @@ matching rows were moved to them by `scripts/recode_a305_new_themes.R`:
 - `Wrong scale direction`: whether the uncertainty scale runs the wrong way, so that
   unreliable regions stand out instead of reliable ones.
 
+Labels changed on 27 December 2026, after the coding; the text above keeps the wording that
+the models were given:
+
+- Visualization `Uncertainty markers` is now `Marker size`.
+- Theme `Accessibility` is now `Color blindness accessibility`: whether people with color
+  blindness can read the visualization. Three of its ten rows were about how easy the
+  visualization is to understand and moved to `Interpretability`
+  (`scripts/recode_a305_color_blindness.R`).
+
+- Theme `Space/scalability` is now `Space on the page`: how much space the design needs in a
+  paper or figure. Comments about crowded maps, here and in other themes, moved to a new theme
+  `Visual clutter`: whether too much is drawn inside one map. One unit moved to
+  `General bivariates` and one unclear unit was removed (`scripts/recode_a305_space_clutter.R`).
+- Theme `Information integration` is now `Voltage and SE both visible`: whether voltage and SE
+  can both be seen, without one hiding the other. One unit moved to `Visual clutter`
+  (`scripts/recode_a305_voltage_se.R`).
+- Themes `Interpretability`, `Informativeness` and `Task suitability` are now
+  `Easy to understand`, `Enough information` and `Usefulness`. `Usefulness` also covers
+  usefulness in general, so three units moved there from `Informativeness`
+  (`scripts/recode_a305_plain_names.R`).
+- Theme `Legend/color mapping` is now `Colors easy to read`: whether the colors can be told apart and it is
+  clear what they mean, including the legend (`scripts/recode_a305_clear_colors.R`).
+- If a comment names the reason why a design is easy or hard, the reason is coded.
+  `Easy to understand` and `Reading effort` are for comments without a reason. Nine units were
+  moved (`scripts/recode_a305_reasons.R`).
+- Theme `Wrong scale direction` is now `Confusing scale direction`
+  (`scripts/recode_a305_scale_direction.R`).
+- The intensity of case 381 was changed from +1 to -1 (`scripts/recode_a305_case_381.R`).
+- All codes were checked again against the full responses: units on bivariate maps in general
+  recoded to `General bivariates`, missed units added, and units that name no design, are only
+  suggestions or were misread removed (`scripts/recode_a305_audit.R`). Suggestions are listed in
+  `data/a305_suggestions.csv`; `data/a305_details.csv` records sub-reasons counted in the paper.
+- Case 1157 was recoded to `General bivariates` (`scripts/recode_a305_case_1157.R`). In the
+  paper's figure and counts, `General bivariates` comments count for both bivariate maps.
+
 Read the responses from `A305_01` in `data/data_uncertain_topoplots_deidentified.csv`. Save the
 completed table to the `A305 content analysis` worksheet in
 `data/a305_content_analysis.xlsx`.

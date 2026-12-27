@@ -567,7 +567,7 @@ The encodings that experts proposed when asked how they would show uncertainty o
 #| fig-alt: "Dot matrix of the uncertainty encodings proposed in the interviews (rows), grouped by the study design they resemble, by expert (columns). Large dots are coloured by stance from strongly negative (brown) to strongly positive (green); small black dots mark encodings proposed without an evaluation."
 interview_design_levels <- c(
   "Adjacent plots", "Confidence intervals", "Bivariate corner and range",
-  "Uncertainty markers", "Animation", "Not in the study"
+  "Marker size", "Animation", "Not in the study"
 )
 interview_stance_colours <- setNames(
   scales::div_gradient_pal("#A6611A", "#F5F5F5", "#018571")(

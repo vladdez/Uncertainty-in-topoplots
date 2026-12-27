@@ -57,7 +57,7 @@ task2_vistype_labels <- c(
   bivariate_corner = "Bivariate corner",
   bivariate_range = "Bivariate range",
   triple_CI = "Confidence intervals",
-  uncert_markers = "Uncertainty markers",
+  uncert_markers = "Marker size",
   basic = "Basic topoplot"
 )
 task2_pattern_levels <- c("MMN", "N170", "P3")

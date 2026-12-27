@@ -62,13 +62,13 @@
     uncertainty can be added to a topoplot without hiding the pattern that researchers know
     how to read. Interviews with nine EEG/ERP experts informed a design space, from which we
     selected six uncertainty visualizations: adjacent plots, two bivariate color maps,
-    uncertainty markers, a confidence interval map and a hypothetical outcome plot. In an
+    marker size, a confidence interval map and a hypothetical outcome plot. In an
     online study, #ns.n_participants participants with EEG/ERP experience compared ERP
     patterns, searched for the region with the highest signal-to-noise ratio (SNR), rated
     each design and gave open-ended feedback. No design differed significantly from the basic topoplot, either in comparing patterns or in finding the region with the highest SNR.
     Decisions took longer with every uncertainty visualization than with the basic topoplot
     alone. Preferences did differ: adjacent plots and the confidence
-    interval map were preferred, whereas bivariate maps and uncertainty markers were rated
+    interval map were preferred, whereas bivariate maps and marker size were rated
     less helpful for comparison and less appealing. Overall, participants preferred uncertainty next to the voltage map rather than inside it. We conclude with
     recommendations for uncertainty-aware topoplots.
   ],
@@ -496,13 +496,13 @@ topoplot is our own design. Hatched legend cells again mark combinations that do
 in the map (Figure~1c).
 ]
 
-== Uncertainty markers
+== Marker size
 
 #design-map(image("figures/design_map_markers.pdf"))[
-Uncertainty markers are drawn on top of the voltage topoplot: color shows the voltage, and
-marker size shows the SE. Larger markers mean higher SE. Readers see both in one map, and
-the voltage colors stay unchanged, but the markers cover part of the map. Marker color or
-opacity can also show uncertainty @maceachren1992visualizing @brodlie2012review.
+In this design, markers are drawn on top of the voltage topoplot: color shows the voltage,
+and marker size shows the SE. Larger markers mean higher SE. Readers see both in one map,
+and the voltage colors stay unchanged, but the markers cover part of the map. Marker color
+or opacity can also show uncertainty @maceachren1992visualizing @brodlie2012review.
 
 In our study, each electrode had an open black ring. The ring diameter grew linearly from
 the smallest to the largest SE of each map. A legend gave the SE for five ring sizes
@@ -842,13 +842,18 @@ participants' wording. Each unit was assigned to the visualization it evaluated 
 of several visualizations, if it evaluated them together), one primary theme from the
 codebook, and an evaluation intensity from -2 (strongly negative) to +2 (strongly positive).
 For example, the meaning unit "couldn't distinguish colors mapping from legend to scalp" was
-assigned to "Bivariate corners", coded under "Legend/color mapping", and given an evaluation
+assigned to "Bivariate corners", coded under "Colors easy to read", and given an evaluation
 intensity of -2. Missing, blank, and non-substantive responses were excluded. All codes were
-then checked for compliance with the coding rules, and units that violated a rule were
-recoded (#nf.n_recoded of #nf.n_units). Two themes, "Mistaken for time course" and
-"Wrong scale direction", were added after this first coding, and the matching units were
-reassigned to them. The codebook is given in
-#sref("sec:feedback-codebook") and #sref("tab:codebook").
+then checked against the coding rules and the full responses. Of the final #nf.n_units
+units, #nf.n_recoded had been moved from a single bivariate map to bivariate maps in
+general, and #nf.n_added had been missed or split from another unit. We removed
+#nf.n_removed units, for example because they named no design. After this first coding,
+three themes were added ("Mistaken for time course", "Confusing scale direction" and
+"Visual clutter"), two were narrowed ("Accessibility" to "Color blindness accessibility" and
+"Space/scalability" to "Space on the page"), and five were given plainer names. Comments
+that named a reason why a design is easy or hard were coded under that reason. The affected
+units were reassigned. The codebook is given in
+#sref("sec:feedback-codebook") and #sref("tab:codebook"), and the suggestions in #sref("tab:suggestions").
 
 = Results
 
@@ -884,7 +889,7 @@ reassigned to them. The codebook is given in
 )
 #assert(
   ntm.sensitivity_n_changed == 1 and ntm.sensitivity_changes.at(0).task == "Task 1"
-    and ntm.sensitivity_changes.at(0).vistype == "Uncertainty markers",
+    and ntm.sensitivity_changes.at(0).vistype == "Marker size",
   message: "The time comparisons that depend on the outlier rule changed; update Completion Time",
 )
 #let nc = nh.centre
@@ -905,30 +910,47 @@ reassigned to them. The codebook is given in
 #let rating(item, vis) = nr.items.at(item).clear.find(c => c.vistype == vis).difference
 #assert(
   rating-set("A302", true).len() == 6 and nr.items.A302.n_lower == 0
-    and rating-set("A301", false) == ("Bivariate corners", "Bivariate range", "Uncertainty markers")
+    and rating-set("A301", false) == ("Bivariate corners", "Bivariate range", "Marker size")
     and nr.items.A301.n_higher == 0
     and rating-set("A303", true) == ("Adjacent plots", "CI map")
     and nr.items.A303.n_lower == 0
     and rating-set("A304", true) == ("Adjacent plots", "HOP")
-    and rating-set("A304", false) == ("Bivariate corners", "Bivariate range", "Uncertainty markers"),
+    and rating-set("A304", false) == ("Bivariate corners", "Bivariate range", "Marker size"),
   message: "Rating contrasts changed; update Subjective Evaluation",
 )
 #let fdir(vis) = nf.direction.find(r => r.vistype == vis)
 #let fcell(key) = nf.cells.at(key)
+// Counts from the feedback codes, as words in running text ("six") or at a sentence start.
+#let nword(n) = ("zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine",
+  "ten", "eleven", "twelve").at(n, default: str(n))
+#let Nword(n) = { let w = nword(n); upper(w.first()) + w.slice(1) }
+#let fdetail(key) = nf.details.at(key)
+// Participants who made a suggestion, found by design and the start of its wording.
+#let fsug(design, start) = {
+  let hits = nf.suggestions.filter(r => r.Design == design and r.Suggestion.starts-with(start))
+  assert(hits.len() == 1, message: "Suggestion not found once: " + design + ", " + start)
+  hits.first().n
+}
 #assert(
   fdir("Adjacent plots").direction == "mostly positive"
     and fdir("CI map").direction == "mostly positive"
-    and fdir("Uncertainty markers").direction == "mixed"
+    and fdir("Marker size").direction == "mixed"
     and fdir("HOP").direction == "mixed"
     and fdir("Bivariate corners").direction == "mostly negative"
-    and fcell("Interpretability | Bivariate corners").positive == 0
-    and fcell("Interpretability | Adjacent plots").positive == fcell("Interpretability | Adjacent plots").n
+    and fcell("Easy to understand | Bivariate corners").negative > 0.9 * fcell("Easy to understand | Bivariate corners").n
+    and fcell("Easy to understand | Bivariate range").negative > 0.7 * fcell("Easy to understand | Bivariate range").n
+    and fcell("Easy to understand | Adjacent plots").positive == fcell("Easy to understand | Adjacent plots").n
     and fdir("Basic topoplot").direction == "mostly positive"
     and fdir("Bivariate range").direction == "mixed"
-    and fcell("Legend/color mapping | Bivariate corners").positive == 0
-    and fcell("Legend/color mapping | Bivariate corners").negative == fcell("Legend/color mapping | Bivariate corners").n
-    and fcell("Wrong scale direction | Uncertainty markers").negative == 5
-    and fcell("Mistaken for time course | HOP").negative == 5
+    // The text prints the counts themselves; these lines only guard the wording around them.
+    and ("Visual clutter", "Color blindness accessibility", "Voltage and SE both visible", "Learnability").all(t =>
+      fcell(t + " | Bivariate corners").negative < fcell("Colors easy to read | Bivariate corners").negative)
+    and fcell("Aesthetics | Bivariate corners").positive > fcell("Aesthetics | Bivariate corners").negative
+    and fcell("SNR visibility | Bivariate range").negative == 0
+    and nf.bivariate.at("Learnability").positive > nf.bivariate.at("Learnability").negative
+    and fcell("Preference | CI map").positive == fcell("Preference | CI map").n
+    and fsug("Marker size", "Reverse the scale") == calc.max(..nf.suggestions.map(r => r.n))
+    and nf.themes_not_shown.len() == 1
     and fcell("Medium compatibility | HOP").negative * 2 > fcell("Medium compatibility | HOP").n,
   message: "Feedback directions or cells changed; update Open-ended Feedback",
 )
@@ -997,7 +1019,7 @@ Task~2. The other visualizations took #ntm.task1.longer_min to #ntm.task1.longer
 in Task~1
  and #ntm.task2.longer_min to #ntm.task2.longer_max longer in Task~2. Bivariate corners was
 the slowest in both tasks (#sym.times#ntm.task1.slowest_ratio and
-#sym.times#ntm.task2.slowest_ratio). Only one comparison, uncertainty markers in Task~1, depended on the outlier rule (#sref("sec:time-checks")).
+#sym.times#ntm.task2.slowest_ratio). Only one comparison, marker size in Task~1, depended on the outlier rule (#sref("sec:time-checks")).
 
 // Layout before number order (you, 15 Dec 2026): defined before its text, this figure fits on
 // the page of the Center Bias section. It is then Figure 5 and completion time Figure 6,
@@ -1037,17 +1059,17 @@ Participants rated the designs clearly differently from the basic topoplot, alth
 design differed significantly from it in performance (@fig:ratings). All six uncertainty
 visualizations were rated more helpful for Task~2 than the basic topoplot (from
 #nr.items.A302.clear.last().difference to #nr.items.A302.clear.first().difference points on
-the 1--5 scale). For Task~1, however, the two bivariate maps and uncertainty markers were
-rated less helpful (corner #rating("A301", "Bivariate corners"), range
-#rating("A301", "Bivariate range"), markers #rating("A301", "Uncertainty markers")).
+the 1--5 scale). For Task~1, however, the two bivariate maps and marker size were rated less
+helpful (corner #rating("A301", "Bivariate corners"), range
+#rating("A301", "Bivariate range"), marker size #rating("A301", "Marker size")).
 
 Participants said they would rather use adjacent plots (#rating("A303", "Adjacent plots"))
 and the CI map (#rating("A303", "CI map")) than the basic topoplot in a publication or
 presentation; the other designs did not differ from it. This question asked about showing
 the voltage and its SE, which the basic topoplot cannot do. Adjacent plots (#rating("A304",
 "Adjacent plots")) and HOP
-(#rating("A304", "HOP")) were rated more appealing. Uncertainty markers
-(#rating("A304", "Uncertainty markers")) and both bivariate maps (corner
+(#rating("A304", "HOP")) were rated more appealing. Marker size
+(#rating("A304", "Marker size")) and both bivariate maps (corner
 #rating("A304", "Bivariate corners"), range #rating("A304", "Bivariate range")) were rated less appealing. Expected ratings and model checks are given in #sref("sec:ratings-checks") and #sref("fig:rating-estimates").
 
 #figure(
@@ -1061,44 +1083,48 @@ the voltage and its SE, which the basic topoplot cannot do. Adjacent plots (#rat
 
 == Open-ended Feedback <sec:feedback>
 
-Of the #nf.n_participants_total participants, #nf.n_participants_coded gave open-ended
-feedback. @fig:feedback covers the #nf.n_participants_with_entries who commented on specific
-visualizations; the other #(nf.n_participants_coded - nf.n_participants_with_entries)
-commented only on bivariate maps in general. We counted one entry per participant,
-visualization and theme. The feedback was mostly positive for adjacent plots
+Of the #nf.n_participants_total participants, #nf.n_participants_feedback gave open-ended
+feedback, and #nf.n_participants_coded of them commented on a specific design
+(@fig:feedback). We counted one entry per participant, visualization and theme. Comments on
+bivariate maps in general, made by #nf.n_participants_general participants, count for both
+bivariate designs. The feedback was mostly positive for adjacent plots
 (#fdir("Adjacent plots").positive positive and #fdir("Adjacent plots").negative negative
 entries), the CI map (#fdir("CI map").positive and #fdir("CI map").negative) and the basic
-topoplot (#fdir("Basic topoplot").positive and #fdir("Basic topoplot").negative). It was
-mixed for bivariate range (#fdir("Bivariate range").positive and
-#fdir("Bivariate range").negative), uncertainty markers
-(#fdir("Uncertainty markers").positive and #fdir("Uncertainty markers").negative) and HOP
+topoplot
+(#fdir("Basic topoplot").positive and #fdir("Basic topoplot").negative). It was mixed for
+bivariate range (#fdir("Bivariate range").positive and
+#fdir("Bivariate range").negative), marker size
+(#fdir("Marker size").positive and #fdir("Marker size").negative) and HOP
 (#fdir("HOP").positive and #fdir("HOP").negative), and mostly negative for bivariate corners
 (#fdir("Bivariate corners").positive and #fdir("Bivariate corners").negative).
 
 The themes show why participants liked or disliked a design. Adjacent plots were valued
-because they are easy to read: all #fcell("Interpretability | Adjacent plots").n
-participants who discussed this were positive. The CI map was a favorite of several
-participants, but three criticized the small maps or the space they need. Bivariate range
-received more positive than negative comments: three participants said that it makes the SNR
-easy to see, and two liked having the voltage and its uncertainty in one map. Bivariate
-corners failed on readability: all #fcell("Interpretability | Bivariate corners").n comments
-on interpretability and all #fcell("Legend/color mapping | Bivariate corners").n on the
-legend were negative, and three participants raised color blindness. Still, four
-participants liked their look. Learning also mattered: four participants said that bivariate
-maps became easier with practice or that they could get used to them, while two said that
-getting used to them takes time or may be hard. Uncertainty markers were mainly criticized
-for their appearance (#fcell("Aesthetics | Uncertainty markers").negative of
-#fcell("Aesthetics | Uncertainty markers").n participants), and five found it misleading
-that the largest rings, which attract the most attention, mark the least reliable
-electrodes. For HOP, five participants said that the animation looks like voltage changing
-over time, and most comments on the medium were negative, mainly because it cannot be
-printed.
+because they are easy to read: all #fcell("Easy to understand | Adjacent plots").n
+participants who discussed this were positive. The CI map was liked by all
+#fcell("Preference | CI map").n participants who stated a preference about it, but
+#nword(fcell("Space on the page | CI map").negative) criticized the small maps or the space
+they need. Both bivariate maps were criticized as hard to understand
+(#fcell("Easy to understand | Bivariate corners").negative of
+#fcell("Easy to understand | Bivariate corners").n participants for corners,
+#fcell("Easy to understand | Bivariate range").negative of
+#fcell("Easy to understand | Bivariate range").n for range). The reason named most often was the colors, criticized by
+#fcell("Colors easy to read | Bivariate corners").negative participants for corners and
+#fcell("Colors easy to read | Bivariate range").negative for range: #nword(fdetail("Colors easy to read | hard to match to the legend")) participants found it hard to match the colors to the legend, and #nword(fdetail("Colors easy to read | too many or too bright")) found them too many or too bright. #Nword(nf.bivariate.at("Color blindness accessibility").negative) participants doubted that people with color blindness can read the bivariate maps. Still, #nword(fcell("SNR visibility | Bivariate range").positive) participants said that bivariate range makes the SNR easy to see, #nword(fcell("Voltage and SE both visible | Bivariate range").positive) liked having the voltage and its uncertainty in one map, and #nword(fcell("Aesthetics | Bivariate corners").positive) liked the look of bivariate corners. Learning also mattered: #nword(nf.bivariate.at("Learnability").positive) participants said that bivariate maps became easier with practice or that they could get used to them, while #nword(nf.bivariate.at("Learnability").negative) said that getting used to them takes time or may be hard. Marker
+size was mainly criticized for its appearance
+(#fcell("Aesthetics | Marker size").negative of
+#fcell("Aesthetics | Marker size").n participants). #Nword(fdetail("Visual clutter | crowded or messy")) found the map crowded or messy, and #nword(fdetail("Visual clutter | would be with more electrodes")) more expected this with more electrodes. #Nword(fcell("Confusing scale direction | Marker size").negative) found it confusing or misleading that the largest rings, which attract the most attention, mark the least reliable electrodes. For HOP, #nword(fcell("Mistaken for time course | HOP").negative) participants said that the animation looks like voltage changing over time, and most comments on the
+medium were negative, mainly because it cannot be printed.
+
+Changes were suggested by #nf.n_participants_suggestions participants
+(#sref("tab:suggestions")), most often to reverse the marker scale, so that large markers
+show reliable electrodes (#nword(fsug("Marker size", "Reverse the scale")) participants).
 
 #figure(
   image("figures/a305_intensity_distribution_figure.pdf", width: 100%),
   caption: [Open-ended feedback by theme and visualization. Each dot is one participant, in
     the row of their median evaluation intensity (+2 at the top, −2 at the bottom); cell
-    color is the median across participants. White cells with gray dots have only one or two participants, so the median intensity is not shown.],
+    color is the median across participants. White cells with gray dots have only one or two participants, so the median
+    intensity is not shown. Comments on bivariate maps in general count for both bivariate designs. The theme "#nf.themes_not_shown.first()" is not shown, because no design had more than two comments on it.],
   placement: top,
   scope: "parent",
 ) <fig:feedback>
@@ -1145,15 +1171,14 @@ closely. For a quick check of many maps, the basic topoplot may be enough.
 
 Participants preferred the designs that leave the familiar voltage map intact. Participants
 said they would rather use adjacent plots and the CI map in a publication or talk, and their
-feedback on these designs was mostly positive. The bivariate maps and uncertainty markers,
-which recolor or cover the voltage map, were rated less helpful for comparison and less
-appealing.
+feedback on these designs was mostly positive. The bivariate maps and marker size, which
+recolor or cover the voltage map, were rated less helpful for comparison and less appealing.
 
-Opinions about HOP were mixed. It was rated more appealing than the basic topoplot, and four
-participants said that it suits talks or presentations. However, it cannot be printed, some
-participants found it hard to read, and five said that it looks like voltage changing over
-time. If HOP is used, the caption or the speaker should say that all frames show the same
-time point.
+Opinions about HOP were mixed. It was rated more appealing than the basic topoplot, and
+#nword(fdetail("Medium compatibility | suits talks or presentations")) participants said
+that it suits talks or presentations. However, it cannot be printed, some participants found
+it hard to read, and #nword(fcell("Mistaken for time course | HOP").negative) said that it
+looks like voltage changing over time.
 
 The preferred designs are juxtaposed and the less liked ones superimposed. This is supported
 by earlier uncertainty studies, in which all significant rating differences favored
@@ -1166,8 +1191,8 @@ Other studies also found that people do not always prefer what works best: gradi
 were best for judging probabilities but liked least @gschwandtner2016visual, and the
 forecast display rated highest in a survey performed worst in a farming game
 @greis2015investigating. In our study, the open-ended feedback suggests what shaped the
-preferences: participants liked designs that are easy to read, and criticized the legend of
-bivariate corners and the look of the uncertainty markers
+preferences: participants liked designs that are easy to read, and criticized the colors of
+bivariate corners and the look of the markers
 (@sec:feedback). Familiarity may also play a role, because experts tend to favor familiar
 visualizations @sterzik2025.
 
@@ -1185,37 +1210,95 @@ between the center and the edge.
 
 == Recommendations
 
-@tab:recommendations summarizes when to use each design. Because performance hardly
-differed, the recommendations rest mainly on completion time, ratings and open-ended
-feedback. Two general rules follow: keep the familiar voltage map intact, and do not mix
-uncertainty into the voltage color scale.
+@tab:recommendations summarizes when to use each design, its strengths and drawbacks, and
+the changes participants suggested. Because performance hardly differed, the recommendations
+rest mainly on completion time, ratings and open-ended feedback. Two general rules follow:
+keep the familiar voltage map intact, and do not mix uncertainty into the voltage color
+scale.
 
 #figure(
   {
   set text(size: 8pt)
   set par(justify: false)
+  set list(indent: 0pt, body-indent: 3pt, spacing: 3pt)
   table(
-    columns: (auto, 1fr, 1fr),
+    columns: (auto, 1.1fr, 1.12fr, 1.25fr, 1.2fr),
     align: left,
     stroke: none,
-    inset: (x: 3pt, y: 2pt),
+    inset: (x: 3pt, y: 2.2pt),
     table.hline(),
-    table.header([*Design*], [*Recommended use*], [*Main drawback*]),
+    table.header([*Design*], [*Recommended use*], [*Strengths*], [*Drawbacks*], [*Suggested changes*]),
     table.hline(stroke: 0.5pt),
-    [Basic topoplot], [Uncertainty shown elsewhere; quick pattern comparison], [Shows no uncertainty],
-    [Adjacent plots], [Default for papers and reports], [Slower; two maps to compare],
-    [Bivariate corners], [Not recommended], [Hardest to read; slowest],
-    [Bivariate range], [When one map must show where the SNR is high], [Less helpful for comparison; changes the voltage colors],
-    [Uncertainty markers], [When one map must keep the voltage colors unchanged], [Least appealing; markers cover the map],
-    [CI map], [When the range of plausible maps matters], [Three maps; state that bounds are ±1 SE],
-    [HOP], [Talks and presentations], [Cannot be printed; can be mistaken for a time course],
+    [Basic topoplot],
+    [Uncertainty shown elsewhere; quick pattern comparison],
+    [- Fastest
+     - Easy to understand],
+    [- Shows no uncertainty],
+    [–],
+    table.hline(stroke: 0.25pt + luma(200)),
+    [Adjacent plots],
+    [Default for papers and reports],
+    [- Easy to understand
+     - Voltage and SE both visible],
+    [- Slower; two maps to compare
+     - Unreliable regions can stand out],
+    [- Reverse the SE color scale (#fsug("Adjacent plots", "Reverse"))
+     - Add a third map: SNR (#fsug("Adjacent plots", "Add a third"))],
+    table.hline(stroke: 0.25pt + luma(200)),
+    [Bivariate corners],
+    [Not recommended],
+    [- Look liked by some],
+    [- Hardest to understand; slowest
+     - Colors hard to match to legend
+
+     - Doubts about color blindness],
+    table.cell(rowspan: 2)[For both bivariate maps:
+     - Show next to a voltage map (#fsug("Bivariate maps", "Show them"))
+     - Use more distinct colors (#fsug("Bivariate maps", "Use very distinct"))],
+    table.hline(stroke: 0.25pt + luma(200), end: 4),
+    [Bivariate range],
+    [When one map must show where the SNR is high],
+    [- High SNR easy to see
+     - Voltage and SE in one map],
+    [- Hard to understand
+     - Changes the voltage colors
+     - Doubts about color blindness],
+    table.hline(stroke: 0.25pt + luma(200)),
+    [Marker size],
+    [When one map must keep the voltage colors],
+    [- Keeps the voltage colors
+     - Easy to understand],
+    [- Least appealing
+     - Markers cover and crowd map
+     - Largest markers show high SE],
+    [- Reverse the marker scale (#fsug("Marker size", "Reverse"))
+     - Change marker type or color (#fsug("Marker size", "Change"))
+     - Scale markers with the SNR (#fsug("Marker size", "Scale"))],
+    table.hline(stroke: 0.25pt + luma(200)),
+    [CI map],
+    [To show a range of plausible maps; state that it is ±1 SE],
+    [- Easy to understand
+     - Often preferred],
+    [- Three maps need space],
+    [- Make the mean map larger (#fsug("CI map", "Make the mean"))
+     - Show in one row or animate (#fsug("CI map", "Place"))],
+    table.hline(stroke: 0.25pt + luma(200)),
+    [HOP],
+    [Talks; say that all frames show the same time point],
+    [- Appealing
+     - Suits talks],
+    [- Cannot be printed
+     - Can look like a time course
+
+     - Hard to understand for some],
+    [- Slow the animation down (#fsug("HOP", "Slow"))],
     table.hline(),
   )
   },
   kind: table,
-  caption: [When to use each design. These recommendations are interpretations of the
-    completion times, ratings and open-ended feedback.],
-  placement: auto,
+  caption: [When to use each design, based on completion times, ratings and feedback. In parentheses: participants suggesting the change.],
+  placement: top,
+  scope: "parent",
 ) <tab:recommendations>
 
 = Limitations <sec:limitations>

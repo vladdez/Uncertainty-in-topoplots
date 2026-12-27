@@ -1198,7 +1198,7 @@ task1_coefficient_results <- task1_model_coefficients |>
       vistypebivariate_corner = "Bivariate corners vs Basic topoplot",
       vistypebivariate_range = "Bivariate range vs Basic topoplot",
       vistypetriple_CI = "CI map vs Basic topoplot",
-      vistypeuncert_markers = "Uncertainty markers vs Basic topoplot",
+      vistypeuncert_markers = "Marker size vs Basic topoplot",
       patternN170 = "N170 vs MMN pattern",
       patternP3 = "P3 vs MMN pattern",
       position_c = "Presentation position (centered)",
@@ -1780,7 +1780,7 @@ task1_bt_visual_labels <- c(
   "Bivariate corners vs Basic topoplot",
   "Bivariate range vs Basic topoplot",
   "CI map vs Basic topoplot",
-  "Uncertainty markers vs Basic topoplot"
+  "Marker size vs Basic topoplot"
 )
 
 task1_bt_coefficients <- coef(task1_bt_fit)

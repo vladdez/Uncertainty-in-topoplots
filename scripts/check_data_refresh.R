@@ -147,15 +147,15 @@ if (nrow(unit_misses) > 0) {
 # Codes must stay within the fixed codebook.
 allowed_visualizations <- c(
   "Basic", "Adjacent", "Bivariate corner", "Bivariate range",
-  "Confidence interval", "Uncertainty markers", "Animation",
+  "Confidence interval", "Marker size", "Animation",
   "General bivariates"
 )
 allowed_themes <- c(
-  "Accessibility", "Aesthetics", "Information integration", "Informativeness",
-  "Interpretability", "Learnability", "Legend/color mapping",
+  "Aesthetics", "Color blindness accessibility", "Voltage and SE both visible", "Enough information",
+  "Easy to understand", "Learnability", "Colors easy to read",
   "Medium compatibility", "Preference", "Reading effort", "SNR visibility",
-  "Space/scalability", "Task suitability", "Mistaken for time course",
-  "Wrong scale direction"
+  "Space on the page", "Usefulness", "Visual clutter", "Mistaken for time course",
+  "Confusing scale direction"
 )
 allowed_intensity <- c("-2", "-1", "0", "+1", "+2")
 invalid <- coded |>

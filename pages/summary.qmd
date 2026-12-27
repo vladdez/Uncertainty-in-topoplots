@@ -18,6 +18,28 @@ nums <- jsonlite::read_json(file.path("The Art of Uncertain Topoplots", "numbers
 n_participants <- nums$sample$n_participants
 n_flagged <- nums$quality$n_flagged
 task1_overall_p <- nums$task1$overall_p_all
+# Open-ended feedback: counts from the codes (written by feedback.qmd).
+fb <- nums$feedback
+fb_dir <- function(design, side) {
+  Filter(function(row) row$vistype == design, fb$direction)[[1]][[side]]
+}
+fb_cell <- function(theme, design, side) {
+  value <- fb$cells[[paste(theme, design, sep = " | ")]][[side]]
+  stopifnot(length(value) == 1)
+  value
+}
+fb_detail <- function(theme, detail) {
+  value <- fb$details[[paste(theme, detail, sep = " | ")]]
+  stopifnot(length(value) == 1)
+  value
+}
+fb_pair <- function(design) sprintf("%d positive, %d negative", fb_dir(design, "positive"), fb_dir(design, "negative"))
+fb_group <- function(direction) {
+  sapply(Filter(function(row) row$direction == direction, fb$direction), function(row) row$vistype)
+}
+fb_group_text <- function(direction) {
+  knitr::combine_words(sapply(fb_group(direction), function(d) sprintf("%s (%s)", d, fb_pair(d))))
+}
 ```
 
 `r n_participants` EEG/ERP researchers worked with seven visualizations. In Task 1 they
@@ -162,7 +184,7 @@ Print PDF, full width: [task2_hits_misses_pattern_by_vistype.pdf](../figures/pri
   largest, Adjacent plots for exact hits, had an odds ratio of 2.26 (95% CI 0.98–5.22,
   *p* = .06). <!-- hit_miss: Summary -->
 - **Descriptive:** exact hits were rare for every visualization (15%–21%), though far
-  above chance (1.6%). Counting neighbour hits, Uncertainty markers landed on or next to
+  above chance (1.6%). Counting neighbour hits, clicks with Marker size landed on or next to
   the peak most often (49% of responses) and Basic topoplot least often (39%).
   Runner-up hits ranged from 27% (Bivariate corners) to 38% (CI map),
   against 6.6% by chance. <!-- hit_miss: Overview and Summary -->
@@ -182,7 +204,7 @@ Print PDF (vector, scale to column width): [centre_bias_head_map.pdf](../figures
   centre ring, which held no peak, received 16%. <!-- hit_miss: Centre bias -->
 - **Tested, exploratory:** for regions with the same score, a border region received
   0.23 times as many clicks as an interior one (95% CI 0.19–0.28). Every visualization
-  showed this, from 0.12 (Uncertainty markers) to 0.51 (Bivariate corners).
+  showed this, from 0.12 (Marker size) to 0.51 (Bivariate corners).
   <!-- hit_miss: Centre bias -->
 - **Interpretation:** participants either avoided the edge of the map or, as EEG
   researchers, distrusted maxima there, where the values are extrapolated beyond the
@@ -197,7 +219,7 @@ Details: [Hit or miss](hit_miss.qmd).
 ::: {.panel-tabset}
 ### Differences from Basic topoplot
 
-![Difference in expected rating (typical participant) from Basic topoplot. Bars: Dunnett-adjusted 95% confidence intervals (six comparisons with Basic within each item). Filled points: interval excludes zero; open grey points: interval includes zero.](../figures/site/likert_contrast_figure.png){fig-alt="Four panels of rating differences from Basic topoplot. Helpful for detection: all six above zero. Helpful for comparison: the bivariate maps and uncertainty markers below zero. Publication: adjacent plots and confidence intervals above zero. Aesthetics: adjacent plots and animation above zero, the bivariate maps and uncertainty markers below."}
+![Difference in expected rating (typical participant) from Basic topoplot. Bars: Dunnett-adjusted 95% confidence intervals (six comparisons with Basic within each item). Filled points: interval excludes zero; open grey points: interval includes zero.](../figures/site/likert_contrast_figure.png){fig-alt="Four panels of rating differences from Basic topoplot. Helpful for detection: all six above zero. Helpful for comparison: the bivariate maps and marker size below zero. Publication: adjacent plots and confidence intervals above zero. Aesthetics: adjacent plots and animation above zero, the bivariate maps and marker size below."}
 
 ::: {.print-pdf}
 Print PDF, full width: [likert_contrast_figure.pdf](../figures/print/likert_contrast_figure.pdf)
@@ -216,16 +238,16 @@ Print PDF, full width: [likert_estimate_figure.pdf](../figures/print/likert_esti
 **Conclusion.** Participants clearly wanted uncertainty for detection, but not at the
 price of a harder-to-read map. Designs that keep the familiar voltage map intact
 (Adjacent plots, CI map) were preferred. Designs that alter its colours
-or cover it (the bivariate maps, Uncertainty markers) were penalised for comparison and
+or cover it (the bivariate maps, Marker size) were penalised for comparison and
 appearance.
 
 - **Tested:** all six uncertainty visualizations were rated more helpful for detection
   than Basic topoplot (+1.13 to +1.78 points on the 1–5 scale). For comparison, the
-  bivariate maps (−1.60 corner, −1.40 range) and Uncertainty markers (−0.64) were rated
+  bivariate maps (−1.60 corner, −1.40 range) and Marker size (−0.64) were rated
   less helpful. <!-- subjective: Summary -->
 - **Tested:** only Adjacent plots (+1.49) and CI map (+0.81) were more
   likely to be used in a publication than Basic topoplot. Adjacent plots (+0.67) and
-  HOP (+0.54) were rated more appealing; Uncertainty markers (−1.00), Bivariate
+  HOP (+0.54) were rated more appealing; Marker size (−1.00), Bivariate
   corners (−0.93) and Bivariate range (−0.67) less appealing. <!-- subjective: Summary -->
 - **Tested:** these conclusions held without the `r n_flagged` flagged participants and in
   a linear mixed model (24 of 24 contrasts unchanged). <!-- subjective: Summary -->
@@ -239,31 +261,27 @@ Details: [Subjective evaluation](subjective.qmd).
 ### What participants wrote
 
 ::: {.publication-figures}
-![Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. White cells with grey dots: one or two participants, not summarised. Empty cells: no comments. See also [all themes and cells](feedback.qmd#evaluation-intensity-by-theme-and-visualization-type).](../figures/site/a305_intensity_distribution_figure.png){fig-alt="Matrix of 14 evaluation themes by seven visualizations. Cells with three or more participants are coloured by the median intensity, cells with one or two are white with grey dots; each holds one dot per participant in five rows from +2 to −2. Bivariate corners interpretability is a single row of dots at −2; HOP interpretability has dots both at −2 and at +2."}
+![Open-ended comments by theme and visualization. Each dot is one participant, placed in the row of their median evaluation intensity for that theme (+2 strongly positive at the top, −2 strongly negative at the bottom); cell colour is the median across participants. White cells with grey dots: one or two participants, not summarised. Not shown, because no design had more than two comments: `r knitr::combine_words(unlist(fb$themes_not_shown))`. Empty cells: no comments. See also [all themes and cells](feedback.qmd#evaluation-intensity-by-theme-and-visualization-type).](../figures/site/a305_intensity_distribution_figure.png){fig-alt="Matrix of `r fb$n_themes - fb$n_themes_not_shown` evaluation themes by seven visualizations. Cells with three or more participants are coloured by the median intensity, cells with one or two are white with grey dots; each holds one dot per participant in five rows from +2 to −2. For how easy the design is to understand, Bivariate corners has most dots at −2 and HOP has dots both at −2 and at +2."}
 
 ::: {.print-pdf}
 Print PDF (vector, scale to full width): [a305_intensity_distribution_figure.pdf](../figures/print/a305_intensity_distribution_figure.pdf)
 :::
 :::
 
-- **Descriptive:** 71 participants commented. Feedback was mostly positive for Adjacent
-  plots (29 positive, 4 negative) and CI map (22, 4), mixed for Uncertainty
-  markers (21, 30) and HOP (16, 22), and mostly negative for Bivariate corners (10,
-  30). By theme: <!-- feedback: Summary; counts: feedback page, distribution matrix -->
-  - *Interpretability:* nearly unanimous for two designs. The comments of 10 of the 11 participants who discussed Bivariate
-    corners were coded as strongly negative, and all 7 who discussed
-    Adjacent plots were positive. HOP split opinion: 6 negative, 4 strongly positive.
-  - *Mistaken for time course:* 5 participants said that the HOP animation looks like voltage
+- **Descriptive:** `r fb$n_participants_feedback` participants commented, `r fb$n_participants_coded` of them on a specific design. Feedback was mostly positive for `r fb_group_text("mostly positive")`, mixed for `r fb_group_text("mixed")`, and mostly negative for `r fb_group_text("mostly negative")`. Comments on bivariate maps in general (`r fb$n_participants_general` participants) count for both
+  bivariate designs. By theme: <!-- feedback: Summary; counts: feedback page, distribution matrix -->
+  - *Easy to understand:* nearly unanimous for two designs. `r fb_cell("Easy to understand", "Bivariate corners", "negative")` of the `r fb_cell("Easy to understand", "Bivariate corners", "n")` participants who discussed Bivariate corners were negative (`r fb_cell("Easy to understand", "Bivariate corners", "at_minus2")` strongly), and `r fb_cell("Easy to understand", "Adjacent plots", "positive")` of the `r fb_cell("Easy to understand", "Adjacent plots", "n")` who discussed Adjacent plots were positive. HOP split opinion: `r fb_cell("Easy to understand", "HOP", "negative")` negative, `r fb_cell("Easy to understand", "HOP", "at_plus2")` strongly positive.
+  - *Colors easy to read:* the reason named most often for the bivariate maps being hard:
+    `r fb_cell("Colors easy to read", "Bivariate corners", "negative")` of `r fb_cell("Colors easy to read", "Bivariate corners", "n")` participants were negative for Bivariate corners and `r fb_cell("Colors easy to read", "Bivariate range", "negative")` of `r fb_cell("Colors easy to read", "Bivariate range", "n")` for Bivariate range. `r fb_detail("Colors easy to read", "hard to match to the legend")` participants found it hard to match the colours to the legend, and `r fb_detail("Colors easy to read", "too many or too bright")` found them too many or too bright.
+  - *Mistaken for time course:* `r fb_cell("Mistaken for time course", "HOP", "negative")` participants said that the HOP animation looks like voltage
     changing over time.
-  - *Wrong scale direction:* 5 participants found it misleading that the largest uncertainty
+  - *Confusing scale direction:* `r fb_cell("Confusing scale direction", "Marker size", "negative")` participants found it confusing or misleading that the largest
     markers show the least reliable electrodes.
-  - *Preference:* Adjacent plots (6 of 7) and CI map (6 of 6) were
-    preferred.
-  - *Aesthetics:* 13 of the 14 participants who discussed the look of Uncertainty markers
-    were negative.
-  - *Medium compatibility* (suitability for print, papers and talks): 7 of the 11
-    participants who discussed HOP were negative, but its ratings spanned the whole
-    scale.
+  - *Visual clutter:* `r fb_detail("Visual clutter", "crowded or messy")` participants found the Marker size map crowded or messy, and `r fb_detail("Visual clutter", "would be with more electrodes")` more expected this with more electrodes.
+  - *Preference:* Adjacent plots (`r fb_cell("Preference", "Adjacent plots", "positive")` of `r fb_cell("Preference", "Adjacent plots", "n")`) and CI map (`r fb_cell("Preference", "CI map", "positive")` of `r fb_cell("Preference", "CI map", "n")`) were preferred.
+  - *Aesthetics:* `r fb_cell("Aesthetics", "Marker size", "negative")` of the `r fb_cell("Aesthetics", "Marker size", "n")` participants who discussed the look of Marker size were negative.
+  - *Medium compatibility* (suitability for print, papers and talks): `r fb_cell("Medium compatibility", "HOP", "negative")` of the `r fb_cell("Medium compatibility", "HOP", "n")` participants who discussed HOP were negative, but its ratings spanned the whole scale.
+- **Suggestions:** `r fb$n_participants_suggestions` participants suggested changes; all are listed on the [feedback page](feedback.qmd#suggestions).
 - **Interpretation:** where the comments split, the median hides real disagreement.
   HOP divides participants rather than leaving them lukewarm, so whether to use it
   depends on the audience and the medium.
@@ -299,11 +317,11 @@ therefore **interpretations**.
 | Visualization | Strengths | Limitations | Suitable use |
 |---|---|---|---|
 | Basic topoplot | Fastest to read; familiar; pattern comparison as good as any alternative | Shows no uncertainty; rated least helpful for detection | Quick overviews and pattern comparison when uncertainty is reported elsewhere |
-| Adjacent plots | Highest ratings for detection, publication and appeal; mostly positive comments | About 40% slower; two maps to compare region by region | Default choice for papers and reports that show uncertainty |
-| Bivariate corners | Single compact map | Lowest rating for comparison, low appeal; slowest; mostly negative comments, on interpretability and the colour legend | Not recommended for EEG/ERP topoplots |
-| Bivariate range | Single compact map that keeps the cool–warm polarity; more positive than negative comments | Rated less helpful for comparison and less appealing; lowest Task 1 estimate† | When one map must show where the SNR is high; prefer it to the corner version |
-| Uncertainty markers | Keeps the voltage colours; most hits or neighbour hits†; rated helpful for detection | Rated least appealing; markers cover the map; less helpful for comparison | When one map must keep the voltage colours unchanged |
-| CI map | Highest rating for comparison†; rated more likely to be used in publications; mostly positive comments | Three maps; shows ±1 SE, which must be stated | When the range of plausible maps matters |
+| Adjacent plots | Easy to understand; highest ratings for detection, publication and appeal; mostly positive comments | About 40% slower; two maps to compare region by region; regions with a high SE can stand out | Default choice for papers and reports that show uncertainty |
+| Bivariate corners | Single compact map; look liked by some | Lowest rating for comparison, low appeal; slowest; mostly negative comments: hard to understand, colours hard to match to the legend, doubts about colour blindness | Not recommended for EEG/ERP topoplots |
+| Bivariate range | Single compact map that keeps the cool–warm polarity; high SNR easy to see | Mixed comments, mostly hard to understand; doubts about colour blindness; rated less helpful for comparison and less appealing; lowest Task 1 estimate† | When one map must show where the SNR is high; prefer it to the corner version |
+| Marker size | Keeps the voltage colours; most hits or neighbour hits†; rated helpful for detection | Rated least appealing; markers cover and crowd the map; largest markers show the least reliable electrodes; less helpful for comparison | When one map must keep the voltage colours unchanged |
+| CI map | Highest rating for comparison†; rated more likely to be used in publications; mostly positive comments | Three maps, so each is small or needs space; shows ±1 SE, which must be stated | When the range of plausible maps matters |
 | HOP | Rated more appealing; helpful for detection | Cannot be printed; can be mistaken for a time course; some comments found it hard to interpret | Talks and presentations |
 
 † Not significantly different from Basic topoplot.

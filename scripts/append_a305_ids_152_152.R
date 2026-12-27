@@ -18,7 +18,7 @@ new_rows <- tibble::tribble(
   3051, "Bivariate range", "making the results intuitive to interpret", "Interpretability", "+1",
   3051, "Bivariate corner", "the corner version uses overly bright and diverse colors", "Legend/color mapping", "-1",
   3051, "Bivariate corner", "making it more difficult to interpret without frequently referring back to the legend", "Reading effort", "-1",
-  3051, "Uncertainty markers", "I also find the uncertainty markers helpful, as they provide a clear and easily understandable representation of uncertainty", "SNR visibility", "+1"
+  3051, "Marker size", "I also find the uncertainty markers helpful, as they provide a clear and easily understandable representation of uncertainty", "SNR visibility", "+1"
 ) |>
   dplyr::mutate(
     CASE = as.integer(CASE),

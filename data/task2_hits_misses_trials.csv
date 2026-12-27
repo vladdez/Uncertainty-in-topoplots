@@ -11,9 +11,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 1,10,MMN,triple_CI,Confidence intervals,15,MMN_15,53,0.76,60,1,FALSE,miss
 1,11,P3,triple_CI,Confidence intervals,20,P3_20,43,0.87,64,1,FALSE,miss
 1,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-1,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,44,0.31,55,1,FALSE,miss
-1,14,P3,uncert_markers,Uncertainty markers,4,P3_4,25,0.53,62,1,FALSE,miss
-1,15,N170,uncert_markers,Uncertainty markers,27,N170_27,54,0.82,56,1,FALSE,miss
+1,13,MMN,uncert_markers,Marker size,26,MMN_26,44,0.31,55,1,FALSE,miss
+1,14,P3,uncert_markers,Marker size,4,P3_4,25,0.53,62,1,FALSE,miss
+1,15,N170,uncert_markers,Marker size,27,N170_27,54,0.82,56,1,FALSE,miss
 1,16,MMN,animation,Animation,2,MMN_2,60,0.53,64,1,FALSE,miss
 1,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 1,18,N170,animation,Animation,15,N170_15,56,1,56,1,TRUE,hit
@@ -32,9 +32,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 2,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 2,11,P3,triple_CI,Confidence intervals,10,P3_10,27,0.28,32,1,FALSE,miss
 2,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-2,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-2,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-2,15,N170,uncert_markers,Uncertainty markers,10,N170_10,53,0.4,1,1,FALSE,miss
+2,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+2,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+2,15,N170,uncert_markers,Marker size,10,N170_10,53,0.4,1,1,FALSE,miss
 2,16,MMN,animation,Animation,19,MMN_19,48,0.82,41,1,FALSE,miss
 2,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 2,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -53,9 +53,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 3,10,MMN,triple_CI,Confidence intervals,2,MMN_2,53,0.49,64,1,FALSE,miss
 3,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 3,12,N170,triple_CI,Confidence intervals,16,N170_16,54,0.89,61,1,FALSE,miss
-3,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-3,14,P3,uncert_markers,Uncertainty markers,20,P3_20,44,0.94,64,1,FALSE,miss
-3,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+3,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+3,14,P3,uncert_markers,Marker size,20,P3_20,44,0.94,64,1,FALSE,miss
+3,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 3,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 3,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 3,18,N170,animation,Animation,10,N170_10,54,0.75,1,1,FALSE,miss
@@ -74,9 +74,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 4,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 4,11,P3,triple_CI,Confidence intervals,7,P3_7,34,0.36,63,1,FALSE,miss
 4,12,N170,triple_CI,Confidence intervals,16,N170_16,54,0.89,61,1,FALSE,miss
-4,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-4,14,P3,uncert_markers,Uncertainty markers,4,P3_4,43,0.39,62,1,FALSE,miss
-4,15,N170,uncert_markers,Uncertainty markers,10,N170_10,58,0.84,1,1,FALSE,miss
+4,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+4,14,P3,uncert_markers,Marker size,4,P3_4,43,0.39,62,1,FALSE,miss
+4,15,N170,uncert_markers,Marker size,10,N170_10,58,0.84,1,1,FALSE,miss
 4,16,MMN,animation,Animation,30,MMN_30,48,0.95,41,1,FALSE,miss
 4,17,P3,animation,Animation,20,P3_20,35,0.65,64,1,FALSE,miss
 4,18,N170,animation,Animation,24,N170_24,58,0.68,56,1,FALSE,miss
@@ -95,9 +95,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 5,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 5,11,P3,triple_CI,Confidence intervals,4,P3_4,25,0.53,62,1,FALSE,miss
 5,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-5,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,53,0.41,41,1,FALSE,miss
-5,14,P3,uncert_markers,Uncertainty markers,24,P3_24,50,0.97,43,1,FALSE,miss
-5,15,N170,uncert_markers,Uncertainty markers,15,N170_15,54,0.79,56,1,FALSE,miss
+5,13,MMN,uncert_markers,Marker size,30,MMN_30,53,0.41,41,1,FALSE,miss
+5,14,P3,uncert_markers,Marker size,24,P3_24,50,0.97,43,1,FALSE,miss
+5,15,N170,uncert_markers,Marker size,15,N170_15,54,0.79,56,1,FALSE,miss
 5,16,MMN,animation,Animation,26,MMN_26,25,0.24,55,1,FALSE,miss
 5,17,P3,animation,Animation,8,P3_8,51,1,45;51,2,TRUE,hit
 5,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -116,9 +116,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 6,10,MMN,triple_CI,Confidence intervals,11,MMN_11,13,0.53,63,1,FALSE,miss
 6,11,P3,triple_CI,Confidence intervals,10,P3_10,32,1,32,1,TRUE,hit
 6,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-6,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-6,14,P3,uncert_markers,Uncertainty markers,12,P3_12,46,0.32,41,1,FALSE,miss
-6,15,N170,uncert_markers,Uncertainty markers,24,N170_24,56,1,56,1,TRUE,hit
+6,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+6,14,P3,uncert_markers,Marker size,12,P3_12,46,0.32,41,1,FALSE,miss
+6,15,N170,uncert_markers,Marker size,24,N170_24,56,1,56,1,TRUE,hit
 6,16,MMN,animation,Animation,15,MMN_15,60,1,60,1,TRUE,hit
 6,17,P3,animation,Animation,16,P3_16,5,0.69,32,1,FALSE,miss
 6,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -137,9 +137,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 7,10,MMN,triple_CI,Confidence intervals,26,MMN_26,53,0.7,55,1,FALSE,miss
 7,11,P3,triple_CI,Confidence intervals,13,P3_13,25,0.53,60,1,FALSE,miss
 7,12,N170,triple_CI,Confidence intervals,10,N170_10,54,0.75,1,1,FALSE,miss
-7,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-7,14,P3,uncert_markers,Uncertainty markers,7,P3_7,43,0.24,63,1,FALSE,miss
-7,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+7,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+7,14,P3,uncert_markers,Marker size,7,P3_7,43,0.24,63,1,FALSE,miss
+7,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 7,16,MMN,animation,Animation,20,MMN_20,25,0.35,41,1,FALSE,miss
 7,17,P3,animation,Animation,10,P3_10,25,0.23,32,1,FALSE,miss
 7,18,N170,animation,Animation,26,N170_26,21,0.4,61,1,FALSE,miss
@@ -158,9 +158,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 8,10,MMN,triple_CI,Confidence intervals,19,MMN_19,33,0.9,41,1,FALSE,miss
 8,11,P3,triple_CI,Confidence intervals,10,P3_10,29,0.41,32,1,FALSE,miss
 8,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-8,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-8,14,P3,uncert_markers,Uncertainty markers,13,P3_13,25,0.53,60,1,FALSE,miss
-8,15,N170,uncert_markers,Uncertainty markers,26,N170_26,58,0.69,61,1,FALSE,miss
+8,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+8,14,P3,uncert_markers,Marker size,13,P3_13,25,0.53,60,1,FALSE,miss
+8,15,N170,uncert_markers,Marker size,26,N170_26,58,0.69,61,1,FALSE,miss
 8,16,MMN,animation,Animation,2,MMN_2,53,0.49,64,1,FALSE,miss
 8,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 8,18,N170,animation,Animation,15,N170_15,54,0.79,56,1,FALSE,miss
@@ -179,9 +179,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 9,10,MMN,triple_CI,Confidence intervals,19,MMN_19,48,0.82,41,1,FALSE,miss
 9,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 9,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-9,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,25,0.61,64,1,FALSE,miss
-9,14,P3,uncert_markers,Uncertainty markers,8,P3_8,45,1,45;51,2,TRUE,hit
-9,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+9,13,MMN,uncert_markers,Marker size,29,MMN_29,25,0.61,64,1,FALSE,miss
+9,14,P3,uncert_markers,Marker size,8,P3_8,45,1,45;51,2,TRUE,hit
+9,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 9,16,MMN,animation,Animation,20,MMN_20,25,0.35,41,1,FALSE,miss
 9,17,P3,animation,Animation,19,P3_19,25,0.24,41,1,FALSE,miss
 9,18,N170,animation,Animation,6,N170_6,53,0.8,60,1,FALSE,miss
@@ -200,9 +200,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 10,10,MMN,triple_CI,Confidence intervals,11,MMN_11,64,0.94,63,1,FALSE,miss
 10,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 10,12,N170,triple_CI,Confidence intervals,6,N170_6,60,1,60,1,TRUE,hit
-10,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,33,0.9,41,1,FALSE,miss
-10,14,P3,uncert_markers,Uncertainty markers,19,P3_19,25,0.24,41,1,FALSE,miss
-10,15,N170,uncert_markers,Uncertainty markers,8,N170_8,58,0.66,51,1,FALSE,miss
+10,13,MMN,uncert_markers,Marker size,19,MMN_19,33,0.9,41,1,FALSE,miss
+10,14,P3,uncert_markers,Marker size,19,P3_19,25,0.24,41,1,FALSE,miss
+10,15,N170,uncert_markers,Marker size,8,N170_8,58,0.66,51,1,FALSE,miss
 10,16,MMN,animation,Animation,1,MMN_1,60,0.96,32,1,FALSE,miss
 10,17,P3,animation,Animation,10,P3_10,14,0.03,32,1,FALSE,miss
 10,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -221,9 +221,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 11,10,MMN,triple_CI,Confidence intervals,20,MMN_20,48,0.94,41,1,FALSE,miss
 11,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 11,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-11,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,53,0.49,64,1,FALSE,miss
-11,14,P3,uncert_markers,Uncertainty markers,4,P3_4,25,0.53,62,1,FALSE,miss
-11,15,N170,uncert_markers,Uncertainty markers,8,N170_8,57,0.68,51,1,FALSE,miss
+11,13,MMN,uncert_markers,Marker size,2,MMN_2,53,0.49,64,1,FALSE,miss
+11,14,P3,uncert_markers,Marker size,4,P3_4,25,0.53,62,1,FALSE,miss
+11,15,N170,uncert_markers,Marker size,8,N170_8,57,0.68,51,1,FALSE,miss
 11,16,MMN,animation,Animation,29,MMN_29,59,0.51,64,1,FALSE,miss
 11,17,P3,animation,Animation,8,P3_8,34,0.7,45;51,2,FALSE,miss
 11,18,N170,animation,Animation,16,N170_16,54,0.89,61,1,FALSE,miss
@@ -242,9 +242,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 12,10,MMN,triple_CI,Confidence intervals,26,MMN_26,35,0.23,55,1,FALSE,miss
 12,11,P3,triple_CI,Confidence intervals,7,P3_7,33,0.27,63,1,FALSE,miss
 12,12,N170,triple_CI,Confidence intervals,8,N170_8,49,0.56,51,1,FALSE,miss
-12,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,56,0.51,63,1,FALSE,miss
-12,14,P3,uncert_markers,Uncertainty markers,8,P3_8,49,0.57,45;51,2,FALSE,miss
-12,15,N170,uncert_markers,Uncertainty markers,10,N170_10,58,0.84,1,1,FALSE,miss
+12,13,MMN,uncert_markers,Marker size,11,MMN_11,56,0.51,63,1,FALSE,miss
+12,14,P3,uncert_markers,Marker size,8,P3_8,49,0.57,45;51,2,FALSE,miss
+12,15,N170,uncert_markers,Marker size,10,N170_10,58,0.84,1,1,FALSE,miss
 12,16,MMN,animation,Animation,1,MMN_1,44,0.55,32,1,FALSE,miss
 12,17,P3,animation,Animation,20,P3_20,50,0.91,64,1,FALSE,miss
 12,18,N170,animation,Animation,6,N170_6,56,0.99,60,1,FALSE,miss
@@ -263,9 +263,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 13,10,MMN,triple_CI,Confidence intervals,1,MMN_1,13,0.94,32,1,FALSE,miss
 13,11,P3,triple_CI,Confidence intervals,20,P3_20,44,0.94,64,1,FALSE,miss
 13,12,N170,triple_CI,Confidence intervals,24,N170_24,20,0.42,56,1,FALSE,miss
-13,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,59,0.48,41,1,FALSE,miss
-13,14,P3,uncert_markers,Uncertainty markers,7,P3_7,43,0.24,63,1,FALSE,miss
-13,15,N170,uncert_markers,Uncertainty markers,8,N170_8,45,0.92,51,1,FALSE,miss
+13,13,MMN,uncert_markers,Marker size,20,MMN_20,59,0.48,41,1,FALSE,miss
+13,14,P3,uncert_markers,Marker size,7,P3_7,43,0.24,63,1,FALSE,miss
+13,15,N170,uncert_markers,Marker size,8,N170_8,45,0.92,51,1,FALSE,miss
 13,16,MMN,animation,Animation,16,MMN_16,29,0.41,64,1,FALSE,miss
 13,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 13,18,N170,animation,Animation,26,N170_26,58,0.69,61,1,FALSE,miss
@@ -284,9 +284,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 14,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 14,11,P3,triple_CI,Confidence intervals,19,P3_19,33,0.98,41,1,FALSE,miss
 14,12,N170,triple_CI,Confidence intervals,24,N170_24,53,0.48,56,1,FALSE,miss
-14,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-14,14,P3,uncert_markers,Uncertainty markers,4,P3_4,57,0.64,62,1,FALSE,miss
-14,15,N170,uncert_markers,Uncertainty markers,27,N170_27,22,0.29,56,1,FALSE,miss
+14,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+14,14,P3,uncert_markers,Marker size,4,P3_4,57,0.64,62,1,FALSE,miss
+14,15,N170,uncert_markers,Marker size,27,N170_27,22,0.29,56,1,FALSE,miss
 14,16,MMN,animation,Animation,30,MMN_30,33,0.82,41,1,FALSE,miss
 14,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 14,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -305,9 +305,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 15,10,MMN,triple_CI,Confidence intervals,20,MMN_20,48,0.94,41,1,FALSE,miss
 15,11,P3,triple_CI,Confidence intervals,13,P3_13,31,0.54,60,1,FALSE,miss
 15,12,N170,triple_CI,Confidence intervals,7,N170_7,53,1,53,1,TRUE,hit
-15,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,58,0.8,63,1,FALSE,miss
-15,14,P3,uncert_markers,Uncertainty markers,19,P3_19,25,0.24,41,1,FALSE,miss
-15,15,N170,uncert_markers,Uncertainty markers,10,N170_10,58,0.84,1,1,FALSE,miss
+15,13,MMN,uncert_markers,Marker size,11,MMN_11,58,0.8,63,1,FALSE,miss
+15,14,P3,uncert_markers,Marker size,19,P3_19,25,0.24,41,1,FALSE,miss
+15,15,N170,uncert_markers,Marker size,10,N170_10,58,0.84,1,1,FALSE,miss
 15,16,MMN,animation,Animation,15,MMN_15,60,1,60,1,TRUE,hit
 15,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 15,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -326,9 +326,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 16,10,MMN,triple_CI,Confidence intervals,30,MMN_30,48,0.95,41,1,FALSE,miss
 16,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 16,12,N170,triple_CI,Confidence intervals,7,N170_7,15,0.96,53,1,FALSE,miss
-16,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-16,14,P3,uncert_markers,Uncertainty markers,24,P3_24,50,0.97,43,1,FALSE,miss
-16,15,N170,uncert_markers,Uncertainty markers,8,N170_8,51,1,51,1,TRUE,hit
+16,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+16,14,P3,uncert_markers,Marker size,24,P3_24,50,0.97,43,1,FALSE,miss
+16,15,N170,uncert_markers,Marker size,8,N170_8,51,1,51,1,TRUE,hit
 16,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 16,17,P3,animation,Animation,16,P3_16,43,0.97,32,1,FALSE,miss
 16,18,N170,animation,Animation,10,N170_10,58,0.84,1,1,FALSE,miss
@@ -347,9 +347,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 17,10,MMN,triple_CI,Confidence intervals,29,MMN_29,64,1,64,1,TRUE,hit
 17,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 17,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-17,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,58,0.55,41,1,FALSE,miss
-17,14,P3,uncert_markers,Uncertainty markers,16,P3_16,39,0.85,32,1,FALSE,miss
-17,15,N170,uncert_markers,Uncertainty markers,7,N170_7,55,0.91,53,1,FALSE,miss
+17,13,MMN,uncert_markers,Marker size,20,MMN_20,58,0.55,41,1,FALSE,miss
+17,14,P3,uncert_markers,Marker size,16,P3_16,39,0.85,32,1,FALSE,miss
+17,15,N170,uncert_markers,Marker size,7,N170_7,55,0.91,53,1,FALSE,miss
 17,16,MMN,animation,Animation,15,MMN_15,60,1,60,1,TRUE,hit
 17,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 17,18,N170,animation,Animation,10,N170_10,56,0.64,1,1,FALSE,miss
@@ -368,9 +368,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 18,10,MMN,triple_CI,Confidence intervals,26,MMN_26,55,1,55,1,TRUE,hit
 18,11,P3,triple_CI,Confidence intervals,13,P3_13,60,1,60,1,TRUE,hit
 18,12,N170,triple_CI,Confidence intervals,6,N170_6,54,0.82,60,1,FALSE,miss
-18,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,64,1,64,1,TRUE,hit
-18,14,P3,uncert_markers,Uncertainty markers,16,P3_16,44,0.86,32,1,FALSE,miss
-18,15,N170,uncert_markers,Uncertainty markers,12,N170_12,22,0.75,64,1,FALSE,miss
+18,13,MMN,uncert_markers,Marker size,16,MMN_16,64,1,64,1,TRUE,hit
+18,14,P3,uncert_markers,Marker size,16,P3_16,44,0.86,32,1,FALSE,miss
+18,15,N170,uncert_markers,Marker size,12,N170_12,22,0.75,64,1,FALSE,miss
 18,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 18,17,P3,animation,Animation,10,P3_10,63,0.59,32,1,FALSE,miss
 18,18,N170,animation,Animation,24,N170_24,54,0.8,56,1,FALSE,miss
@@ -389,9 +389,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 19,10,MMN,triple_CI,Confidence intervals,2,MMN_2,53,0.49,64,1,FALSE,miss
 19,11,P3,triple_CI,Confidence intervals,19,P3_19,41,1,41,1,TRUE,hit
 19,12,N170,triple_CI,Confidence intervals,8,N170_8,51,1,51,1,TRUE,hit
-19,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,21,0.11,64,1,FALSE,miss
-19,14,P3,uncert_markers,Uncertainty markers,4,P3_4,39,0.61,62,1,FALSE,miss
-19,15,N170,uncert_markers,Uncertainty markers,24,N170_24,47,0.55,56,1,FALSE,miss
+19,13,MMN,uncert_markers,Marker size,29,MMN_29,21,0.11,64,1,FALSE,miss
+19,14,P3,uncert_markers,Marker size,4,P3_4,39,0.61,62,1,FALSE,miss
+19,15,N170,uncert_markers,Marker size,24,N170_24,47,0.55,56,1,FALSE,miss
 19,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 19,17,P3,animation,Animation,12,P3_12,61,0.8,41,1,FALSE,miss
 19,18,N170,animation,Animation,6,N170_6,57,0.81,60,1,FALSE,miss
@@ -410,9 +410,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 20,10,MMN,triple_CI,Confidence intervals,16,MMN_16,22,0.41,64,1,FALSE,miss
 20,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 20,12,N170,triple_CI,Confidence intervals,7,N170_7,13,0.95,53,1,FALSE,miss
-20,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,14,0.44,64,1,FALSE,miss
-20,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-20,15,N170,uncert_markers,Uncertainty markers,6,N170_6,54,0.82,60,1,FALSE,miss
+20,13,MMN,uncert_markers,Marker size,2,MMN_2,14,0.44,64,1,FALSE,miss
+20,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+20,15,N170,uncert_markers,Marker size,6,N170_6,54,0.82,60,1,FALSE,miss
 20,16,MMN,animation,Animation,19,MMN_19,20,0.19,41,1,FALSE,miss
 20,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 20,18,N170,animation,Animation,26,N170_26,54,0.68,61,1,FALSE,miss
@@ -431,9 +431,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 21,10,MMN,triple_CI,Confidence intervals,29,MMN_29,64,1,64,1,TRUE,hit
 21,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 21,12,N170,triple_CI,Confidence intervals,6,N170_6,53,0.8,60,1,FALSE,miss
-21,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,59,0.74,63,1,FALSE,miss
-21,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-21,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+21,13,MMN,uncert_markers,Marker size,11,MMN_11,59,0.74,63,1,FALSE,miss
+21,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+21,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 21,16,MMN,animation,Animation,1,MMN_1,62,0.92,32,1,FALSE,miss
 21,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 21,18,N170,animation,Animation,26,N170_26,61,1,61,1,TRUE,hit
@@ -452,9 +452,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 22,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 22,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 22,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-22,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,25,0.61,64,1,FALSE,miss
-22,14,P3,uncert_markers,Uncertainty markers,10,P3_10,45,0.52,32,1,FALSE,miss
-22,15,N170,uncert_markers,Uncertainty markers,12,N170_12,53,0.88,64,1,FALSE,miss
+22,13,MMN,uncert_markers,Marker size,29,MMN_29,25,0.61,64,1,FALSE,miss
+22,14,P3,uncert_markers,Marker size,10,P3_10,45,0.52,32,1,FALSE,miss
+22,15,N170,uncert_markers,Marker size,12,N170_12,53,0.88,64,1,FALSE,miss
 22,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 22,17,P3,animation,Animation,16,P3_16,45,0.93,32,1,FALSE,miss
 22,18,N170,animation,Animation,26,N170_26,54,0.68,61,1,FALSE,miss
@@ -473,9 +473,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 23,10,MMN,triple_CI,Confidence intervals,1,MMN_1,53,0.65,32,1,FALSE,miss
 23,11,P3,triple_CI,Confidence intervals,24,P3_24,34,0.61,43,1,FALSE,miss
 23,12,N170,triple_CI,Confidence intervals,10,N170_10,54,0.75,1,1,FALSE,miss
-23,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,53,0.33,64,1,FALSE,miss
-23,14,P3,uncert_markers,Uncertainty markers,16,P3_16,44,0.86,32,1,FALSE,miss
-23,15,N170,uncert_markers,Uncertainty markers,16,N170_16,45,0.62,61,1,FALSE,miss
+23,13,MMN,uncert_markers,Marker size,29,MMN_29,53,0.33,64,1,FALSE,miss
+23,14,P3,uncert_markers,Marker size,16,P3_16,44,0.86,32,1,FALSE,miss
+23,15,N170,uncert_markers,Marker size,16,N170_16,45,0.62,61,1,FALSE,miss
 23,16,MMN,animation,Animation,11,MMN_11,13,0.53,63,1,FALSE,miss
 23,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 23,18,N170,animation,Animation,15,N170_15,54,0.79,56,1,FALSE,miss
@@ -494,9 +494,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 24,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 24,11,P3,triple_CI,Confidence intervals,7,P3_7,25,0.41,63,1,FALSE,miss
 24,12,N170,triple_CI,Confidence intervals,12,N170_12,53,0.88,64,1,FALSE,miss
-24,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,48,0.82,55,1,FALSE,miss
-24,14,P3,uncert_markers,Uncertainty markers,13,P3_13,48,0.72,60,1,FALSE,miss
-24,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+24,13,MMN,uncert_markers,Marker size,26,MMN_26,48,0.82,55,1,FALSE,miss
+24,14,P3,uncert_markers,Marker size,13,P3_13,48,0.72,60,1,FALSE,miss
+24,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 24,16,MMN,animation,Animation,29,MMN_29,14,0.47,64,1,FALSE,miss
 24,17,P3,animation,Animation,20,P3_20,44,0.94,64,1,FALSE,miss
 24,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -515,9 +515,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 25,10,MMN,triple_CI,Confidence intervals,20,MMN_20,48,0.94,41,1,FALSE,miss
 25,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 25,12,N170,triple_CI,Confidence intervals,12,N170_12,53,0.88,64,1,FALSE,miss
-25,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-25,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-25,15,N170,uncert_markers,Uncertainty markers,27,N170_27,56,1,56,1,TRUE,hit
+25,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+25,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+25,15,N170,uncert_markers,Marker size,27,N170_27,56,1,56,1,TRUE,hit
 25,16,MMN,animation,Animation,29,MMN_29,64,1,64,1,TRUE,hit
 25,17,P3,animation,Animation,10,P3_10,25,0.23,32,1,FALSE,miss
 25,18,N170,animation,Animation,10,N170_10,54,0.75,1,1,FALSE,miss
@@ -536,9 +536,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 26,10,MMN,triple_CI,Confidence intervals,30,MMN_30,20,0.54,41,1,FALSE,miss
 26,11,P3,triple_CI,Confidence intervals,20,P3_20,34,0.77,64,1,FALSE,miss
 26,12,N170,triple_CI,Confidence intervals,27,N170_27,15,0.49,56,1,FALSE,miss
-26,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-26,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-26,15,N170,uncert_markers,Uncertainty markers,15,N170_15,15,0.42,56,1,FALSE,miss
+26,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+26,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+26,15,N170,uncert_markers,Marker size,15,N170_15,15,0.42,56,1,FALSE,miss
 26,16,MMN,animation,Animation,11,MMN_11,21,0.46,63,1,FALSE,miss
 26,17,P3,animation,Animation,12,P3_12,34,0.48,41,1,FALSE,miss
 26,18,N170,animation,Animation,12,N170_12,24,0.81,64,1,FALSE,miss
@@ -557,9 +557,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 27,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 27,11,P3,triple_CI,Confidence intervals,10,P3_10,31,0.57,32,1,FALSE,miss
 27,12,N170,triple_CI,Confidence intervals,24,N170_24,56,1,56,1,TRUE,hit
-27,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,60,1,60,1,TRUE,hit
-27,14,P3,uncert_markers,Uncertainty markers,19,P3_19,33,0.98,41,1,FALSE,miss
-27,15,N170,uncert_markers,Uncertainty markers,10,N170_10,1,1,1,1,TRUE,hit
+27,13,MMN,uncert_markers,Marker size,15,MMN_15,60,1,60,1,TRUE,hit
+27,14,P3,uncert_markers,Marker size,19,P3_19,33,0.98,41,1,FALSE,miss
+27,15,N170,uncert_markers,Marker size,10,N170_10,1,1,1,1,TRUE,hit
 27,16,MMN,animation,Animation,29,MMN_29,64,1,64,1,TRUE,hit
 27,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 27,18,N170,animation,Animation,7,N170_7,13,0.95,53,1,FALSE,miss
@@ -578,9 +578,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 28,10,MMN,triple_CI,Confidence intervals,19,MMN_19,13,0.11,41,1,FALSE,miss
 28,11,P3,triple_CI,Confidence intervals,13,P3_13,50,0.28,60,1,FALSE,miss
 28,12,N170,triple_CI,Confidence intervals,12,N170_12,53,0.88,64,1,FALSE,miss
-28,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,53,0.54,64,1,FALSE,miss
-28,14,P3,uncert_markers,Uncertainty markers,19,P3_19,25,0.24,41,1,FALSE,miss
-28,15,N170,uncert_markers,Uncertainty markers,27,N170_27,58,0.64,56,1,FALSE,miss
+28,13,MMN,uncert_markers,Marker size,16,MMN_16,53,0.54,64,1,FALSE,miss
+28,14,P3,uncert_markers,Marker size,19,P3_19,25,0.24,41,1,FALSE,miss
+28,15,N170,uncert_markers,Marker size,27,N170_27,58,0.64,56,1,FALSE,miss
 28,16,MMN,animation,Animation,2,MMN_2,47,0.25,64,1,FALSE,miss
 28,17,P3,animation,Animation,8,P3_8,55,0.42,45;51,2,FALSE,miss
 28,18,N170,animation,Animation,10,N170_10,45,0.69,1,1,FALSE,miss
@@ -599,9 +599,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 29,10,MMN,triple_CI,Confidence intervals,11,MMN_11,13,0.53,63,1,FALSE,miss
 29,11,P3,triple_CI,Confidence intervals,20,P3_20,9,0.66,64,1,FALSE,miss
 29,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-29,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,15,0.56,41,1,FALSE,miss
-29,14,P3,uncert_markers,Uncertainty markers,4,P3_4,3,0.62,62,1,FALSE,miss
-29,15,N170,uncert_markers,Uncertainty markers,7,N170_7,20,0.94,53,1,FALSE,miss
+29,13,MMN,uncert_markers,Marker size,30,MMN_30,15,0.56,41,1,FALSE,miss
+29,14,P3,uncert_markers,Marker size,4,P3_4,3,0.62,62,1,FALSE,miss
+29,15,N170,uncert_markers,Marker size,7,N170_7,20,0.94,53,1,FALSE,miss
 29,16,MMN,animation,Animation,15,MMN_15,8,0.51,60,1,FALSE,miss
 29,17,P3,animation,Animation,8,P3_8,61,0.18,45;51,2,FALSE,miss
 29,18,N170,animation,Animation,26,N170_26,15,0.43,61,1,FALSE,miss
@@ -620,9 +620,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 30,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 30,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 30,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-30,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-30,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-30,15,N170,uncert_markers,Uncertainty markers,15,N170_15,56,1,56,1,TRUE,hit
+30,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+30,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+30,15,N170,uncert_markers,Marker size,15,N170_15,56,1,56,1,TRUE,hit
 30,16,MMN,animation,Animation,1,MMN_1,42,0.93,32,1,FALSE,miss
 30,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 30,18,N170,animation,Animation,8,N170_8,54,0.92,51,1,FALSE,miss
@@ -641,9 +641,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 31,10,MMN,triple_CI,Confidence intervals,11,MMN_11,63,1,63,1,TRUE,hit
 31,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 31,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-31,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,33,0.9,41,1,FALSE,miss
-31,14,P3,uncert_markers,Uncertainty markers,13,P3_13,60,1,60,1,TRUE,hit
-31,15,N170,uncert_markers,Uncertainty markers,15,N170_15,56,1,56,1,TRUE,hit
+31,13,MMN,uncert_markers,Marker size,19,MMN_19,33,0.9,41,1,FALSE,miss
+31,14,P3,uncert_markers,Marker size,13,P3_13,60,1,60,1,TRUE,hit
+31,15,N170,uncert_markers,Marker size,15,N170_15,56,1,56,1,TRUE,hit
 31,16,MMN,animation,Animation,30,MMN_30,41,1,41,1,TRUE,hit
 31,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 31,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -662,9 +662,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 32,10,MMN,triple_CI,Confidence intervals,16,MMN_16,64,1,64,1,TRUE,hit
 32,11,P3,triple_CI,Confidence intervals,10,P3_10,31,0.57,32,1,FALSE,miss
 32,12,N170,triple_CI,Confidence intervals,24,N170_24,56,1,56,1,TRUE,hit
-32,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,41,1,41,1,TRUE,hit
-32,14,P3,uncert_markers,Uncertainty markers,24,P3_24,52,0.99,43,1,FALSE,miss
-32,15,N170,uncert_markers,Uncertainty markers,15,N170_15,61,0.92,56,1,FALSE,miss
+32,13,MMN,uncert_markers,Marker size,19,MMN_19,41,1,41,1,TRUE,hit
+32,14,P3,uncert_markers,Marker size,24,P3_24,52,0.99,43,1,FALSE,miss
+32,15,N170,uncert_markers,Marker size,15,N170_15,61,0.92,56,1,FALSE,miss
 32,16,MMN,animation,Animation,30,MMN_30,41,1,41,1,TRUE,hit
 32,17,P3,animation,Animation,4,P3_4,34,0.64,62,1,FALSE,miss
 32,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -683,9 +683,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 33,10,MMN,triple_CI,Confidence intervals,29,MMN_29,64,1,64,1,TRUE,hit
 33,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 33,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-33,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,35,0.23,55,1,FALSE,miss
-33,14,P3,uncert_markers,Uncertainty markers,10,P3_10,20,0.14,32,1,FALSE,miss
-33,15,N170,uncert_markers,Uncertainty markers,6,N170_6,22,0.15,60,1,FALSE,miss
+33,13,MMN,uncert_markers,Marker size,26,MMN_26,35,0.23,55,1,FALSE,miss
+33,14,P3,uncert_markers,Marker size,10,P3_10,20,0.14,32,1,FALSE,miss
+33,15,N170,uncert_markers,Marker size,6,N170_6,22,0.15,60,1,FALSE,miss
 33,16,MMN,animation,Animation,19,MMN_19,37,0.46,41,1,FALSE,miss
 33,17,P3,animation,Animation,19,P3_19,24,0.13,41,1,FALSE,miss
 33,18,N170,animation,Animation,7,N170_7,22,0.61,53,1,FALSE,miss
@@ -704,9 +704,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 34,10,MMN,triple_CI,Confidence intervals,15,MMN_15,44,0.38,60,1,FALSE,miss
 34,11,P3,triple_CI,Confidence intervals,13,P3_13,25,0.53,60,1,FALSE,miss
 34,12,N170,triple_CI,Confidence intervals,15,N170_15,44,0.33,56,1,FALSE,miss
-34,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,48,0.95,41,1,FALSE,miss
-34,14,P3,uncert_markers,Uncertainty markers,12,P3_12,51,0.09,41,1,FALSE,miss
-34,15,N170,uncert_markers,Uncertainty markers,16,N170_16,50,0.77,61,1,FALSE,miss
+34,13,MMN,uncert_markers,Marker size,30,MMN_30,48,0.95,41,1,FALSE,miss
+34,14,P3,uncert_markers,Marker size,12,P3_12,51,0.09,41,1,FALSE,miss
+34,15,N170,uncert_markers,Marker size,16,N170_16,50,0.77,61,1,FALSE,miss
 34,16,MMN,animation,Animation,19,MMN_19,29,0.06,41,1,FALSE,miss
 34,17,P3,animation,Animation,24,P3_24,27,0.38,43,1,FALSE,miss
 34,18,N170,animation,Animation,12,N170_12,59,0.92,64,1,FALSE,miss
@@ -725,9 +725,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 35,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 35,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 35,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-35,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,64,1,64,1,TRUE,hit
-35,14,P3,uncert_markers,Uncertainty markers,12,P3_12,48,0.92,41,1,FALSE,miss
-35,15,N170,uncert_markers,Uncertainty markers,6,N170_6,53,0.8,60,1,FALSE,miss
+35,13,MMN,uncert_markers,Marker size,16,MMN_16,64,1,64,1,TRUE,hit
+35,14,P3,uncert_markers,Marker size,12,P3_12,48,0.92,41,1,FALSE,miss
+35,15,N170,uncert_markers,Marker size,6,N170_6,53,0.8,60,1,FALSE,miss
 35,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 35,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 35,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -746,9 +746,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 36,10,MMN,triple_CI,Confidence intervals,30,MMN_30,20,0.54,41,1,FALSE,miss
 36,11,P3,triple_CI,Confidence intervals,8,P3_8,36,0.66,45;51,2,FALSE,miss
 36,12,N170,triple_CI,Confidence intervals,26,N170_26,58,0.69,61,1,FALSE,miss
-36,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-36,14,P3,uncert_markers,Uncertainty markers,7,P3_7,59,0.58,63,1,FALSE,miss
-36,15,N170,uncert_markers,Uncertainty markers,15,N170_15,54,0.79,56,1,FALSE,miss
+36,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+36,14,P3,uncert_markers,Marker size,7,P3_7,59,0.58,63,1,FALSE,miss
+36,15,N170,uncert_markers,Marker size,15,N170_15,54,0.79,56,1,FALSE,miss
 36,16,MMN,animation,Animation,19,MMN_19,48,0.82,41,1,FALSE,miss
 36,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 36,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss
@@ -767,9 +767,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 37,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 37,11,P3,triple_CI,Confidence intervals,19,P3_19,41,1,41,1,TRUE,hit
 37,12,N170,triple_CI,Confidence intervals,6,N170_6,60,1,60,1,TRUE,hit
-37,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,55,1,55,1,TRUE,hit
-37,14,P3,uncert_markers,Uncertainty markers,10,P3_10,32,1,32,1,TRUE,hit
-37,15,N170,uncert_markers,Uncertainty markers,8,N170_8,1,0.81,51,1,FALSE,miss
+37,13,MMN,uncert_markers,Marker size,26,MMN_26,55,1,55,1,TRUE,hit
+37,14,P3,uncert_markers,Marker size,10,P3_10,32,1,32,1,TRUE,hit
+37,15,N170,uncert_markers,Marker size,8,N170_8,1,0.81,51,1,FALSE,miss
 37,16,MMN,animation,Animation,15,MMN_15,60,1,60,1,TRUE,hit
 37,17,P3,animation,Animation,16,P3_16,31,0.49,32,1,FALSE,miss
 37,18,N170,animation,Animation,12,N170_12,60,0.99,64,1,FALSE,miss
@@ -788,9 +788,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 38,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 38,11,P3,triple_CI,Confidence intervals,20,P3_20,34,0.77,64,1,FALSE,miss
 38,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-38,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-38,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-38,15,N170,uncert_markers,Uncertainty markers,24,N170_24,49,0.78,56,1,FALSE,miss
+38,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+38,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+38,15,N170,uncert_markers,Marker size,24,N170_24,49,0.78,56,1,FALSE,miss
 38,16,MMN,animation,Animation,1,MMN_1,60,0.96,32,1,FALSE,miss
 38,17,P3,animation,Animation,12,P3_12,61,0.8,41,1,FALSE,miss
 38,18,N170,animation,Animation,16,N170_16,61,1,61,1,TRUE,hit
@@ -809,9 +809,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 39,10,MMN,triple_CI,Confidence intervals,26,MMN_26,60,0.72,55,1,FALSE,miss
 39,11,P3,triple_CI,Confidence intervals,7,P3_7,64,0.91,63,1,FALSE,miss
 39,12,N170,triple_CI,Confidence intervals,27,N170_27,56,1,56,1,TRUE,hit
-39,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,59,0.66,64,1,FALSE,miss
-39,14,P3,uncert_markers,Uncertainty markers,8,P3_8,45,1,45;51,2,TRUE,hit
-39,15,N170,uncert_markers,Uncertainty markers,10,N170_10,54,0.75,1,1,FALSE,miss
+39,13,MMN,uncert_markers,Marker size,2,MMN_2,59,0.66,64,1,FALSE,miss
+39,14,P3,uncert_markers,Marker size,8,P3_8,45,1,45;51,2,TRUE,hit
+39,15,N170,uncert_markers,Marker size,10,N170_10,54,0.75,1,1,FALSE,miss
 39,16,MMN,animation,Animation,30,MMN_30,33,0.82,41,1,FALSE,miss
 39,17,P3,animation,Animation,13,P3_13,31,0.54,60,1,FALSE,miss
 39,18,N170,animation,Animation,15,N170_15,56,1,56,1,TRUE,hit
@@ -830,9 +830,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 40,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 40,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 40,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-40,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,62,0.91,63,1,FALSE,miss
-40,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-40,15,N170,uncert_markers,Uncertainty markers,26,N170_26,61,1,61,1,TRUE,hit
+40,13,MMN,uncert_markers,Marker size,11,MMN_11,62,0.91,63,1,FALSE,miss
+40,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+40,15,N170,uncert_markers,Marker size,26,N170_26,61,1,61,1,TRUE,hit
 40,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 40,17,P3,animation,Animation,10,P3_10,34,0.45,32,1,FALSE,miss
 40,18,N170,animation,Animation,6,N170_6,54,0.82,60,1,FALSE,miss
@@ -851,9 +851,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 41,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 41,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 41,12,N170,triple_CI,Confidence intervals,27,N170_27,51,0.77,56,1,FALSE,miss
-41,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,59,0.74,63,1,FALSE,miss
-41,14,P3,uncert_markers,Uncertainty markers,7,P3_7,58,0.68,63,1,FALSE,miss
-41,15,N170,uncert_markers,Uncertainty markers,16,N170_16,51,0.71,61,1,FALSE,miss
+41,13,MMN,uncert_markers,Marker size,11,MMN_11,59,0.74,63,1,FALSE,miss
+41,14,P3,uncert_markers,Marker size,7,P3_7,58,0.68,63,1,FALSE,miss
+41,15,N170,uncert_markers,Marker size,16,N170_16,51,0.71,61,1,FALSE,miss
 41,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 41,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 41,18,N170,animation,Animation,26,N170_26,54,0.68,61,1,FALSE,miss
@@ -872,9 +872,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 42,10,MMN,triple_CI,Confidence intervals,16,MMN_16,53,0.54,64,1,FALSE,miss
 42,11,P3,triple_CI,Confidence intervals,13,P3_13,31,0.54,60,1,FALSE,miss
 42,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-42,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,62,0.91,63,1,FALSE,miss
-42,14,P3,uncert_markers,Uncertainty markers,10,P3_10,49,0.76,32,1,FALSE,miss
-42,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+42,13,MMN,uncert_markers,Marker size,11,MMN_11,62,0.91,63,1,FALSE,miss
+42,14,P3,uncert_markers,Marker size,10,P3_10,49,0.76,32,1,FALSE,miss
+42,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 42,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 42,17,P3,animation,Animation,16,P3_16,34,0.77,32,1,FALSE,miss
 42,18,N170,animation,Animation,8,N170_8,54,0.92,51,1,FALSE,miss
@@ -893,9 +893,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 43,10,MMN,triple_CI,Confidence intervals,20,MMN_20,25,0.35,41,1,FALSE,miss
 43,11,P3,triple_CI,Confidence intervals,12,P3_12,34,0.48,41,1,FALSE,miss
 43,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-43,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-43,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-43,15,N170,uncert_markers,Uncertainty markers,6,N170_6,13,0.7,60,1,FALSE,miss
+43,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+43,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+43,15,N170,uncert_markers,Marker size,6,N170_6,13,0.7,60,1,FALSE,miss
 43,16,MMN,animation,Animation,19,MMN_19,33,0.9,41,1,FALSE,miss
 43,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 43,18,N170,animation,Animation,10,N170_10,54,0.75,1,1,FALSE,miss
@@ -914,9 +914,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 44,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 44,11,P3,triple_CI,Confidence intervals,10,P3_10,58,0.31,32,1,FALSE,miss
 44,12,N170,triple_CI,Confidence intervals,6,N170_6,54,0.82,60,1,FALSE,miss
-44,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,53,0.64,63,1,FALSE,miss
-44,14,P3,uncert_markers,Uncertainty markers,16,P3_16,44,0.86,32,1,FALSE,miss
-44,15,N170,uncert_markers,Uncertainty markers,7,N170_7,54,0.92,53,1,FALSE,miss
+44,13,MMN,uncert_markers,Marker size,11,MMN_11,53,0.64,63,1,FALSE,miss
+44,14,P3,uncert_markers,Marker size,16,P3_16,44,0.86,32,1,FALSE,miss
+44,15,N170,uncert_markers,Marker size,7,N170_7,54,0.92,53,1,FALSE,miss
 44,16,MMN,animation,Animation,29,MMN_29,14,0.47,64,1,FALSE,miss
 44,17,P3,animation,Animation,8,P3_8,45,1,45;51,2,TRUE,hit
 44,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -935,9 +935,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 45,10,MMN,triple_CI,Confidence intervals,11,MMN_11,13,0.53,63,1,FALSE,miss
 45,11,P3,triple_CI,Confidence intervals,19,P3_19,48,0.73,41,1,FALSE,miss
 45,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-45,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-45,14,P3,uncert_markers,Uncertainty markers,8,P3_8,45,1,45;51,2,TRUE,hit
-45,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+45,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+45,14,P3,uncert_markers,Marker size,8,P3_8,45,1,45;51,2,TRUE,hit
+45,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 45,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 45,17,P3,animation,Animation,10,P3_10,15,0.32,32,1,FALSE,miss
 45,18,N170,animation,Animation,10,N170_10,54,0.75,1,1,FALSE,miss
@@ -956,9 +956,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 46,10,MMN,triple_CI,Confidence intervals,20,MMN_20,41,1,41,1,TRUE,hit
 46,11,P3,triple_CI,Confidence intervals,7,P3_7,64,0.91,63,1,FALSE,miss
 46,12,N170,triple_CI,Confidence intervals,15,N170_15,56,1,56,1,TRUE,hit
-46,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,59,0.66,64,1,FALSE,miss
-46,14,P3,uncert_markers,Uncertainty markers,19,P3_19,48,0.73,41,1,FALSE,miss
-46,15,N170,uncert_markers,Uncertainty markers,6,N170_6,55,0.7,60,1,FALSE,miss
+46,13,MMN,uncert_markers,Marker size,2,MMN_2,59,0.66,64,1,FALSE,miss
+46,14,P3,uncert_markers,Marker size,19,P3_19,48,0.73,41,1,FALSE,miss
+46,15,N170,uncert_markers,Marker size,6,N170_6,55,0.7,60,1,FALSE,miss
 46,16,MMN,animation,Animation,1,MMN_1,13,0.94,32,1,FALSE,miss
 46,17,P3,animation,Animation,20,P3_20,9,0.66,64,1,FALSE,miss
 46,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -977,9 +977,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 47,10,MMN,triple_CI,Confidence intervals,15,MMN_15,53,0.76,60,1,FALSE,miss
 47,11,P3,triple_CI,Confidence intervals,7,P3_7,15,0.08,63,1,FALSE,miss
 47,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-47,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,60,0.72,55,1,FALSE,miss
-47,14,P3,uncert_markers,Uncertainty markers,12,P3_12,34,0.48,41,1,FALSE,miss
-47,15,N170,uncert_markers,Uncertainty markers,16,N170_16,54,0.89,61,1,FALSE,miss
+47,13,MMN,uncert_markers,Marker size,26,MMN_26,60,0.72,55,1,FALSE,miss
+47,14,P3,uncert_markers,Marker size,12,P3_12,34,0.48,41,1,FALSE,miss
+47,15,N170,uncert_markers,Marker size,16,N170_16,54,0.89,61,1,FALSE,miss
 47,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 47,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 47,18,N170,animation,Animation,6,N170_6,61,0.65,60,1,FALSE,miss
@@ -998,9 +998,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 48,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 48,11,P3,triple_CI,Confidence intervals,20,P3_20,44,0.94,64,1,FALSE,miss
 48,12,N170,triple_CI,Confidence intervals,24,N170_24,61,0.92,56,1,FALSE,miss
-48,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-48,14,P3,uncert_markers,Uncertainty markers,16,P3_16,44,0.86,32,1,FALSE,miss
-48,15,N170,uncert_markers,Uncertainty markers,12,N170_12,59,0.92,64,1,FALSE,miss
+48,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+48,14,P3,uncert_markers,Marker size,16,P3_16,44,0.86,32,1,FALSE,miss
+48,15,N170,uncert_markers,Marker size,12,N170_12,59,0.92,64,1,FALSE,miss
 48,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 48,17,P3,animation,Animation,10,P3_10,16,0.9,32,1,FALSE,miss
 48,18,N170,animation,Animation,7,N170_7,13,0.95,53,1,FALSE,miss
@@ -1019,9 +1019,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 49,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 49,11,P3,triple_CI,Confidence intervals,19,P3_19,33,0.98,41,1,FALSE,miss
 49,12,N170,triple_CI,Confidence intervals,26,N170_26,58,0.69,61,1,FALSE,miss
-49,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-49,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-49,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+49,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+49,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+49,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 49,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 49,17,P3,animation,Animation,13,P3_13,31,0.54,60,1,FALSE,miss
 49,18,N170,animation,Animation,12,N170_12,60,0.99,64,1,FALSE,miss
@@ -1040,9 +1040,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 50,10,MMN,triple_CI,Confidence intervals,16,MMN_16,29,0.41,64,1,FALSE,miss
 50,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 50,12,N170,triple_CI,Confidence intervals,27,N170_27,58,0.64,56,1,FALSE,miss
-50,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,15,0.24,41,1,FALSE,miss
-50,14,P3,uncert_markers,Uncertainty markers,12,P3_12,25,0.48,41,1,FALSE,miss
-50,15,N170,uncert_markers,Uncertainty markers,10,N170_10,58,0.84,1,1,FALSE,miss
+50,13,MMN,uncert_markers,Marker size,19,MMN_19,15,0.24,41,1,FALSE,miss
+50,14,P3,uncert_markers,Marker size,12,P3_12,25,0.48,41,1,FALSE,miss
+50,15,N170,uncert_markers,Marker size,10,N170_10,58,0.84,1,1,FALSE,miss
 50,16,MMN,animation,Animation,20,MMN_20,20,0.32,41,1,FALSE,miss
 50,17,P3,animation,Animation,8,P3_8,45,1,45;51,2,TRUE,hit
 50,18,N170,animation,Animation,7,N170_7,44,0.9,53,1,FALSE,miss
@@ -1061,9 +1061,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 51,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 51,11,P3,triple_CI,Confidence intervals,19,P3_19,33,0.98,41,1,FALSE,miss
 51,12,N170,triple_CI,Confidence intervals,16,N170_16,61,1,61,1,TRUE,hit
-51,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,58,0.55,41,1,FALSE,miss
-51,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-51,15,N170,uncert_markers,Uncertainty markers,6,N170_6,53,0.8,60,1,FALSE,miss
+51,13,MMN,uncert_markers,Marker size,20,MMN_20,58,0.55,41,1,FALSE,miss
+51,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+51,15,N170,uncert_markers,Marker size,6,N170_6,53,0.8,60,1,FALSE,miss
 51,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 51,17,P3,animation,Animation,24,P3_24,9,0.65,43,1,FALSE,miss
 51,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -1082,9 +1082,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 52,10,MMN,triple_CI,Confidence intervals,1,MMN_1,10,0.38,32,1,FALSE,miss
 52,11,P3,triple_CI,Confidence intervals,12,P3_12,10,0.51,41,1,FALSE,miss
 52,12,N170,triple_CI,Confidence intervals,7,N170_7,15,0.96,53,1,FALSE,miss
-52,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-52,14,P3,uncert_markers,Uncertainty markers,7,P3_7,54,0.47,63,1,FALSE,miss
-52,15,N170,uncert_markers,Uncertainty markers,12,N170_12,29,0.68,64,1,FALSE,miss
+52,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+52,14,P3,uncert_markers,Marker size,7,P3_7,54,0.47,63,1,FALSE,miss
+52,15,N170,uncert_markers,Marker size,12,N170_12,29,0.68,64,1,FALSE,miss
 52,16,MMN,animation,Animation,15,MMN_15,53,0.76,60,1,FALSE,miss
 52,17,P3,animation,Animation,10,P3_10,58,0.31,32,1,FALSE,miss
 52,18,N170,animation,Animation,26,N170_26,58,0.69,61,1,FALSE,miss
@@ -1103,9 +1103,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 53,10,MMN,triple_CI,Confidence intervals,29,MMN_29,64,1,64,1,TRUE,hit
 53,11,P3,triple_CI,Confidence intervals,8,P3_8,56,0.61,45;51,2,FALSE,miss
 53,12,N170,triple_CI,Confidence intervals,7,N170_7,13,0.95,53,1,FALSE,miss
-53,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,59,0.48,41,1,FALSE,miss
-53,14,P3,uncert_markers,Uncertainty markers,12,P3_12,54,0.49,41,1,FALSE,miss
-53,15,N170,uncert_markers,Uncertainty markers,8,N170_8,54,0.92,51,1,FALSE,miss
+53,13,MMN,uncert_markers,Marker size,20,MMN_20,59,0.48,41,1,FALSE,miss
+53,14,P3,uncert_markers,Marker size,12,P3_12,54,0.49,41,1,FALSE,miss
+53,15,N170,uncert_markers,Marker size,8,N170_8,54,0.92,51,1,FALSE,miss
 53,16,MMN,animation,Animation,16,MMN_16,64,1,64,1,TRUE,hit
 53,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 53,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -1124,9 +1124,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 54,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 54,11,P3,triple_CI,Confidence intervals,10,P3_10,32,1,32,1,TRUE,hit
 54,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-54,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,59,0.66,64,1,FALSE,miss
-54,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-54,15,N170,uncert_markers,Uncertainty markers,12,N170_12,14,0.83,64,1,FALSE,miss
+54,13,MMN,uncert_markers,Marker size,2,MMN_2,59,0.66,64,1,FALSE,miss
+54,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+54,15,N170,uncert_markers,Marker size,12,N170_12,14,0.83,64,1,FALSE,miss
 54,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 54,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 54,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -1145,9 +1145,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 55,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 55,11,P3,triple_CI,Confidence intervals,10,P3_10,32,1,32,1,TRUE,hit
 55,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-55,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,60,1,60,1,TRUE,hit
-55,14,P3,uncert_markers,Uncertainty markers,20,P3_20,43,0.87,64,1,FALSE,miss
-55,15,N170,uncert_markers,Uncertainty markers,10,N170_10,1,1,1,1,TRUE,hit
+55,13,MMN,uncert_markers,Marker size,15,MMN_15,60,1,60,1,TRUE,hit
+55,14,P3,uncert_markers,Marker size,20,P3_20,43,0.87,64,1,FALSE,miss
+55,15,N170,uncert_markers,Marker size,10,N170_10,1,1,1,1,TRUE,hit
 55,16,MMN,animation,Animation,26,MMN_26,55,1,55,1,TRUE,hit
 55,17,P3,animation,Animation,19,P3_19,41,1,41,1,TRUE,hit
 55,18,N170,animation,Animation,8,N170_8,61,0.62,51,1,FALSE,miss
@@ -1166,9 +1166,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 56,10,MMN,triple_CI,Confidence intervals,2,MMN_2,53,0.49,64,1,FALSE,miss
 56,11,P3,triple_CI,Confidence intervals,16,P3_16,34,0.77,32,1,FALSE,miss
 56,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-56,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,53,0.76,60,1,FALSE,miss
-56,14,P3,uncert_markers,Uncertainty markers,19,P3_19,34,0.2,41,1,FALSE,miss
-56,15,N170,uncert_markers,Uncertainty markers,24,N170_24,15,0.43,56,1,FALSE,miss
+56,13,MMN,uncert_markers,Marker size,15,MMN_15,53,0.76,60,1,FALSE,miss
+56,14,P3,uncert_markers,Marker size,19,P3_19,34,0.2,41,1,FALSE,miss
+56,15,N170,uncert_markers,Marker size,24,N170_24,15,0.43,56,1,FALSE,miss
 56,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 56,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 56,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -1187,9 +1187,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 57,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 57,11,P3,triple_CI,Confidence intervals,24,P3_24,45,0.89,43,1,FALSE,miss
 57,12,N170,triple_CI,Confidence intervals,27,N170_27,56,1,56,1,TRUE,hit
-57,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-57,14,P3,uncert_markers,Uncertainty markers,12,P3_12,48,0.92,41,1,FALSE,miss
-57,15,N170,uncert_markers,Uncertainty markers,6,N170_6,53,0.8,60,1,FALSE,miss
+57,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+57,14,P3,uncert_markers,Marker size,12,P3_12,48,0.92,41,1,FALSE,miss
+57,15,N170,uncert_markers,Marker size,6,N170_6,53,0.8,60,1,FALSE,miss
 57,16,MMN,animation,Animation,15,MMN_15,55,0.88,60,1,FALSE,miss
 57,17,P3,animation,Animation,7,P3_7,56,0.59,63,1,FALSE,miss
 57,18,N170,animation,Animation,24,N170_24,56,1,56,1,TRUE,hit
@@ -1208,9 +1208,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 58,10,MMN,triple_CI,Confidence intervals,11,MMN_11,58,0.8,63,1,FALSE,miss
 58,11,P3,triple_CI,Confidence intervals,12,P3_12,34,0.48,41,1,FALSE,miss
 58,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-58,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,29,0.41,64,1,FALSE,miss
-58,14,P3,uncert_markers,Uncertainty markers,10,P3_10,45,0.52,32,1,FALSE,miss
-58,15,N170,uncert_markers,Uncertainty markers,26,N170_26,58,0.69,61,1,FALSE,miss
+58,13,MMN,uncert_markers,Marker size,16,MMN_16,29,0.41,64,1,FALSE,miss
+58,14,P3,uncert_markers,Marker size,10,P3_10,45,0.52,32,1,FALSE,miss
+58,15,N170,uncert_markers,Marker size,26,N170_26,58,0.69,61,1,FALSE,miss
 58,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 58,17,P3,animation,Animation,7,P3_7,59,0.58,63,1,FALSE,miss
 58,18,N170,animation,Animation,24,N170_24,54,0.8,56,1,FALSE,miss
@@ -1229,9 +1229,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 59,10,MMN,triple_CI,Confidence intervals,29,MMN_29,14,0.47,64,1,FALSE,miss
 59,11,P3,triple_CI,Confidence intervals,4,P3_4,29,0.49,62,1,FALSE,miss
 59,12,N170,triple_CI,Confidence intervals,10,N170_10,51,0.67,1,1,FALSE,miss
-59,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,9,0.03,41,1,FALSE,miss
-59,14,P3,uncert_markers,Uncertainty markers,13,P3_13,57,0.62,60,1,FALSE,miss
-59,15,N170,uncert_markers,Uncertainty markers,27,N170_27,54,0.82,56,1,FALSE,miss
+59,13,MMN,uncert_markers,Marker size,20,MMN_20,9,0.03,41,1,FALSE,miss
+59,14,P3,uncert_markers,Marker size,13,P3_13,57,0.62,60,1,FALSE,miss
+59,15,N170,uncert_markers,Marker size,27,N170_27,54,0.82,56,1,FALSE,miss
 59,16,MMN,animation,Animation,2,MMN_2,53,0.49,64,1,FALSE,miss
 59,17,P3,animation,Animation,20,P3_20,9,0.66,64,1,FALSE,miss
 59,18,N170,animation,Animation,6,N170_6,57,0.81,60,1,FALSE,miss
@@ -1250,9 +1250,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 60,10,MMN,triple_CI,Confidence intervals,20,MMN_20,25,0.35,41,1,FALSE,miss
 60,11,P3,triple_CI,Confidence intervals,19,P3_19,41,1,41,1,TRUE,hit
 60,12,N170,triple_CI,Confidence intervals,7,N170_7,13,0.95,53,1,FALSE,miss
-60,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-60,14,P3,uncert_markers,Uncertainty markers,24,P3_24,50,0.97,43,1,FALSE,miss
-60,15,N170,uncert_markers,Uncertainty markers,15,N170_15,54,0.79,56,1,FALSE,miss
+60,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+60,14,P3,uncert_markers,Marker size,24,P3_24,50,0.97,43,1,FALSE,miss
+60,15,N170,uncert_markers,Marker size,15,N170_15,54,0.79,56,1,FALSE,miss
 60,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 60,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 60,18,N170,animation,Animation,6,N170_6,13,0.7,60,1,FALSE,miss
@@ -1271,9 +1271,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 61,10,MMN,triple_CI,Confidence intervals,16,MMN_16,62,0.87,64,1,FALSE,miss
 61,11,P3,triple_CI,Confidence intervals,8,P3_8,51,1,45;51,2,TRUE,hit
 61,12,N170,triple_CI,Confidence intervals,26,N170_26,56,0.85,61,1,FALSE,miss
-61,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,55,1,55,1,TRUE,hit
-61,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-61,15,N170,uncert_markers,Uncertainty markers,6,N170_6,49,0.84,60,1,FALSE,miss
+61,13,MMN,uncert_markers,Marker size,26,MMN_26,55,1,55,1,TRUE,hit
+61,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+61,15,N170,uncert_markers,Marker size,6,N170_6,49,0.84,60,1,FALSE,miss
 61,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 61,17,P3,animation,Animation,12,P3_12,61,0.8,41,1,FALSE,miss
 61,18,N170,animation,Animation,27,N170_27,56,1,56,1,TRUE,hit
@@ -1292,9 +1292,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 62,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 62,11,P3,triple_CI,Confidence intervals,16,P3_16,34,0.77,32,1,FALSE,miss
 62,12,N170,triple_CI,Confidence intervals,8,N170_8,51,1,51,1,TRUE,hit
-62,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,29,0.41,64,1,FALSE,miss
-62,14,P3,uncert_markers,Uncertainty markers,24,P3_24,45,0.89,43,1,FALSE,miss
-62,15,N170,uncert_markers,Uncertainty markers,27,N170_27,54,0.82,56,1,FALSE,miss
+62,13,MMN,uncert_markers,Marker size,16,MMN_16,29,0.41,64,1,FALSE,miss
+62,14,P3,uncert_markers,Marker size,24,P3_24,45,0.89,43,1,FALSE,miss
+62,15,N170,uncert_markers,Marker size,27,N170_27,54,0.82,56,1,FALSE,miss
 62,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 62,17,P3,animation,Animation,8,P3_8,51,1,45;51,2,TRUE,hit
 62,18,N170,animation,Animation,16,N170_16,54,0.89,61,1,FALSE,miss
@@ -1313,9 +1313,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 63,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 63,11,P3,triple_CI,Confidence intervals,20,P3_20,43,0.87,64,1,FALSE,miss
 63,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-63,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,53,0.49,64,1,FALSE,miss
-63,14,P3,uncert_markers,Uncertainty markers,19,P3_19,25,0.24,41,1,FALSE,miss
-63,15,N170,uncert_markers,Uncertainty markers,16,N170_16,61,1,61,1,TRUE,hit
+63,13,MMN,uncert_markers,Marker size,2,MMN_2,53,0.49,64,1,FALSE,miss
+63,14,P3,uncert_markers,Marker size,19,P3_19,25,0.24,41,1,FALSE,miss
+63,15,N170,uncert_markers,Marker size,16,N170_16,61,1,61,1,TRUE,hit
 63,16,MMN,animation,Animation,26,MMN_26,53,0.7,55,1,FALSE,miss
 63,17,P3,animation,Animation,10,P3_10,25,0.23,32,1,FALSE,miss
 63,18,N170,animation,Animation,24,N170_24,61,0.92,56,1,FALSE,miss
@@ -1334,9 +1334,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 64,10,MMN,triple_CI,Confidence intervals,29,MMN_29,25,0.61,64,1,FALSE,miss
 64,11,P3,triple_CI,Confidence intervals,10,P3_10,34,0.45,32,1,FALSE,miss
 64,12,N170,triple_CI,Confidence intervals,8,N170_8,51,1,51,1,TRUE,hit
-64,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-64,14,P3,uncert_markers,Uncertainty markers,16,P3_16,39,0.85,32,1,FALSE,miss
-64,15,N170,uncert_markers,Uncertainty markers,12,N170_12,59,0.92,64,1,FALSE,miss
+64,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+64,14,P3,uncert_markers,Marker size,16,P3_16,39,0.85,32,1,FALSE,miss
+64,15,N170,uncert_markers,Marker size,12,N170_12,59,0.92,64,1,FALSE,miss
 64,16,MMN,animation,Animation,30,MMN_30,15,0.56,41,1,FALSE,miss
 64,17,P3,animation,Animation,24,P3_24,34,0.61,43,1,FALSE,miss
 64,18,N170,animation,Animation,24,N170_24,54,0.8,56,1,FALSE,miss
@@ -1355,9 +1355,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 65,10,MMN,triple_CI,Confidence intervals,1,MMN_1,60,0.96,32,1,FALSE,miss
 65,11,P3,triple_CI,Confidence intervals,10,P3_10,15,0.32,32,1,FALSE,miss
 65,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-65,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,41,1,41,1,TRUE,hit
-65,14,P3,uncert_markers,Uncertainty markers,12,P3_12,25,0.48,41,1,FALSE,miss
-65,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+65,13,MMN,uncert_markers,Marker size,20,MMN_20,41,1,41,1,TRUE,hit
+65,14,P3,uncert_markers,Marker size,12,P3_12,25,0.48,41,1,FALSE,miss
+65,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 65,16,MMN,animation,Animation,2,MMN_2,60,0.53,64,1,FALSE,miss
 65,17,P3,animation,Animation,7,P3_7,63,1,63,1,TRUE,hit
 65,18,N170,animation,Animation,7,N170_7,46,0.92,53,1,FALSE,miss
@@ -1376,9 +1376,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 66,10,MMN,triple_CI,Confidence intervals,11,MMN_11,58,0.8,63,1,FALSE,miss
 66,11,P3,triple_CI,Confidence intervals,13,P3_13,25,0.53,60,1,FALSE,miss
 66,12,N170,triple_CI,Confidence intervals,26,N170_26,58,0.69,61,1,FALSE,miss
-66,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,29,0.41,64,1,FALSE,miss
-66,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-66,15,N170,uncert_markers,Uncertainty markers,10,N170_10,2,0.95,1,1,FALSE,miss
+66,13,MMN,uncert_markers,Marker size,16,MMN_16,29,0.41,64,1,FALSE,miss
+66,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+66,15,N170,uncert_markers,Marker size,10,N170_10,2,0.95,1,1,FALSE,miss
 66,16,MMN,animation,Animation,29,MMN_29,25,0.61,64,1,FALSE,miss
 66,17,P3,animation,Animation,7,P3_7,63,1,63,1,TRUE,hit
 66,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -1397,9 +1397,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 67,10,MMN,triple_CI,Confidence intervals,1,MMN_1,3,0.79,32,1,FALSE,miss
 67,11,P3,triple_CI,Confidence intervals,13,P3_13,31,0.54,60,1,FALSE,miss
 67,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-67,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,53,0.76,60,1,FALSE,miss
-67,14,P3,uncert_markers,Uncertainty markers,10,P3_10,47,0.54,32,1,FALSE,miss
-67,15,N170,uncert_markers,Uncertainty markers,27,N170_27,51,0.77,56,1,FALSE,miss
+67,13,MMN,uncert_markers,Marker size,15,MMN_15,53,0.76,60,1,FALSE,miss
+67,14,P3,uncert_markers,Marker size,10,P3_10,47,0.54,32,1,FALSE,miss
+67,15,N170,uncert_markers,Marker size,27,N170_27,51,0.77,56,1,FALSE,miss
 67,16,MMN,animation,Animation,30,MMN_30,25,0.31,41,1,FALSE,miss
 67,17,P3,animation,Animation,8,P3_8,25,0.42,45;51,2,FALSE,miss
 67,18,N170,animation,Animation,15,N170_15,52,0.58,56,1,FALSE,miss
@@ -1418,9 +1418,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 68,10,MMN,triple_CI,Confidence intervals,11,MMN_11,26,0.17,63,1,FALSE,miss
 68,11,P3,triple_CI,Confidence intervals,19,P3_19,25,0.24,41,1,FALSE,miss
 68,12,N170,triple_CI,Confidence intervals,8,N170_8,25,0.45,51,1,FALSE,miss
-68,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,23,0.19,64,1,FALSE,miss
-68,14,P3,uncert_markers,Uncertainty markers,12,P3_12,45,0.31,41,1,FALSE,miss
-68,15,N170,uncert_markers,Uncertainty markers,10,N170_10,4,0.54,1,1,FALSE,miss
+68,13,MMN,uncert_markers,Marker size,16,MMN_16,23,0.19,64,1,FALSE,miss
+68,14,P3,uncert_markers,Marker size,12,P3_12,45,0.31,41,1,FALSE,miss
+68,15,N170,uncert_markers,Marker size,10,N170_10,4,0.54,1,1,FALSE,miss
 68,16,MMN,animation,Animation,15,MMN_15,9,0.06,60,1,FALSE,miss
 68,17,P3,animation,Animation,13,P3_13,27,0.24,60,1,FALSE,miss
 68,18,N170,animation,Animation,12,N170_12,10,0.33,64,1,FALSE,miss
@@ -1439,9 +1439,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 69,10,MMN,triple_CI,Confidence intervals,20,MMN_20,25,0.35,41,1,FALSE,miss
 69,11,P3,triple_CI,Confidence intervals,8,P3_8,51,1,45;51,2,TRUE,hit
 69,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-69,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-69,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-69,15,N170,uncert_markers,Uncertainty markers,8,N170_8,51,1,51,1,TRUE,hit
+69,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+69,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+69,15,N170,uncert_markers,Marker size,8,N170_8,51,1,51,1,TRUE,hit
 69,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 69,17,P3,animation,Animation,20,P3_20,44,0.94,64,1,FALSE,miss
 69,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss
@@ -1460,9 +1460,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 70,10,MMN,triple_CI,Confidence intervals,15,MMN_15,55,0.88,60,1,FALSE,miss
 70,11,P3,triple_CI,Confidence intervals,8,P3_8,54,0.77,45;51,2,FALSE,miss
 70,12,N170,triple_CI,Confidence intervals,15,N170_15,55,0.82,56,1,FALSE,miss
-70,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,41,1,41,1,TRUE,hit
-70,14,P3,uncert_markers,Uncertainty markers,12,P3_12,31,0.39,41,1,FALSE,miss
-70,15,N170,uncert_markers,Uncertainty markers,24,N170_24,47,0.55,56,1,FALSE,miss
+70,13,MMN,uncert_markers,Marker size,19,MMN_19,41,1,41,1,TRUE,hit
+70,14,P3,uncert_markers,Marker size,12,P3_12,31,0.39,41,1,FALSE,miss
+70,15,N170,uncert_markers,Marker size,24,N170_24,47,0.55,56,1,FALSE,miss
 70,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 70,17,P3,animation,Animation,10,P3_10,34,0.45,32,1,FALSE,miss
 70,18,N170,animation,Animation,16,N170_16,23,0.61,61,1,FALSE,miss
@@ -1481,9 +1481,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 71,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 71,11,P3,triple_CI,Confidence intervals,19,P3_19,48,0.73,41,1,FALSE,miss
 71,12,N170,triple_CI,Confidence intervals,12,N170_12,57,0.92,64,1,FALSE,miss
-71,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-71,14,P3,uncert_markers,Uncertainty markers,12,P3_12,48,0.92,41,1,FALSE,miss
-71,15,N170,uncert_markers,Uncertainty markers,7,N170_7,20,0.94,53,1,FALSE,miss
+71,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+71,14,P3,uncert_markers,Marker size,12,P3_12,48,0.92,41,1,FALSE,miss
+71,15,N170,uncert_markers,Marker size,7,N170_7,20,0.94,53,1,FALSE,miss
 71,16,MMN,animation,Animation,2,MMN_2,62,0.76,64,1,FALSE,miss
 71,17,P3,animation,Animation,4,P3_4,34,0.64,62,1,FALSE,miss
 71,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -1502,9 +1502,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 72,10,MMN,triple_CI,Confidence intervals,1,MMN_1,60,0.96,32,1,FALSE,miss
 72,11,P3,triple_CI,Confidence intervals,16,P3_16,34,0.77,32,1,FALSE,miss
 72,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-72,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,64,0.94,63,1,FALSE,miss
-72,14,P3,uncert_markers,Uncertainty markers,8,P3_8,64,0.21,45;51,2,FALSE,miss
-72,15,N170,uncert_markers,Uncertainty markers,24,N170_24,56,1,56,1,TRUE,hit
+72,13,MMN,uncert_markers,Marker size,11,MMN_11,64,0.94,63,1,FALSE,miss
+72,14,P3,uncert_markers,Marker size,8,P3_8,64,0.21,45;51,2,FALSE,miss
+72,15,N170,uncert_markers,Marker size,24,N170_24,56,1,56,1,TRUE,hit
 72,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 72,17,P3,animation,Animation,7,P3_7,63,1,63,1,TRUE,hit
 72,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -1523,9 +1523,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 73,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 73,11,P3,triple_CI,Confidence intervals,24,P3_24,9,0.65,43,1,FALSE,miss
 73,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-73,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,15,0.85,32,1,FALSE,miss
-73,14,P3,uncert_markers,Uncertainty markers,16,P3_16,7,0.68,32,1,FALSE,miss
-73,15,N170,uncert_markers,Uncertainty markers,10,N170_10,1,1,1,1,TRUE,hit
+73,13,MMN,uncert_markers,Marker size,1,MMN_1,15,0.85,32,1,FALSE,miss
+73,14,P3,uncert_markers,Marker size,16,P3_16,7,0.68,32,1,FALSE,miss
+73,15,N170,uncert_markers,Marker size,10,N170_10,1,1,1,1,TRUE,hit
 73,16,MMN,animation,Animation,29,MMN_29,20,0.23,64,1,FALSE,miss
 73,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 73,18,N170,animation,Animation,16,N170_16,54,0.89,61,1,FALSE,miss
@@ -1544,9 +1544,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 74,10,MMN,triple_CI,Confidence intervals,30,MMN_30,28,0.16,41,1,FALSE,miss
 74,11,P3,triple_CI,Confidence intervals,4,P3_4,27,0.29,62,1,FALSE,miss
 74,12,N170,triple_CI,Confidence intervals,8,N170_8,25,0.45,51,1,FALSE,miss
-74,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,34,0.05,41,1,FALSE,miss
-74,14,P3,uncert_markers,Uncertainty markers,8,P3_8,20,0.18,45;51,2,FALSE,miss
-74,15,N170,uncert_markers,Uncertainty markers,7,N170_7,29,0.47,53,1,FALSE,miss
+74,13,MMN,uncert_markers,Marker size,19,MMN_19,34,0.05,41,1,FALSE,miss
+74,14,P3,uncert_markers,Marker size,8,P3_8,20,0.18,45;51,2,FALSE,miss
+74,15,N170,uncert_markers,Marker size,7,N170_7,29,0.47,53,1,FALSE,miss
 74,16,MMN,animation,Animation,16,MMN_16,30,0.29,64,1,FALSE,miss
 74,17,P3,animation,Animation,12,P3_12,13,0.14,41,1,FALSE,miss
 74,18,N170,animation,Animation,12,N170_12,2,0.7,64,1,FALSE,miss
@@ -1565,9 +1565,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 75,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 75,11,P3,triple_CI,Confidence intervals,20,P3_20,34,0.77,64,1,FALSE,miss
 75,12,N170,triple_CI,Confidence intervals,16,N170_16,54,0.89,61,1,FALSE,miss
-75,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,64,1,64,1,TRUE,hit
-75,14,P3,uncert_markers,Uncertainty markers,10,P3_10,45,0.52,32,1,FALSE,miss
-75,15,N170,uncert_markers,Uncertainty markers,6,N170_6,49,0.84,60,1,FALSE,miss
+75,13,MMN,uncert_markers,Marker size,2,MMN_2,64,1,64,1,TRUE,hit
+75,14,P3,uncert_markers,Marker size,10,P3_10,45,0.52,32,1,FALSE,miss
+75,15,N170,uncert_markers,Marker size,6,N170_6,49,0.84,60,1,FALSE,miss
 75,16,MMN,animation,Animation,26,MMN_26,55,1,55,1,TRUE,hit
 75,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 75,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss
@@ -1586,9 +1586,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 76,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 76,11,P3,triple_CI,Confidence intervals,19,P3_19,41,1,41,1,TRUE,hit
 76,12,N170,triple_CI,Confidence intervals,15,N170_15,60,0.84,56,1,FALSE,miss
-76,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,13,0.94,32,1,FALSE,miss
-76,14,P3,uncert_markers,Uncertainty markers,16,P3_16,40,0.88,32,1,FALSE,miss
-76,15,N170,uncert_markers,Uncertainty markers,26,N170_26,54,0.68,61,1,FALSE,miss
+76,13,MMN,uncert_markers,Marker size,1,MMN_1,13,0.94,32,1,FALSE,miss
+76,14,P3,uncert_markers,Marker size,16,P3_16,40,0.88,32,1,FALSE,miss
+76,15,N170,uncert_markers,Marker size,26,N170_26,54,0.68,61,1,FALSE,miss
 76,16,MMN,animation,Animation,30,MMN_30,41,1,41,1,TRUE,hit
 76,17,P3,animation,Animation,20,P3_20,5,0.73,64,1,FALSE,miss
 76,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -1607,9 +1607,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 77,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 77,11,P3,triple_CI,Confidence intervals,12,P3_12,34,0.48,41,1,FALSE,miss
 77,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-77,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,64,1,64,1,TRUE,hit
-77,14,P3,uncert_markers,Uncertainty markers,19,P3_19,25,0.24,41,1,FALSE,miss
-77,15,N170,uncert_markers,Uncertainty markers,15,N170_15,49,0.79,56,1,FALSE,miss
+77,13,MMN,uncert_markers,Marker size,16,MMN_16,64,1,64,1,TRUE,hit
+77,14,P3,uncert_markers,Marker size,19,P3_19,25,0.24,41,1,FALSE,miss
+77,15,N170,uncert_markers,Marker size,15,N170_15,49,0.79,56,1,FALSE,miss
 77,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 77,17,P3,animation,Animation,16,P3_16,40,0.88,32,1,FALSE,miss
 77,18,N170,animation,Animation,27,N170_27,56,1,56,1,TRUE,hit
@@ -1628,9 +1628,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 78,10,MMN,triple_CI,Confidence intervals,1,MMN_1,57,0.93,32,1,FALSE,miss
 78,11,P3,triple_CI,Confidence intervals,12,P3_12,58,0.38,41,1,FALSE,miss
 78,12,N170,triple_CI,Confidence intervals,7,N170_7,53,1,53,1,TRUE,hit
-78,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-78,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-78,15,N170,uncert_markers,Uncertainty markers,6,N170_6,49,0.84,60,1,FALSE,miss
+78,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+78,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+78,15,N170,uncert_markers,Marker size,6,N170_6,49,0.84,60,1,FALSE,miss
 78,16,MMN,animation,Animation,16,MMN_16,58,0.26,64,1,FALSE,miss
 78,17,P3,animation,Animation,7,P3_7,59,0.58,63,1,FALSE,miss
 78,18,N170,animation,Animation,15,N170_15,54,0.79,56,1,FALSE,miss
@@ -1649,9 +1649,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 79,10,MMN,triple_CI,Confidence intervals,30,MMN_30,48,0.95,41,1,FALSE,miss
 79,11,P3,triple_CI,Confidence intervals,24,P3_24,52,0.99,43,1,FALSE,miss
 79,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-79,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,55,0.78,41,1,FALSE,miss
-79,14,P3,uncert_markers,Uncertainty markers,19,P3_19,33,0.98,41,1,FALSE,miss
-79,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+79,13,MMN,uncert_markers,Marker size,20,MMN_20,55,0.78,41,1,FALSE,miss
+79,14,P3,uncert_markers,Marker size,19,P3_19,33,0.98,41,1,FALSE,miss
+79,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 79,16,MMN,animation,Animation,15,MMN_15,14,0.55,60,1,FALSE,miss
 79,17,P3,animation,Animation,20,P3_20,39,0.82,64,1,FALSE,miss
 79,18,N170,animation,Animation,15,N170_15,56,1,56,1,TRUE,hit
@@ -1670,9 +1670,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 80,10,MMN,triple_CI,Confidence intervals,16,MMN_16,24,0.53,64,1,FALSE,miss
 80,11,P3,triple_CI,Confidence intervals,7,P3_7,62,0.83,63,1,FALSE,miss
 80,12,N170,triple_CI,Confidence intervals,24,N170_24,56,1,56,1,TRUE,hit
-80,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,33,0.79,41,1,FALSE,miss
-80,14,P3,uncert_markers,Uncertainty markers,8,P3_8,45,1,45;51,2,TRUE,hit
-80,15,N170,uncert_markers,Uncertainty markers,15,N170_15,56,1,56,1,TRUE,hit
+80,13,MMN,uncert_markers,Marker size,20,MMN_20,33,0.79,41,1,FALSE,miss
+80,14,P3,uncert_markers,Marker size,8,P3_8,45,1,45;51,2,TRUE,hit
+80,15,N170,uncert_markers,Marker size,15,N170_15,56,1,56,1,TRUE,hit
 80,16,MMN,animation,Animation,26,MMN_26,40,0.03,55,1,FALSE,miss
 80,17,P3,animation,Animation,19,P3_19,36,0.12,41,1,FALSE,miss
 80,18,N170,animation,Animation,8,N170_8,44,0.66,51,1,FALSE,miss
@@ -1691,9 +1691,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 81,10,MMN,triple_CI,Confidence intervals,16,MMN_16,53,0.54,64,1,FALSE,miss
 81,11,P3,triple_CI,Confidence intervals,10,P3_10,28,0.21,32,1,FALSE,miss
 81,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-81,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,53,0.76,60,1,FALSE,miss
-81,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-81,15,N170,uncert_markers,Uncertainty markers,10,N170_10,1,1,1,1,TRUE,hit
+81,13,MMN,uncert_markers,Marker size,15,MMN_15,53,0.76,60,1,FALSE,miss
+81,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+81,15,N170,uncert_markers,Marker size,10,N170_10,1,1,1,1,TRUE,hit
 81,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 81,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 81,18,N170,animation,Animation,26,N170_26,54,0.68,61,1,FALSE,miss
@@ -1712,9 +1712,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 82,10,MMN,triple_CI,Confidence intervals,19,MMN_19,48,0.82,41,1,FALSE,miss
 82,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 82,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-82,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-82,14,P3,uncert_markers,Uncertainty markers,19,P3_19,33,0.98,41,1,FALSE,miss
-82,15,N170,uncert_markers,Uncertainty markers,12,N170_12,14,0.83,64,1,FALSE,miss
+82,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+82,14,P3,uncert_markers,Marker size,19,P3_19,33,0.98,41,1,FALSE,miss
+82,15,N170,uncert_markers,Marker size,12,N170_12,14,0.83,64,1,FALSE,miss
 82,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 82,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 82,18,N170,animation,Animation,15,N170_15,61,0.92,56,1,FALSE,miss
@@ -1733,9 +1733,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 83,10,MMN,triple_CI,Confidence intervals,20,MMN_20,26,0.19,41,1,FALSE,miss
 83,11,P3,triple_CI,Confidence intervals,8,P3_8,13,0.49,45;51,2,FALSE,miss
 83,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-83,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-83,14,P3,uncert_markers,Uncertainty markers,12,P3_12,48,0.92,41,1,FALSE,miss
-83,15,N170,uncert_markers,Uncertainty markers,7,N170_7,44,0.9,53,1,FALSE,miss
+83,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+83,14,P3,uncert_markers,Marker size,12,P3_12,48,0.92,41,1,FALSE,miss
+83,15,N170,uncert_markers,Marker size,7,N170_7,44,0.9,53,1,FALSE,miss
 83,16,MMN,animation,Animation,16,MMN_16,31,0.58,64,1,FALSE,miss
 83,17,P3,animation,Animation,16,P3_16,7,0.68,32,1,FALSE,miss
 83,18,N170,animation,Animation,6,N170_6,54,0.82,60,1,FALSE,miss
@@ -1754,9 +1754,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 84,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 84,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 84,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-84,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-84,14,P3,uncert_markers,Uncertainty markers,20,P3_20,39,0.82,64,1,FALSE,miss
-84,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+84,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+84,14,P3,uncert_markers,Marker size,20,P3_20,39,0.82,64,1,FALSE,miss
+84,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 84,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 84,17,P3,animation,Animation,4,P3_4,1,0.59,62,1,FALSE,miss
 84,18,N170,animation,Animation,7,N170_7,20,0.94,53,1,FALSE,miss
@@ -1775,9 +1775,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 85,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 85,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 85,12,N170,triple_CI,Confidence intervals,7,N170_7,13,0.95,53,1,FALSE,miss
-85,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-85,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-85,15,N170,uncert_markers,Uncertainty markers,26,N170_26,54,0.68,61,1,FALSE,miss
+85,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+85,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+85,15,N170,uncert_markers,Marker size,26,N170_26,54,0.68,61,1,FALSE,miss
 85,16,MMN,animation,Animation,1,MMN_1,13,0.94,32,1,FALSE,miss
 85,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 85,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -1796,9 +1796,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 86,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 86,11,P3,triple_CI,Confidence intervals,7,P3_7,25,0.41,63,1,FALSE,miss
 86,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-86,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-86,14,P3,uncert_markers,Uncertainty markers,8,P3_8,45,1,45;51,2,TRUE,hit
-86,15,N170,uncert_markers,Uncertainty markers,15,N170_15,47,0.54,56,1,FALSE,miss
+86,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+86,14,P3,uncert_markers,Marker size,8,P3_8,45,1,45;51,2,TRUE,hit
+86,15,N170,uncert_markers,Marker size,15,N170_15,47,0.54,56,1,FALSE,miss
 86,16,MMN,animation,Animation,29,MMN_29,64,1,64,1,TRUE,hit
 86,17,P3,animation,Animation,24,P3_24,34,0.61,43,1,FALSE,miss
 86,18,N170,animation,Animation,12,N170_12,53,0.88,64,1,FALSE,miss
@@ -1817,9 +1817,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 87,10,MMN,triple_CI,Confidence intervals,2,MMN_2,46,0.47,64,1,FALSE,miss
 87,11,P3,triple_CI,Confidence intervals,10,P3_10,15,0.32,32,1,FALSE,miss
 87,12,N170,triple_CI,Confidence intervals,26,N170_26,15,0.43,61,1,FALSE,miss
-87,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,60,0.96,32,1,FALSE,miss
-87,14,P3,uncert_markers,Uncertainty markers,8,P3_8,40,0.81,45;51,2,FALSE,miss
-87,15,N170,uncert_markers,Uncertainty markers,12,N170_12,61,0.98,64,1,FALSE,miss
+87,13,MMN,uncert_markers,Marker size,1,MMN_1,60,0.96,32,1,FALSE,miss
+87,14,P3,uncert_markers,Marker size,8,P3_8,40,0.81,45;51,2,FALSE,miss
+87,15,N170,uncert_markers,Marker size,12,N170_12,61,0.98,64,1,FALSE,miss
 87,16,MMN,animation,Animation,16,MMN_16,60,0.81,64,1,FALSE,miss
 87,17,P3,animation,Animation,24,P3_24,45,0.89,43,1,FALSE,miss
 87,18,N170,animation,Animation,7,N170_7,13,0.95,53,1,FALSE,miss
@@ -1838,9 +1838,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 88,10,MMN,triple_CI,Confidence intervals,2,MMN_2,53,0.49,64,1,FALSE,miss
 88,11,P3,triple_CI,Confidence intervals,19,P3_19,25,0.24,41,1,FALSE,miss
 88,12,N170,triple_CI,Confidence intervals,24,N170_24,15,0.43,56,1,FALSE,miss
-88,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-88,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-88,15,N170,uncert_markers,Uncertainty markers,8,N170_8,51,1,51,1,TRUE,hit
+88,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+88,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+88,15,N170,uncert_markers,Marker size,8,N170_8,51,1,51,1,TRUE,hit
 88,16,MMN,animation,Animation,29,MMN_29,14,0.47,64,1,FALSE,miss
 88,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 88,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -1859,9 +1859,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 89,10,MMN,triple_CI,Confidence intervals,2,MMN_2,55,0.75,64,1,FALSE,miss
 89,11,P3,triple_CI,Confidence intervals,8,P3_8,36,0.66,45;51,2,FALSE,miss
 89,12,N170,triple_CI,Confidence intervals,27,N170_27,47,0.55,56,1,FALSE,miss
-89,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,64,0.94,63,1,FALSE,miss
-89,14,P3,uncert_markers,Uncertainty markers,24,P3_24,52,0.99,43,1,FALSE,miss
-89,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+89,13,MMN,uncert_markers,Marker size,11,MMN_11,64,0.94,63,1,FALSE,miss
+89,14,P3,uncert_markers,Marker size,24,P3_24,52,0.99,43,1,FALSE,miss
+89,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 89,16,MMN,animation,Animation,29,MMN_29,33,0.28,64,1,FALSE,miss
 89,17,P3,animation,Animation,20,P3_20,28,0.38,64,1,FALSE,miss
 89,18,N170,animation,Animation,6,N170_6,51,0.6,60,1,FALSE,miss
@@ -1880,9 +1880,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 90,10,MMN,triple_CI,Confidence intervals,26,MMN_26,53,0.7,55,1,FALSE,miss
 90,11,P3,triple_CI,Confidence intervals,10,P3_10,44,0.18,32,1,FALSE,miss
 90,12,N170,triple_CI,Confidence intervals,12,N170_12,14,0.83,64,1,FALSE,miss
-90,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,53,0.41,41,1,FALSE,miss
-90,14,P3,uncert_markers,Uncertainty markers,8,P3_8,51,1,45;51,2,TRUE,hit
-90,15,N170,uncert_markers,Uncertainty markers,16,N170_16,44,0.79,61,1,FALSE,miss
+90,13,MMN,uncert_markers,Marker size,30,MMN_30,53,0.41,41,1,FALSE,miss
+90,14,P3,uncert_markers,Marker size,8,P3_8,51,1,45;51,2,TRUE,hit
+90,15,N170,uncert_markers,Marker size,16,N170_16,44,0.79,61,1,FALSE,miss
 90,16,MMN,animation,Animation,1,MMN_1,21,0.55,32,1,FALSE,miss
 90,17,P3,animation,Animation,19,P3_19,25,0.24,41,1,FALSE,miss
 90,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -1901,9 +1901,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 91,10,MMN,triple_CI,Confidence intervals,11,MMN_11,21,0.46,63,1,FALSE,miss
 91,11,P3,triple_CI,Confidence intervals,19,P3_19,25,0.24,41,1,FALSE,miss
 91,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-91,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-91,14,P3,uncert_markers,Uncertainty markers,13,P3_13,25,0.53,60,1,FALSE,miss
-91,15,N170,uncert_markers,Uncertainty markers,6,N170_6,13,0.7,60,1,FALSE,miss
+91,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+91,14,P3,uncert_markers,Marker size,13,P3_13,25,0.53,60,1,FALSE,miss
+91,15,N170,uncert_markers,Marker size,6,N170_6,13,0.7,60,1,FALSE,miss
 91,16,MMN,animation,Animation,19,MMN_19,15,0.24,41,1,FALSE,miss
 91,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 91,18,N170,animation,Animation,16,N170_16,49,0.71,61,1,FALSE,miss
@@ -1922,9 +1922,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 92,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 92,11,P3,triple_CI,Confidence intervals,4,P3_4,34,0.64,62,1,FALSE,miss
 92,12,N170,triple_CI,Confidence intervals,27,N170_27,54,0.82,56,1,FALSE,miss
-92,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-92,14,P3,uncert_markers,Uncertainty markers,13,P3_13,29,0.46,60,1,FALSE,miss
-92,15,N170,uncert_markers,Uncertainty markers,6,N170_6,53,0.8,60,1,FALSE,miss
+92,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+92,14,P3,uncert_markers,Marker size,13,P3_13,29,0.46,60,1,FALSE,miss
+92,15,N170,uncert_markers,Marker size,6,N170_6,53,0.8,60,1,FALSE,miss
 92,16,MMN,animation,Animation,2,MMN_2,57,0.49,64,1,FALSE,miss
 92,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 92,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -1943,9 +1943,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 93,10,MMN,triple_CI,Confidence intervals,29,MMN_29,25,0.61,64,1,FALSE,miss
 93,11,P3,triple_CI,Confidence intervals,24,P3_24,34,0.61,43,1,FALSE,miss
 93,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-93,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-93,14,P3,uncert_markers,Uncertainty markers,13,P3_13,53,0.62,60,1,FALSE,miss
-93,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+93,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+93,14,P3,uncert_markers,Marker size,13,P3_13,53,0.62,60,1,FALSE,miss
+93,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 93,16,MMN,animation,Animation,30,MMN_30,15,0.56,41,1,FALSE,miss
 93,17,P3,animation,Animation,19,P3_19,48,0.73,41,1,FALSE,miss
 93,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -1964,9 +1964,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 94,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 94,11,P3,triple_CI,Confidence intervals,7,P3_7,20,0.27,63,1,FALSE,miss
 94,12,N170,triple_CI,Confidence intervals,24,N170_24,15,0.43,56,1,FALSE,miss
-94,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,13,0.94,32,1,FALSE,miss
-94,14,P3,uncert_markers,Uncertainty markers,8,P3_8,15,0.44,45;51,2,FALSE,miss
-94,15,N170,uncert_markers,Uncertainty markers,27,N170_27,58,0.64,56,1,FALSE,miss
+94,13,MMN,uncert_markers,Marker size,1,MMN_1,13,0.94,32,1,FALSE,miss
+94,14,P3,uncert_markers,Marker size,8,P3_8,15,0.44,45;51,2,FALSE,miss
+94,15,N170,uncert_markers,Marker size,27,N170_27,58,0.64,56,1,FALSE,miss
 94,16,MMN,animation,Animation,11,MMN_11,13,0.53,63,1,FALSE,miss
 94,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 94,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -1985,9 +1985,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 95,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 95,11,P3,triple_CI,Confidence intervals,10,P3_10,40,0.7,32,1,FALSE,miss
 95,12,N170,triple_CI,Confidence intervals,6,N170_6,13,0.7,60,1,FALSE,miss
-95,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,48,0.94,41,1,FALSE,miss
-95,14,P3,uncert_markers,Uncertainty markers,12,P3_12,25,0.48,41,1,FALSE,miss
-95,15,N170,uncert_markers,Uncertainty markers,27,N170_27,15,0.49,56,1,FALSE,miss
+95,13,MMN,uncert_markers,Marker size,20,MMN_20,48,0.94,41,1,FALSE,miss
+95,14,P3,uncert_markers,Marker size,12,P3_12,25,0.48,41,1,FALSE,miss
+95,15,N170,uncert_markers,Marker size,27,N170_27,15,0.49,56,1,FALSE,miss
 95,16,MMN,animation,Animation,16,MMN_16,64,1,64,1,TRUE,hit
 95,17,P3,animation,Animation,24,P3_24,34,0.61,43,1,FALSE,miss
 95,18,N170,animation,Animation,16,N170_16,56,0.93,61,1,FALSE,miss
@@ -2006,9 +2006,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 96,10,MMN,triple_CI,Confidence intervals,16,MMN_16,53,0.54,64,1,FALSE,miss
 96,11,P3,triple_CI,Confidence intervals,8,P3_8,33,0.86,45;51,2,FALSE,miss
 96,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-96,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-96,14,P3,uncert_markers,Uncertainty markers,4,P3_4,60,0.82,62,1,FALSE,miss
-96,15,N170,uncert_markers,Uncertainty markers,15,N170_15,49,0.79,56,1,FALSE,miss
+96,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+96,14,P3,uncert_markers,Marker size,4,P3_4,60,0.82,62,1,FALSE,miss
+96,15,N170,uncert_markers,Marker size,15,N170_15,49,0.79,56,1,FALSE,miss
 96,16,MMN,animation,Animation,19,MMN_19,33,0.9,41,1,FALSE,miss
 96,17,P3,animation,Animation,19,P3_19,33,0.98,41,1,FALSE,miss
 96,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -2027,9 +2027,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 97,10,MMN,triple_CI,Confidence intervals,11,MMN_11,33,0,63,1,FALSE,miss
 97,11,P3,triple_CI,Confidence intervals,20,P3_20,52,0.9,64,1,FALSE,miss
 97,12,N170,triple_CI,Confidence intervals,24,N170_24,64,0.48,56,1,FALSE,miss
-97,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,3,0.08,41,1,FALSE,miss
-97,14,P3,uncert_markers,Uncertainty markers,24,P3_24,15,0.53,43,1,FALSE,miss
-97,15,N170,uncert_markers,Uncertainty markers,15,N170_15,9,0.1,56,1,FALSE,miss
+97,13,MMN,uncert_markers,Marker size,30,MMN_30,3,0.08,41,1,FALSE,miss
+97,14,P3,uncert_markers,Marker size,24,P3_24,15,0.53,43,1,FALSE,miss
+97,15,N170,uncert_markers,Marker size,15,N170_15,9,0.1,56,1,FALSE,miss
 97,16,MMN,animation,Animation,29,MMN_29,48,0.46,64,1,FALSE,miss
 97,17,P3,animation,Animation,10,P3_10,33,0.32,32,1,FALSE,miss
 97,18,N170,animation,Animation,16,N170_16,10,0.47,61,1,FALSE,miss
@@ -2048,9 +2048,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 98,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 98,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 98,12,N170,triple_CI,Confidence intervals,7,N170_7,15,0.96,53,1,FALSE,miss
-98,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,62,0.91,63,1,FALSE,miss
-98,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-98,15,N170,uncert_markers,Uncertainty markers,26,N170_26,61,1,61,1,TRUE,hit
+98,13,MMN,uncert_markers,Marker size,11,MMN_11,62,0.91,63,1,FALSE,miss
+98,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+98,15,N170,uncert_markers,Marker size,26,N170_26,61,1,61,1,TRUE,hit
 98,16,MMN,animation,Animation,1,MMN_1,62,0.92,32,1,FALSE,miss
 98,17,P3,animation,Animation,20,P3_20,44,0.94,64,1,FALSE,miss
 98,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2069,9 +2069,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 99,10,MMN,triple_CI,Confidence intervals,16,MMN_16,10,0.11,64,1,FALSE,miss
 99,11,P3,triple_CI,Confidence intervals,8,P3_8,32,0.42,45;51,2,FALSE,miss
 99,12,N170,triple_CI,Confidence intervals,15,N170_15,10,0.31,56,1,FALSE,miss
-99,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,1,0.73,32,1,FALSE,miss
-99,14,P3,uncert_markers,Uncertainty markers,24,P3_24,5,0.63,43,1,FALSE,miss
-99,15,N170,uncert_markers,Uncertainty markers,8,N170_8,1,0.81,51,1,FALSE,miss
+99,13,MMN,uncert_markers,Marker size,1,MMN_1,1,0.73,32,1,FALSE,miss
+99,14,P3,uncert_markers,Marker size,24,P3_24,5,0.63,43,1,FALSE,miss
+99,15,N170,uncert_markers,Marker size,8,N170_8,1,0.81,51,1,FALSE,miss
 99,16,MMN,animation,Animation,2,MMN_2,1,0.3,64,1,FALSE,miss
 99,17,P3,animation,Animation,10,P3_10,17,0.47,32,1,FALSE,miss
 99,18,N170,animation,Animation,10,N170_10,10,0.24,1,1,FALSE,miss
@@ -2090,9 +2090,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 100,10,MMN,triple_CI,Confidence intervals,15,MMN_15,55,0.88,60,1,FALSE,miss
 100,11,P3,triple_CI,Confidence intervals,8,P3_8,51,1,45;51,2,TRUE,hit
 100,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-100,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,62,0.87,64,1,FALSE,miss
-100,14,P3,uncert_markers,Uncertainty markers,19,P3_19,34,0.2,41,1,FALSE,miss
-100,15,N170,uncert_markers,Uncertainty markers,15,N170_15,56,1,56,1,TRUE,hit
+100,13,MMN,uncert_markers,Marker size,16,MMN_16,62,0.87,64,1,FALSE,miss
+100,14,P3,uncert_markers,Marker size,19,P3_19,34,0.2,41,1,FALSE,miss
+100,15,N170,uncert_markers,Marker size,15,N170_15,56,1,56,1,TRUE,hit
 100,16,MMN,animation,Animation,2,MMN_2,60,0.53,64,1,FALSE,miss
 100,17,P3,animation,Animation,7,P3_7,34,0.36,63,1,FALSE,miss
 100,18,N170,animation,Animation,24,N170_24,56,1,56,1,TRUE,hit
@@ -2111,9 +2111,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 101,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 101,11,P3,triple_CI,Confidence intervals,13,P3_13,45,0.29,60,1,FALSE,miss
 101,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-101,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,59,0.74,63,1,FALSE,miss
-101,14,P3,uncert_markers,Uncertainty markers,19,P3_19,34,0.2,41,1,FALSE,miss
-101,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+101,13,MMN,uncert_markers,Marker size,11,MMN_11,59,0.74,63,1,FALSE,miss
+101,14,P3,uncert_markers,Marker size,19,P3_19,34,0.2,41,1,FALSE,miss
+101,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 101,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 101,17,P3,animation,Animation,24,P3_24,51,0.86,43,1,FALSE,miss
 101,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -2132,9 +2132,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 102,10,MMN,triple_CI,Confidence intervals,29,MMN_29,14,0.47,64,1,FALSE,miss
 102,11,P3,triple_CI,Confidence intervals,10,P3_10,29,0.41,32,1,FALSE,miss
 102,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-102,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,60,0.96,32,1,FALSE,miss
-102,14,P3,uncert_markers,Uncertainty markers,12,P3_12,25,0.48,41,1,FALSE,miss
-102,15,N170,uncert_markers,Uncertainty markers,12,N170_12,57,0.92,64,1,FALSE,miss
+102,13,MMN,uncert_markers,Marker size,1,MMN_1,60,0.96,32,1,FALSE,miss
+102,14,P3,uncert_markers,Marker size,12,P3_12,25,0.48,41,1,FALSE,miss
+102,15,N170,uncert_markers,Marker size,12,N170_12,57,0.92,64,1,FALSE,miss
 102,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 102,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 102,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2153,9 +2153,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 103,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 103,11,P3,triple_CI,Confidence intervals,12,P3_12,61,0.8,41,1,FALSE,miss
 103,12,N170,triple_CI,Confidence intervals,10,N170_10,54,0.75,1,1,FALSE,miss
-103,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,59,0.66,64,1,FALSE,miss
-103,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-103,15,N170,uncert_markers,Uncertainty markers,26,N170_26,54,0.68,61,1,FALSE,miss
+103,13,MMN,uncert_markers,Marker size,2,MMN_2,59,0.66,64,1,FALSE,miss
+103,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+103,15,N170,uncert_markers,Marker size,26,N170_26,54,0.68,61,1,FALSE,miss
 103,16,MMN,animation,Animation,30,MMN_30,41,1,41,1,TRUE,hit
 103,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 103,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2174,9 +2174,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 104,10,MMN,triple_CI,Confidence intervals,30,MMN_30,15,0.56,41,1,FALSE,miss
 104,11,P3,triple_CI,Confidence intervals,20,P3_20,25,0.49,64,1,FALSE,miss
 104,12,N170,triple_CI,Confidence intervals,26,N170_26,54,0.68,61,1,FALSE,miss
-104,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,53,0.65,32,1,FALSE,miss
-104,14,P3,uncert_markers,Uncertainty markers,12,P3_12,25,0.48,41,1,FALSE,miss
-104,15,N170,uncert_markers,Uncertainty markers,7,N170_7,15,0.96,53,1,FALSE,miss
+104,13,MMN,uncert_markers,Marker size,1,MMN_1,53,0.65,32,1,FALSE,miss
+104,14,P3,uncert_markers,Marker size,12,P3_12,25,0.48,41,1,FALSE,miss
+104,15,N170,uncert_markers,Marker size,7,N170_7,15,0.96,53,1,FALSE,miss
 104,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 104,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 104,18,N170,animation,Animation,16,N170_16,20,0.81,61,1,FALSE,miss
@@ -2195,9 +2195,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 105,10,MMN,triple_CI,Confidence intervals,19,MMN_19,48,0.82,41,1,FALSE,miss
 105,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 105,12,N170,triple_CI,Confidence intervals,12,N170_12,53,0.88,64,1,FALSE,miss
-105,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-105,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-105,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+105,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+105,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+105,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 105,16,MMN,animation,Animation,29,MMN_29,59,0.51,64,1,FALSE,miss
 105,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 105,18,N170,animation,Animation,6,N170_6,54,0.82,60,1,FALSE,miss
@@ -2216,9 +2216,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 106,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 106,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 106,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-106,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,60,0.96,32,1,FALSE,miss
-106,14,P3,uncert_markers,Uncertainty markers,12,P3_12,40,0.45,41,1,FALSE,miss
-106,15,N170,uncert_markers,Uncertainty markers,10,N170_10,61,0.92,1,1,FALSE,miss
+106,13,MMN,uncert_markers,Marker size,1,MMN_1,60,0.96,32,1,FALSE,miss
+106,14,P3,uncert_markers,Marker size,12,P3_12,40,0.45,41,1,FALSE,miss
+106,15,N170,uncert_markers,Marker size,10,N170_10,61,0.92,1,1,FALSE,miss
 106,16,MMN,animation,Animation,19,MMN_19,33,0.9,41,1,FALSE,miss
 106,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 106,18,N170,animation,Animation,16,N170_16,61,1,61,1,TRUE,hit
@@ -2237,9 +2237,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 107,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 107,11,P3,triple_CI,Confidence intervals,7,P3_7,25,0.41,63,1,FALSE,miss
 107,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-107,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,25,0.24,55,1,FALSE,miss
-107,14,P3,uncert_markers,Uncertainty markers,24,P3_24,50,0.97,43,1,FALSE,miss
-107,15,N170,uncert_markers,Uncertainty markers,24,N170_24,59,0.53,56,1,FALSE,miss
+107,13,MMN,uncert_markers,Marker size,26,MMN_26,25,0.24,55,1,FALSE,miss
+107,14,P3,uncert_markers,Marker size,24,P3_24,50,0.97,43,1,FALSE,miss
+107,15,N170,uncert_markers,Marker size,24,N170_24,59,0.53,56,1,FALSE,miss
 107,16,MMN,animation,Animation,11,MMN_11,13,0.53,63,1,FALSE,miss
 107,17,P3,animation,Animation,20,P3_20,25,0.49,64,1,FALSE,miss
 107,18,N170,animation,Animation,26,N170_26,61,1,61,1,TRUE,hit
@@ -2258,9 +2258,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 108,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 108,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 108,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-108,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-108,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-108,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+108,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+108,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+108,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 108,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 108,17,P3,animation,Animation,12,P3_12,61,0.8,41,1,FALSE,miss
 108,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2279,9 +2279,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 109,10,MMN,triple_CI,Confidence intervals,1,MMN_1,62,0.92,32,1,FALSE,miss
 109,11,P3,triple_CI,Confidence intervals,13,P3_13,55,0.88,60,1,FALSE,miss
 109,12,N170,triple_CI,Confidence intervals,16,N170_16,61,1,61,1,TRUE,hit
-109,13,MMN,uncert_markers,Uncertainty markers,15,MMN_15,60,1,60,1,TRUE,hit
-109,14,P3,uncert_markers,Uncertainty markers,7,P3_7,61,0.94,63,1,FALSE,miss
-109,15,N170,uncert_markers,Uncertainty markers,12,N170_12,6,0.8,64,1,FALSE,miss
+109,13,MMN,uncert_markers,Marker size,15,MMN_15,60,1,60,1,TRUE,hit
+109,14,P3,uncert_markers,Marker size,7,P3_7,61,0.94,63,1,FALSE,miss
+109,15,N170,uncert_markers,Marker size,12,N170_12,6,0.8,64,1,FALSE,miss
 109,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 109,17,P3,animation,Animation,16,P3_16,43,0.97,32,1,FALSE,miss
 109,18,N170,animation,Animation,24,N170_24,61,0.92,56,1,FALSE,miss
@@ -2300,9 +2300,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 110,10,MMN,triple_CI,Confidence intervals,15,MMN_15,14,0.55,60,1,FALSE,miss
 110,11,P3,triple_CI,Confidence intervals,20,P3_20,34,0.77,64,1,FALSE,miss
 110,12,N170,triple_CI,Confidence intervals,7,N170_7,15,0.96,53,1,FALSE,miss
-110,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,53,0.14,41,1,FALSE,miss
-110,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-110,15,N170,uncert_markers,Uncertainty markers,8,N170_8,2,0.78,51,1,FALSE,miss
+110,13,MMN,uncert_markers,Marker size,19,MMN_19,53,0.14,41,1,FALSE,miss
+110,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+110,15,N170,uncert_markers,Marker size,8,N170_8,2,0.78,51,1,FALSE,miss
 110,16,MMN,animation,Animation,26,MMN_26,48,0.82,55,1,FALSE,miss
 110,17,P3,animation,Animation,16,P3_16,43,0.97,32,1,FALSE,miss
 110,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2321,9 +2321,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 111,10,MMN,triple_CI,Confidence intervals,20,MMN_20,41,1,41,1,TRUE,hit
 111,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 111,12,N170,triple_CI,Confidence intervals,8,N170_8,61,0.62,51,1,FALSE,miss
-111,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-111,14,P3,uncert_markers,Uncertainty markers,16,P3_16,34,0.77,32,1,FALSE,miss
-111,15,N170,uncert_markers,Uncertainty markers,12,N170_12,60,0.99,64,1,FALSE,miss
+111,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+111,14,P3,uncert_markers,Marker size,16,P3_16,34,0.77,32,1,FALSE,miss
+111,15,N170,uncert_markers,Marker size,12,N170_12,60,0.99,64,1,FALSE,miss
 111,16,MMN,animation,Animation,19,MMN_19,33,0.9,41,1,FALSE,miss
 111,17,P3,animation,Animation,7,P3_7,62,0.83,63,1,FALSE,miss
 111,18,N170,animation,Animation,24,N170_24,60,0.62,56,1,FALSE,miss
@@ -2342,9 +2342,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 112,10,MMN,triple_CI,Confidence intervals,29,MMN_29,25,0.61,64,1,FALSE,miss
 112,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 112,12,N170,triple_CI,Confidence intervals,27,N170_27,56,1,56,1,TRUE,hit
-112,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,64,1,64,1,TRUE,hit
-112,14,P3,uncert_markers,Uncertainty markers,4,P3_4,62,1,62,1,TRUE,hit
-112,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+112,13,MMN,uncert_markers,Marker size,2,MMN_2,64,1,64,1,TRUE,hit
+112,14,P3,uncert_markers,Marker size,4,P3_4,62,1,62,1,TRUE,hit
+112,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 112,16,MMN,animation,Animation,26,MMN_26,55,1,55,1,TRUE,hit
 112,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 112,18,N170,animation,Animation,8,N170_8,58,0.66,51,1,FALSE,miss
@@ -2363,9 +2363,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 113,10,MMN,triple_CI,Confidence intervals,19,MMN_19,40,0.02,41,1,FALSE,miss
 113,11,P3,triple_CI,Confidence intervals,8,P3_8,22,0.18,45;51,2,FALSE,miss
 113,12,N170,triple_CI,Confidence intervals,27,N170_27,31,0.21,56,1,FALSE,miss
-113,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,2,0.56,32,1,FALSE,miss
-113,14,P3,uncert_markers,Uncertainty markers,10,P3_10,20,0.14,32,1,FALSE,miss
-113,15,N170,uncert_markers,Uncertainty markers,7,N170_7,22,0.61,53,1,FALSE,miss
+113,13,MMN,uncert_markers,Marker size,1,MMN_1,2,0.56,32,1,FALSE,miss
+113,14,P3,uncert_markers,Marker size,10,P3_10,20,0.14,32,1,FALSE,miss
+113,15,N170,uncert_markers,Marker size,7,N170_7,22,0.61,53,1,FALSE,miss
 113,16,MMN,animation,Animation,26,MMN_26,3,0,55,1,FALSE,miss
 113,17,P3,animation,Animation,4,P3_4,32,0.33,62,1,FALSE,miss
 113,18,N170,animation,Animation,6,N170_6,61,0.65,60,1,FALSE,miss
@@ -2384,9 +2384,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 114,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 114,11,P3,triple_CI,Confidence intervals,16,P3_16,43,0.97,32,1,FALSE,miss
 114,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-114,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,64,1,64,1,TRUE,hit
-114,14,P3,uncert_markers,Uncertainty markers,4,P3_4,60,0.82,62,1,FALSE,miss
-114,15,N170,uncert_markers,Uncertainty markers,27,N170_27,56,1,56,1,TRUE,hit
+114,13,MMN,uncert_markers,Marker size,16,MMN_16,64,1,64,1,TRUE,hit
+114,14,P3,uncert_markers,Marker size,4,P3_4,60,0.82,62,1,FALSE,miss
+114,15,N170,uncert_markers,Marker size,27,N170_27,56,1,56,1,TRUE,hit
 114,16,MMN,animation,Animation,29,MMN_29,64,1,64,1,TRUE,hit
 114,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 114,18,N170,animation,Animation,15,N170_15,61,0.92,56,1,FALSE,miss
@@ -2405,9 +2405,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 115,10,MMN,triple_CI,Confidence intervals,29,MMN_29,22,0.08,64,1,FALSE,miss
 115,11,P3,triple_CI,Confidence intervals,8,P3_8,20,0.18,45;51,2,FALSE,miss
 115,12,N170,triple_CI,Confidence intervals,24,N170_24,64,0.48,56,1,FALSE,miss
-115,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,20,0.54,41,1,FALSE,miss
-115,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-115,15,N170,uncert_markers,Uncertainty markers,7,N170_7,29,0.47,53,1,FALSE,miss
+115,13,MMN,uncert_markers,Marker size,30,MMN_30,20,0.54,41,1,FALSE,miss
+115,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+115,15,N170,uncert_markers,Marker size,7,N170_7,29,0.47,53,1,FALSE,miss
 115,16,MMN,animation,Animation,15,MMN_15,60,1,60,1,TRUE,hit
 115,17,P3,animation,Animation,16,P3_16,40,0.88,32,1,FALSE,miss
 115,18,N170,animation,Animation,16,N170_16,61,1,61,1,TRUE,hit
@@ -2426,9 +2426,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 116,10,MMN,triple_CI,Confidence intervals,30,MMN_30,58,0.39,41,1,FALSE,miss
 116,11,P3,triple_CI,Confidence intervals,24,P3_24,13,0.53,43,1,FALSE,miss
 116,12,N170,triple_CI,Confidence intervals,16,N170_16,20,0.81,61,1,FALSE,miss
-116,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,3,0.21,41,1,FALSE,miss
-116,14,P3,uncert_markers,Uncertainty markers,16,P3_16,20,0.39,32,1,FALSE,miss
-116,15,N170,uncert_markers,Uncertainty markers,12,N170_12,9,0.15,64,1,FALSE,miss
+116,13,MMN,uncert_markers,Marker size,20,MMN_20,3,0.21,41,1,FALSE,miss
+116,14,P3,uncert_markers,Marker size,16,P3_16,20,0.39,32,1,FALSE,miss
+116,15,N170,uncert_markers,Marker size,12,N170_12,9,0.15,64,1,FALSE,miss
 116,16,MMN,animation,Animation,19,MMN_19,21,0.18,41,1,FALSE,miss
 116,17,P3,animation,Animation,20,P3_20,13,0.56,64,1,FALSE,miss
 116,18,N170,animation,Animation,27,N170_27,15,0.49,56,1,FALSE,miss
@@ -2447,9 +2447,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 117,10,MMN,triple_CI,Confidence intervals,20,MMN_20,20,0.32,41,1,FALSE,miss
 117,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 117,12,N170,triple_CI,Confidence intervals,26,N170_26,56,0.85,61,1,FALSE,miss
-117,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,59,0.66,64,1,FALSE,miss
-117,14,P3,uncert_markers,Uncertainty markers,16,P3_16,25,0.26,32,1,FALSE,miss
-117,15,N170,uncert_markers,Uncertainty markers,6,N170_6,6,0.63,60,1,FALSE,miss
+117,13,MMN,uncert_markers,Marker size,2,MMN_2,59,0.66,64,1,FALSE,miss
+117,14,P3,uncert_markers,Marker size,16,P3_16,25,0.26,32,1,FALSE,miss
+117,15,N170,uncert_markers,Marker size,6,N170_6,6,0.63,60,1,FALSE,miss
 117,16,MMN,animation,Animation,1,MMN_1,13,0.94,32,1,FALSE,miss
 117,17,P3,animation,Animation,19,P3_19,25,0.24,41,1,FALSE,miss
 117,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss
@@ -2468,9 +2468,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 118,10,MMN,triple_CI,Confidence intervals,2,MMN_2,14,0.44,64,1,FALSE,miss
 118,11,P3,triple_CI,Confidence intervals,7,P3_7,20,0.27,63,1,FALSE,miss
 118,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-118,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,60,0.81,64,1,FALSE,miss
-118,14,P3,uncert_markers,Uncertainty markers,19,P3_19,41,1,41,1,TRUE,hit
-118,15,N170,uncert_markers,Uncertainty markers,16,N170_16,61,1,61,1,TRUE,hit
+118,13,MMN,uncert_markers,Marker size,16,MMN_16,60,0.81,64,1,FALSE,miss
+118,14,P3,uncert_markers,Marker size,19,P3_19,41,1,41,1,TRUE,hit
+118,15,N170,uncert_markers,Marker size,16,N170_16,61,1,61,1,TRUE,hit
 118,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 118,17,P3,animation,Animation,4,P3_4,34,0.64,62,1,FALSE,miss
 118,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2489,9 +2489,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 119,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 119,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 119,12,N170,triple_CI,Confidence intervals,12,N170_12,57,0.92,64,1,FALSE,miss
-119,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-119,14,P3,uncert_markers,Uncertainty markers,10,P3_10,45,0.52,32,1,FALSE,miss
-119,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+119,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+119,14,P3,uncert_markers,Marker size,10,P3_10,45,0.52,32,1,FALSE,miss
+119,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 119,16,MMN,animation,Animation,29,MMN_29,25,0.61,64,1,FALSE,miss
 119,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 119,18,N170,animation,Animation,7,N170_7,13,0.95,53,1,FALSE,miss
@@ -2510,9 +2510,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 120,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 120,11,P3,triple_CI,Confidence intervals,8,P3_8,51,1,45;51,2,TRUE,hit
 120,12,N170,triple_CI,Confidence intervals,27,N170_27,61,0.8,56,1,FALSE,miss
-120,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-120,14,P3,uncert_markers,Uncertainty markers,16,P3_16,44,0.86,32,1,FALSE,miss
-120,15,N170,uncert_markers,Uncertainty markers,12,N170_12,53,0.88,64,1,FALSE,miss
+120,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+120,14,P3,uncert_markers,Marker size,16,P3_16,44,0.86,32,1,FALSE,miss
+120,15,N170,uncert_markers,Marker size,12,N170_12,53,0.88,64,1,FALSE,miss
 120,16,MMN,animation,Animation,16,MMN_16,62,0.87,64,1,FALSE,miss
 120,17,P3,animation,Animation,4,P3_4,34,0.64,62,1,FALSE,miss
 120,18,N170,animation,Animation,7,N170_7,53,1,53,1,TRUE,hit
@@ -2531,9 +2531,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 121,10,MMN,triple_CI,Confidence intervals,11,MMN_11,54,0.49,63,1,FALSE,miss
 121,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 121,12,N170,triple_CI,Confidence intervals,10,N170_10,54,0.75,1,1,FALSE,miss
-121,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,53,0.49,64,1,FALSE,miss
-121,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-121,15,N170,uncert_markers,Uncertainty markers,8,N170_8,58,0.66,51,1,FALSE,miss
+121,13,MMN,uncert_markers,Marker size,2,MMN_2,53,0.49,64,1,FALSE,miss
+121,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+121,15,N170,uncert_markers,Marker size,8,N170_8,58,0.66,51,1,FALSE,miss
 121,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 121,17,P3,animation,Animation,24,P3_24,40,0.79,43,1,FALSE,miss
 121,18,N170,animation,Animation,6,N170_6,54,0.82,60,1,FALSE,miss
@@ -2552,9 +2552,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 122,10,MMN,triple_CI,Confidence intervals,30,MMN_30,48,0.95,41,1,FALSE,miss
 122,11,P3,triple_CI,Confidence intervals,10,P3_10,32,1,32,1,TRUE,hit
 122,12,N170,triple_CI,Confidence intervals,7,N170_7,15,0.96,53,1,FALSE,miss
-122,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-122,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-122,15,N170,uncert_markers,Uncertainty markers,26,N170_26,54,0.68,61,1,FALSE,miss
+122,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+122,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+122,15,N170,uncert_markers,Marker size,26,N170_26,54,0.68,61,1,FALSE,miss
 122,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 122,17,P3,animation,Animation,7,P3_7,59,0.58,63,1,FALSE,miss
 122,18,N170,animation,Animation,24,N170_24,54,0.8,56,1,FALSE,miss
@@ -2573,9 +2573,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 123,10,MMN,triple_CI,Confidence intervals,30,MMN_30,48,0.95,41,1,FALSE,miss
 123,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 123,12,N170,triple_CI,Confidence intervals,7,N170_7,13,0.95,53,1,FALSE,miss
-123,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-123,14,P3,uncert_markers,Uncertainty markers,10,P3_10,40,0.7,32,1,FALSE,miss
-123,15,N170,uncert_markers,Uncertainty markers,8,N170_8,45,0.92,51,1,FALSE,miss
+123,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+123,14,P3,uncert_markers,Marker size,10,P3_10,40,0.7,32,1,FALSE,miss
+123,15,N170,uncert_markers,Marker size,8,N170_8,45,0.92,51,1,FALSE,miss
 123,16,MMN,animation,Animation,20,MMN_20,25,0.35,41,1,FALSE,miss
 123,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 123,18,N170,animation,Animation,26,N170_26,54,0.68,61,1,FALSE,miss
@@ -2594,9 +2594,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 124,10,MMN,triple_CI,Confidence intervals,26,MMN_26,55,1,55,1,TRUE,hit
 124,11,P3,triple_CI,Confidence intervals,19,P3_19,25,0.24,41,1,FALSE,miss
 124,12,N170,triple_CI,Confidence intervals,26,N170_26,56,0.85,61,1,FALSE,miss
-124,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,14,0.47,64,1,FALSE,miss
-124,14,P3,uncert_markers,Uncertainty markers,8,P3_8,58,0.37,45;51,2,FALSE,miss
-124,15,N170,uncert_markers,Uncertainty markers,6,N170_6,7,0.63,60,1,FALSE,miss
+124,13,MMN,uncert_markers,Marker size,29,MMN_29,14,0.47,64,1,FALSE,miss
+124,14,P3,uncert_markers,Marker size,8,P3_8,58,0.37,45;51,2,FALSE,miss
+124,15,N170,uncert_markers,Marker size,6,N170_6,7,0.63,60,1,FALSE,miss
 124,16,MMN,animation,Animation,1,MMN_1,60,0.96,32,1,FALSE,miss
 124,17,P3,animation,Animation,16,P3_16,45,0.93,32,1,FALSE,miss
 124,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -2615,9 +2615,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 125,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 125,11,P3,triple_CI,Confidence intervals,12,P3_12,25,0.48,41,1,FALSE,miss
 125,12,N170,triple_CI,Confidence intervals,12,N170_12,60,0.99,64,1,FALSE,miss
-125,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,29,0.43,63,1,FALSE,miss
-125,14,P3,uncert_markers,Uncertainty markers,4,P3_4,53,0.31,62,1,FALSE,miss
-125,15,N170,uncert_markers,Uncertainty markers,16,N170_16,28,0.57,61,1,FALSE,miss
+125,13,MMN,uncert_markers,Marker size,11,MMN_11,29,0.43,63,1,FALSE,miss
+125,14,P3,uncert_markers,Marker size,4,P3_4,53,0.31,62,1,FALSE,miss
+125,15,N170,uncert_markers,Marker size,16,N170_16,28,0.57,61,1,FALSE,miss
 125,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 125,17,P3,animation,Animation,20,P3_20,34,0.77,64,1,FALSE,miss
 125,18,N170,animation,Animation,8,N170_8,61,0.62,51,1,FALSE,miss
@@ -2636,9 +2636,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 126,10,MMN,triple_CI,Confidence intervals,16,MMN_16,60,0.81,64,1,FALSE,miss
 126,11,P3,triple_CI,Confidence intervals,8,P3_8,51,1,45;51,2,TRUE,hit
 126,12,N170,triple_CI,Confidence intervals,15,N170_15,54,0.79,56,1,FALSE,miss
-126,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,20,0.54,41,1,FALSE,miss
-126,14,P3,uncert_markers,Uncertainty markers,7,P3_7,59,0.58,63,1,FALSE,miss
-126,15,N170,uncert_markers,Uncertainty markers,8,N170_8,2,0.78,51,1,FALSE,miss
+126,13,MMN,uncert_markers,Marker size,30,MMN_30,20,0.54,41,1,FALSE,miss
+126,14,P3,uncert_markers,Marker size,7,P3_7,59,0.58,63,1,FALSE,miss
+126,15,N170,uncert_markers,Marker size,8,N170_8,2,0.78,51,1,FALSE,miss
 126,16,MMN,animation,Animation,11,MMN_11,58,0.8,63,1,FALSE,miss
 126,17,P3,animation,Animation,24,P3_24,43,1,43,1,TRUE,hit
 126,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -2657,9 +2657,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 127,10,MMN,triple_CI,Confidence intervals,20,MMN_20,20,0.32,41,1,FALSE,miss
 127,11,P3,triple_CI,Confidence intervals,8,P3_8,20,0.18,45;51,2,FALSE,miss
 127,12,N170,triple_CI,Confidence intervals,24,N170_24,20,0.42,56,1,FALSE,miss
-127,13,MMN,uncert_markers,Uncertainty markers,2,MMN_2,54,0.38,64,1,FALSE,miss
-127,14,P3,uncert_markers,Uncertainty markers,4,P3_4,60,0.82,62,1,FALSE,miss
-127,15,N170,uncert_markers,Uncertainty markers,16,N170_16,43,0.45,61,1,FALSE,miss
+127,13,MMN,uncert_markers,Marker size,2,MMN_2,54,0.38,64,1,FALSE,miss
+127,14,P3,uncert_markers,Marker size,4,P3_4,60,0.82,62,1,FALSE,miss
+127,15,N170,uncert_markers,Marker size,16,N170_16,43,0.45,61,1,FALSE,miss
 127,16,MMN,animation,Animation,11,MMN_11,13,0.53,63,1,FALSE,miss
 127,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 127,18,N170,animation,Animation,7,N170_7,13,0.95,53,1,FALSE,miss
@@ -2678,9 +2678,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 128,10,MMN,triple_CI,Confidence intervals,20,MMN_20,25,0.35,41,1,FALSE,miss
 128,11,P3,triple_CI,Confidence intervals,20,P3_20,43,0.87,64,1,FALSE,miss
 128,12,N170,triple_CI,Confidence intervals,24,N170_24,56,1,56,1,TRUE,hit
-128,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-128,14,P3,uncert_markers,Uncertainty markers,8,P3_8,43,0.86,45;51,2,FALSE,miss
-128,15,N170,uncert_markers,Uncertainty markers,16,N170_16,44,0.79,61,1,FALSE,miss
+128,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+128,14,P3,uncert_markers,Marker size,8,P3_8,43,0.86,45;51,2,FALSE,miss
+128,15,N170,uncert_markers,Marker size,16,N170_16,44,0.79,61,1,FALSE,miss
 128,16,MMN,animation,Animation,19,MMN_19,33,0.9,41,1,FALSE,miss
 128,17,P3,animation,Animation,10,P3_10,25,0.23,32,1,FALSE,miss
 128,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss
@@ -2699,9 +2699,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 129,10,MMN,triple_CI,Confidence intervals,20,MMN_20,41,1,41,1,TRUE,hit
 129,11,P3,triple_CI,Confidence intervals,19,P3_19,41,1,41,1,TRUE,hit
 129,12,N170,triple_CI,Confidence intervals,10,N170_10,61,0.92,1,1,FALSE,miss
-129,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-129,14,P3,uncert_markers,Uncertainty markers,13,P3_13,40,0.43,60,1,FALSE,miss
-129,15,N170,uncert_markers,Uncertainty markers,16,N170_16,17,0.22,61,1,FALSE,miss
+129,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+129,14,P3,uncert_markers,Marker size,13,P3_13,40,0.43,60,1,FALSE,miss
+129,15,N170,uncert_markers,Marker size,16,N170_16,17,0.22,61,1,FALSE,miss
 129,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 129,17,P3,animation,Animation,4,P3_4,25,0.53,62,1,FALSE,miss
 129,18,N170,animation,Animation,15,N170_15,56,1,56,1,TRUE,hit
@@ -2720,9 +2720,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 130,10,MMN,triple_CI,Confidence intervals,26,MMN_26,53,0.7,55,1,FALSE,miss
 130,11,P3,triple_CI,Confidence intervals,20,P3_20,43,0.87,64,1,FALSE,miss
 130,12,N170,triple_CI,Confidence intervals,27,N170_27,58,0.64,56,1,FALSE,miss
-130,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-130,14,P3,uncert_markers,Uncertainty markers,12,P3_12,34,0.48,41,1,FALSE,miss
-130,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+130,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+130,14,P3,uncert_markers,Marker size,12,P3_12,34,0.48,41,1,FALSE,miss
+130,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 130,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 130,17,P3,animation,Animation,4,P3_4,34,0.64,62,1,FALSE,miss
 130,18,N170,animation,Animation,15,N170_15,61,0.92,56,1,FALSE,miss
@@ -2741,9 +2741,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 131,10,MMN,triple_CI,Confidence intervals,19,MMN_19,41,1,41,1,TRUE,hit
 131,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 131,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-131,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,64,1,64,1,TRUE,hit
-131,14,P3,uncert_markers,Uncertainty markers,24,P3_24,43,1,43,1,TRUE,hit
-131,15,N170,uncert_markers,Uncertainty markers,12,N170_12,61,0.98,64,1,FALSE,miss
+131,13,MMN,uncert_markers,Marker size,29,MMN_29,64,1,64,1,TRUE,hit
+131,14,P3,uncert_markers,Marker size,24,P3_24,43,1,43,1,TRUE,hit
+131,15,N170,uncert_markers,Marker size,12,N170_12,61,0.98,64,1,FALSE,miss
 131,16,MMN,animation,Animation,16,MMN_16,60,0.81,64,1,FALSE,miss
 131,17,P3,animation,Animation,20,P3_20,1,0.75,64,1,FALSE,miss
 131,18,N170,animation,Animation,6,N170_6,56,0.99,60,1,FALSE,miss
@@ -2762,9 +2762,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 132,10,MMN,triple_CI,Confidence intervals,11,MMN_11,63,1,63,1,TRUE,hit
 132,11,P3,triple_CI,Confidence intervals,19,P3_19,33,0.98,41,1,FALSE,miss
 132,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-132,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,48,0.82,55,1,FALSE,miss
-132,14,P3,uncert_markers,Uncertainty markers,4,P3_4,57,0.64,62,1,FALSE,miss
-132,15,N170,uncert_markers,Uncertainty markers,27,N170_27,26,0.15,56,1,FALSE,miss
+132,13,MMN,uncert_markers,Marker size,26,MMN_26,48,0.82,55,1,FALSE,miss
+132,14,P3,uncert_markers,Marker size,4,P3_4,57,0.64,62,1,FALSE,miss
+132,15,N170,uncert_markers,Marker size,27,N170_27,26,0.15,56,1,FALSE,miss
 132,16,MMN,animation,Animation,2,MMN_2,60,0.53,64,1,FALSE,miss
 132,17,P3,animation,Animation,13,P3_13,60,1,60,1,TRUE,hit
 132,18,N170,animation,Animation,8,N170_8,51,1,51,1,TRUE,hit
@@ -2783,9 +2783,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 133,10,MMN,triple_CI,Confidence intervals,26,MMN_26,55,1,55,1,TRUE,hit
 133,11,P3,triple_CI,Confidence intervals,16,P3_16,34,0.77,32,1,FALSE,miss
 133,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-133,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,53,0.14,41,1,FALSE,miss
-133,14,P3,uncert_markers,Uncertainty markers,20,P3_20,13,0.56,64,1,FALSE,miss
-133,15,N170,uncert_markers,Uncertainty markers,24,N170_24,55,0.59,56,1,FALSE,miss
+133,13,MMN,uncert_markers,Marker size,19,MMN_19,53,0.14,41,1,FALSE,miss
+133,14,P3,uncert_markers,Marker size,20,P3_20,13,0.56,64,1,FALSE,miss
+133,15,N170,uncert_markers,Marker size,24,N170_24,55,0.59,56,1,FALSE,miss
 133,16,MMN,animation,Animation,1,MMN_1,60,0.96,32,1,FALSE,miss
 133,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 133,18,N170,animation,Animation,12,N170_12,55,0.86,64,1,FALSE,miss
@@ -2804,9 +2804,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 134,10,MMN,triple_CI,Confidence intervals,26,MMN_26,55,1,55,1,TRUE,hit
 134,11,P3,triple_CI,Confidence intervals,16,P3_16,47,0.78,32,1,FALSE,miss
 134,12,N170,triple_CI,Confidence intervals,8,N170_8,61,0.62,51,1,FALSE,miss
-134,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,64,1,64,1,TRUE,hit
-134,14,P3,uncert_markers,Uncertainty markers,20,P3_20,44,0.94,64,1,FALSE,miss
-134,15,N170,uncert_markers,Uncertainty markers,26,N170_26,63,0.8,61,1,FALSE,miss
+134,13,MMN,uncert_markers,Marker size,16,MMN_16,64,1,64,1,TRUE,hit
+134,14,P3,uncert_markers,Marker size,20,P3_20,44,0.94,64,1,FALSE,miss
+134,15,N170,uncert_markers,Marker size,26,N170_26,63,0.8,61,1,FALSE,miss
 134,16,MMN,animation,Animation,11,MMN_11,63,1,63,1,TRUE,hit
 134,17,P3,animation,Animation,24,P3_24,45,0.89,43,1,FALSE,miss
 134,18,N170,animation,Animation,12,N170_12,60,0.99,64,1,FALSE,miss
@@ -2825,9 +2825,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 135,10,MMN,triple_CI,Confidence intervals,16,MMN_16,64,1,64,1,TRUE,hit
 135,11,P3,triple_CI,Confidence intervals,20,P3_20,39,0.82,64,1,FALSE,miss
 135,12,N170,triple_CI,Confidence intervals,26,N170_26,56,0.85,61,1,FALSE,miss
-135,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,41,1,41,1,TRUE,hit
-135,14,P3,uncert_markers,Uncertainty markers,24,P3_24,45,0.89,43,1,FALSE,miss
-135,15,N170,uncert_markers,Uncertainty markers,16,N170_16,20,0.81,61,1,FALSE,miss
+135,13,MMN,uncert_markers,Marker size,19,MMN_19,41,1,41,1,TRUE,hit
+135,14,P3,uncert_markers,Marker size,24,P3_24,45,0.89,43,1,FALSE,miss
+135,15,N170,uncert_markers,Marker size,16,N170_16,20,0.81,61,1,FALSE,miss
 135,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 135,17,P3,animation,Animation,4,P3_4,1,0.59,62,1,FALSE,miss
 135,18,N170,animation,Animation,8,N170_8,61,0.62,51,1,FALSE,miss
@@ -2846,9 +2846,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 136,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 136,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 136,12,N170,triple_CI,Confidence intervals,6,N170_6,13,0.7,60,1,FALSE,miss
-136,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-136,14,P3,uncert_markers,Uncertainty markers,13,P3_13,31,0.54,60,1,FALSE,miss
-136,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+136,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+136,14,P3,uncert_markers,Marker size,13,P3_13,31,0.54,60,1,FALSE,miss
+136,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 136,16,MMN,animation,Animation,11,MMN_11,21,0.46,63,1,FALSE,miss
 136,17,P3,animation,Animation,12,P3_12,34,0.48,41,1,FALSE,miss
 136,18,N170,animation,Animation,16,N170_16,54,0.89,61,1,FALSE,miss
@@ -2867,9 +2867,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 137,10,MMN,triple_CI,Confidence intervals,16,MMN_16,48,0.33,64,1,FALSE,miss
 137,11,P3,triple_CI,Confidence intervals,12,P3_12,13,0.14,41,1,FALSE,miss
 137,12,N170,triple_CI,Confidence intervals,24,N170_24,39,0.1,56,1,FALSE,miss
-137,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-137,14,P3,uncert_markers,Uncertainty markers,19,P3_19,48,0.73,41,1,FALSE,miss
-137,15,N170,uncert_markers,Uncertainty markers,7,N170_7,53,1,53,1,TRUE,hit
+137,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+137,14,P3,uncert_markers,Marker size,19,P3_19,48,0.73,41,1,FALSE,miss
+137,15,N170,uncert_markers,Marker size,7,N170_7,53,1,53,1,TRUE,hit
 137,16,MMN,animation,Animation,2,MMN_2,59,0.66,64,1,FALSE,miss
 137,17,P3,animation,Animation,16,P3_16,40,0.88,32,1,FALSE,miss
 137,18,N170,animation,Animation,26,N170_26,59,0.54,61,1,FALSE,miss
@@ -2888,9 +2888,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 138,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 138,11,P3,triple_CI,Confidence intervals,20,P3_20,25,0.49,64,1,FALSE,miss
 138,12,N170,triple_CI,Confidence intervals,7,N170_7,53,1,53,1,TRUE,hit
-138,13,MMN,uncert_markers,Uncertainty markers,11,MMN_11,27,0.41,63,1,FALSE,miss
-138,14,P3,uncert_markers,Uncertainty markers,10,P3_10,36,0.6,32,1,FALSE,miss
-138,15,N170,uncert_markers,Uncertainty markers,6,N170_6,31,0.04,60,1,FALSE,miss
+138,13,MMN,uncert_markers,Marker size,11,MMN_11,27,0.41,63,1,FALSE,miss
+138,14,P3,uncert_markers,Marker size,10,P3_10,36,0.6,32,1,FALSE,miss
+138,15,N170,uncert_markers,Marker size,6,N170_6,31,0.04,60,1,FALSE,miss
 138,16,MMN,animation,Animation,2,MMN_2,24,0.36,64,1,FALSE,miss
 138,17,P3,animation,Animation,12,P3_12,34,0.48,41,1,FALSE,miss
 138,18,N170,animation,Animation,16,N170_16,20,0.81,61,1,FALSE,miss
@@ -2909,9 +2909,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 139,10,MMN,triple_CI,Confidence intervals,19,MMN_19,48,0.82,41,1,FALSE,miss
 139,11,P3,triple_CI,Confidence intervals,12,P3_12,34,0.48,41,1,FALSE,miss
 139,12,N170,triple_CI,Confidence intervals,8,N170_8,61,0.62,51,1,FALSE,miss
-139,13,MMN,uncert_markers,Uncertainty markers,16,MMN_16,59,0.58,64,1,FALSE,miss
-139,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-139,15,N170,uncert_markers,Uncertainty markers,24,N170_24,47,0.55,56,1,FALSE,miss
+139,13,MMN,uncert_markers,Marker size,16,MMN_16,59,0.58,64,1,FALSE,miss
+139,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+139,15,N170,uncert_markers,Marker size,24,N170_24,47,0.55,56,1,FALSE,miss
 139,16,MMN,animation,Animation,2,MMN_2,60,0.53,64,1,FALSE,miss
 139,17,P3,animation,Animation,16,P3_16,40,0.88,32,1,FALSE,miss
 139,18,N170,animation,Animation,10,N170_10,61,0.92,1,1,FALSE,miss
@@ -2930,9 +2930,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 140,10,MMN,triple_CI,Confidence intervals,29,MMN_29,14,0.47,64,1,FALSE,miss
 140,11,P3,triple_CI,Confidence intervals,13,P3_13,30,0.4,60,1,FALSE,miss
 140,12,N170,triple_CI,Confidence intervals,16,N170_16,56,0.93,61,1,FALSE,miss
-140,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-140,14,P3,uncert_markers,Uncertainty markers,7,P3_7,34,0.36,63,1,FALSE,miss
-140,15,N170,uncert_markers,Uncertainty markers,8,N170_8,51,1,51,1,TRUE,hit
+140,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+140,14,P3,uncert_markers,Marker size,7,P3_7,34,0.36,63,1,FALSE,miss
+140,15,N170,uncert_markers,Marker size,8,N170_8,51,1,51,1,TRUE,hit
 140,16,MMN,animation,Animation,16,MMN_16,64,1,64,1,TRUE,hit
 140,17,P3,animation,Animation,20,P3_20,39,0.82,64,1,FALSE,miss
 140,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -2951,9 +2951,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 141,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 141,11,P3,triple_CI,Confidence intervals,10,P3_10,20,0.14,32,1,FALSE,miss
 141,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-141,13,MMN,uncert_markers,Uncertainty markers,30,MMN_30,48,0.95,41,1,FALSE,miss
-141,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-141,15,N170,uncert_markers,Uncertainty markers,6,N170_6,60,1,60,1,TRUE,hit
+141,13,MMN,uncert_markers,Marker size,30,MMN_30,48,0.95,41,1,FALSE,miss
+141,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+141,15,N170,uncert_markers,Marker size,6,N170_6,60,1,60,1,TRUE,hit
 141,16,MMN,animation,Animation,20,MMN_20,41,1,41,1,TRUE,hit
 141,17,P3,animation,Animation,7,P3_7,31,0.36,63,1,FALSE,miss
 141,18,N170,animation,Animation,16,N170_16,56,0.93,61,1,FALSE,miss
@@ -2972,9 +2972,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 142,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 142,11,P3,triple_CI,Confidence intervals,12,P3_12,34,0.48,41,1,FALSE,miss
 142,12,N170,triple_CI,Confidence intervals,10,N170_10,54,0.75,1,1,FALSE,miss
-142,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,57,0.93,32,1,FALSE,miss
-142,14,P3,uncert_markers,Uncertainty markers,20,P3_20,44,0.94,64,1,FALSE,miss
-142,15,N170,uncert_markers,Uncertainty markers,27,N170_27,45,0.44,56,1,FALSE,miss
+142,13,MMN,uncert_markers,Marker size,1,MMN_1,57,0.93,32,1,FALSE,miss
+142,14,P3,uncert_markers,Marker size,20,P3_20,44,0.94,64,1,FALSE,miss
+142,15,N170,uncert_markers,Marker size,27,N170_27,45,0.44,56,1,FALSE,miss
 142,16,MMN,animation,Animation,19,MMN_19,41,1,41,1,TRUE,hit
 142,17,P3,animation,Animation,13,P3_13,25,0.53,60,1,FALSE,miss
 142,18,N170,animation,Animation,12,N170_12,57,0.92,64,1,FALSE,miss
@@ -2993,9 +2993,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 143,10,MMN,triple_CI,Confidence intervals,11,MMN_11,20,0.51,63,1,FALSE,miss
 143,11,P3,triple_CI,Confidence intervals,8,P3_8,18,0.68,45;51,2,FALSE,miss
 143,12,N170,triple_CI,Confidence intervals,7,N170_7,57,0.81,53,1,FALSE,miss
-143,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,2,0.08,41,1,FALSE,miss
-143,14,P3,uncert_markers,Uncertainty markers,13,P3_13,36,0.38,60,1,FALSE,miss
-143,15,N170,uncert_markers,Uncertainty markers,12,N170_12,21,0.11,64,1,FALSE,miss
+143,13,MMN,uncert_markers,Marker size,19,MMN_19,2,0.08,41,1,FALSE,miss
+143,14,P3,uncert_markers,Marker size,13,P3_13,36,0.38,60,1,FALSE,miss
+143,15,N170,uncert_markers,Marker size,12,N170_12,21,0.11,64,1,FALSE,miss
 143,16,MMN,animation,Animation,1,MMN_1,13,0.94,32,1,FALSE,miss
 143,17,P3,animation,Animation,24,P3_24,51,0.86,43,1,FALSE,miss
 143,18,N170,animation,Animation,15,N170_15,58,0.61,56,1,FALSE,miss
@@ -3014,9 +3014,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 144,10,MMN,triple_CI,Confidence intervals,15,MMN_15,60,1,60,1,TRUE,hit
 144,11,P3,triple_CI,Confidence intervals,20,P3_20,34,0.77,64,1,FALSE,miss
 144,12,N170,triple_CI,Confidence intervals,6,N170_6,53,0.8,60,1,FALSE,miss
-144,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,13,0.94,32,1,FALSE,miss
-144,14,P3,uncert_markers,Uncertainty markers,24,P3_24,34,0.61,43,1,FALSE,miss
-144,15,N170,uncert_markers,Uncertainty markers,16,N170_16,45,0.62,61,1,FALSE,miss
+144,13,MMN,uncert_markers,Marker size,1,MMN_1,13,0.94,32,1,FALSE,miss
+144,14,P3,uncert_markers,Marker size,24,P3_24,34,0.61,43,1,FALSE,miss
+144,15,N170,uncert_markers,Marker size,16,N170_16,45,0.62,61,1,FALSE,miss
 144,16,MMN,animation,Animation,30,MMN_30,15,0.56,41,1,FALSE,miss
 144,17,P3,animation,Animation,16,P3_16,13,0.58,32,1,FALSE,miss
 144,18,N170,animation,Animation,26,N170_26,51,0.41,61,1,FALSE,miss
@@ -3035,9 +3035,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 145,10,MMN,triple_CI,Confidence intervals,1,MMN_1,62,0.92,32,1,FALSE,miss
 145,11,P3,triple_CI,Confidence intervals,19,P3_19,25,0.24,41,1,FALSE,miss
 145,12,N170,triple_CI,Confidence intervals,6,N170_6,61,0.65,60,1,FALSE,miss
-145,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-145,14,P3,uncert_markers,Uncertainty markers,10,P3_10,45,0.52,32,1,FALSE,miss
-145,15,N170,uncert_markers,Uncertainty markers,26,N170_26,54,0.68,61,1,FALSE,miss
+145,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+145,14,P3,uncert_markers,Marker size,10,P3_10,45,0.52,32,1,FALSE,miss
+145,15,N170,uncert_markers,Marker size,26,N170_26,54,0.68,61,1,FALSE,miss
 145,16,MMN,animation,Animation,16,MMN_16,64,1,64,1,TRUE,hit
 145,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 145,18,N170,animation,Animation,7,N170_7,53,1,53,1,TRUE,hit
@@ -3056,9 +3056,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 146,10,MMN,triple_CI,Confidence intervals,16,MMN_16,24,0.53,64,1,FALSE,miss
 146,11,P3,triple_CI,Confidence intervals,20,P3_20,43,0.87,64,1,FALSE,miss
 146,12,N170,triple_CI,Confidence intervals,26,N170_26,15,0.43,61,1,FALSE,miss
-146,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,7,0.89,32,1,FALSE,miss
-146,14,P3,uncert_markers,Uncertainty markers,4,P3_4,25,0.53,62,1,FALSE,miss
-146,15,N170,uncert_markers,Uncertainty markers,6,N170_6,59,0.55,60,1,FALSE,miss
+146,13,MMN,uncert_markers,Marker size,1,MMN_1,7,0.89,32,1,FALSE,miss
+146,14,P3,uncert_markers,Marker size,4,P3_4,25,0.53,62,1,FALSE,miss
+146,15,N170,uncert_markers,Marker size,6,N170_6,59,0.55,60,1,FALSE,miss
 146,16,MMN,animation,Animation,30,MMN_30,15,0.56,41,1,FALSE,miss
 146,17,P3,animation,Animation,24,P3_24,45,0.89,43,1,FALSE,miss
 146,18,N170,animation,Animation,10,N170_10,24,0.25,1,1,FALSE,miss
@@ -3077,9 +3077,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 147,10,MMN,triple_CI,Confidence intervals,30,MMN_30,41,1,41,1,TRUE,hit
 147,11,P3,triple_CI,Confidence intervals,24,P3_24,52,0.99,43,1,FALSE,miss
 147,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-147,13,MMN,uncert_markers,Uncertainty markers,1,MMN_1,53,0.65,32,1,FALSE,miss
-147,14,P3,uncert_markers,Uncertainty markers,7,P3_7,20,0.27,63,1,FALSE,miss
-147,15,N170,uncert_markers,Uncertainty markers,6,N170_6,58,0.47,60,1,FALSE,miss
+147,13,MMN,uncert_markers,Marker size,1,MMN_1,53,0.65,32,1,FALSE,miss
+147,14,P3,uncert_markers,Marker size,7,P3_7,20,0.27,63,1,FALSE,miss
+147,15,N170,uncert_markers,Marker size,6,N170_6,58,0.47,60,1,FALSE,miss
 147,16,MMN,animation,Animation,29,MMN_29,41,0.41,64,1,FALSE,miss
 147,17,P3,animation,Animation,16,P3_16,44,0.86,32,1,FALSE,miss
 147,18,N170,animation,Animation,27,N170_27,57,0.59,56,1,FALSE,miss
@@ -3098,9 +3098,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 148,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 148,11,P3,triple_CI,Confidence intervals,4,P3_4,25,0.53,62,1,FALSE,miss
 148,12,N170,triple_CI,Confidence intervals,6,N170_6,60,1,60,1,TRUE,hit
-148,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,41,1,41,1,TRUE,hit
-148,14,P3,uncert_markers,Uncertainty markers,12,P3_12,61,0.8,41,1,FALSE,miss
-148,15,N170,uncert_markers,Uncertainty markers,15,N170_15,56,1,56,1,TRUE,hit
+148,13,MMN,uncert_markers,Marker size,19,MMN_19,41,1,41,1,TRUE,hit
+148,14,P3,uncert_markers,Marker size,12,P3_12,61,0.8,41,1,FALSE,miss
+148,15,N170,uncert_markers,Marker size,15,N170_15,56,1,56,1,TRUE,hit
 148,16,MMN,animation,Animation,11,MMN_11,63,1,63,1,TRUE,hit
 148,17,P3,animation,Animation,16,P3_16,39,0.85,32,1,FALSE,miss
 148,18,N170,animation,Animation,7,N170_7,60,0.89,53,1,FALSE,miss
@@ -3119,9 +3119,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 149,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 149,11,P3,triple_CI,Confidence intervals,12,P3_12,60,0.76,41,1,FALSE,miss
 149,12,N170,triple_CI,Confidence intervals,26,N170_26,61,1,61,1,TRUE,hit
-149,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,48,0.82,55,1,FALSE,miss
-149,14,P3,uncert_markers,Uncertainty markers,4,P3_4,34,0.64,62,1,FALSE,miss
-149,15,N170,uncert_markers,Uncertainty markers,27,N170_27,54,0.82,56,1,FALSE,miss
+149,13,MMN,uncert_markers,Marker size,26,MMN_26,48,0.82,55,1,FALSE,miss
+149,14,P3,uncert_markers,Marker size,4,P3_4,34,0.64,62,1,FALSE,miss
+149,15,N170,uncert_markers,Marker size,27,N170_27,54,0.82,56,1,FALSE,miss
 149,16,MMN,animation,Animation,1,MMN_1,53,0.65,32,1,FALSE,miss
 149,17,P3,animation,Animation,24,P3_24,31,0.53,43,1,FALSE,miss
 149,18,N170,animation,Animation,8,N170_8,54,0.92,51,1,FALSE,miss
@@ -3140,9 +3140,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 150,10,MMN,triple_CI,Confidence intervals,1,MMN_1,13,0.94,32,1,FALSE,miss
 150,11,P3,triple_CI,Confidence intervals,13,P3_13,31,0.54,60,1,FALSE,miss
 150,12,N170,triple_CI,Confidence intervals,24,N170_24,54,0.8,56,1,FALSE,miss
-150,13,MMN,uncert_markers,Uncertainty markers,26,MMN_26,53,0.7,55,1,FALSE,miss
-150,14,P3,uncert_markers,Uncertainty markers,16,P3_16,43,0.97,32,1,FALSE,miss
-150,15,N170,uncert_markers,Uncertainty markers,15,N170_15,54,0.79,56,1,FALSE,miss
+150,13,MMN,uncert_markers,Marker size,26,MMN_26,53,0.7,55,1,FALSE,miss
+150,14,P3,uncert_markers,Marker size,16,P3_16,43,0.97,32,1,FALSE,miss
+150,15,N170,uncert_markers,Marker size,15,N170_15,54,0.79,56,1,FALSE,miss
 150,16,MMN,animation,Animation,20,MMN_20,48,0.94,41,1,FALSE,miss
 150,17,P3,animation,Animation,19,P3_19,25,0.24,41,1,FALSE,miss
 150,18,N170,animation,Animation,8,N170_8,54,0.92,51,1,FALSE,miss
@@ -3161,9 +3161,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 151,10,MMN,triple_CI,Confidence intervals,26,MMN_26,48,0.82,55,1,FALSE,miss
 151,11,P3,triple_CI,Confidence intervals,16,P3_16,45,0.93,32,1,FALSE,miss
 151,12,N170,triple_CI,Confidence intervals,12,N170_12,62,0.95,64,1,FALSE,miss
-151,13,MMN,uncert_markers,Uncertainty markers,29,MMN_29,59,0.51,64,1,FALSE,miss
-151,14,P3,uncert_markers,Uncertainty markers,20,P3_20,50,0.91,64,1,FALSE,miss
-151,15,N170,uncert_markers,Uncertainty markers,24,N170_24,54,0.8,56,1,FALSE,miss
+151,13,MMN,uncert_markers,Marker size,29,MMN_29,59,0.51,64,1,FALSE,miss
+151,14,P3,uncert_markers,Marker size,20,P3_20,50,0.91,64,1,FALSE,miss
+151,15,N170,uncert_markers,Marker size,24,N170_24,54,0.8,56,1,FALSE,miss
 151,16,MMN,animation,Animation,30,MMN_30,33,0.82,41,1,FALSE,miss
 151,17,P3,animation,Animation,12,P3_12,25,0.48,41,1,FALSE,miss
 151,18,N170,animation,Animation,6,N170_6,54,0.82,60,1,FALSE,miss
@@ -3182,9 +3182,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 152,10,MMN,triple_CI,Confidence intervals,26,MMN_26,53,0.7,55,1,FALSE,miss
 152,11,P3,triple_CI,Confidence intervals,8,P3_8,45,1,45;51,2,TRUE,hit
 152,12,N170,triple_CI,Confidence intervals,8,N170_8,54,0.92,51,1,FALSE,miss
-152,13,MMN,uncert_markers,Uncertainty markers,19,MMN_19,48,0.82,41,1,FALSE,miss
-152,14,P3,uncert_markers,Uncertainty markers,16,P3_16,32,1,32,1,TRUE,hit
-152,15,N170,uncert_markers,Uncertainty markers,12,N170_12,29,0.68,64,1,FALSE,miss
+152,13,MMN,uncert_markers,Marker size,19,MMN_19,48,0.82,41,1,FALSE,miss
+152,14,P3,uncert_markers,Marker size,16,P3_16,32,1,32,1,TRUE,hit
+152,15,N170,uncert_markers,Marker size,12,N170_12,29,0.68,64,1,FALSE,miss
 152,16,MMN,animation,Animation,2,MMN_2,57,0.49,64,1,FALSE,miss
 152,17,P3,animation,Animation,19,P3_19,25,0.24,41,1,FALSE,miss
 152,18,N170,animation,Animation,27,N170_27,54,0.82,56,1,FALSE,miss
@@ -3203,9 +3203,9 @@ ID,trial,pattern,vistype,vistype_label,subject,stimulus,selected_region,selected
 153,10,MMN,triple_CI,Confidence intervals,2,MMN_2,60,0.53,64,1,FALSE,miss
 153,11,P3,triple_CI,Confidence intervals,24,P3_24,43,1,43,1,TRUE,hit
 153,12,N170,triple_CI,Confidence intervals,26,N170_26,58,0.69,61,1,FALSE,miss
-153,13,MMN,uncert_markers,Uncertainty markers,20,MMN_20,48,0.94,41,1,FALSE,miss
-153,14,P3,uncert_markers,Uncertainty markers,12,P3_12,10,0.51,41,1,FALSE,miss
-153,15,N170,uncert_markers,Uncertainty markers,8,N170_8,51,1,51,1,TRUE,hit
+153,13,MMN,uncert_markers,Marker size,20,MMN_20,48,0.94,41,1,FALSE,miss
+153,14,P3,uncert_markers,Marker size,12,P3_12,10,0.51,41,1,FALSE,miss
+153,15,N170,uncert_markers,Marker size,8,N170_8,51,1,51,1,TRUE,hit
 153,16,MMN,animation,Animation,1,MMN_1,57,0.93,32,1,FALSE,miss
 153,17,P3,animation,Animation,7,P3_7,25,0.41,63,1,FALSE,miss
 153,18,N170,animation,Animation,7,N170_7,15,0.96,53,1,FALSE,miss

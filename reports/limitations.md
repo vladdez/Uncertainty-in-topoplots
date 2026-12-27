@@ -17,7 +17,7 @@ they can only be reported.
 | **Standard error of the stimuli.** SE in ERP CORE's reference, not the maps'; for MMN the two SEs were subtracted. | All showing SE (P3, MMN) | Low: realism only | [Below](#se-of-stimuli) |
 | **Ratings.** Designs always listed in the same order, basic topoplot last. | All | Moderate | Paper |
 | **Corner palette.** Rated for black backgrounds; our stimuli were on white. | Bivariate corners | Low | Paper |
-| **Marker scale.** Ring size scaled per map: SE varies 2.1-fold, rings 4-fold. | Uncertainty markers | Moderate | [Below](#marker-scale) |
+| **Marker scale.** Ring size scaled per map: SE varies 2.1-fold, rings 4-fold. | Marker size | Moderate | [Below](#marker-scale) |
 | **Bivariate colour range.** Colours shifted against their legend labels. | Bivariate corners, Bivariate range | Moderate | [Below](#bivariate-colour-range) |
 | **Colour vision.** With deuteranopia, the corners palette loses the sign of the voltage. | Bivariate corners | Moderate | [Below](#colour-vision) |
 | **HOP transitions.** Crossfades without pauses; mixed frames show only 0.71–0.87 SE of spread. | HOP | Low–moderate | Paper, Table S14 |
@@ -162,7 +162,7 @@ the SE maps: `se_reference_maps.jl`, next to it.
 
 ## Marker scale
 
-**Problem.** In the uncertainty-markers design, ring size was scaled per map, from its
+**Problem.** In the marker-size design, ring size was scaled per map, from its
 smallest to its largest SE. The same ring size could therefore stand for different SEs in
 different stimuli. The scaling also exaggerated differences: in Figure 1d, SE varies
 2.1-fold, but the largest ring is four times as wide as the smallest.
@@ -193,7 +193,7 @@ Every use of the SE is affected:
 |---|---|
 | Adjacent plots | SE map |
 | Bivariate corners, Bivariate range | SE axis of the colours |
-| Uncertainty markers | ring size |
+| Marker size | ring size |
 | CI map | mean − SE and mean + SE maps |
 | HOP | size of each outcome's deviation |
 | Task 2 answer key | region scores from \|mean\| / SE |
