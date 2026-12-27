@@ -45,3 +45,6 @@ pages/*_files/
 
 # Python bytecode (wiki tools)
 __pycache__/
+
+# macOS Finder view settings
+.DS_Store
