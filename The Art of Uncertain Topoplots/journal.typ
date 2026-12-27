@@ -1199,7 +1199,7 @@ bivariate corners and the look of the markers
 (@sec:feedback). Familiarity may also play a role, because experts tend to favor familiar
 visualizations @sterzik2025.
 
-== Reading the Edge of a Topoplot
+== Participants Avoided the Edge of the Head
 
 The center bias has two possible explanations, which our study cannot separate. Participants
 may have avoided the edge regardless of the data. In one study, people marked cells in an

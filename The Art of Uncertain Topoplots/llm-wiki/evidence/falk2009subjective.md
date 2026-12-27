@@ -68,7 +68,7 @@ topics: ["edge avoidance", "location choice", "subjective randomness"]
 ## Limitations
 
 - The grids were empty, so the study shows a default preference; it does not test how people locate a maximum in displayed data. **Provenance:** `wiki_scope_note`. **Evidence:** [PDF p. 14](../raw/falk2009subjective.md#p014-b002) (passage)
-- The archived file is the accepted manuscript, not the published article; check wording and page numbers against the journal version. The cell frequencies in the figures are images. The grid experiments, the discussion of edges and Table 14 were read for this record; Experiment 3 was only skimmed. **Provenance:** `source_quality_note`. **Evidence:** [PDF p. 66](../raw/falk2009subjective.md#p066-b002) (passage)
+- The archived file is the accepted manuscript. On 27 December 2026 the claims on internal and marginal cells and Table 14 were checked against the published article and agree (pp. 209, 212, 218 and 219). The cell frequencies in the figures are images. The grid experiments, the discussion of edges and Table 14 were read for this record; Experiment 3 was only skimmed. **Provenance:** `source_quality_note`. **Evidence:** [PDF p. 66](../raw/falk2009subjective.md#p066-b002) (passage)
 
 ## Citation discipline
 

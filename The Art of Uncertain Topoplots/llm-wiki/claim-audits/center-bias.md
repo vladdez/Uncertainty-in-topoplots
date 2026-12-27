@@ -1,10 +1,10 @@
-# Center bias: literature to support Section 6.3 and "Reading the Edge of a Topoplot"
+# Center bias: literature to support Section 6.3 and "Participants Avoided the Edge of the Head"
 
-> **Not verified, except two papers.** Falk et al. 2009 and Bar-Hillel 2015 were read on 26 December 2026 and are in the wiki ([Falk](../evidence/falk2009subjective.md), [Bar-Hillel](../evidence/barhillel2015position.md)). All other findings come from abstracts and secondary sources: read the paper before citing it.
+> **Not verified, except two papers.** Falk et al. 2009 and Bar-Hillel 2015 were read on 26 December 2026 and are in the wiki; Falk et al. was also checked against the published article on 27 December 2026 and agrees ([Falk](../evidence/falk2009subjective.md), [Bar-Hillel](../evidence/barhillel2015position.md)). All other findings come from abstracts and secondary sources: read the paper before citing it.
 
 Search of 7 December 2026. Every DOI was checked against Crossref. "Supports" is our synthesis, not the authors' wording.
 
-Claims in `journal.typ` (Additional Finding: Center Bias; Reading the Edge of a Topoplot):
+Claims in `journal.typ` (Additional Finding: Center Bias; Participants Avoided the Edge of the Head):
 
 - **A.** Participants avoided the edge of the head when choosing where the peak is.
 - **B.** This center bias likely explains much of why exact hits were rare.
@@ -19,7 +19,7 @@ Claims in `journal.typ` (Additional Finding: Center Bias; Reading the Edge of a 
 | Rubinstein, Tversky & Heller 1997, *Naive Strategies in Competitive Games* (Springer) | 10.1007/978-3-642-60495-9_30 | Hide-and-seek over 4 locations: both hiders and seekers avoided the end locations | A (searching for a hidden target, the closest analog) |
 | Christenfeld 1995, *Psychological Science* | 10.1111/j.1467-9280.1995.tb00304.x | Choices from identical options (products, stalls, boxes) avoid the ends and favor the middle | A |
 | Attali & Bar-Hillel 2003, *J. Educational Measurement* | 10.1111/j.1745-3984.2003.tb01099.x | Test-takers guessing in multiple choice favor middle positions, up to 3-4 to 1; wrong answers cluster in the middle | A, B (guessing under uncertainty goes to the middle, so edge targets are missed) |
-| Falk, Falk & Ayton 2009, *JEP: Human Perception and Performance* | 10.1037/0096-1523.35.1.203 | **Read.** Marks in an empty 5 × 5 grid: internal cells preferred to the margins under all instructions, barring corners in some cases. Random instructions, one mark: 92% internal (36% by chance) | A (2D and closest to our click task, but the grid shows no data) |
+| Falk, Falk & Ayton 2009, *JEP: Human Perception and Performance* | 10.1037/0096-1523.35.1.203 | **Read, published version checked.** Marks in an empty 5 × 5 grid: internal cells preferred to the margins under all instructions, barring corners in some cases. Random instructions, one mark: 92% internal (36% by chance); pp. 218–219 | A (2D and closest to our click task, but the grid shows no data) |
 | Bar-Hillel 2015, *Perspectives on Psychological Science* | 10.1177/1745691615588092 | **Read.** Review of choice from simultaneous displays: edge aversion is common but depends on the task and has several causes; menus favor the edges | A (review to cite with Falk) |
 | Valenzuela & Raghubir 2009, *J. Consumer Psychology* | 10.1016/j.jcps.2009.02.011 | "Center-stage effect": people believe the middle option is the best or most popular | A (weaker; beliefs about value) |
 
