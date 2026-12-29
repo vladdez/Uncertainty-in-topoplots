@@ -573,8 +573,9 @@
     [_ggincerta_ @ma2026reframing], [2025], [R], [Any map of regions; heatmaps],
     [Bivariate map; value-suppressing palette; lightness, saturation or transparency of areas; pixel map#super[†]\; rotated markers; face markers; dual map#super[†]], [Superimposed], [–],
   ),
-  caption: [Examples of software that shows a value and its uncertainty in 2D data, by the year
-    of the first release with this function. Tools that show only statistical significance, general tools for bivariate colors and research prototypes without a public release are not included. †: explained in @tab:lit-glossary.],
+  caption: [Software we found that shows a value and its uncertainty in 2D data, by the year
+    of the first release with this function. We searched Scopus, IEEE Xplore, PubMed, arXiv, CRAN,
+    PyPI, GitHub, the QGIS plugins and the web in December 2026. Tools that show only statistical significance, general tools for bivariate colors and research prototypes without a public release are not included. †: explained in @tab:lit-glossary.],
   kind: table,
   placement: top,
   scope: "parent",

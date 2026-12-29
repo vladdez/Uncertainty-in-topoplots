@@ -188,24 +188,23 @@ We make four contributions:
 == Uncertainty Is Often Missing from Scientific Reporting and Visualization
 
 Uncertainty is routinely omitted or incompletely communicated across scientific domains.
-Boukhelifa and Duke describe a persistent divide between the recognized importance of
-uncertainty in visualization research and its limited adoption in practice
-@boukhelifa2009uncertainty. Similarly, Hullman's survey of visualization authors found that,
-although authors generally acknowledged the value of communicating uncertainty, direct
-uncertainty depiction was routinely omitted @hullman2020why.
+Hullman reviewed online articles from leading publishers of data journalism, social science
+surveys and economic estimates: only 14 of 449 visualizations of data intended for inference
+(3%) showed uncertainty, although many of the visualization authors surveyed in the same
+paper considered it important @hullman2020why.
 #sref("tab:uncertainty-reporting") of the supplementary material summarizes this observation
 with evidence from neuroscience, ecosystem science, geospatial mapping, data journalism, and
 visualization software.
 
-Plotting software supports uncertainty well for 1D data, but much less for 2D data, such as
-heatmaps and geographic maps. For 1D data, common plotting libraries can draw error bars and
-confidence bands @petek2026general, and packages such as _ggdist_ add intervals and whole
-distributions @kay2024ggdist. For 2D data, we found only 14 specialized tools
-(#sref("tab:tools")), first released between 2006 and 2025: six mainly for geographic maps, seven
-for heatmaps or plots in general, and only one, _diegr_, for topoplots. Twelve of them add
-uncertainty to the plot itself, for example by blending colors, reducing the resolution of
-uncertain regions, or overlaying symbols. The other two show it on separate maps: _AGUILA_
-in linked, interactive views and _diegr_ as the bounds of a confidence interval.
+Common plotting software can show uncertainty in 1D data, for example with error bars and
+confidence bands @petek2026general. Packages such as _ggdist_ add intervals and whole
+distributions @kay2024ggdist. For 2D data, such as heatmaps and geographic maps, there is
+much less support. We found only 14 specialized tools (#sref("tab:tools")), first released
+between 2006 and 2025. Five are only for geographic maps, eight are for heatmaps or several
+plot types, and only one, _diegr_, is for topoplots. Twelve of the 14 tools add uncertainty
+to the plot itself, most often with bivariate colors, but also by reducing the resolution of
+uncertain regions or overlaying symbols. The other two show it on separate maps: _AGUILA_ in
+linked, interactive views and _diegr_ as the bounds of a confidence interval.
 
 Only three of the 14 tools have been tested in user studies that we could find, and none was
 clearly better than the maps it was compared with. Participants, who saw _AGUILA_ only in a
