@@ -197,17 +197,24 @@ uncertainty depiction was routinely omitted @hullman2020why.
 with evidence from neuroscience, ecosystem science, geospatial mapping, data journalism, and
 visualization software.
 
-Software makes it easy to show uncertainty in 1D data, but not in 2D data such as maps. For
-1D data, common tools offer error bars, uncertainty bands and density plots @kay2024ggdist,
-and the R packages _ggdist_ and _tidybayes_ add many more uncertainty charts @kay2024ggdist
-@kay2024tidybayes. Petek et al. compared five visualization tools on 18 example uncertainty
-visualizations. Tools could calculate and draw the uncertainty in only three of them, all
-for 1D data: a confidence interval for a mean, a bar chart with such an interval, and a
-confidence band around a regression line @petek2026general. For heatmaps, in which color
-shows the value, as in a topoplot, there is no straightforward way to add uncertainty to the
-color itself @petek2026general. Maps have the same problem: Koo et al. found that standard
-GIS software lacks tools for uncertainty and wrote their own ArcGIS extension
-@koo2018geovisualizing.
+Plotting software supports uncertainty well for 1D data, but much less for 2D data, such as
+heatmaps and geographic maps. For 1D data, common plotting libraries can draw error bars and
+confidence bands @petek2026general, and packages such as _ggdist_ add intervals and whole
+distributions @kay2024ggdist. For 2D data, we found only 13 specialized tools
+(#sref("tab:tools")), first released between 2006 and 2025: five mainly for geographic maps, seven
+for heatmaps or plots in general, and only one, _diegr_, for topoplots. Eleven of them add
+uncertainty to the plot itself, for example by blending colors, reducing the resolution of
+uncertain regions, or overlaying symbols. The other two show it on separate maps: _AGUILA_
+in linked, interactive views and _diegr_ as the bounds of a confidence interval.
+
+Only three of the 13 tools have been tested in user studies that we could find, and none was
+clearly better than the maps it was compared with. Participants, who saw _AGUILA_ only in a
+video, found its interactive maps harder to interpret than static maps
+@senaratne2012usability. The value-suppressing palettes of _vsup_ steered participants away
+from very uncertain places, but did not make reading the map more accurate than ordinary
+bivariate colors @correll2018task. The bivariate maps of _Vizumap_ changed some decisions
+compared with maps without uncertainty, but the study could not show whether these decisions
+were better @kuhnert2026lens.
 
 == Evaluating Uncertainty Visualizations
 
@@ -459,7 +466,9 @@ color, explained in a two-dimensional legend. The U.S. Census Bureau @meyer1975c
 introduced such maps in the 1970s @strode2019operationalizing. Because both variables share
 one map, readers do not have to match locations across two maps. In earlier studies,
 bivariate maps were better than two separate maps for finding a place with a given value and
-uncertainty @correll2018task and for seeing how two variables relate @leonowicz2006two.
+uncertainty @correll2018task and for seeing how two variables relate @leonowicz2006two. In
+neuroscience, Ma et al. used a bivariate map to show fMRI activity together with its
+reliability, but did not test it with users @ma2026reframing.
 
 The main criticism of bivariate maps is that people read them less accurately than two
 separate maps. Readers made more errors when reading values at specific locations
