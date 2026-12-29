@@ -239,11 +239,11 @@ ul.task-list li input[type="checkbox"] {
 </section>
 <section id="bivariate-maps" class="level2">
 <h2 class="anchored" data-anchor-id="bivariate-maps">Bivariate maps</h2>
-<p>The bivariate corner design combines voltage and standard error in one colour. Each electrode’s pair of values is placed in a two-dimensional colour box, and the colours are then interpolated over the head.</p>
+<p>The bivariate corners design shows voltage and standard error in one colour. Both are first interpolated over the head, separately. Each point of the map then has two values, which together pick one cell of the two-dimensional legend; the point gets the colour of that cell.</p>
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="../figures/stimuli_preparation/MMN_1_bivariate_pipeline.png" class="img-fluid figure-img" alt="Six panels showing how electrode voltages and standard errors are mapped to a two-dimensional colour box and interpolated into a bivariate topoplot."></p>
-<figcaption>Bivariate pipeline for stimulus MMN_1: signal (1) and uncertainty (2) per electrode, the electrode pairs in the colour box (3), the bivariate topoplot without interpolation (4), the interpolated head-grid points (5), and the final bivariate topoplot (6).</figcaption>
+<p><img src="../figures/stimuli_preparation/P3_8_bivariate_pipeline.png" class="img-fluid figure-img" alt="Four steps from left to right: electrode values of voltage and standard error, the two interpolated maps, a five by five bivariate legend with one dot per electrode, and the final bivariate topoplot."></p>
+<figcaption>How the bivariate corners map is made, for the stimulus of Figure 1 in the paper (P3_8). Voltage and standard error at the electrodes (1) are interpolated over the head (2). The two values of each map point pick a cell of the legend (3), whose colour is drawn in the map (4). The ring follows one electrode (Pz) through all steps. Dots: electrodes. Hatched cells do not occur in the map. The colours are the corrected ones: in the survey they were slightly shifted against the legend.</figcaption>
 </figure>
 </div>
 

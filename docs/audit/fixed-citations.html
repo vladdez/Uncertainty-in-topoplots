@@ -2,7 +2,7 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.10.18">
+<meta name="generator" content="quarto-1.9.38">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
@@ -12,13 +12,10 @@
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
 */
+code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
-div.columns{display: flex; gap: 1.5em;}
-div.column{flex: auto;}
-@media screen {
-div.columns{gap: min(4vw, 1.5em);}
-div.column{overflow-x: auto;}
-}
+div.columns{display: flex; gap: min(4vw, 1.5em);}
+div.column{flex: auto; overflow-x: auto;}
 div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
 ul.task-list{list-style: none;}
 ul.task-list li input[type="checkbox"] {
@@ -42,14 +39,14 @@ ul.task-list li input[type="checkbox"] {
 <script src="site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="site_libs/quarto-html/anchor.min.js"></script>
 <link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-b85bc7c33db8c58e0ec93c3465666fed.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
-<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-dark-0a6b7249c26820e032cb0bd839ff02b1.css" rel="stylesheet" class="quarto-color-scheme quarto-color-alternate" id="quarto-text-highlighting-styles">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" class="quarto-color-scheme-extra" id="quarto-text-highlighting-styles">
 <script src="site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="site_libs/bootstrap/bootstrap-d10ac74447c923ccbb6ea4a6fa6d1ed2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
-<link href="site_libs/bootstrap/bootstrap-dark-25c416806a3eccf2629ba89676213896.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
-<link href="site_libs/bootstrap/bootstrap-d10ac74447c923ccbb6ea4a6fa6d1ed2.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme" id="quarto-bootstrap" data-mode="light">
+<link href="site_libs/bootstrap/bootstrap-dark-f23fc50b85aa20d525edd74f5d91c01c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme quarto-color-alternate" id="quarto-bootstrap" data-mode="dark">
+<link href="site_libs/bootstrap/bootstrap-bbbf74a2b2e227808fd68eb048eacc9c.min.css" rel="stylesheet" append-hash="true" class="quarto-color-scheme-extra" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "sidebar",
   "copy-button": false,
@@ -398,13 +395,13 @@ ul.task-list li input[type="checkbox"] {
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./fixed-figures.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Fixed figures (62)</span></a>
+ <span class="menu-text">Fixed figures (64)</span></a>
   </div>
 </li>
           <li class="sidebar-item">
   <div class="sidebar-item-container"> 
   <a href="./requested-changes.html" class="sidebar-item-text sidebar-link">
- <span class="menu-text">Requested changes (21)</span></a>
+ <span class="menu-text">Requested changes (22)</span></a>
   </div>
 </li>
       </ul>
@@ -700,7 +697,7 @@ ul.task-list li input[type="checkbox"] {
 <p><strong>Severity:</strong> High · <strong>Location:</strong> <code>journal.typ</code>, Table 1, Petek et al.&nbsp;(2026) row · <strong>Fixed:</strong> 18 November 2026</p>
 </div>
 <p><strong>Problem.</strong> The cell said: “For only 5 of the 18 visualizations did at least one tool provide built-in support for quantifying uncertainty. For the remaining 13 (72%), users had to construct the visual encoding themselves.” Petek et al.&nbsp;rate each tool on each visualization as ✓ (the tool quantifies uncertainty and draws it), ◦ (the user quantifies, the tool draws) or × (the user does both). Only 3 rows have a ✓; on 2 more the best any tool offers is ◦, so users still quantify there. “5 … quantifying” was therefore wrong, and the second sentence left out that the 13 remaining rows also need the user to quantify. The 13/18 (72%) count was correct. This error appeared after the 26 October Table 1 audit.</p>
-<p><strong>Evidence.</strong> Petek et al.&nbsp;(2026), Table 3 and its legend, PDF p.&nbsp;18 (<a href="https://github.com/vladdez/Uncertainty-in-topoplots/blob/main/The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/petek2026general.md#p018-b002">raw passage</a>, <a href="https://github.com/vladdez/Uncertainty-in-topoplots/blob/main/The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-methods/petek2026general.pdf">archived PDF</a>): ✓ rows are confidence interval for mean, point-wise confidence band around a regression line, and bar chart with confidence interval for mean; ◦-only rows are uncertain binary heat map and uncertain bivariate means; the other 13 rows are × for all five tools.</p>
+<p><strong>Evidence.</strong> Petek et al.&nbsp;(2026), Table 3 and its legend, PDF p.&nbsp;18 (<a href="https://github.com/vladdez/Uncertainty-in-topoplots/blob/main/The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/petek2026general.md#p018-b002">raw passage</a>, <a href="https://github.com/vladdez/Uncertainty-in-topoplots/blob/main/The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-tools/petek2026general.pdf">archived PDF</a>): ✓ rows are confidence interval for mean, point-wise confidence band around a regression line, and bar chart with confidence interval for mean; ◦-only rows are uncertain binary heat map and uncertain bivariate means; the other 13 rows are × for all five tools.</p>
 <p><strong>Fix.</strong> The cell now reads: “Only 3 of the 18 visualizations had a tool that both quantified and drew the uncertainty; for 2 more, tools drew it but users had to quantify it. For the remaining 13 (72%), users had to do both themselves.” A source comment with the row counts sits under the cell and does not print. <code>journal.pdf</code> was recompiled with <code>scripts/compile-journal.ps1</code>; the rendered table was checked.</p>
 </section>
 <section id="supplement-tables-s2-and-s3-fixed-18-november-2026" class="level1">

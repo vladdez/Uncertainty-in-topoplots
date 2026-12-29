@@ -62,9 +62,9 @@ website:
           - href: figures-wilke.md
             text: "Figures vs Wilke (0 open)"
           - href: fixed-figures.md
-            text: "Fixed figures (62)"
+            text: "Fixed figures (64)"
           - href: requested-changes.md
-            text: "Requested changes (21)"
+            text: "Requested changes (22)"
       - section: "Paper"
         contents:
           - href: limitations.md

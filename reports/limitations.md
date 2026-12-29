@@ -213,6 +213,46 @@ outweighs it, so the MMN maps showed too little uncertainty. The peak changes in
 stimuli; in MMN 15 and 16 the old peak is a near tie (score 0.98). P3 10 kept only 6 trials
 after artifact rejection, so its SE is itself very noisy.
 
+::: {.callout-note collapse="true" title="All 30 stimuli"}
+SE ratio: median over electrodes (range). Peak: Task 2 region with the highest SNR; tied regions are separated by "/",
+and a tie that includes the shown peak does not count as a change. Rank: rank of the shown peak under the correct SE, with
+its rescaled score. ρ: Spearman correlation of the 64 region scores under the two SEs. Trials after artifact rejection;
+for MMN, deviant + standard.
+
+| Stimulus | Trials | Correct SE / shown SE | Peak, shown SE | Peak, correct SE | Peak changed | Rank of shown peak (score) | ρ |
+|---|---|---|---|---|---|---|---|
+| MMN 1 | 185 + 552 | 1.92 (1.43–2.61) | R32 | R13/R15 | **Yes** | 7 (0.83) | 0.91 |
+| MMN 2 | 161 + 468 | 1.78 (1.43–2.95) | R64 | R64 | No | 1 (1.00) | 0.83 |
+| MMN 11 | 195 + 572 | 2.13 (1.45–3.08) | R63 | R63 | No | 1 (1.00) | 0.90 |
+| MMN 15 | 194 + 568 | 2.13 (1.39–3.94) | R60 | R14 | **Yes** | 2 (0.98) | 0.85 |
+| MMN 16 | 194 + 575 | 1.82 (1.35–2.44) | R64 | R31 | **Yes** | 2 (0.98) | 0.95 |
+| MMN 19 | 200 + 584 | 1.69 (1.10–2.73) | R41 | R41 | No | 1 (1.00) | 0.96 |
+| MMN 20 | 189 + 554 | 1.67 (1.17–2.80) | R41 | R41 | No | 1 (1.00) | 0.92 |
+| MMN 26 | 200 + 584 | 1.60 (1.24–3.31) | R55 | R48/R55 | No | 1 (1.00) | 0.81 |
+| MMN 29 | 184 + 531 | 2.21 (1.64–3.23) | R64 | R64 | No | 1 (1.00) | 0.92 |
+| MMN 30 | 145 + 465 | 1.55 (0.93–2.17) | R41 | R41 | No | 1 (1.00) | 0.92 |
+| N170 6 | 57 | 0.99 (0.90–1.05) | R60 | R60 | No | 1 (1.00) | 0.99 |
+| N170 7 | 76 | 1.00 (0.93–1.05) | R53 | R15/R20/R53 | No | 1 (1.00) | 1.00 |
+| N170 8 | 69 | 0.99 (0.84–1.07) | R51 | R51 | No | 1 (1.00) | 0.99 |
+| N170 10 | 59 | 0.98 (0.85–1.10) | R01 | R01 | No | 1 (1.00) | 0.99 |
+| N170 12 | 66 | 0.97 (0.87–1.09) | R64 | R64 | No | 1 (1.00) | 0.99 |
+| N170 15 | 66 | 0.99 (0.87–1.09) | R56 | R56 | No | 1 (1.00) | 0.99 |
+| N170 16 | 77 | 0.99 (0.91–1.06) | R61 | R61 | No | 1 (1.00) | 0.99 |
+| N170 24 | 62 | 0.98 (0.88–1.08) | R56 | R56 | No | 1 (1.00) | 0.99 |
+| N170 26 | 77 | 1.00 (0.89–1.06) | R61 | R61 | No | 1 (1.00) | 0.98 |
+| N170 27 | 59 | 0.98 (0.87–1.08) | R56 | R56 | No | 1 (1.00) | 0.99 |
+| P3 4 | 29 | 0.69 (0.41–1.37) | R62 | R30 | **Yes** | 10 (0.64) | 0.81 |
+| P3 7 | 34 | 0.68 (0.44–1.05) | R63 | R63 | No | 1 (1.00) | 0.94 |
+| P3 8 | 27 | 0.47 (0.29–0.98) | R45/R51 | R45 | No | 1 (1.00) | 0.86 |
+| P3 10 | 6 | 0.57 (0.18–1.32) | R32 | R40 | **Yes** | 9 (0.48) | 0.78 |
+| P3 12 | 29 | 0.67 (0.46–1.13) | R41 | R41 | No | 1 (1.00) | 0.91 |
+| P3 13 | 29 | 0.54 (0.30–0.98) | R60 | R41 | **Yes** | 6 (0.84) | 0.89 |
+| P3 16 | 39 | 0.69 (0.43–1.37) | R32 | R40 | **Yes** | 9 (0.70) | 0.94 |
+| P3 19 | 38 | 0.68 (0.44–0.95) | R41 | R41 | No | 1 (1.00) | 0.95 |
+| P3 20 | 38 | 0.62 (0.45–1.27) | R64 | R44 | **Yes** | 31 (0.48) | 0.81 |
+| P3 24 | 33 | 0.74 (0.44–1.31) | R43 | R43 | No | 1 (1.00) | 0.91 |
+:::
+
 **Why the results stand.** Task 2 asked for the region with the highest SNR of the map
 shown, and the answer key is exactly that, so detection scores and hit classes are right for
 the task as defined. Every design showed the same SE for a stimulus, so the error cannot
@@ -223,8 +263,8 @@ uncertainty pattern that participants judged came from the reference, not the da
 **What was done.**
 
 - Paper: Limitations, "Standard error of the stimuli" (short version).
-- Supplement: section 1.10 with Table S13, one row per stimulus (SE ratio, peak region with
-  the shown and the correct SE, rank of the shown peak, Spearman ρ of the 64 region scores).
+- Supplement: section "Standard error of the stimuli" with Table S10, one row per ERP pattern. Until 28 Dec 2026 it
+  had one row per stimulus; that table is now above.
 - Script: `se_reference_check.jl` in the UnfoldMakie worktree (downloads the single trials
   from OSF; output `figures/limitations/se_reference_check.csv`).
 

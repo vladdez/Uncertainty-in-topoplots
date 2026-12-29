@@ -8,6 +8,8 @@ fixed. IDs keep their review numbers.
 
 | | Issue | Figures | Fixed on |
 |--|------------------|----|----|
+| [Low]{.badge .sev-low} | [V55. Figures 7 and S13: panel title differed from the question](#v55) | Paper Figure 7, supplement Figure S13 | 29 Dec 2026 |
+| [Moderate]{.badge .sev-moderate} | [V54. Bivariate pipeline: colours shifted, key step missing](#v54) | Stimuli preparation, supplement Figure S9 | 28 Dec 2026 |
 | [Low]{.badge .sev-low} | [V53. Figures S3, S4, S7 and S8: names of the interval designs](#v53) | Supplement Figures S3, S4, S7 and S8, Table S3 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V52. Figures S7 and S8: names of the superimposed maps](#v52) | Supplement Figures S3, S4, S7 and S8, Table S3 | 25 Dec 2026 |
 | [Low]{.badge .sev-low} | [V51. Figures 4, 6, 7, S11 and S12: narrow word spaces, a cut-off letter](#v51) | Paper Figures 4, 6 and 7, supplement Figures S11 and S12 | 25 Dec 2026 |
@@ -72,6 +74,46 @@ fixed. IDs keep their review numbers.
 | [Moderate]{.badge .sev-moderate} | [V9. Task 2 gradient plot sorted by median, shows means](#v9) | Task 2 | 23 Nov 2026 |
 
 : {.findings-table}
+
+## V55. Figures 7 and S13: panel title differed from the question {#v55}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Severity:** Low · **Figures:** Paper Figure 7, supplement Figure S13 · **Fixed:** 29 Dec 2026
+:::
+
+**Problem.** Panel (c) was called "Would use in publication or talk", but the question in the survey said
+"publication or presentation".
+
+**Fix.** The panel is now called "Would use in publication or presentation" in both figures. The paper text and
+the table of rating items (Table S12) use the same words. The values did not change.
+
+::: {layout-ncol=1}
+![Figure 7 before](img/figure7-presentation-before.png){fig-alt="Figure 7 before: panel (c) titled Would use in publication or talk"}
+
+![Figure 7 after](img/figure7-presentation-after.png){fig-alt="Figure 7 after: panel (c) titled Would use in publication or presentation"}
+:::
+
+## V54. Bivariate pipeline: colours shifted, key step missing {#v54}
+
+::: {.finding-meta .sev-moderate .status-resolved}
+**Severity:** Moderate · **Figures:** Stimuli preparation, supplement Figure S9 · **Fixed:** 28 Dec 2026
+:::
+
+**Problem.** The figure still used the old bivariate colours, shifted against the legend
+([Bivariate colour range](limitations.md#bivariate-colour-range)). Its bins for the single maps differed from the cells
+of the legend. It also left out the key step, the interpolation of voltage and SE as two separate maps, and
+showed the finished map twice (steps 5 and 6). You doubted step 5.
+
+**Fix.** Redrawn with the steps the code really takes: electrodes, two interpolated maps, legend, bivariate
+map. All steps use the same five bins and the corrected range. A ring follows electrode Pz through all steps.
+The example is now the stimulus of Figure 1 (P3_8) instead of MMN_1. The new version is also in the
+supplement.
+
+::: {layout-ncol=1}
+![Before](img/bivariate-pipeline-before.png){fig-alt="Old pipeline in six steps, with coloured electrodes and the finished map shown twice"}
+
+![After](img/bivariate-pipeline-after.png){fig-alt="New pipeline in four steps: electrodes, two interpolated maps, legend, bivariate map"}
+:::
 
 ## V53. Figures S3, S4, S7 and S8: names of the interval designs {#v53}
 

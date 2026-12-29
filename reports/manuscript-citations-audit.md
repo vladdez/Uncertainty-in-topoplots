@@ -237,7 +237,7 @@ Some are notes rather than errors, for example a key typo that still prints corr
 
 **Problem.** The archived copy is arXiv:2508.00937v4 (1 Jul 2026). Its IEEE DOI line (10.1109/TVCG.2026.3704459) matches the bib, but vol. 32 no. 9 pp. 7819–7833 can't be checked. Authors and title match.
 
-**Evidence.** [`papers/uncertainty-methods/petek2026general.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-methods/petek2026general.pdf) p. 1
+**Evidence.** [`papers/uncertainty-tools/petek2026general.pdf`](../The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-tools/petek2026general.pdf) p. 1
 
 **Proposed fix.** Archive the published version or verify vol./pages.
 

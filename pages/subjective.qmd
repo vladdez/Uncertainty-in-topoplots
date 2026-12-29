@@ -32,7 +32,7 @@ unaffected, but differences between items may partly reflect this timing.
 |---|---|---|---|---|
 | A301 | Helpful for comparison | "Helpful for comparison" | 1 = very unhelpful … 5 = very helpful | After Task 1 |
 | A302 | Helpful for detection and integration | "Helpful for detection" | 1 = very unhelpful … 5 = very helpful | After Task 2 |
-| A303 | Would use in publication or presentation | "I would prefer to use this visualization for representing signal mean and standard error in a publication or presentation" (survey label "Usage material") | 1 = very unlikely … 5 = very likely | After Task 2 |
+| A303 | Would use in publication or presentation | "I would prefer to use this visualization for representing signal mean and standard error in a publication or presentation?" (survey label "Usage material") | 1 = very unlikely … 5 = very likely | After Task 2 |
 | A304 | Aesthetically appealing | "Appealing" | 1 = very unappealing … 5 = very appealing | After Task 2 |
 
 : Rating items. A303 measures the likelihood of using a visualization, not its helpfulness. A301 was answered right after the comparison task, before participants had seen Task 2. {.striped}
@@ -460,7 +460,7 @@ likert_display_labels <- setNames(
 likert_panel_titles <- c(
   "Helpful for comparison" = "Helpful for Task 1",
   "Helpful for detection and integration" = "Helpful for Task 2",
-  "Would use in publication or presentation" = "Would use in publication or talk",
+  "Would use in publication or presentation" = "Would use in publication or presentation",
   "Aesthetically appealing" = "Aesthetically appealing"
 )
 
@@ -712,7 +712,7 @@ ggsave_st(
 likert_row_titles <- c(
   "(a) Helpful for\nTask 1",
   "(b) Helpful for\nTask 2",
-  "(c) Would use in\npublication or talk",
+  "(c) Would use in\npublication or presentation",
   "(d) Aesthetically\nappealing"
 )
 stopifnot(identical(

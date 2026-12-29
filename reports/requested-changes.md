@@ -10,6 +10,7 @@ after.
 
 | | Change | Figure | Changed on |
 |--|------------------|----|----|
+| [Done]{.badge .status-resolved} | [R22. Figure S2 (tasks in earlier studies): methods sorted by their totals](#r22) | Supplement Figure S2 | 29 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R21. Figure 8 (open-ended feedback): one bar per participant](#r21) | Paper Figure 8, Open-ended feedback, Summary | 27 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R20. Figure S11 (posterior predictive check): gap between the panels](#r20) | Supplement Figure S11 | 25 Dec 2026 |
 | [Done]{.badge .status-resolved} | [R19. Figure S12 (expected ratings): four panels in one row](#r19) | Supplement Figure S12 | 25 Dec 2026 |
@@ -33,6 +34,30 @@ after.
 | [Done]{.badge .status-resolved} | [R5. Proportional-odds figure: text sizes and Lato](#r5) | Subjective | 24 Nov 2026 |
 
 : {.findings-table}
+
+## R22. Figure S2 (tasks in earlier studies): methods sorted by their totals {#r22}
+
+::: {.finding-meta .sev-low .status-resolved}
+**Figure:** supplement Figure S2 (`scripts/literature_split_figures.R`) · **Changed:** 29 Dec 2026
+:::
+
+**Request.** Order the methods by their totals, from most to least used.
+
+**Change.**
+
+- The order is now perceptual task (18), subjective rating (13), open-ended feedback (8), decision-making (6),
+  expert interviews (3), probability judgment (3). The script sorts the columns by the totals.
+- The gray columns (methods used in our study) are no longer one block, because decision-making stands
+  between them.
+- The number of participants who gave open-ended feedback in our study is still 71, as in the paper text. The script now
+  reads this number directly; the one it used before counts only comments on a specific design (69).
+- No dot changed.
+
+::: {layout-ncol=2}
+![Before](img/figure-s2-order-before.png){fig-alt="Figure S2 before: columns perceptual task, subjective rating, open-ended feedback, expert interviews, probability judgment, decision-making"}
+
+![After](img/figure-s2-order-after.png){fig-alt="Figure S2 after: columns perceptual task, subjective rating, open-ended feedback, decision-making, expert interviews, probability judgment"}
+:::
 
 ## R21. Figure 8 (open-ended feedback): one bar per participant {#r21}
 

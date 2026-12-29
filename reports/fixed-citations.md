@@ -98,7 +98,7 @@ the user to quantify. The 13/18 (72%) count was correct. This error appeared aft
 
 **Evidence.** Petek et al. (2026), Table 3 and its legend, PDF p. 18
 ([raw passage](../The%20Art%20of%20Uncertain%20Topoplots/llm-wiki/raw/petek2026general.md#p018-b002),
-[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-methods/petek2026general.pdf)):
+[archived PDF](../The%20Art%20of%20Uncertain%20Topoplots/papers/uncertainty-tools/petek2026general.pdf)):
 ✓ rows are confidence interval for mean, point-wise confidence band around a regression
 line, and bar chart with confidence interval for mean; ◦-only rows are uncertain binary
 heat map and uncertain bivariate means; the other 13 rows are × for all five tools.
