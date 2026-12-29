@@ -343,8 +343,8 @@
 // against each paper; coding notes in llm-wiki/claim-audits/structured-review.md.
 #figure(
   kind: table,
-  caption: [Explanation of the uncertainty visualization methods in @fig:lit-visualizations
-    and @fig:lit-preferences, with the studies that tested each.#footnote[In
+  caption: [Glossary of uncertainty visualization methods, with the reviewed studies that tested
+    each.#footnote[In
     Scholz et al.'s maps, the legend did not say which direction meant more uncertain;
     participants judged it. Leitner and Buttenfield tested lightness, saturation and texture
     in both directions.]],
@@ -363,6 +363,7 @@
       [], [Bivariate map (discrete)], [One map with a two-dimensional color scale: hue shows the value, classes of saturation or lightness the uncertainty.], [@correll2018task @evans1997dynamic @maceachren1998reliability @retchless2016guide],
       [], [Bivariate map (continuous)], [The same with a continuous uncertainty dimension: paler or grayer for more uncertainty.], [@correll2018task @kubicek2011thematic @retchless2016guide],
       [], [Value-suppressing palette (VSUP)], [A bivariate color scale in which values share fewer, lighter and grayer colors as uncertainty rises.], [@correll2018task @islam2024visualizing],
+      [], [Dual map], [A colored marker in each region shows the value; the gray shade of the region around it shows the uncertainty.], [–],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Color*], [Lightness of areas], [The lightness of colored areas shows the uncertainty.], [@gebauer2019uni @leitner2000guidelines],
       [], [Lightness of markers], [The lightness of point symbols, or of gray dots over the map, shows the uncertainty.], [@courteille2025best @edwards2001visualizing @scholz2014uncertainty],
@@ -393,6 +394,7 @@
       [*Samples*], [Hypothetical outcome plot (HOP)], [An animation of possible outcomes; the more the colors change, the more uncertain.], [@blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating],
       [], [HOP + static visualization], [A HOP with a second, static visualization of the same data, shown separately: a gray-scale map of certainty, stacked bars, or a line chart with uncertainty bands.], [@blenkinsop200alternative],
       [], [Dot map], [Dots at random positions fill each region; each dot is one sample, colored by its value.], [@srabanti2022comparative],
+      [], [Pixel map], [Small pixels or stripes fill each region or heatmap cell; each is one sample, colored by its value. The more the colors in a region or cell vary, the more uncertain.], [–],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Small multiples*], [Small-multiple distributions], [A small plot of the probability distribution replaces each voxel.], [@ristovski2019uncertainty],
       [], [Static ensemble], [Ten sampled maps shown at once, as a 2 × 5 grid.], [@zhao2026evaluating],
@@ -401,7 +403,7 @@
       [], [Error bars], [Bars on a surface, longer for more uncertainty.], [@sanyal2009user],
       [], [Interval heatmaps], [Two heatmaps, one of the lower and one of the upper bound (forecast ± 2 SD); their difference shows the uncertainty.], [@schneider2022effective],
       table.hline(stroke: 0.3pt + luma(180)),
-      [*Text*], [Text], [Words: a sentence in the legend, or a label such as "Confidence Low" at each area.], [@clive2023visual @edwards2001visualizing],
+      [*Text*], [Text], [Words in the legend or on the map describe the uncertainty.], [@clive2023visual @edwards2001visualizing],
       table.hline(stroke: 0.3pt + luma(180)),
       [*Baseline*], [No uncertainty shown], [The value map alone.], [@leitner2000guidelines @retchless2016guide @ristovski2019uncertainty @schneider2022effective @viard2011adjacent],
       table.hline(),
@@ -513,6 +515,65 @@
   placement: top,
   scope: "parent",
 ) <fig:lit-ratings>
+
+#place.flush()
+]
+
+// Tools that draw a value and its uncertainty for 2D data (29 Dec 2026). Searched: CRAN,
+// PyPI, QGIS plugins, GitHub, arXiv, PubMed, web; all candidates with reasons are in
+// data/literature_tools_candidates.csv. Update the counts in Section 2.1 of the paper when a
+// tool is added. Year = first public release that could show uncertainty in 2D: Vizumap v1.0.0
+// (GitHub, Oct 2017), pixelate (first GitHub commits, Oct 2019), bootplot (PyPI, 2022), bartMan
+// 0.1.0 (CRAN, Apr 2024), ggdibbler 0.1.0 (CRAN, Jul 2025), diegr 0.1.0 (CRAN, Sep 2025),
+// ggincerta 0.1.0 (CRAN, Nov 2025); Koo: year of the paper;
+// AGUILA: 2006 paper says it is freely available; vsup 1.0.1 (GitHub, Jan 2018), multiscales
+// (GitHub, Jun 2018), uncertaincolors (GitHub, Apr 2018), vsup for Python 0.1.0 (PyPI, May 2025).
+#let part-lit-tools = [
+#set par(justify: false)
+#set text(hyphenate: false)
+#figure(
+  table(
+    columns: (1.3fr, 0.65fr, 0.9fr, 1.5fr, 2.6fr, 1.05fr, 0.9fr),
+    inset: 5pt,
+    align: left,
+    table.header([*Tool*], [*First release*], [*Platform*], [*Data*],
+      [*How uncertainty is shown*], [*Layout*], [*User study*]),
+    [_AGUILA_ @pebesma2006dynamic], [2006], [Standalone application], [Geographic grids],
+    [Interactive: quantile map; exceedance probability map; threshold comparison map],
+    [Juxtaposed, linked], [@senaratne2012usability#footnote[Participants watched a video of the tool instead of using it.]],
+    [_Vizumap_ @lucchesi2021vizumap], [2017], [R], [Geographic regions],
+    [Bivariate map; pixel map#super[†] (also animated); rotated markers; exceedance probability map], [Superimposed], [@kuhnert2026lens],
+    [ArcGIS#footnote[Commercial mapping software by Esri.] extension @koo2018geovisualizing], [2018#footnote[Year of the paper; we found no separate release date.]], [ArcGIS], [Geographic regions],
+    [Lightness of markers; saturation of markers; marker size; pattern density; interval rings; interval bars],
+    [Superimposed], [–],
+    [_vsup_ @correll2018task], [2018], [JavaScript (D3)], [Any plot with a color scale],
+    [Value-suppressing palette], [Superimposed], [@correll2018task],
+    [_multiscales_ @wilke2018multiscales], [2018], [R], [Any plot with a color scale],
+    [Bivariate map; value-suppressing palette], [Superimposed], [–],
+    [_uncertaincolors_ @buchner2018uncertaincolors], [2018], [Python], [Heatmaps],
+    [Saturation of areas], [Superimposed], [–],
+    [_pixelate_ @taylor2020pixelate], [2019], [R], [Geographic grids],
+    [Pixel size (larger for more uncertainty)], [Superimposed], [–],
+    [_bootplot_ @petek2026general], [2022], [Python], [Heatmaps of yes/no values],
+    [Averaged cells (mean color over samples)], [Superimposed], [–],
+    [_bartMan_ @inglis2024visualisations], [2024], [R], [Heatmaps of regression-tree models],
+    [Value-suppressing palette], [Superimposed], [–],
+    [_ggdibbler_ @mason2026ggdibbler], [2025], [R], [Any map of regions; heatmaps; contour plots],
+    [Pixel map#super[†]; overlaid contour lines (one set per sample)],
+    [Superimposed], [–],
+    [_vsup_ @goertz2025vsup], [2025], [Python], [Any plot with a color scale],
+    [Value-suppressing palette], [Superimposed], [–],
+    [_diegr_ @gerslova2026diegr], [2025], [R], [EEG topoplots],
+    [Confidence interval map], [Juxtaposed], [–],
+    [_ggincerta_ @ma2026reframing], [2025], [R], [Any map of regions; heatmaps],
+    [Bivariate map; value-suppressing palette; lightness, saturation or transparency of areas; pixel map#super[†]; rotated markers; face markers; dual map#super[†]], [Superimposed], [–],
+  ),
+  caption: [Examples of software that shows a value and its uncertainty in 2D data, by the year
+    of the first release with this function. Tools that show only statistical significance, general tools for bivariate colors and research prototypes without a public release are not included. †: explained in @tab:lit-glossary.],
+  kind: table,
+  placement: top,
+  scope: "parent",
+) <tab:tools>
 
 #place.flush()
 ]
@@ -1196,6 +1257,7 @@ the region labels used in the data. Participants saw the grid without labels.
 #let chapters = (
   (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
     (labels: ("tab:uncertainty-reporting",), body: part-lit-reporting),
+    (labels: ("tab:tools",), body: part-lit-tools),
     (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
       "fig:lit-preferences", "tab:lit-glossary"), body: part-lit-evaluations),
   )),

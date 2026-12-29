@@ -1,0 +1,29 @@
+tool,first_release,source,decision,reason_or_display,user_study
+AGUILA,2006,https://dspace.library.uu.nl/handle/1874/415590,included,Quantile and exceedance-probability maps,"Yes: Senaratne et al. 2012 (81 participants; shown as a video clip, not interactive)"
+Vizumap,2017,https://github.com/lydialucchesi/Vizumap,included,"Bivariate, pixel, glyph and exceedance maps","Yes: Kuhnert et al. 2026, preprint (39 participants; bivariate maps only)"
+Koo et al.,2018,ArcGIS; doi in refs.bib,included,"Overlaid symbols, coloring properties",None found
+vsup (D3),2018,https://github.com/uwdata/vsup,included,Value-suppressing palette,Yes: Correll et al. 2018 (the palettes)
+multiscales,2018,https://github.com/clauswilke/multiscales,included,"Value-suppressing and other bivariate scales, documented for uncertainty",None found
+uncertaincolors,2018,https://github.com/JohannesBuchner/uncertaincolors,included,Error changes saturation,None found
+pixelate,2019,refs.bib taylor2020pixelate,included,Lower resolution where uncertain,None found
+bootplot,2022,https://github.com/davidnabergoj/bootplot,included,Blended resampled images,None found
+bartMan,2024,CRAN,included,Value-suppressing palette in heatmaps,None found
+ggdibbler,2025,CRAN,included,Sampled values,None found
+vsup (Python),2025,https://github.com/JohnGoertz/vsup,included,Value-suppressing palette,None found
+diegr,2025,CRAN,included,"Lower bound, mean and upper bound topoplots",None found
+ggincerta,2025,CRAN,included,"Bivariate, VSUP, pixel, glyph maps",None found
+RVIS,1993,https://pure.psu.edu/en/publications/interface-design-for-geographic-visualization-tools-for-represent/,excluded,Research prototype; no public release found,Not checked
+Ensemble-Vis,2009,https://www.sci.utah.edu/~kpotter/publications/potter-2009-EVSV.pdf,excluded,"Two research prototypes (color for the mean, contours for SD); no public release found",None in the paper
+Noodles,2010,https://doi.org/10.1109/TVCG.2010.181,excluded,Research prototype; no public release found,Evaluated by two meteorologists (thesis abstract)
+visualizeR,2016,https://github.com/SantanderMetGroup/visualizeR,excluded,"Shows the probability of a forecast category, not an estimate with its uncertainty",Not checked
+CSTools,,CRAN,excluded,"Shows the probability of a forecast category, not an estimate with its uncertainty",Not checked
+svc-viz,2023,https://github.com/marquisvictor/svc-viz,excluded,Map only masks non-significant regions; uncertainty is in a 1D caterpillar plot,Not checked
+uvis,2018,https://github.com/bigdata-vis/uvis,excluded,Examples are bar charts and timelines (1D),Not checked
+FUMEplot,2025,https://github.com/djgroen/FUMEplot,excluded,"Time series, histograms, violin and bar plots (1D)",Not checked
+uncertainty-toolbox,,PyPI,excluded,By its description for predictive uncertainty; no 2D map described,Not checked
+"biscale, bivariatemaps, bivariateLeaflet",,CRAN,excluded,General bivariate color tools,Not checked
+bivariate-choropleth,,PyPI,excluded,General bivariate color tool,Not checked
+"Bivariate legend, Bivariate color polygon renderer, Bivariate QGIS Plugin, EquiMap",,QGIS plugins,excluded,General bivariate color tools,Not checked
+xclim,,https://github.com/Ouranosinc/xclim,excluded,Significance hatching only,Not checked
+FunMC2,,arXiv:2407.18015,excluded,"Uncertainty of contours and critical points, not a value map with its uncertainty",Not checked
+Coastal Inundation Under Climate Change,,QGIS plugins,excluded,Flood extent bands for one application; judged from the description only,Not checked
