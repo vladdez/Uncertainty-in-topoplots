@@ -145,7 +145,7 @@
       "keywords": ["R package", "EEG", "topoplot", "animation", "interactive graphics", "confidence interval"],
       "summary": "The CRAN reference manual for the diegr R package. It documents dynamic and interactive high-density EEG graphics, data manipulation, averaging, confidence intervals, scalp and topographic plots, and animations; it is API documentation, not an empirical paper.",
       "catalog_blurb": "Reference manual for interactive and animated EEG graphics in R.",
-      "key_findings": ["The package supports exploratory and communicative analysis of spatiotemporal high-density EEG signals.", "Its documented workflows include pointwise confidence intervals, jackknife averages, topographic plots, and 3D scalp representations."],
+      "key_findings": ["**User study:** No; this is a software manual.", "**2D uncertainty visualization:** Topoplots of the lower confidence bound, the average and the upper confidence bound, shown as separate maps, also animated.", "The package supports exploratory and communicative analysis of spatiotemporal high-density EEG signals.", "Its documented workflows include pointwise confidence intervals, jackknife averages, topographic plots, and 3D scalp representations."],
       "limitations": ["Package documentation dated August 2026; verify behavior against the installed package version."],
       "findings": [{"claim": "The package description states its focus on interactive plots and animations for temporal-spatial EEG signals.", "anchor": "p001-b001"}, {"claim": "The manual demonstrates confidence-interval waveforms and jackknife topographic averages.", "anchor": "p020-b006"}],
       "sections": [{"label": "Package metadata", "description": "Version, purpose, dependencies, and authorship.", "anchor": "p001-b001"}, {"label": "Topographic example", "description": "Jackknife average passed to topo_plot.", "anchor": "p020-b006"}],
@@ -295,7 +295,8 @@
       "keywords": ["attribute uncertainty", "vector data", "ArcGIS", "choropleth", "proportional symbols", "bivariate mapping"],
       "summary": "Proposes a framework for showing attribute uncertainty in vector GIS data by extending bivariate mapping. An ArcGIS extension implements overlaid symbols on choropleths, color properties on proportional symbols, and composite proportional symbols.",
       "catalog_blurb": "Bivariate GIS framework and ArcGIS tools for vector attribute uncertainty.",
-      "key_findings": ["The design chooses uncertainty encodings according to whether the mapped attribute uses choropleth or proportional-symbol representation.", "The implementation provides three concrete tools inside a standard GIS environment."],
+      "key_findings": ["**User study:** No. The authors leave the evaluation of effectiveness to future research.",
+        "The three tools are also the uncertainty menu of the program SAAR (Spatial Analysis using ArcGIS Engine and R) by the same authors.", "**2D uncertainty visualization:** Symbols over a colored map (texture spacing, bars, circle size); saturation and color value of proportional symbols; composite symbols that show the confidence interval.", "The design chooses uncertainty encodings according to whether the mapped attribute uses choropleth or proportional-symbol representation.", "The implementation provides three concrete tools inside a standard GIS environment."],
       "limitations": ["The paper emphasizes framework and implementation rather than a large controlled user evaluation."],
       "findings": [{"claim": "The abstract defines the framework and its three ArcGIS visualization tools.", "anchor": "p001-b007"}, {"claim": "The motivation is the lack of uncertainty tools in standard GIS environments.", "anchor": "p001-b008"}],
       "sections": [{"label": "Abstract", "description": "Framework and implementation summary.", "anchor": "p001-b007"}, {"label": "Introduction", "description": "Spatial-data uncertainty and user need.", "anchor": "p001-b008"}],
@@ -460,7 +461,7 @@
       "keywords": ["random images", "resampling", "image aggregation", "coverage", "overlay", "Python"],
       "summary": "Treats a plot as a function of uncertain quantities, samples the induced distribution over rendered images, and aggregates those images into one uncertainty display. The framework generalizes overlay methods and can make confidence intervals and bands emerge without special-purpose plotting routines.",
       "catalog_blurb": "General uncertainty graphics via resampling and pixel-level image aggregation.",
-      "key_findings": ["The method requires a base uncertainty distribution and ordinary plotting code, then operates on the resulting images.", "It provides coverage guarantees for several common visual-inference tasks and an open-source IID reference implementation."],
+      "key_findings": ["**User study:** No. The authors list questions that need user evaluation.", "**2D uncertainty visualization:** Average of many images of the plot, each drawn from resampled data; the only heatmap example has yes/no cells (Figure 11k).", "The method requires a base uncertainty distribution and ordinary plotting code, then operates on the resulting images.", "It provides coverage guarantees for several common visual-inference tasks and an open-source IID reference implementation."],
       "limitations": ["Raster-only proof of concept; anti-aliasing, intensity perception, color mixing, and dependence beyond IID data require care."],
       "findings": [{"claim": "The abstract describes the distribution-over-images construction and emergent intervals or bands.", "anchor": "p001-b006"}, {"claim": "The conclusion states coverage guarantees and the link to standard inference.", "anchor": "p019-b007"}],
       "sections": [{"label": "Abstract", "description": "General construction and implementation.", "anchor": "p001-b006"}, {"label": "Practical limitations", "description": "Graphics-engine and raster constraints.", "anchor": "p007-b006"}, {"label": "Conclusion", "description": "Guarantees and relationship to overlay methods.", "anchor": "p019-b007"}],
@@ -3048,6 +3049,893 @@
         {
           "paper": "falk2009subjective",
           "reason": "Primary study of the 5x5 grid task summarized in this review."
+        }
+      ]
+    },
+    {
+      "id": "lucchesi2021vizumap",
+      "title": "Vizumap: An R Package for Visualising Uncertainty in Spatial Data",
+      "year": 2021,
+      "type": "article",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "bivariate maps",
+        "uncertainty visualization"
+      ],
+      "keywords": [
+        "Vizumap",
+        "R",
+        "bivariate choropleth map",
+        "pixel map",
+        "glyph map",
+        "exceedance probability",
+        "rotation",
+        "animation"
+      ],
+      "summary": "Short software paper on the R package Vizumap. It offers four map types for regional estimates with uncertainty: bivariate choropleth map, pixel map (optionally animated), glyph map with rotated glyphs, and exceedance probability map, illustrated with sediment predictions for one Australian catchment.",
+      "catalog_blurb": "R package with bivariate, pixel, glyph and exceedance probability maps for regional data.",
+      "key_findings": [
+        "**User study:** No, not in this paper. Bivariate maps made with the package were tested later by Kuhnert et al. (2026).",
+        "**2D uncertainty visualization:** Bivariate map; pixel map with sampled values, also animated; glyph map with rotated markers; map of the probability of exceeding a threshold.",
+        "In a pixel map, each region is divided into small pixels whose colors are sampled from the estimate's distribution; uncertain regions look pixelated, certain ones smooth.",
+        "In the glyph map, color shows the estimate and rotation shows the uncertainty.",
+        "Pixel maps can be animated so that uncertain regions flicker."
+      ],
+      "limitations": [
+        "Software description with one example data set; no user evaluation."
+      ],
+      "findings": [
+        {
+          "claim": "Pixels are filled with colors sampled according to the specified distribution; uncertain areas appear pixelated.",
+          "anchor": "p001-b006"
+        },
+        {
+          "claim": "Glyphs are filled by the estimate and rotated by the uncertainty.",
+          "anchor": "p001-b007"
+        },
+        {
+          "claim": "The bivariate example bins both variables by terciles.",
+          "anchor": "p002-b009"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Summary",
+          "description": "The four map types.",
+          "anchor": "p001-b005"
+        },
+        {
+          "label": "Pixel map",
+          "description": "Sampling and animation.",
+          "anchor": "p003-b002"
+        },
+        {
+          "label": "Glyph map",
+          "description": "Color and rotation.",
+          "anchor": "p003-b005"
+        },
+        {
+          "label": "Exceedance probability map",
+          "description": "Probability of exceeding a threshold.",
+          "anchor": "p004-b002"
+        }
+      ],
+      "related": [
+        {
+          "paper": "kuhnert2026lens",
+          "reason": "User study of bivariate maps made with this package."
+        },
+        {
+          "paper": "ma2026reframing",
+          "reason": "Re-implements these map types in ggplot2 and compares the workflow."
+        },
+        {
+          "paper": "taylor2020pixelate",
+          "reason": "Uses pixel size instead of sampled pixel colors."
+        }
+      ]
+    },
+    {
+      "id": "taylor2020pixelate",
+      "title": "Pixelate to Communicate: Visualising Uncertainty in Maps of Disease Risk and Other Spatial Continua",
+      "year": 2020,
+      "type": "preprint",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "uncertainty visualization"
+      ],
+      "keywords": [
+        "pixelate",
+        "R",
+        "pixelation",
+        "pixel size",
+        "resolution",
+        "isopleth map",
+        "malaria",
+        "illusion of precision"
+      ],
+      "summary": "Proposes showing spatially continuous predictions and their uncertainty in one map by varying the pixel size: areas with high average uncertainty are averaged over large pixels, certain areas keep a fine resolution. Illustrated with malaria incidence in central Africa and provided as the R package pixelate.",
+      "catalog_blurb": "Pixel size as the uncertainty cue: larger pixels where predictions are more uncertain.",
+      "key_findings": [
+        "**User study:** No. The authors call for experiments.",
+        "**2D uncertainty visualization:** Map with varying pixel size: larger pixels where average uncertainty is higher.",
+        "Predictions are grouped into large initial pixels and averaged over smaller nested pixels where average uncertainty is lower.",
+        "The smallest pixel contains a single prediction.",
+        "The authors call the method a proof of concept that still needs experiments."
+      ],
+      "limitations": [
+        "No user study; effects of parameter choices, visual distortion and comparison with other methods are untested."
+      ],
+      "findings": [
+        {
+          "claim": "Pixel size depends on the quantile interval of the average uncertainty in each large pixel.",
+          "anchor": "p002-b006"
+        },
+        {
+          "claim": "Pixelation is proposed as a proof of concept; experiments are needed.",
+          "anchor": "p005-b003"
+        },
+        {
+          "claim": "Without variation among the pixelated predictions, variation in uncertainty is invisible.",
+          "anchor": "p004-b008"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "One map with varying pixel size.",
+          "anchor": "p001-b007"
+        },
+        {
+          "label": "Methodological overview",
+          "description": "How pixel sizes are chosen.",
+          "anchor": "p002-b006"
+        },
+        {
+          "label": "Malaria example",
+          "description": "Pixelated and original maps.",
+          "anchor": "p004-b003"
+        },
+        {
+          "label": "Discussion",
+          "description": "Relation to other methods and limitations.",
+          "anchor": "p004-b008"
+        }
+      ],
+      "related": [
+        {
+          "paper": "lucchesi2021vizumap",
+          "reason": "Uses equal-size pixels with sampled colors instead."
+        },
+        {
+          "paper": "maceachren1992visualizing",
+          "reason": "Early discussion of resolution and focus as uncertainty cues."
+        }
+      ]
+    },
+    {
+      "id": "ma2026reframing",
+      "title": "Reframing Spatial Uncertainty Visualisation with a Layered Grammar of Graphics",
+      "year": 2026,
+      "type": "preprint",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "bivariate maps",
+        "uncertainty visualization"
+      ],
+      "keywords": [
+        "ggincerta",
+        "ggplot2",
+        "grammar of graphics",
+        "bivariate choropleth map",
+        "VSUP",
+        "fade palette",
+        "pixel map",
+        "glyph map",
+        "dual map",
+        "fMRI"
+      ],
+      "summary": "Presents the R package ggincerta, which builds uncertainty maps directly from ggplot2 layers and scales: bivariate choropleth maps with blended, fading or value-suppressing palettes, pixel maps, glyph maps, and a new dual map. Demonstrated with simulated data and three applications, including cortical fMRI maps.",
+      "catalog_blurb": "ggplot2 extension for bivariate, value-suppressing, pixel, glyph and dual maps.",
+      "key_findings": [
+        "**User study:** No.",
+        "**2D uncertainty visualization:** Bivariate map with a blended palette; bivariate map with a fade palette (lightness, transparency or saturation); value-suppressing palette; pixel map; rotated markers or face markers; dual map (marker color for the value, gray fill for the uncertainty).",
+        "The fade palette encodes uncertainty by lightness by default, or by transparency or desaturation.",
+        "Drop-shaped glyphs encode uncertainty by rotation angle; Chernoff faces by the smile.",
+        "The dual map shows the value as glyph color and the uncertainty as gray fill of the region.",
+        "The authors state that their examples do not establish which method suits which task."
+      ],
+      "limitations": [
+        "No user evaluation; observations about legibility come from the authors' own simulated examples."
+      ],
+      "findings": [
+        {
+          "claim": "The fade palette varies lightness, transparency or saturation with uncertainty.",
+          "anchor": "p007-b011"
+        },
+        {
+          "claim": "In a pixel map, cells within each region take values sampled from its distribution.",
+          "anchor": "p009-b003"
+        },
+        {
+          "claim": "Drop glyphs encode uncertainty by rotation angle.",
+          "anchor": "p010-b002"
+        },
+        {
+          "claim": "The examples do not establish which methods best support particular tasks.",
+          "anchor": "p014-b010"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Framework and package.",
+          "anchor": "p001-b016"
+        },
+        {
+          "label": "Palettes",
+          "description": "Fade palette.",
+          "anchor": "p007-b011"
+        },
+        {
+          "label": "VSUP",
+          "description": "Value-suppressing palette.",
+          "anchor": "p007-b013"
+        },
+        {
+          "label": "Pixel map",
+          "description": "Sampled cells in each region.",
+          "anchor": "p009-b003"
+        },
+        {
+          "label": "Glyph map",
+          "description": "Rotation and faces.",
+          "anchor": "p010-b002"
+        },
+        {
+          "label": "Dual map",
+          "description": "Glyph color over gray fill.",
+          "anchor": "p010-b011"
+        },
+        {
+          "label": "fMRI application",
+          "description": "Bivariate colors on the cortex.",
+          "anchor": "p011-b020"
+        },
+        {
+          "label": "Discussion",
+          "description": "Limits and future work.",
+          "anchor": "p014-b010"
+        }
+      ],
+      "related": [
+        {
+          "paper": "lucchesi2021vizumap",
+          "reason": "Compared workflow; source of the pixel and rotated-glyph designs."
+        },
+        {
+          "paper": "correll2018task",
+          "reason": "Source of the value-suppressing palette."
+        },
+        {
+          "paper": "mason2026ggdibbler",
+          "reason": "Related ggplot2 extension based on sampled values."
+        }
+      ]
+    },
+    {
+      "id": "mason2026ggdibbler",
+      "title": "ggdibbler: Add Uncertainty to Data Visualisations",
+      "year": 2026,
+      "type": "software manual",
+      "topics": [
+        "software tools",
+        "uncertainty visualization",
+        "statistical graphics",
+        "sample-based visualization"
+      ],
+      "keywords": [
+        "ggdibbler",
+        "ggplot2",
+        "signal suppression",
+        "distributions",
+        "sampled values",
+        "dodge",
+        "subdivide",
+        "transparency"
+      ],
+      "summary": "Reference manual of the R package ggdibbler, version 0.6.5. The user writes an ordinary ggplot but replaces variables with distributions; the package draws several sampled values per distribution, side by side, in a subdivided area, or overlaid with transparency, with the goal of signal suppression.",
+      "catalog_blurb": "ggplot2 extension that draws sampled values from distributions in ordinary plots.",
+      "key_findings": [
+        "**User study:** No; this is a software manual.",
+        "**2D uncertainty visualization:** Sampled values drawn in one plot: heatmap cells split into parts side by side, map areas filled with a grid of sampled values (like a pixel map), or transparent overlays.",
+        "Ten values are sampled per distribution by default in the tile and raster functions.",
+        "For geographic areas, the fill is replaced with a grid whose cells each show one outcome from the fill distribution."
+      ],
+      "limitations": [
+        "Package documentation, not an empirical evaluation; the perceptual effect of signal suppression is not tested here."
+      ],
+      "findings": [
+        {
+          "claim": "The package converts a plot with distributions into its signal suppression counterpart.",
+          "anchor": "p001-b004"
+        },
+        {
+          "claim": "Tiles are drawn side by side by default, with ten samples.",
+          "anchor": "p070-b007"
+        },
+        {
+          "claim": "geom_sf_sample fills each area with a grid of outcomes.",
+          "anchor": "p081-b010"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Description",
+          "description": "Goal and approach.",
+          "anchor": "p001-b004"
+        },
+        {
+          "label": "Tiles and rasters",
+          "description": "Heatmap functions.",
+          "anchor": "p070-b007"
+        },
+        {
+          "label": "geom_sf_sample",
+          "description": "Maps of areas.",
+          "anchor": "p081-b010"
+        },
+        {
+          "label": "Subdivide position",
+          "description": "Random fill in a fixed outline.",
+          "anchor": "p098-b015"
+        }
+      ],
+      "related": [
+        {
+          "paper": "lucchesi2021vizumap",
+          "reason": "Pixel map with the same idea of sampled cells within a region."
+        },
+        {
+          "paper": "petek2026general",
+          "reason": "Averages images of resampled data instead of drawing the samples."
+        },
+        {
+          "paper": "ma2026reframing",
+          "reason": "Another ggplot2 extension for uncertainty."
+        }
+      ]
+    },
+    {
+      "id": "inglis2024visualisations",
+      "title": "Visualisations for Bayesian Additive Regression Trees",
+      "year": 2024,
+      "type": "article",
+      "topics": [
+        "software tools",
+        "uncertainty visualization",
+        "statistical graphics",
+        "bivariate color maps"
+      ],
+      "keywords": [
+        "bartMan",
+        "BART",
+        "VSUP",
+        "heatmap",
+        "variable importance",
+        "interaction",
+        "coefficient of variation",
+        "posterior"
+      ],
+      "summary": "Presents plots for Bayesian additive regression tree models in the R package bartMan. For uncertainty in 2D, a heatmap of variable importance and interactions uses a value-suppressing palette, with posterior uncertainty given as the coefficient of variation.",
+      "catalog_blurb": "Heatmaps of tree-model importance and interactions with value-suppressing colors (bartMan).",
+      "key_findings": [
+        "**User study:** No.",
+        "**2D uncertainty visualization:** Heatmap with a value-suppressing palette; uncertainty is the coefficient of variation.",
+        "Importance is on the heatmap diagonal and interactions off the diagonal.",
+        "The authors prefer the coefficient of variation because larger proportions tend to have greater uncertainty.",
+        "In a simulated example, most spurious importance values had a moderate relative uncertainty in the value-suppressing heatmap."
+      ],
+      "limitations": [
+        "No user study of the displays; the benefit of the palette is shown by the authors' reading of examples."
+      ],
+      "findings": [
+        {
+          "claim": "Heatmaps of importance and interaction are adapted to show uncertainty with a VSUP.",
+          "anchor": "p009-b003"
+        },
+        {
+          "claim": "The coefficient of variation is the preferred uncertainty measure.",
+          "anchor": "p009-b004"
+        },
+        {
+          "claim": "Using proportions alone can mislead; relative uncertainty provides a correction, according to the authors.",
+          "anchor": "p025-b003"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Models, plots and package.",
+          "anchor": "p001-b004"
+        },
+        {
+          "label": "VSUP",
+          "description": "Why this palette.",
+          "anchor": "p002-b005"
+        },
+        {
+          "label": "Heatmap with uncertainty",
+          "description": "Design and example.",
+          "anchor": "p009-b003"
+        },
+        {
+          "label": "Simulated comparison",
+          "description": "With and without uncertainty.",
+          "anchor": "p020-b002"
+        },
+        {
+          "label": "Discussion",
+          "description": "Drawbacks.",
+          "anchor": "p025-b003"
+        }
+      ],
+      "related": [
+        {
+          "paper": "correll2018task",
+          "reason": "Source and evaluation of the value-suppressing palette."
+        },
+        {
+          "paper": "strode2019operationalizing",
+          "reason": "Cited for the choice of palette colors."
+        },
+        {
+          "paper": "teuling2011bivariate",
+          "reason": "Cited for conventional bivariate maps."
+        }
+      ]
+    },
+    {
+      "id": "kuhnert2026lens",
+      "title": "No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps",
+      "year": 2026,
+      "type": "preprint",
+      "topics": [
+        "geospatial uncertainty",
+        "bivariate maps",
+        "decision making",
+        "empirical evaluation"
+      ],
+      "keywords": [
+        "Vizumap",
+        "bivariate map",
+        "univariate map",
+        "ranking task",
+        "Great Barrier Reef",
+        "expertise",
+        "cognitive load",
+        "Bradley-Terry"
+      ],
+      "summary": "User study with 39 recruited professionals who ranked five catchment regions for future sampling on univariate maps and on bivariate maps with uncertainty made with Vizumap. Map type was associated with different rankings in two of five years. No ranking was defined as correct, so the study shows changed decisions, not better ones.",
+      "catalog_blurb": "Bivariate uncertainty maps changed rankings in two of five map years; no correct answer was defined.",
+      "key_findings": [
+        "**User study:** Yes. 39 professionals recruited, 38 analyzed; ranking of five regions on maps with and without uncertainty; no correct answer defined.",
+        "**2D uncertainty visualization:** Bivariate map (3x3 colors, made with Vizumap), compared with a map without uncertainty.",
+        "Map type effects were significant for 1992/1993 and 2005/2006 but not for the other three years.",
+        "Familiarity with the reef was associated with rankings in four of five years; it did not interact with map type.",
+        "21 participants (54%) called uncertainty information extremely useful.",
+        "Some participants reported higher cognitive load with the bivariate maps."
+      ],
+      "limitations": [
+        "Small snowball sample, one case study, hypothetical decisions, fixed map order within each group, and no correct answer."
+      ],
+      "findings": [
+        {
+          "claim": "The task intentionally had no objectively correct ranking.",
+          "anchor": "p004-b009"
+        },
+        {
+          "claim": "No interaction between map type and familiarity in any year.",
+          "anchor": "p009-b005"
+        },
+        {
+          "claim": "The authors conclude that uncertainty visualizations do not have a uniform effect on decisions.",
+          "anchor": "p014-b002"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Aim, sample and main results.",
+          "anchor": "p001-b012"
+        },
+        {
+          "label": "Bivariate map",
+          "description": "How the Vizumap colors are built.",
+          "anchor": "p003-b010"
+        },
+        {
+          "label": "Stimuli and task",
+          "description": "Ten maps, ranking of five regions.",
+          "anchor": "p004-b008"
+        },
+        {
+          "label": "Design",
+          "description": "Two starting orders.",
+          "anchor": "p006-b005"
+        },
+        {
+          "label": "Model results",
+          "description": "Likelihood ratio tests.",
+          "anchor": "p009-b005"
+        },
+        {
+          "label": "Usefulness ratings",
+          "description": "Shares per answer.",
+          "anchor": "p010-b023"
+        },
+        {
+          "label": "Limitations",
+          "description": "Sample, scope and survey tool.",
+          "anchor": "p015-b004"
+        }
+      ],
+      "related": [
+        {
+          "paper": "lucchesi2021vizumap",
+          "reason": "The package used to make the maps."
+        },
+        {
+          "paper": "correll2018task",
+          "reason": "Controlled test of bivariate and value-suppressing maps with accuracy measures."
+        },
+        {
+          "paper": "retchless2016guide",
+          "reason": "User study of several uncertainty map designs."
+        }
+      ]
+    },
+    {
+      "id": "pebesma2006dynamic",
+      "title": "Dynamic Visualisation of Spatial and Spatio-Temporal Probability Distribution Functions",
+      "year": 2006,
+      "type": "conference paper",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "uncertainty visualization",
+        "temporal visualization"
+      ],
+      "keywords": [
+        "AGUILA",
+        "interactive maps",
+        "quantile",
+        "exceedance probability",
+        "cumulative distribution",
+        "raster maps",
+        "linked views",
+        "kriging"
+      ],
+      "summary": "Presents AGUILA, a cross-platform tool for interactive maps of gridded probability distributions. The user moves a line in a distribution plot to choose a quantile or a threshold, and the maps update; a further view classifies cells as lower, higher or not distinguishable from the threshold.",
+      "catalog_blurb": "AGUILA: interactive quantile, probability and classified-interval maps linked to a distribution plot.",
+      "key_findings": [
+        "**User study:** No, not in this paper. AGUILA was tested later by Senaratne et al. (2012).",
+        "**2D uncertainty visualization:** Interactive quantile map; map of the probability of being below a threshold; map of classified confidence intervals; each linked to a plot of the distribution.",
+        "The basic view is a map of the median; dragging a line in the distribution plot changes the quantile shown in the maps.",
+        "A second view shows cumulative probability for a chosen threshold.",
+        "A separate window shows the distribution curves for the place under the cursor."
+      ],
+      "limitations": [
+        "No user evaluation; at the time of writing the tool showed cumulative rather than exceedance probability."
+      ],
+      "findings": [
+        {
+          "claim": "Maps show quantiles or probabilities, with the level or threshold changed interactively.",
+          "anchor": "p002-b006"
+        },
+        {
+          "claim": "The distribution curves under the cursor appear in a separate window linked to the maps.",
+          "anchor": "p006-b002"
+        },
+        {
+          "claim": "The probability view shows one minus the exceedance probability.",
+          "anchor": "p007-b002"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Purpose and functions.",
+          "anchor": "p002-b006"
+        },
+        {
+          "label": "Quantile view",
+          "description": "Median map and distribution window.",
+          "anchor": "p006-b002"
+        },
+        {
+          "label": "Probability view",
+          "description": "Maps for a chosen threshold.",
+          "anchor": "p006-b004"
+        },
+        {
+          "label": "Classified intervals",
+          "description": "Lower, higher or not distinguishable.",
+          "anchor": "p007-b003"
+        },
+        {
+          "label": "Comparison",
+          "description": "Animation and two-dimensional legends.",
+          "anchor": "p007-b007"
+        }
+      ],
+      "related": [
+        {
+          "paper": "senaratne2012usability",
+          "reason": "User study that included AGUILA."
+        },
+        {
+          "paper": "ehlschlaeger1997visualizing",
+          "reason": "Cited for sudden transitions in animated simulations."
+        }
+      ]
+    },
+    {
+      "id": "taylor2020porthole",
+      "title": "Porthole and Stormcloud: Tools for Visualisation of Spatiotemporal M/EEG Statistics",
+      "year": 2020,
+      "type": "article",
+      "topics": [
+        "neuroscience and EEG",
+        "scalp topography",
+        "software tools",
+        "animation"
+      ],
+      "keywords": [
+        "Porthole",
+        "Stormcloud",
+        "MATLAB",
+        "SPM",
+        "scalp map",
+        "space-time cube",
+        "statistical parametric map",
+        "3D rendering"
+      ],
+      "summary": "Presents two MATLAB tools for thresholded M/EEG statistics over scalp and time: Porthole, an animated or interactive scalp map with an annotated timeline, and Stormcloud, a 3D rendering of significant clusters with scalp maps at their peaks. They show statistical significance, not the uncertainty of a voltage estimate.",
+      "catalog_blurb": "MATLAB tools for animated scalp maps and 3D clusters of M/EEG statistics.",
+      "key_findings": [
+        "**User study:** No.",
+        "**2D uncertainty visualization:** None for the uncertainty of a value. The tools show thresholded statistics: animated scalp maps (Porthole) and 3D clusters with scalp maps (Stormcloud).",
+        "Porthole animates scalp maps with a color-coded timeline and optional manual control.",
+        "Stormcloud maps the significance of each voxel to its opacity.",
+        "The authors note that a series of static scalp maps has high spatial but low temporal resolution."
+      ],
+      "limitations": [
+        "Tools for statistical maps, not for the uncertainty of an ERP topoplot; no user evaluation in the paper."
+      ],
+      "findings": [
+        {
+          "claim": "The tools show thresholded statistics as animated scalp maps and 3D clusters.",
+          "anchor": "p001-b008"
+        },
+        {
+          "claim": "Voxel opacity is proportional to the significance level.",
+          "anchor": "p008-b002"
+        },
+        {
+          "claim": "Watching an animation requires viewers to hold information in working memory.",
+          "anchor": "p011-b002"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Aim and tools.",
+          "anchor": "p001-b006"
+        },
+        {
+          "label": "Existing methods",
+          "description": "Critique of M/EEG displays.",
+          "anchor": "p002-b001"
+        },
+        {
+          "label": "Porthole",
+          "description": "Display and timeline.",
+          "anchor": "p005-b001"
+        },
+        {
+          "label": "Stormcloud",
+          "description": "Rendering of clusters.",
+          "anchor": "p008-b002"
+        },
+        {
+          "label": "Discussion",
+          "description": "Animation, interaction and viewpoint.",
+          "anchor": "p011-b002"
+        }
+      ],
+      "related": [
+        {
+          "paper": "gerslova2026diegr",
+          "reason": "Another EEG package with animated and interactive scalp maps."
+        },
+        {
+          "paper": "mikheev2024art",
+          "reason": "Survey of topoplot practice and software."
+        },
+        {
+          "paper": "ehinger2018eegvis",
+          "reason": "MATLAB toolbox for EEG visualization."
+        }
+      ]
+    },
+    {
+      "id": "blower2015communicating",
+      "title": "Communicating Thematic Data Quality with Web Map Services",
+      "year": 2015,
+      "type": "article",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "bivariate maps",
+        "uncertainty visualization"
+      ],
+      "keywords": [
+        "ncWMS",
+        "WMS-Q",
+        "web map service",
+        "bivariate color map",
+        "stippling",
+        "contours",
+        "confidence triangles",
+        "sea surface temperature"
+      ],
+      "summary": "Describes WMS-Q, a way to send data quality through web map services, and its implementation in the open-source map server ncWMS. New styles draw a gridded value with its uncertainty in one map: contours, stippling, black shading, a bivariate color map, or confidence triangles.",
+      "catalog_blurb": "Web map server (ncWMS) with bivariate, stippled, shaded, contoured and confidence-triangle maps.",
+      "key_findings": [
+        "**User study:** No.",
+        "**2D uncertainty visualization:** Contours of the uncertainty over the value map; stippling, denser for more uncertainty; black shading; bivariate map (brightness for the value, saturation for the uncertainty); confidence triangles that show the lower and upper bound in each small square.",
+        "Contours, stippling, bivariate color maps and glyphs were not supported by the existing map-styling standard, so the authors propose extensions.",
+        "The bivariate color map cites Teuling et al. (2011)."
+      ],
+      "limitations": [
+        "Software and standards paper; the displays were not compared or tested with users."
+      ],
+      "findings": [
+        {
+          "claim": "Figure 1 shows sea surface temperature with its uncertainty as contours, stippling, black shading and a bivariate color map.",
+          "anchor": "p009-b003"
+        },
+        {
+          "claim": "Confidence triangles color the two halves of each square by the lower and upper bound.",
+          "anchor": "p011-b010"
+        },
+        {
+          "claim": "The new styles are implemented in the ncWMS-Q software.",
+          "anchor": "p011-b011"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "WMS-Q and the styling extensions.",
+          "anchor": "p001-b016"
+        },
+        {
+          "label": "Figure 1",
+          "description": "Four displays of one data set.",
+          "anchor": "p009-b003"
+        },
+        {
+          "label": "Extensions to Symbology Encoding",
+          "description": "Ways to show uncertainty in raster data.",
+          "anchor": "p011-b005"
+        },
+        {
+          "label": "Server implementations",
+          "description": "ncWMS and MiraMon.",
+          "anchor": "p012-b007"
+        },
+        {
+          "label": "Discussion",
+          "description": "Future displays and use.",
+          "anchor": "p014-b004"
+        }
+      ],
+      "related": [
+        {
+          "paper": "teuling2011bivariate",
+          "reason": "Cited source for the bivariate color map."
+        },
+        {
+          "paper": "pebesma2006dynamic",
+          "reason": "Another tool for gridded geographic data with uncertainty."
+        },
+        {
+          "paper": "koo2018geovisualizing",
+          "reason": "Similar set of displays for regions instead of grids."
+        }
+      ]
+    },
+    {
+      "id": "koo2018integrating",
+      "title": "Integrating spatial data analysis functionalities in a GIS environment: Spatial Analysis using ArcGIS Engine and R (SAAR)",
+      "year": 2018,
+      "type": "article",
+      "topics": [
+        "software tools",
+        "geospatial uncertainty",
+        "bivariate maps",
+        "uncertainty visualization"
+      ],
+      "keywords": [
+        "SAAR",
+        "ArcGIS Engine",
+        "R",
+        "choropleth map",
+        "proportional symbols",
+        "overlaid symbols",
+        "coefficient of variation",
+        "focus group"
+      ],
+      "summary": "Presents SAAR, a standalone Windows program for spatial statistics built on ArcGIS Engine and R. One of its menus draws a regional value together with its uncertainty, using the three methods of Koo et al. (2018, Geovisualizing attribute uncertainty).",
+      "catalog_blurb": "Standalone program (SAAR) for spatial statistics with maps of a value and its uncertainty.",
+      "key_findings": [
+        "**User study:** Only of the program as a whole: 13 graduate students tried it and answered six open questions. Reading of the uncertainty maps was not tested.",
+        "**2D uncertainty visualization:** Texture over a choropleth map, denser for more uncertainty; proportional circles, lighter for more uncertainty; composite symbols. Also animation (longer duration for less uncertainty) and an interactive control by level of uncertainty.",
+        "SAAR is a standalone application, not an extension inside ArcGIS, but needs a valid Esri license and runs only on Windows.",
+        "It also offers map classification methods that take uncertainty into account."
+      ],
+      "limitations": [
+        "The evaluation was a small focus group about general usefulness, not a test of the uncertainty displays."
+      ],
+      "findings": [
+        {
+          "claim": "SAAR is a standalone application that requires a valid Esri license.",
+          "anchor": "p003-b007"
+        },
+        {
+          "claim": "Figure 12 shows denser texture and lighter circles for higher uncertainty.",
+          "anchor": "p012-b003"
+        },
+        {
+          "claim": "Thirteen graduate students evaluated the program with six open questions.",
+          "anchor": "p013-b003"
+        }
+      ],
+      "sections": [
+        {
+          "label": "Abstract",
+          "description": "Purpose of SAAR.",
+          "anchor": "p001-b006"
+        },
+        {
+          "label": "Architecture",
+          "description": "ArcGIS Engine, .NET and R.",
+          "anchor": "p003-b007"
+        },
+        {
+          "label": "Uncertainty visualization",
+          "description": "Three display methods and map classification.",
+          "anchor": "p012-b003"
+        },
+        {
+          "label": "Software evaluation",
+          "description": "Focus group.",
+          "anchor": "p013-b003"
+        }
+      ],
+      "related": [
+        {
+          "paper": "koo2018geovisualizing",
+          "reason": "Describes the uncertainty displays that SAAR implements."
+        },
+        {
+          "paper": "blower2015communicating",
+          "reason": "Similar set of displays for grids instead of regions."
         }
       ]
     }

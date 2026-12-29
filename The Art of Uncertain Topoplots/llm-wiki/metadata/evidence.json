@@ -5537,6 +5537,1181 @@
         "position effects",
         "choice"
       ]
+    },
+    {
+      "id": "lucchesi2021vizumap",
+      "source_type": "software paper",
+      "research_questions": [
+        {
+          "text": "How can uncertainty of spatial estimates be communicated in maps, and which map types does Vizumap provide for this?",
+          "refs": [
+            "p001-b005"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Provides functions for bivariate choropleth, pixel, glyph and exceedance probability maps in R.",
+          "refs": [
+            "p001-b005",
+            "p001-b006",
+            "p001-b007",
+            "p001-b008"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Software description with a worked example.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Four map types applied to total suspended sediment predictions for the upper Burdekin catchment.",
+        "measurements": "No performance or perceptual measures.",
+        "analysis": "Descriptive.",
+        "refs": [
+          "p002-b007",
+          "p002-b009"
+        ]
+      },
+      "claims": [
+        {
+          "id": "lucchesi-pixel-map",
+          "type": "descriptive_documentation",
+          "text": "A pixel map divides each region into small pixels filled with colors sampled from the estimate's distribution, so regions with more uncertainty appear pixelated and those with less appear smooth.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p001-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "lucchesi-pixel-animation",
+          "type": "descriptive_documentation",
+          "text": "Pixel maps can be animated so that pixels flicker between sampled values, with the most visible movement in uncertain areas.",
+          "quantitative": "Not applicable; no viewer test reported.",
+          "refs": [
+            {
+              "anchor": "p001-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "lucchesi-glyph-map",
+          "type": "descriptive_documentation",
+          "text": "The glyph map places equal-size glyphs at region centroids; color represents the estimate and rotation the uncertainty.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p001-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b005",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "lucchesi-exceedance",
+          "type": "descriptive_documentation",
+          "text": "The exceedance probability map shows the probability of exceeding a nominated threshold.",
+          "quantitative": "Example threshold: 837 mg/L of suspended sediment.",
+          "refs": [
+            {
+              "anchor": "p001-b008",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p004-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors believe the package is useful in a wide range of applications; this is not tested in the paper.",
+          "refs": [
+            "p002-b006"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The paper reports no user evaluation of the map types.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p002-b006"
+          ]
+        }
+      ],
+      "topics": [
+        "spatial uncertainty software",
+        "pixel map",
+        "glyph rotation",
+        "bivariate map"
+      ]
+    },
+    {
+      "id": "taylor2020pixelate",
+      "source_type": "method preprint with software",
+      "research_questions": [
+        {
+          "text": "How can predictions of a spatial continuum and their uncertainty be shown together in a single map?",
+          "refs": [
+            "p001-b007"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Introduces varying pixel size as an uncertainty cue and provides the R package pixelate.",
+          "refs": [
+            "p002-b003",
+            "p002-b006"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Method proposal with an illustrative case.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Predicted 2017 P. falciparum incidence in central Africa, shown pixelated, unpixelated and as a separate uncertainty map.",
+        "measurements": "No performance or perceptual measures.",
+        "analysis": "Average uncertainty per large pixel is split into quantile intervals that set the nested pixel size.",
+        "refs": [
+          "p002-b006",
+          "p003-b019"
+        ]
+      },
+      "claims": [
+        {
+          "id": "taylor-pixelate-method",
+          "type": "methodological_claim",
+          "text": "Averaging predictions over larger pixels where average uncertainty is high shows fine detail only where predictions are more certain.",
+          "quantitative": "Example: six pixel sizes; at least 12 large pixels in each direction.",
+          "refs": [
+            {
+              "anchor": "p002-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p003-b019",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "taylor-pixelate-single-map",
+          "type": "author_interpretation",
+          "text": "The authors argue that one pixelated map supports faster identification of certain and uncertain high-risk areas than separate prediction and uncertainty maps.",
+          "quantitative": "Not tested; illustrated with one map.",
+          "refs": [
+            {
+              "anchor": "p004-b004",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "Pixelation is offered as a simple and flexible proof of concept that needs experimental comparison with alternatives.",
+          "refs": [
+            "p005-b003"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Perception of area varies between people, and uncertainty becomes invisible where the pixelated predictions do not vary in space.",
+          "source": "authors",
+          "refs": [
+            "p004-b008"
+          ]
+        },
+        {
+          "text": "Experiments are needed on parameter choices, visual distortion and comparison with alternatives.",
+          "source": "authors",
+          "refs": [
+            "p005-b003"
+          ]
+        },
+        {
+          "text": "The input is described as spatially continuous predictions; the paper does not use the word grid for it, although the method groups predictions into rectangular pixels.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p002-b006",
+            "p004-b002"
+          ]
+        }
+      ],
+      "topics": [
+        "pixelation",
+        "spatial resolution",
+        "disease mapping"
+      ]
+    },
+    {
+      "id": "ma2026reframing",
+      "source_type": "software and framework preprint",
+      "research_questions": [
+        {
+          "text": "How can spatial uncertainty displays be expressed as composable parts of a layered grammar of graphics?",
+          "refs": [
+            "p001-b016",
+            "p002-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Implements bivariate, pixel and glyph maps as native ggplot2 components and introduces the dual map in the package ggincerta.",
+          "refs": [
+            "p003-b004",
+            "p010-b011"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Software framework with simulated examples and three applications.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Two signal patterns crossed with three uncertainty patterns; applications on child undernutrition, cortical fMRI measures and a factorial experiment.",
+        "measurements": "No performance or perceptual measures; the authors describe the resulting maps.",
+        "analysis": "Descriptive comparison of maps and of the workflow with Vizumap.",
+        "refs": [
+          "p006-b017",
+          "p006-b018",
+          "p011-b014"
+        ]
+      },
+      "claims": [
+        {
+          "id": "ma-fade-palette",
+          "type": "descriptive_documentation",
+          "text": "The fade palette lowers the intensity of the value colors with uncertainty, by lightness by default and optionally by transparency or desaturation.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p007-b011",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ma-pixel-map-tradeoff",
+          "type": "author_interpretation",
+          "text": "The authors judge that pixel maps keep the value pattern more visible than bivariate colors but make uncertainty much less directly interpretable.",
+          "quantitative": "No viewer data; based on simulated maps.",
+          "refs": [
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ma-glyph-rotation",
+          "type": "descriptive_documentation",
+          "text": "Drop-shaped glyphs encode uncertainty by rotation angle, and face glyphs by the smile.",
+          "quantitative": "Rotation from -pi/2 to pi/2 for minimum to maximum uncertainty.",
+          "refs": [
+            {
+              "anchor": "p010-b002",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b009",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ma-dual-map",
+          "type": "descriptive_documentation",
+          "text": "The dual map encodes the value as the color of a central glyph and the uncertainty as the fill of the surrounding region, gray by default.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p010-b011",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "ma-no-ranking",
+          "type": "author_interpretation",
+          "text": "The examples do not establish which methods or settings best support particular analytical tasks.",
+          "quantitative": "Not evaluated.",
+          "refs": [
+            {
+              "anchor": "p014-b010",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors see the choice of visualization as task-dependent and offer several options within one grammar.",
+          "refs": [
+            "p014-b008"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The simulated examples and case studies do not show which methods work best for which task.",
+          "source": "authors",
+          "refs": [
+            "p014-b010"
+          ]
+        },
+        {
+          "text": "Only static displays are supported; animation is outside the scope.",
+          "source": "authors",
+          "refs": [
+            "p006-b003"
+          ]
+        },
+        {
+          "text": "In the fMRI example, activation and reliability are not an estimate-uncertainty pair in the usual statistical sense.",
+          "source": "authors",
+          "refs": [
+            "p011-b020"
+          ]
+        }
+      ],
+      "topics": [
+        "spatial uncertainty software",
+        "grammar of graphics",
+        "bivariate map",
+        "pixel map",
+        "glyph rotation"
+      ]
+    },
+    {
+      "id": "mason2026ggdibbler",
+      "source_type": "software reference manual",
+      "research_questions": [
+        {
+          "text": "Which functions does ggdibbler provide to add uncertainty to ggplot2 graphics?",
+          "refs": [
+            "p001-b004"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Documents ggplot2 layers that accept distributions in place of values and draw sampled outcomes.",
+          "refs": [
+            "p001-b004",
+            "p069-b014",
+            "p081-b010"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "API reference and executable examples.",
+        "sample": "Not applicable; no research-participant sample.",
+        "conditions": "Package functions and example plots.",
+        "measurements": "No performance or perceptual measures.",
+        "analysis": "Descriptive documentation.",
+        "refs": [
+          "p001-b004",
+          "p070-b007"
+        ]
+      },
+      "claims": [
+        {
+          "id": "mason-sampled-plot",
+          "type": "descriptive_documentation",
+          "text": "The user supplies plot code with distributions in place of values, and the package draws a version of the plot meant to suppress uncertain signals.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p001-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "mason-tile-samples",
+          "type": "descriptive_documentation",
+          "text": "For tiles, sampled values are placed side by side by default.",
+          "quantitative": "Defaults: times = 10; position = identity_dodge.",
+          "refs": [
+            {
+              "anchor": "p070-b007",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "mason-sf-grid",
+          "type": "descriptive_documentation",
+          "text": "For geographic areas, the fill is replaced with a grid in which each cell is filled with an outcome from the fill distribution.",
+          "quantitative": "Default: times = 10; position = subdivide.",
+          "refs": [
+            {
+              "anchor": "p081-b010",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p081-b012",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The manual establishes available functions and their intent, not whether viewers judge signals better.",
+          "refs": [
+            "p001-b004"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "This is package documentation dated May 2026; defaults must be checked against the installed version, and claims about perception need another source.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p001-b004",
+            "p002-b004"
+          ]
+        }
+      ],
+      "topics": [
+        "sampled values",
+        "signal suppression",
+        "uncertainty software"
+      ]
+    },
+    {
+      "id": "inglis2024visualisations",
+      "source_type": "method and software article (arXiv version of 2022 archived)",
+      "research_questions": [
+        {
+          "text": "How can the fit of a Bayesian additive regression tree model, including its posterior uncertainty, be visualized?",
+          "refs": [
+            "p001-b004"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Combines variable importance, interactions and their posterior uncertainty in one heatmap with a value-suppressing palette.",
+          "refs": [
+            "p001-b004",
+            "p009-b003"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Method proposal with a simple example, a simulated comparison and a case study.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Heatmaps with and without uncertainty; simulated comparison with 20, 100 and 200 trees; bike-rental case study.",
+        "measurements": "Importance and interaction scores with their coefficient of variation; no viewer measures.",
+        "analysis": "Descriptive comparison with a model-agnostic method.",
+        "refs": [
+          "p009-b004",
+          "p019-b016",
+          "p020-b002"
+        ]
+      },
+      "claims": [
+        {
+          "id": "inglis-vsup-heatmap",
+          "type": "methodological_claim",
+          "text": "A heatmap with a value-suppressing palette can show variable importance, interactions and their posterior uncertainty together.",
+          "quantitative": "Uncertainty measure in the example: coefficient of variation.",
+          "refs": [
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p009-b004",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "inglis-spurious-values",
+          "type": "author_interpretation",
+          "text": "In the simulated example, the authors read most spurious importance and interaction values as having moderate relative uncertainty once uncertainty was shown.",
+          "quantitative": "Example with 100 trees; no viewer test.",
+          "refs": [
+            {
+              "anchor": "p020-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that importance proportions alone can mislead and that relative uncertainty shown with the palette provides a correction.",
+          "refs": [
+            "p025-b003"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Inclusion proportions depend on the model's splitting rules, so unimportant variables can be included.",
+          "source": "authors",
+          "refs": [
+            "p025-b003"
+          ]
+        },
+        {
+          "text": "Building the tree data takes longer with many trees or iterations.",
+          "source": "authors",
+          "refs": [
+            "p025-b004"
+          ]
+        },
+        {
+          "text": "The displays were not tested with users.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p025-b003"
+          ]
+        },
+        {
+          "text": "The archived PDF is arXiv version 2 (11 Sep 2022), not the 2024 journal version; check quotations against the published article.",
+          "source": "source_quality_note",
+          "refs": [
+            "p001-b004"
+          ]
+        }
+      ],
+      "topics": [
+        "value-suppressing palette",
+        "heatmap",
+        "model visualization"
+      ]
+    },
+    {
+      "id": "kuhnert2026lens",
+      "source_type": "user study preprint",
+      "research_questions": [
+        {
+          "text": "How does showing uncertainty with a bivariate map alongside predictions influence experts' environmental decisions, and which features help or hinder them?",
+          "refs": [
+            "p002-b008",
+            "p003-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Compares rankings by professionals on univariate and bivariate maps of the same data and analyzes their written reasons.",
+          "refs": [
+            "p004-b008",
+            "p007-b011"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Within-subject online survey: five years crossed with two map types; participants randomly assigned to start with bivariate or univariate maps.",
+        "sample": "39 recruited (22 started with bivariate, 17 with univariate maps); 38 complete responses analyzed.",
+        "conditions": "Univariate map of sediment estimates versus 3x3 bivariate map of estimates and uncertainty.",
+        "measurements": "Priority rankings of five regions, usefulness rating and four free-text questions.",
+        "analysis": "Log-linear Bradley-Terry models with likelihood ratio tests, and content analysis by two assessors.",
+        "refs": [
+          "p004-b012",
+          "p006-b005",
+          "p007-b009",
+          "p007-b011"
+        ]
+      },
+      "claims": [
+        {
+          "id": "kuhnert-map-type",
+          "type": "empirical_finding",
+          "text": "Map type was associated with different regional rankings in two of the five years.",
+          "quantitative": "1992/1993: chi-square 16.0, p < .001; 2005/2006: 16.5, p < .001; other years p = .181 to .733; 4 df each.",
+          "refs": [
+            {
+              "anchor": "p010-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b010",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b012",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "kuhnert-familiarity",
+          "type": "empirical_finding",
+          "text": "Self-reported familiarity with the reef was associated with rankings in four of five years, without a detected interaction with map type.",
+          "quantitative": "Interaction p = .337 to .869.",
+          "refs": [
+            {
+              "anchor": "p009-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b005",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b007",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b009",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p010-b011",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "kuhnert-usefulness",
+          "type": "empirical_finding",
+          "text": "About half of the participants rated uncertainty information as extremely useful for their decisions.",
+          "quantitative": "21 (54%) extremely, 7 (18%) moderately, 9 (23%) somewhat, 2 (5%) not at all useful.",
+          "refs": [
+            {
+              "anchor": "p010-b023",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p012-b015",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "kuhnert-no-uniform-effect",
+          "type": "author_interpretation",
+          "text": "The authors conclude that uncertainty visualizations do not have a uniform effect on decision-making.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p014-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "Decision-makers use uncertainty in different ways, and the study cannot say whether changed rankings were better, because none was defined as correct.",
+          "refs": [
+            "p014-b002",
+            "p004-b009"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Small snowball sample, one environmental case and hypothetical decisions.",
+          "source": "authors",
+          "refs": [
+            "p015-b004"
+          ]
+        },
+        {
+          "text": "The survey tool did not allow random question order; within each group all participants saw the maps in the same order.",
+          "source": "authors",
+          "refs": [
+            "p006-b005",
+            "p015-b004"
+          ]
+        },
+        {
+          "text": "No accuracy measure exists, because the task had no correct ranking.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p004-b009"
+          ]
+        },
+        {
+          "text": "Counts differ within the paper: 39 recruited and used for the usefulness shares, 38 analyzed for rankings; familiarity is reported as 15 of 38 and as 16 of 39.",
+          "source": "source_quality_note",
+          "refs": [
+            "p007-b013",
+            "p008-b007",
+            "p010-b023"
+          ]
+        }
+      ],
+      "topics": [
+        "bivariate map evaluation",
+        "decision making",
+        "expert users"
+      ]
+    },
+    {
+      "id": "pebesma2006dynamic",
+      "source_type": "software conference paper",
+      "research_questions": [
+        {
+          "text": "How can spatial and spatio-temporal probability distributions be explored without fixing a threshold or quantile in advance?",
+          "refs": [
+            "p002-b006",
+            "p004-b002"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Introduces an interactive tool that links maps of quantiles or probabilities with a plot of the distribution at a selected place.",
+          "refs": [
+            "p006-b002",
+            "p006-b004"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Software description with an example.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Predicted PCB-153 in North Sea sediment under several spatial aggregation scenarios.",
+        "measurements": "No performance or perceptual measures.",
+        "analysis": "Descriptive.",
+        "refs": [
+          "p005-b004",
+          "p006-b002"
+        ]
+      },
+      "claims": [
+        {
+          "id": "pebesma-quantile-view",
+          "type": "descriptive_documentation",
+          "text": "Dragging a line in the distribution plot updates the maps of all scenarios to the chosen quantile.",
+          "quantitative": "Quantiles between the supplied ones are interpolated linearly.",
+          "refs": [
+            {
+              "anchor": "p006-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "pebesma-probability-view",
+          "type": "descriptive_documentation",
+          "text": "For a chosen threshold, the maps show the probability of being below it, which is one minus the exceedance probability.",
+          "quantitative": "Legend from 0 to 1.",
+          "refs": [
+            {
+              "anchor": "p006-b004",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p007-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "pebesma-gridded-data",
+          "type": "descriptive_documentation",
+          "text": "The tool is meant for gridded data and reads raster maps.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p002-b006",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p005-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "pebesma-animation-critique",
+          "type": "author_interpretation",
+          "text": "In the authors' experience, it is hard to infer from animated simulations where uncertainties are large or small.",
+          "quantitative": "No data reported.",
+          "refs": [
+            {
+              "anchor": "p007-b007",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors value that thresholds need not be fixed in advance; exceedance maps for other levels can be read at once.",
+          "refs": [
+            "p007-b009",
+            "p008-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "The interactive views cannot be printed without losing many options.",
+          "source": "authors",
+          "refs": [
+            "p007-b006"
+          ]
+        },
+        {
+          "text": "Only marginal, not joint, probability distributions are shown.",
+          "source": "authors",
+          "refs": [
+            "p008-b002"
+          ]
+        },
+        {
+          "text": "The tool's usability is not tested in this paper.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p007-b009"
+          ]
+        },
+        {
+          "text": "PDF page 1 is a repository cover sheet; the paper starts on PDF page 2.",
+          "source": "source_quality_note",
+          "refs": [
+            "p001-b005"
+          ]
+        }
+      ],
+      "topics": [
+        "interactive maps",
+        "exceedance probability",
+        "linked views"
+      ]
+    },
+    {
+      "id": "taylor2020porthole",
+      "source_type": "software article",
+      "research_questions": [
+        {
+          "text": "How can spatiotemporal M/EEG statistics be shown across the whole scalp and epoch rather than as a subset?",
+          "refs": [
+            "p001-b006",
+            "p001-b007"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Provides Porthole for animated scalp maps and Stormcloud for 3D rendering of significant clusters.",
+          "refs": [
+            "p001-b008",
+            "p001-b009"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Software description with exemplar applications.",
+        "sample": "No evaluation sample; the example EEG data come from 21 healthy adults in an earlier auditory oddball study.",
+        "conditions": "Statistical parametric, machine-learning weight, posterior probability and time-frequency maps.",
+        "measurements": "No performance or perceptual measures of the displays.",
+        "analysis": "Descriptive.",
+        "refs": [
+          "p006-b003",
+          "p008-b003"
+        ]
+      },
+      "claims": [
+        {
+          "id": "porthole-animated-scalp",
+          "type": "descriptive_documentation",
+          "text": "Porthole shows a time series of scalp maps as an animation or under manual control, framed by a legend, a color-coded timeline and a readout.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p005-b001",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p006-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "porthole-stormcloud-opacity",
+          "type": "descriptive_documentation",
+          "text": "Stormcloud renders significant voxels in 3D with opacity proportional to their significance.",
+          "quantitative": "Not applicable.",
+          "refs": [
+            {
+              "anchor": "p008-b002",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "porthole-animation-memory",
+          "type": "author_interpretation",
+          "text": "The authors argue that passively watching an animation requires viewers to retain information in working memory, and offer a timeline and manual control as countermeasures.",
+          "quantitative": "Not tested in the paper.",
+          "refs": [
+            {
+              "anchor": "p011-b002",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors suggest that the tools show space and time more completely than conventional M/EEG displays; this is not tested with users.",
+          "refs": [
+            "p010-b002"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "A single viewpoint of the 3D rendering can hide part of the data.",
+          "source": "authors",
+          "refs": [
+            "p008-b003",
+            "p011-b002"
+          ]
+        },
+        {
+          "text": "The tools display statistical significance and related model outputs, not an ERP value with its uncertainty.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p001-b009"
+          ]
+        },
+        {
+          "text": "The two-column text is interleaved in the extraction; check quotations on the PDF.",
+          "source": "source_quality_note",
+          "refs": [
+            "p002-b001"
+          ]
+        }
+      ],
+      "topics": [
+        "EEG visualization software",
+        "scalp maps",
+        "statistical maps"
+      ]
+    },
+    {
+      "id": "blower2015communicating",
+      "source_type": "software and standards article",
+      "research_questions": [
+        {
+          "text": "How can information about data quality and uncertainty be passed to users through web map services?",
+          "refs": [
+            "p001-b016",
+            "p002-b007"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Defines the WMS-Q profile and extends map styling with contours, stippling, bivariate color maps and glyphs for uncertain raster data.",
+          "refs": [
+            "p002-b007",
+            "p011-b011"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Design of a standard profile with two server implementations and example data.",
+        "sample": "Not applicable; no human-participant sample.",
+        "conditions": "Sea surface temperature with variance (continuous) and land cover classification (categorical).",
+        "measurements": "No performance or perceptual measures.",
+        "analysis": "Descriptive.",
+        "refs": [
+          "p009-b005",
+          "p010-b009",
+          "p012-b007"
+        ]
+      },
+      "claims": [
+        {
+          "id": "blower-four-displays",
+          "type": "descriptive_documentation",
+          "text": "The software shows a gridded value with its uncertainty as overlaid contours, stippling that is denser for high uncertainty, black shading, or a bivariate color map with brightness for the value and saturation for the uncertainty.",
+          "quantitative": "Example: sea surface temperature and its variance.",
+          "refs": [
+            {
+              "anchor": "p009-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "blower-confidence-triangles",
+          "type": "descriptive_documentation",
+          "text": "Confidence triangles divide the image into squares and each square into two triangles, colored by the lower and the upper bound; the contrast between them gives a visual estimate of the uncertainty.",
+          "quantitative": "Not applicable; no viewer test reported.",
+          "refs": [
+            {
+              "anchor": "p011-b010",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors present WMS-Q as a compatible way to communicate data quality for whole datasets, variables and single samples.",
+          "refs": [
+            "p013-b011",
+            "p013-b012"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "Further ways of showing uncertainty, such as uncertainty ribbons and graduated glyphs, are left to future extensions.",
+          "source": "authors",
+          "refs": [
+            "p014-b004"
+          ]
+        },
+        {
+          "text": "The paper reports no user evaluation of the displays.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p014-b004"
+          ]
+        },
+        {
+          "text": "The paper calls the adapted server ncWMS-Q; the released ncWMS2 documentation describes the same styles.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p012-b007"
+          ]
+        }
+      ],
+      "topics": [
+        "web map server",
+        "bivariate map",
+        "stippling",
+        "confidence bounds"
+      ]
+    },
+    {
+      "id": "koo2018integrating",
+      "source_type": "software article",
+      "research_questions": [
+        {
+          "text": "How can spatial data analysis tools and a geographic information system be combined in one program that is easy to use and extend?",
+          "refs": [
+            "p001-b006",
+            "p002-b003"
+          ]
+        }
+      ],
+      "contributions": [
+        {
+          "text": "Provides a standalone program that runs R functions behind a graphical interface based on ArcGIS Engine.",
+          "refs": [
+            "p002-b003",
+            "p003-b007"
+          ]
+        }
+      ],
+      "methods": {
+        "design": "Software description, worked example and focus-group evaluation.",
+        "sample": "13 graduate students (nine Ph.D., four Master's).",
+        "conditions": "Example with census survey data for the 254 counties in Texas.",
+        "measurements": "Questionnaire with six open questions.",
+        "analysis": "Descriptive summary of the answers.",
+        "refs": [
+          "p006-b007",
+          "p013-b003",
+          "p013-b004"
+        ]
+      },
+      "claims": [
+        {
+          "id": "koo-saar-uncertainty-displays",
+          "type": "descriptive_documentation",
+          "text": "SAAR shows uncertainty as texture over a choropleth map, with denser symbols for higher uncertainty, or as the lightness of proportional circles, with lighter colors for higher uncertainty.",
+          "quantitative": "Example: median house value and its coefficient of variation.",
+          "refs": [
+            {
+              "anchor": "p012-b003",
+              "kind": "passage"
+            }
+          ]
+        },
+        {
+          "id": "koo-saar-focus-group",
+          "type": "descriptive_documentation",
+          "text": "Participants overall found SAAR useful and easy to use for spatial data analysis.",
+          "quantitative": "13 graduate students; no statistical test.",
+          "refs": [
+            {
+              "anchor": "p013-b003",
+              "kind": "passage"
+            },
+            {
+              "anchor": "p013-b004",
+              "kind": "passage"
+            }
+          ]
+        }
+      ],
+      "conclusions": [
+        {
+          "text": "The authors conclude that making SAAR cross-platform would increase access, because it depends on Windows-only Esri libraries.",
+          "refs": [
+            "p014-b003"
+          ]
+        }
+      ],
+      "limitations": [
+        {
+          "text": "SAAR runs only on Windows as a 32-bit application, which limits its use with large data sets.",
+          "source": "authors",
+          "refs": [
+            "p014-b003"
+          ]
+        },
+        {
+          "text": "The focus group did not test how well people read the uncertainty maps.",
+          "source": "wiki_scope_note",
+          "refs": [
+            "p013-b003"
+          ]
+        }
+      ],
+      "topics": [
+        "standalone application",
+        "regional maps",
+        "texture overlay",
+        "proportional symbols"
+      ]
     }
   ]
 }

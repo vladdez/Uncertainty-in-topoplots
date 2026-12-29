@@ -17,6 +17,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Animated Representation of Uncertainty and Fuzziness in Dutch Spatial Planning Maps](../summaries/zhang2008animated.md) (2008) — Animated symbols (blurring, transparency, saturation, shape morphing, location change) for uncertain position and boundaries of planning objects; 6 experts, 9 participants rated usability; no clear differences, approaches not named in the results table.
+- [Porthole and Stormcloud: Tools for Visualisation of Spatiotemporal M/EEG Statistics](../summaries/taylor2020porthole.md) (2020) — MATLAB tools for animated scalp maps and 3D clusters of M/EEG statistics.
 - [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 
@@ -34,6 +35,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Spectrally Encoded Two-Variable Maps](../summaries/olson1981spectrally.md) (1981) — Four experiments on how readers interpret and evaluate spectrally encoded two-variable maps.
 - [Two-variable choropleth maps as a useful tool for visualization of geographical relationship](../summaries/leonowicz2006two.md) (2006) — One-variable vs two-variable choropleths: distribution vs relationship reading by 128 students.
 - [Value-Suppressing Uncertainty Palettes](../summaries/correll2018task.md) (2018) — Uncertainty-aware bivariate palettes that suppress value resolution when uncertainty is high.
+- [Visualisations for Bayesian Additive Regression Trees](../summaries/inglis2024visualisations.md) (2024) — Heatmaps of tree-model importance and interactions with value-suppressing colors (bartMan).
 - [Visualizing Uncertainty with Simulated Chromatic Aberration](../summaries/islam2024visualizing.md) (2024) — Simulated chromatic aberration vs VSUP for value plus uncertainty on circle and grid charts, cell lookup, 32 mostly students: CA more accurate and faster, SUS and NASA-TLX no difference.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
 
@@ -43,7 +45,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## bivariate maps
 
+- [Communicating Thematic Data Quality with Web Map Services](../summaries/blower2015communicating.md) (2015) — Web map server (ncWMS) with bivariate, stippled, shaded, contoured and confidence-triangle maps.
+- [Integrating spatial data analysis functionalities in a GIS environment: Spatial Analysis using ArcGIS Engine and R (SAAR)](../summaries/koo2018integrating.md) (2018) — Standalone program (SAAR) for spatial statistics with maps of a value and its uncertainty.
+- [No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps](../summaries/kuhnert2026lens.md) (2026) — Bivariate uncertainty maps changed rankings in two of five map years; no correct answer was defined.
+- [Reframing Spatial Uncertainty Visualisation with a Layered Grammar of Graphics](../summaries/ma2026reframing.md) (2026) — ggplot2 extension for bivariate, value-suppressing, pixel, glyph and dual maps.
 - [Uncertainty in Geographic Data on Bivariate Maps: An Examination of Visualization Preference and Decision Making](../summaries/scholz2014uncertainty.md) (2014) — Preference and decision evidence for four bivariate uncertainty-map encodings.
+- [Vizumap: An R Package for Visualising Uncertainty in Spatial Data](../summaries/lucchesi2021vizumap.md) (2021) — R package with bivariate, pixel, glyph and exceedance probability maps for regional data.
 
 ## center bias
 
@@ -76,6 +83,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Guidelines for the Display of Attribute Certainty](../summaries/leitner2000guidelines.md) (2000) — Wetland siting maps with binary attribute certainty embedded by value, saturation or texture (both directions) vs no certainty; park and airport choice, students (N = 68): lighter value for more certain best on the easy task.
 - [How Visual Design of Severe Weather Outlooks Can Affect Communication and Decision-Making](../summaries/clive2023visual.md) (2023) — Weather outlook maps, 417 public users, three between-group experiments: composite vs panel vs animated days; outlines vs shapes and text vs saturation for forecast confidence; weather and confidence icons.
 - [Investigating Representation Alternatives for Communicating Uncertainty to Non-experts](../summaries/greis2015investigating.md) (2015) — Survey and small experiment on uncertainty communication to non-experts.
+- [No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps](../summaries/kuhnert2026lens.md) (2026) — Bivariate uncertainty maps changed rankings in two of five map years; no correct answer was defined.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
 - [Position Effects in Choice From Simultaneous Displays: A Conundrum Solved](../summaries/barhillel2015position.md) (2015) — Review: edge aversion in choice is common but depends on the task.
 - [Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses](../summaries/falk2009subjective.md) (2009) — People marking cells in an empty 5x5 grid prefer internal cells to the margins.
@@ -110,6 +118,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [How to Assess Visual Communication of Uncertainty? A Systematic Review of Geospatial Uncertainty Visualisation User Studies](../summaries/kinkeldey2014assess.md) (2014) — Systematic review and evaluation guidance for geospatial uncertainty user studies.
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
+- [No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps](../summaries/kuhnert2026lens.md) (2026) — Bivariate uncertainty maps changed rankings in two of five map years; no correct answer was defined.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
 - [Spectrally Encoded Two-Variable Maps](../summaries/olson1981spectrally.md) (1981) — Four experiments on how readers interpret and evaluate spectrally encoded two-variable maps.
 - [Subjective Patterns of Randomness and Choice: Some Consequences of Collective Responses](../summaries/falk2009subjective.md) (2009) — People marking cells in an empty 5x5 grid prefer internal cells to the margins.
@@ -142,7 +151,14 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 - [A Comparative Study of Methods for the Visualization of Probability Distributions of Geographical Data](../summaries/srabanti2022comparative.md) (2022) — Dot map vs hypothetical outcome maps vs interactive probability map for regional distributions, four probability tasks, in-person (N = 78): interaction most accurate except for the mean, where HOM was.
 - [Animated Representation of Uncertainty and Fuzziness in Dutch Spatial Planning Maps](../summaries/zhang2008animated.md) (2008) — Animated symbols (blurring, transparency, saturation, shape morphing, location change) for uncertain position and boundaries of planning objects; 6 experts, 9 participants rated usability; no clear differences, approaches not named in the results table.
+- [Communicating Thematic Data Quality with Web Map Services](../summaries/blower2015communicating.md) (2015) — Web map server (ncWMS) with bivariate, stippled, shaded, contoured and confidence-triangle maps.
+- [Dynamic Visualisation of Spatial and Spatio-Temporal Probability Distribution Functions](../summaries/pebesma2006dynamic.md) (2006) — AGUILA: interactive quantile, probability and classified-interval maps linked to a distribution plot.
+- [Integrating spatial data analysis functionalities in a GIS environment: Spatial Analysis using ArcGIS Engine and R (SAAR)](../summaries/koo2018integrating.md) (2018) — Standalone program (SAAR) for spatial statistics with maps of a value and its uncertainty.
+- [No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps](../summaries/kuhnert2026lens.md) (2026) — Bivariate uncertainty maps changed rankings in two of five map years; no correct answer was defined.
+- [Pixelate to Communicate: Visualising Uncertainty in Maps of Disease Risk and Other Spatial Continua](../summaries/taylor2020pixelate.md) (2020) — Pixel size as the uncertainty cue: larger pixels where predictions are more uncertain.
+- [Reframing Spatial Uncertainty Visualisation with a Layered Grammar of Graphics](../summaries/ma2026reframing.md) (2026) — ggplot2 extension for bivariate, value-suppressing, pixel, glyph and dual maps.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
+- [Vizumap: An R Package for Visualising Uncertainty in Spatial Data](../summaries/lucchesi2021vizumap.md) (2021) — R package with bivariate, pixel, glyph and exceedance probability maps for regional data.
 
 ## geospatial visualization
 
@@ -213,6 +229,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
+- [Porthole and Stormcloud: Tools for Visualisation of Spatiotemporal M/EEG Statistics](../summaries/taylor2020porthole.md) (2020) — MATLAB tools for animated scalp maps and 3D clusters of M/EEG statistics.
 - [Spherical Splines for Scalp Potential and Current Density Mapping](../summaries/perrin1989spherical.md) (1989) — Foundational spherical-spline interpolation for EEG scalp maps and current density.
 - [The Art of Brainwaves: A Survey on Event-Related Potential Visualization Practices](../summaries/mikheev2024art.md) (2024) — Large practitioner survey of ERP visualization tools, conventions, and problems.
 - [behinger/eegvis: Initial Release (Version 0.1)](../summaries/ehinger2018eegvis_zenodo.md) (2018) — Zenodo record of EEGVIS release 0.1 (16 Jul 2018); same work as the EEGVIS GitHub README.
@@ -233,10 +250,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Uncertainty Visualization in Medical Volume Rendering Using Probabilistic Animation](../summaries/lundstrom2007uncertainty.md) (2007) — Probabilistic animation of volume-rendering classification (material sync, grouped random) vs static rendering for stenosis grading by 12 physicians.
 - [Uni- and Multi-modal Uncertainty Visualization in 2D Scalar Field Ensembles](../summaries/gebauer2019uni.md) (2019) — Colored heightfield vs circular glyphs for ensemble mean and SD (uni-modal), animated heightfield vs two glyphs (multi-modal), within-subject, N = 15.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
+- [ggdibbler: Add Uncertainty to Data Visualisations](../summaries/mason2026ggdibbler.md) (2026) — ggplot2 extension that draws sampled values from distributions in ordinary plots.
 
 ## scalp topography
 
 - [An Introduction to the Event-Related Potential Technique](../summaries/luck2014introduction.md) (2014) — ERP textbook; volume conduction and broad scalp distributions; average reference.
+- [Porthole and Stormcloud: Tools for Visualisation of Spatiotemporal M/EEG Statistics](../summaries/taylor2020porthole.md) (2020) — MATLAB tools for animated scalp maps and 3D clusters of M/EEG statistics.
 
 ## scientific reporting
 
@@ -256,21 +275,30 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Claude Opus 5.5 Model](../summaries/anthropic2026opus55.md) (2026) — Archived Anthropic model overview page for Claude Opus 5.5.
 - [Code generation (OpenAI API guide)](../summaries/openai2026codex_api_guide.md) (2026) — Archived OpenAI code-generation guide, the earlier target of the Codex citation.
 - [Codex](../summaries/openai2026codex.md) (2026) — Archived OpenAI Codex documentation landing page.
+- [Communicating Thematic Data Quality with Web Map Services](../summaries/blower2015communicating.md) (2015) — Web map server (ncWMS) with bivariate, stippled, shaded, contoured and confidence-triangle maps.
+- [Dynamic Visualisation of Spatial and Spatio-Temporal Probability Distribution Functions](../summaries/pebesma2006dynamic.md) (2006) — AGUILA: interactive quantile, probability and classified-interval maps linked to a distribution plot.
 - [EEGLAB: An Open Source Toolbox for Analysis of Single-Trial EEG Dynamics Including Independent Component Analysis](../summaries/delorme2004eeglab.md) (2004) — Software paper for the EEGLAB toolbox in MATLAB.
 - [EEGVIS Toolbox](../summaries/ehinger2018eegvis.md) (2018) — GitHub README of a MATLAB EEG plotting repository (butterfly plot plus rows of topoplots with separate color bars).
 - [ERP CORE: An Open Resource for Human Event-Related Potential Research](../summaries/kappenman2021erp.md) (2021) — Standardized paradigms, pipelines, and open data for seven ERP components.
 - [Fitting Linear Mixed-Effects Models Using lme4](../summaries/bates2015lme4.md) (2015) — Software paper for the lme4 mixed-model package in R.
 - [GPT-5.6 Sol Model](../summaries/openai2026gpt56sol.md) (2026) — Archived OpenAI API documentation page for GPT-5.6 Sol.
 - [Geovisualizing Attribute Uncertainty of Interval and Ratio Variables: A Framework and an Implementation for Vector Data](../summaries/koo2018geovisualizing.md) (2018) — Bivariate GIS framework and ArcGIS tools for vector attribute uncertainty.
+- [Integrating spatial data analysis functionalities in a GIS environment: Spatial Analysis using ArcGIS Engine and R (SAAR)](../summaries/koo2018integrating.md) (2018) — Standalone program (SAAR) for spatial statistics with maps of a value and its uncertainty.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
 - [Makie.jl: Flexible High-Performance Data Visualization for Julia](../summaries/danisch2021makie.md) (2021) — Architecture and capabilities of the Makie.jl visualization ecosystem.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
+- [Pixelate to Communicate: Visualising Uncertainty in Maps of Disease Risk and Other Spatial Continua](../summaries/taylor2020pixelate.md) (2020) — Pixel size as the uncertainty cue: larger pixels where predictions are more uncertain.
+- [Porthole and Stormcloud: Tools for Visualisation of Spatiotemporal M/EEG Statistics](../summaries/taylor2020porthole.md) (2020) — MATLAB tools for animated scalp maps and 3D clusters of M/EEG statistics.
 - [R: A Language and Environment for Statistical Computing](../summaries/rcoreteam2026r.md) (2026) — Archived R Project homepage for the R Core Team software citation.
+- [Reframing Spatial Uncertainty Visualisation with a Layered Grammar of Graphics](../summaries/ma2026reframing.md) (2026) — ggplot2 extension for bivariate, value-suppressing, pixel, glyph and dual maps.
 - [Usability of Spatio-Temporal Uncertainty Visualisation Methods](../summaries/senaratne2012usability.md) (2012) — Adjacent maps vs contour/symbol overlays vs video-shown interactive tools; web survey by user domain (N = 81), descriptive only.
+- [Visualisations for Bayesian Additive Regression Trees](../summaries/inglis2024visualisations.md) (2024) — Heatmaps of tree-model importance and interactions with value-suppressing colors (bartMan).
+- [Vizumap: An R Package for Visualising Uncertainty in Spatial Data](../summaries/lucchesi2021vizumap.md) (2021) — R package with bivariate, pixel, glyph and exceedance probability maps for regional data.
 - [Voice AI](../summaries/gwdgVoiceAI.md) (2024) — Service overview for privacy-oriented transcription and live captioning at GWDG.
 - [behinger/eegvis: Initial Release (Version 0.1)](../summaries/ehinger2018eegvis_zenodo.md) (2018) — Zenodo record of EEGVIS release 0.1 (16 Jul 2018); same work as the EEGVIS GitHub README.
 - [diegr: Dynamic and Interactive EEG Graphics](../summaries/gerslova2026diegr.md) (2026) — Reference manual for interactive and animated EEG graphics in R.
 - [emmeans: Estimated Marginal Means, aka Least-Squares Means](../summaries/lenth2026emmeans.md) (2026) — CRAN reference manual for emmeans (archived version 2.0.5).
+- [ggdibbler: Add Uncertainty to Data Visualisations](../summaries/mason2026ggdibbler.md) (2026) — ggplot2 extension that draws sampled values from distributions in ordinary plots.
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
 - [glmmTMB Balances Speed and Flexibility Among Packages for Zero-inflated Generalized Linear Mixed Modeling](../summaries/brooks2017glmmtmb.md) (2017) — Software paper for the glmmTMB mixed-model package in R.
 - [ordinal: Regression Models for Ordinal Data](../summaries/christensen2026ordinal.md) (2026) — CRAN reference manual for the ordinal package (version 2026.7-26).
@@ -286,6 +314,8 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
 - [LIMO EEG: A Toolbox for Hierarchical LInear MOdeling of ElectroEncephaloGraphic Data](../summaries/pernet2011limo.md) (2011) — Hierarchical, robust, scalp-by-time modeling toolbox for EEG data.
 - [Spherical Splines for Scalp Potential and Current Density Mapping](../summaries/perrin1989spherical.md) (1989) — Foundational spherical-spline interpolation for EEG scalp maps and current density.
+- [Visualisations for Bayesian Additive Regression Trees](../summaries/inglis2024visualisations.md) (2024) — Heatmaps of tree-model importance and interactions with value-suppressing colors (bartMan).
+- [ggdibbler: Add Uncertainty to Data Visualisations](../summaries/mason2026ggdibbler.md) (2026) — ggplot2 extension that draws sampled values from distributions in ordinary plots.
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
 - [tidybayes: Tidy Data and 'Geoms' for Bayesian Models](../summaries/kay2024tidybayes.md) (2024) — CRAN reference manual for the tidybayes package (version 3.0.7).
 
@@ -304,6 +334,7 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 
 ## temporal visualization
 
+- [Dynamic Visualisation of Spatial and Spatio-Temporal Probability Distribution Functions](../summaries/pebesma2006dynamic.md) (2006) — AGUILA: interactive quantile, probability and classified-interval maps linked to a distribution plot.
 - [Dynamic display of spatial data-reliability: does it benefit the map user?](../summaries/evans1997dynamic.md) (1997) — Static bivariate composite vs flickering animation for raster land-cover reliability, maps switched by buttons (N = 66).
 - [Effectiveness of Animation in Trend Visualization](../summaries/robertson2008effectiveness.md) (2008) — Animation vs overlaid traces vs small multiples for trend analysis and presentation (N = 36).
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
@@ -324,8 +355,10 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Adjacent versus coincident representations of geospatial uncertainty: Which promote better decisions?](../summaries/viard2011adjacent.md) (2011) — Adjacent vs coincident (pattern transparency) vs no-uncertainty pressure maps for well decisions, paper-based (N = 123).
 - [Animated Representation of Uncertainty and Fuzziness in Dutch Spatial Planning Maps](../summaries/zhang2008animated.md) (2008) — Animated symbols (blurring, transparency, saturation, shape morphing, location change) for uncertain position and boundaries of planning objects; 6 experts, 9 participants rated usability; no clear differences, approaches not named in the results table.
 - [Assessing Different Approaches to Visualise Spatial and Attribute Uncertainty in Socioeconomic Data Using the Hexagonal or Rhombus (HoR) Trustree](../summaries/kardos2007assessing.md) (2007) — HoR (hexagonal) trustree for census uncertainty, six displays (overlay, map adjacency, value-by-area with or without boundaries, blinking); 61 GIS users rated usability and effectiveness online.
+- [Communicating Thematic Data Quality with Web Map Services](../summaries/blower2015communicating.md) (2015) — Web map server (ncWMS) with bivariate, stippled, shaded, contoured and confidence-triangle maps.
 - [Communicating Uncertainty to Policy Makers in Maps: A Systematic Scoping Review of Meaningful to Misleading Current Practice](../summaries/jain2026communicating.md) (2026) — Systematic review showing widespread omission of uncertainty from policy-facing disease maps.
 - [Confidence Intervals for fMRI Activation Maps](../summaries/engel2013confidence.md) (2013) — Confidence-interval maps to reduce binary misreadings of fMRI activation.
+- [Dynamic Visualisation of Spatial and Spatio-Temporal Probability Distribution Functions](../summaries/pebesma2006dynamic.md) (2006) — AGUILA: interactive quantile, probability and classified-interval maps linked to a distribution plot.
 - [Dynamic display of spatial data-reliability: does it benefit the map user?](../summaries/evans1997dynamic.md) (1997) — Static bivariate composite vs flickering animation for raster land-cover reliability, maps switched by buttons (N = 66).
 - [Effective uncertainty visualization for aftershock forecast maps](../summaries/schneider2022effective.md) (2022) — Adjacent vs transparency vs bounds maps for aftershock forecast uncertainty (N = 884): task-dependent winner.
 - [Error Bars Considered Harmful: Exploring Alternate Encodings for Mean and Error](../summaries/correll2014error.md) (2014) — Experimental evidence on error-bar biases and alternative uncertainty encodings.
@@ -341,9 +374,12 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../summaries/kale2019hypothetical.md) (2019) — Experiments on HOPs for probabilistic trend judgments by non-experts.
 - [Hypothetical Outcome Plots Outperform Error Bars and Violin Plots for Inferences about Reliability of Variable Ordering](../summaries/hullman2015hypothetical.md) (2015) — Animated samples improve multivariable probability judgments over common static displays.
 - [In Pursuit of Error: A Survey of Uncertainty Visualization Evaluation](../summaries/hullman2019pursuit.md) (2019) — Evaluation taxonomy derived from 86 uncertainty-visualization papers.
+- [Integrating spatial data analysis functionalities in a GIS environment: Spatial Analysis using ArcGIS Engine and R (SAAR)](../summaries/koo2018integrating.md) (2018) — Standalone program (SAAR) for spatial statistics with maps of a value and its uncertainty.
 - [Investigating Representation Alternatives for Communicating Uncertainty to Non-experts](../summaries/greis2015investigating.md) (2015) — Survey and small experiment on uncertainty communication to non-experts.
 - [Optimizing Registration Uncertainty Visualization to Support Intraoperative Decision-Making during Brain Tumor Resection](../summaries/geshvadi2025optimizing.md) (2025) — Registration uncertainty in brain tumor surgery: module with overlays, filters, tumor-based and surgeon-centric displays; 2D slice resection game with 9 players, self-chosen displays, no tests.
+- [Pixelate to Communicate: Visualising Uncertainty in Maps of Disease Risk and Other Spatial Continua](../summaries/taylor2020pixelate.md) (2020) — Pixel size as the uncertainty cue: larger pixels where predictions are more uncertain.
 - [Practice Improves Performance of a 2D Uncertainty Integration Task Within and Across Visualizations](../summaries/kusumastuti2023practice.md) (2023) — Evidence that practice improves and can transfer across 2D uncertainty displays.
+- [Reframing Spatial Uncertainty Visualisation with a Layered Grammar of Graphics](../summaries/ma2026reframing.md) (2026) — ggplot2 extension for bivariate, value-suppressing, pixel, glyph and dual maps.
 - [Testing Popular Visualization Techniques for Representing Model Uncertainty](../summaries/aerts2003testing.md) (2003) — Static side-by-side value and uncertainty maps vs an automatic value/uncertainty toggle loop; web survey of mostly planners (N = 66), preference-based.
 - [The Current State of Uncertainty Reporting in Ecosystem Studies: A Systematic Evaluation of Peer-Reviewed Literature](../summaries/yanai2021current.md) (2021) — Systematic audit of incomplete uncertainty reporting in ecosystem science.
 - [The Effect of Uncertainty Visualizations on Decision Making in Weather Forecasting](../summaries/nadavgreenberg2008uncertainty.md) (2008) — Median map plus a juxtaposed upper-bound map, margin-of-error map or box plots for wind forecasts; students (N = 26) and forecasters (N = 9).
@@ -362,13 +398,16 @@ Browse a topic, then open a paper summary. Counts refer to curated paper assignm
 - [Value-Suppressing Uncertainty Palettes](../summaries/correll2018task.md) (2018) — Uncertainty-aware bivariate palettes that suppress value resolution when uncertainty is high.
 - [Visual Encodings of Temporal Uncertainty: A Comparative User Study](../summaries/gschwandtner2016visual.md) (2016) — Task-dependent comparison of six temporal-uncertainty encodings.
 - [Visual Semiotics & Uncertainty Visualization: An Empirical Study](../summaries/maceachren2012semiotics.md) (2012) — Two experiments on intuitive and effective map uncertainty symbols.
+- [Visualisations for Bayesian Additive Regression Trees](../summaries/inglis2024visualisations.md) (2024) — Heatmaps of tree-model importance and interactions with value-suppressing colors (bartMan).
 - [Visualizing Data Certainty: A Case Study Using Graduated Circle Maps](../summaries/edwards2001visualizing.md) (2001) — Printed graduated-circle maps (N = 80): legend statement worst for certainty; bivariate symbols nominally best; values unaffected.
 - [Visualizing Spatial Data Uncertainty Using Animation](../summaries/ehlschlaeger1997visualizing.md) (1997) — Animated map realizations; variance-preserving (cos/sin) interpolation between frames.
 - [Visualizing Uncertain Information](../summaries/maceachren1992visualizing.md) (1992) — Foundational framework for representing and interacting with uncertainty in GIS.
 - [Visualizing Uncertainty with Simulated Chromatic Aberration](../summaries/islam2024visualizing.md) (2024) — Simulated chromatic aberration vs VSUP for value plus uncertainty on circle and grid charts, cell lookup, 32 mostly students: CA more accurate and faster, SUS and NASA-TLX no difference.
 - [Visualizing georeferenced data: representing reliability of health statistics](../summaries/maceachren1998reliability.md) (1998) — Adjacent map pairs vs texture overlay vs integral color for reliability on mortality choropleths (N = 84).
+- [Vizumap: An R Package for Visualising Uncertainty in Spatial Data](../summaries/lucchesi2021vizumap.md) (2021) — R package with bivariate, pixel, glyph and exceedance probability maps for regional data.
 - [What Is the Best Way to Communicate the Uncertainty of a Digital Soil Mapping Product? Some Lessons from an End-Users Survey](../summaries/courteille2025best.md) (2025) — Separate uncertainty map vs grey-level dots on a soil quality map, four aggregation levels, paired choices for land planning, 263 end-users: separate map preferred.
 - [Why Authors Don't Visualize Uncertainty](../summaries/hullman2020why.md) (2020) — Practitioner evidence on the social and practical causes of uncertainty omission.
+- [ggdibbler: Add Uncertainty to Data Visualisations](../summaries/mason2026ggdibbler.md) (2026) — ggplot2 extension that draws sampled values from distributions in ordinary plots.
 - [ggdist: Visualizations of Distributions and Uncertainty in the Grammar of Graphics](../summaries/kay2024ggdist.md) (2024) — A distributional grammar for expressive uncertainty graphics in ggplot2.
 
 ## visualization design

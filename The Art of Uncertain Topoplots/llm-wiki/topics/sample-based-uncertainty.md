@@ -22,6 +22,7 @@ HOPs and quantile dotplots have direct behavioral evidence in this collection; d
 - **`qualifies` — [Hypothetical Outcome Plots Help Untrained Observers Judge Trends in Ambiguous Data](../evidence/kale2019hypothetical.md#claim-kale-learning-qualification):** Order and practice affected performance.
 - **`qualifies` — [Evaluating the Perception of Uncertainty in Alternative Visualization Strategies](../evidence/blenkinsop200alternative.md#claim-blenkinsop-animation-task):** Earlier geospatial animation evidence was task-dependent: relative and whole-scene judgments were stronger than absolute or isolated-pixel estimates.
 - **`supports` — [Uncertainty Displays Using Quantile Dotplots or CDFs Improve Transit Decision-Making](../evidence/fernandes2018uncertainty.md#claim-fernandes-decision-quality):** Quantile dotplots supported near-optimal transit decisions after repeated trials.
+- **`extends` — [Vizumap: An R Package for Visualising Uncertainty in Spatial Data](../evidence/lucchesi2021vizumap.md#claim-lucchesi-pixel-map):** Shows sampled values side by side within each region instead of one after another; not tested with viewers in this paper.
 
 ## Research gaps
 

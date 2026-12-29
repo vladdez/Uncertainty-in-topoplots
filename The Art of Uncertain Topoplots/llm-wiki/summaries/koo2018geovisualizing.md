@@ -17,6 +17,9 @@ Proposes a framework for showing attribute uncertainty in vector GIS data by ext
 
 ## Key findings
 
+- **User study:** No. The authors leave the evaluation of effectiveness to future research.
+- The three tools are also the uncertainty menu of the program SAAR (Spatial Analysis using ArcGIS Engine and R) by the same authors.
+- **2D uncertainty visualization:** Symbols over a colored map (texture spacing, bars, circle size); saturation and color value of proportional symbols; composite symbols that show the confidence interval.
 - The design chooses uncertainty encodings according to whether the mapped attribute uses choropleth or proportional-symbol representation.
 - The implementation provides three concrete tools inside a standard GIS environment.
 

@@ -17,6 +17,8 @@ The CRAN reference manual for the diegr R package. It documents dynamic and inte
 
 ## Key findings
 
+- **User study:** No; this is a software manual.
+- **2D uncertainty visualization:** Topoplots of the lower confidence bound, the average and the upper confidence bound, shown as separate maps, also animated.
 - The package supports exploratory and communicative analysis of spatiotemporal high-density EEG signals.
 - Its documented workflows include pointwise confidence intervals, jackknife averages, topographic plots, and 3D scalp representations.
 

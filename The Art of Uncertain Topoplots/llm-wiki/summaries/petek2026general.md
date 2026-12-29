@@ -17,6 +17,8 @@ Treats a plot as a function of uncertain quantities, samples the induced distrib
 
 ## Key findings
 
+- **User study:** No. The authors list questions that need user evaluation.
+- **2D uncertainty visualization:** Average of many images of the plot, each drawn from resampled data; the only heatmap example has yes/no cells (Figure 11k).
 - The method requires a base uncertainty distribution and ordinary plotting code, then operates on the resulting images.
 - It provides coverage guarantees for several common visual-inference tasks and an open-source IID reference implementation.
 

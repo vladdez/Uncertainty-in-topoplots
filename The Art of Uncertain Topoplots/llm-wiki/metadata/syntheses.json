@@ -107,7 +107,8 @@
         {"paper": "greis2015investigating", "claim": "greis-preference-performance", "relation": "supports", "note": "Survey ratings and game performance diverged for the line chart; the most preferred representation in the game was also most often optimal."},
         {"paper": "blenkinsop200alternative", "claim": "blenkinsop-animation-task", "relation": "supports", "note": "Animation accuracy differed sharply between relative, absolute, whole-scene, and isolated-pixel judgments, with additional experience-group differences."},
         {"paper": "scholz2014uncertainty", "claim": "scholz-preference", "relation": "qualifies", "note": "Preference rankings alone do not establish decision effectiveness."},
-        {"paper": "tennant2025human", "claim": "tennant-preference-divergence", "relation": "supports", "note": "Recent scoping review warns against treating preference as performance."}
+        {"paper": "tennant2025human", "claim": "tennant-preference-divergence", "relation": "supports", "note": "Recent scoping review warns against treating preference as performance."},
+        {"paper": "kuhnert2026lens", "claim": "kuhnert-map-type", "relation": "qualifies", "note": "Professionals' rankings changed with a bivariate map in two of five years; no correct ranking was defined, so this shows influence, not effectiveness."}
       ],
       "gaps": [
         "EEG-domain tasks need explicit definition: amplitude lookup, sign detection, spatial extent, peak localization, condition comparison, and inference are not interchangeable.",
@@ -131,7 +132,8 @@
         {"paper": "kale2019hypothetical", "claim": "kale-hop-threshold", "relation": "supports", "note": "HOPs lowered evidence thresholds in a noisy-trend discrimination task."},
         {"paper": "kale2019hypothetical", "claim": "kale-learning-qualification", "relation": "qualifies", "note": "Order and practice affected performance."},
         {"paper": "blenkinsop200alternative", "claim": "blenkinsop-animation-task", "relation": "qualifies", "note": "Earlier geospatial animation evidence was task-dependent: relative and whole-scene judgments were stronger than absolute or isolated-pixel estimates."},
-        {"paper": "fernandes2018uncertainty", "claim": "fernandes-decision-quality", "relation": "supports", "note": "Quantile dotplots supported near-optimal transit decisions after repeated trials."}
+        {"paper": "fernandes2018uncertainty", "claim": "fernandes-decision-quality", "relation": "supports", "note": "Quantile dotplots supported near-optimal transit decisions after repeated trials."},
+        {"paper": "lucchesi2021vizumap", "claim": "lucchesi-pixel-map", "relation": "extends", "note": "Shows sampled values side by side within each region instead of one after another; not tested with viewers in this paper."}
       ],
       "gaps": [
         "No study tests animated or aggregated sampled topoplots for spatial-pattern, peak, or condition-comparison tasks.",

@@ -124,6 +124,13 @@ Since 18 December 2026 §2.4 says "geographic maps" instead of naming each map (
 | T9 | Ristovski et al. 2019 | used a medical simulation (radiofrequency ablation) | “Uncertainty-aware visual analysis of radiofrequency ablation simulations” (p. 1, title) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | The only continuous 2D study with domain-trained people that is not a geographic map. Added 21 Dec 2026. |
 | T10 | Ristovski et al. 2019 | no bivariate color map, no HOP | “The first alternative does not show any aggregated uncertainty information” (individual runs), “The second alternative showed the distribution plots for every voxel”, “The third alternative split the mean and standard deviation information into two separate images” (p. 9) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | Complete list: ring glyphs and these three alternatives. Single runs are compared by the user, not animated. Added 21 Dec 2026. |
 
+**Gaps in §2.4 since 29 December 2026** (bullet list; counts from [`literature_2d_outcomes.csv`](../../../data/literature_2d_outcomes.csv), 25 studies):
+
+- *Fewer clusters with uncertainty:* MacEachren et al. 1998, “Fewer clusters were seen on maps that included reliability depiction than on maps that did not (F = 2.76; df = 3; p = 0.041) (with most of the difference attributable to those maps using integral colors).” The maps without reliability come from the authors' earlier experiment (Brewer et al. 1997), so this study is not one of the 5 below. For the whole map, ratings of clustering and number of clusters did not differ from maps without reliability.
+- *5 of 25 studies with a map without uncertainty* (`none` in `compared`): Leitner, Viard, Retchless, Ristovski (single runs without aggregated uncertainty), Schneider.
+- *None tested recognition of a familiar pattern:* rests on the task coding and a keyword search, not on a full reread.
+- *HOP in three publications* (`hops`): Blenkinsop, Srabanti, Zhao; none of them also has `juxtaposed` or a bivariate map. T4–T6, T8 and T10 no longer support a sentence of §2.4.
+
 **Claims without a quote.** "No controlled study has compared uncertainty visualizations on topoplots" and "no convention guides the choice" are statements about absence, so no quote can prove them. They rest on our search and stay marked "to our knowledge". That none of the 30 papers tested topoplots follows from the D rows (rechecked 22 December 2026).
 
 ## To decide

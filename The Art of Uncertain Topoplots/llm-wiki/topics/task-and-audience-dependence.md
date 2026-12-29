@@ -25,6 +25,7 @@ Across domains, evidence strongly favors conditional conclusions. This is a synt
 - **`supports` — [Evaluating the Perception of Uncertainty in Alternative Visualization Strategies](../evidence/blenkinsop200alternative.md#claim-blenkinsop-animation-task):** Animation accuracy differed sharply between relative, absolute, whole-scene, and isolated-pixel judgments, with additional experience-group differences.
 - **`qualifies` — [Uncertainty in Geographic Data on Bivariate Maps: An Examination of Visualization Preference and Decision Making](../evidence/scholz2014uncertainty.md#claim-scholz-preference):** Preference rankings alone do not establish decision effectiveness.
 - **`supports` — [Human Performance and Perception of Uncertainty Visualizations in Geospatial Applications: A Scoping Review](../evidence/tennant2025human.md#claim-tennant-preference-divergence):** Recent scoping review warns against treating preference as performance.
+- **`qualifies` — [No Single Lens on Uncertainty: How Decision-Makers Vary in Their Use of Uncertainty in Environmental Maps](../evidence/kuhnert2026lens.md#claim-kuhnert-map-type):** Professionals' rankings changed with a bivariate map in two of five years; no correct ranking was defined, so this shows influence, not effectiveness.
 
 ## Research gaps
 

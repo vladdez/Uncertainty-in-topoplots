@@ -7,6 +7,7 @@ into topic folders (plan: `todo/PLAN-papers-restructure.md`):
 | --- | --- |
 | `studies/` | User studies of uncertainty or map displays: the papers behind Table 1 and Figures S2–S8 |
 | `uncertainty-methods/` | Reviews, taxonomies and techniques of uncertainty and bivariate display, no user study |
+| `uncertainty-tools/` | Software that shows a value and its uncertainty in 2D data (Table S2), and the user study of _Vizumap_ maps (Kuhnert et al. 2026). _diegr_ is in `eeg/`, _vsup_ (Correll et al. 2018) in `studies/` |
 | `eeg/` | EEG, ERP and topoplot sources (`luck2014introduction.pdf` stays local, see `.git/info/exclude`) |
 | `statistics-software/` | Statistics, R packages, plotting software and survey method |
 | `design-methods/` | Visualization design and study methodology |
@@ -39,7 +40,16 @@ online and add its PDF to the matching topic folder. Name the PDF after the cita
 | [gillmann2021uncertainty](uncertainty-methods/gillmann2021uncertainty.pdf) | [Download source](https://diglib.eg.org/bitstreams/da095598-e780-4072-91dc-032f8ff4233b/download) |
 | [hullman2020why](uncertainty-methods/hullman2020why.pdf) | [Download source](https://arxiv.org/pdf/1908.01697) |
 | [kay2024ggdist](uncertainty-methods/kay2024ggdist.pdf) | [Download source](https://mucollective.northwestern.edu/files/2023-ggdist.pdf) |
-| [petek2026general](uncertainty-methods/petek2026general.pdf) | [Download source](https://arxiv.org/pdf/2508.00937) |
+| [lucchesi2021vizumap](uncertainty-tools/lucchesi2021vizumap.pdf) | [Download source](https://joss.theoj.org/papers/10.21105/joss.02409.pdf) |
+| [taylor2020pixelate](uncertainty-tools/taylor2020pixelate.pdf) | [Download source](https://arxiv.org/pdf/2005.11993) |
+| [ma2026reframing](uncertainty-tools/ma2026reframing.pdf) | [Download source](https://arxiv.org/pdf/2610.40258) |
+| [mason2026ggdibbler](uncertainty-tools/mason2026ggdibbler.pdf) | [Download source](https://cran.r-project.org/web/packages/ggdibbler/ggdibbler.pdf) |
+| [inglis2024visualisations](uncertainty-tools/inglis2024visualisations.pdf) | [Download source](https://arxiv.org/pdf/2208.08966) |
+| [kuhnert2026lens](uncertainty-tools/kuhnert2026lens.pdf) | [Download source](https://arxiv.org/pdf/2612.23475) |
+| [blower2015communicating](uncertainty-tools/blower2015communicating.pdf) | [Download source](https://ddd.uab.cat/pub/artpub/2015/142440/intjougeo_a2015m4v4p1965.pdf) |
+| [koo2018integrating](uncertainty-tools/koo2018integrating.pdf) | [Download source](https://doi.org/10.1111/tgis.12452) |
+| [pebesma2006dynamic](uncertainty-tools/pebesma2006dynamic.pdf) | [Download source](https://dspace.library.uu.nl/handle/1874/415590) |
+| [petek2026general](uncertainty-tools/petek2026general.pdf) | [Download source](https://arxiv.org/pdf/2508.00937) |
 | [gerslova2026diegr](eeg/gerslova2026diegr.pdf) | [Download source](https://stat.ethz.ch/CRAN/web/packages/diegr/diegr.pdf) |
 | [gwdgVoiceAI](ai-tools/gwdgVoiceAI.pdf) | [Download source](https://gwdg.de/en/about-us/gwdg-news/2024/GN_07-2024_www.pdf) |
 
@@ -63,8 +73,9 @@ highlights and has imperfect text extraction, but the rendered article is readab
 ## Copied from Downloads
 
 - [boukhelifa2009uncertainty](uncertainty-methods/boukhelifa2009uncertainty.pdf)
-- [perrin1989spherical](uncited/perrin1989spherical.pdf)
-- [koo2018geovisualizing](uncertainty-methods/koo2018geovisualizing.pdf)
+- [perrin1989spherical](eeg/perrin1989spherical.pdf)
+- [taylor2020porthole](uncited/taylor2020porthole.pdf)
+- [koo2018geovisualizing](uncertainty-tools/koo2018geovisualizing.pdf)
 - [kubicek2011thematic](studies/kubicek2011thematic.pdf)
 
 ## Moved from candidates/ (21 December 2026)
