@@ -58,19 +58,14 @@
   ],
   abstract: [
     Topographic maps (topoplots) are among the most common EEG/ERP visualizations, yet
-    scientists rarely show the uncertainties of the estimated voltages. We evaluated how
-    uncertainty can be added to a topoplot without hiding the pattern that researchers know
-    how to read. Interviews with nine EEG/ERP experts informed a design space, from which we
-    selected six uncertainty visualizations: adjacent plots, two bivariate color maps,
-    marker size, a confidence interval map and a hypothetical outcome plot. In an
-    online study, #ns.n_participants participants with EEG/ERP experience compared ERP
-    patterns, searched for the region with the highest signal-to-noise ratio (SNR), rated
-    each design and gave open-ended feedback. No design differed significantly from the basic topoplot, either in comparing patterns or in finding the region with the highest SNR.
-    Decisions took longer with every uncertainty visualization than with the basic topoplot
-    alone. Preferences did differ: adjacent plots and the confidence
-    interval map were preferred, whereas bivariate maps and marker size were rated
-    less helpful for comparison and less appealing. Overall, participants preferred uncertainty next to the voltage map rather than inside it. We conclude with
-    recommendations for uncertainty-aware topoplots.
+    scientists rarely show the uncertainties of the estimated voltages. We evaluated how to show uncertainty in a topoplot without obscuring the voltage pattern. Based on interviews with nine EEG/ERP experts and prior literature, we defined a
+    design space of six uncertainty visualizations: adjacent plots, two bivariate color maps,
+    marker size, a confidence interval map and a hypothetical outcome plot. In an online study, #ns.n_participants participants with EEG/ERP experience used these designs and a
+    basic topoplot without uncertainty in two tasks: comparing ERP patterns and finding the
+    region with the highest signal-to-noise ratio (SNR). They also rated each design and gave
+    open-ended feedback. No design differed significantly from the basic topoplot in task
+    performance, but participants took longer with every uncertainty visualization. Subjective ratings also differed: participants would rather use adjacent plots and the confidence interval map in a publication or presentation, whereas bivariate maps and marker size were rated
+    less helpful for comparison and less appealing. Overall, participants preferred uncertainty next to the voltage map rather than inside it. From these results, we derive recommendations for showing uncertainty in topoplots.
   ],
   authors: (
     (
@@ -111,8 +106,7 @@
   ),
   teaser: (
     image: image("figures/example_topoplots.pdf", width: 100%),
-    caption: [The six uncertainty designs for one example ERP (a single-participant P3).
-      (f) represents an animation; its outcomes vary about half as much as the SE in (a) suggests, because that SE used a different reference. Std Error: standard error of the voltage, in µV.],
+    caption: [The six uncertainty designs for one example ERP (a single-participant P3). Std Error: standard error of the voltage [µV].],
   ),
   bibliography: bibliography("refs.bib"),
 )
@@ -120,72 +114,65 @@
 // Less white space around figures and tables than the template (caption gap 10pt, and
 // 1.5em between a figure at the top of a page and what follows).
 #set figure(gap: 6pt)
-#set place(clearance: 0.8em)
 
 = Introduction
 
-Scientific estimates are often accompanied by uncertainty, but representing uncertainty for
-spatial and multivariate data is a challenging task. For individual estimates and curves,
-familiar techniques such as error bars and confidence bands provide relatively direct ways
-to communicate uncertainty @wilke2019fundamentals. In spatial visualizations, however, the
-estimated signal and its uncertainty vary across space and need to be shown at the same
-time.
+// After the first heading: the template sets that heading as a float too, and with the smaller
+// clearance it touched the text below.
+#set place(clearance: 0.8em)
 
-EEG/ERP topographic plots are a useful case for studying this problem. EEG measures
-electrical potentials at electrodes distributed across the scalp. An event-related potential
-(ERP) is the average of many EEG segments, called trials, that are aligned to the onset of
-an event, for example the moment an image appears. A topographic plot or *topoplot* shows
-the ERP voltage, usually interpolated between electrodes, on a flat drawing of the head.
-Color usually represents the sign and magnitude of the estimated voltage, allowing
-researchers to inspect the spatial distribution of signals. Topoplots are also one of the
-most familiar visualization types in the EEG/ERP community. In our previous survey of 213
-M/EEG researchers, 82% of respondents (175) reported having previously plotted a topoplot,
-second only to conventional ERP waveform plots (88%, 187) @mikheev2024art.
+Every scientific estimate is uncertain, but maps of estimates rarely show it. For single
+values and curves, there are established ways to show uncertainty, such as error bars and
+confidence bands @wilke2019fundamentals. For heatmaps and other color-coded maps, many
+solutions have been proposed, but none has become a standard (@sec:evaluating). The
+difficulty is that color already shows the estimate. Uncertainty can be shown in a second
+map, but then readers must compare two maps. Or it can be added to the same map, but then
+the estimate may become harder to read.
+
+Topographic plots, or _topoplots_, of electroencephalography (EEG) data are a good case for
+studying this problem: they are color-coded maps, and many researchers use them. In our
+previous survey of 213 MEG and EEG researchers, 82% (175) had plotted a topoplot
+@mikheev2024art. EEG measures voltage at electrodes on the scalp. An event-related potential
+(ERP) is the average of many EEG segments, called trials, aligned to an event, for example
+the onset of an experimental stimulus. A topoplot shows the ERP voltage as colors on a flat
+drawing of the head, usually interpolated between electrodes. Many ERPs have a typical
+pattern of positive and negative voltage across the head, and researchers often check
+topoplots against the patterns they know.
 // Source: mikheev2024art, Fig. 6 (PDF p. 9), "previously plotted" bars; N = 213.
 
-Conventional topoplots generally show the estimated voltage without an accompanying measure
-of its precision, and there is no established convention for adding uncertainty to these
-maps. Similar figures in neuroscience also rarely show uncertainty. Allen et al. reviewed
-1,451 figures from six journals: of the figures with three variables, such as a 2D plot with
-color, only 20% showed uncertainty @allen2012data. A topoplot has the same structure.
+Topoplots usually show only the voltage, not its uncertainty, and there is no convention for
+adding it. Similar figures in neuroscience have the same problem. In a review of 1,451
+figures published in 2010, only 20% of those with three data variables showed uncertainty
+@allen2012data. A topoplot is such a figure: two variables give the position on the head,
+and color gives the voltage.
 
-Showing uncertainty could help researchers distinguish regions with relatively stable
-estimates from regions with larger variability and provide a visual impression of the local
-signal-to-noise structure. However, adding another visual variable to an already familiar
-spatial representation may hinder the perception of the underlying ERP pattern. This creates
-a broader visualization question: #strong[how can uncertainty be added to an established
-spatial visualization while preserving the primary signal that users already know how to
-read?]
+The ERP voltage is an average over trials, so it is uncertain at every electrode. A strongly
+colored region can therefore be a reliable effect or mostly noise, and a topoplot without
+uncertainty does not show which. Showing uncertainty could make this difference visible.
+However, if uncertainty is added to the map, the familiar pattern can become harder to
+recognize. This leads to a broader question: #strong[#emph[how can uncertainty be added to a
+familiar map without making its main pattern harder to read?]]
 
-Before the quantitative evaluation, we conducted qualitative interviews with nine EEG/ERP
-experts to understand how topoplots are used in practice, how researchers think about
-uncertainty, and what they expect from an uncertainty-aware representation. The interviewed
-researchers valued uncertainty representation on topoplots but reported a lack of clear
-conventions or guidance for doing so. These findings helped us formulate the research gap,
-select the designs, and design the later experimental tasks.
-
-Building on prior uncertainty-visualization work and our qualitative interviews with EEG/ERP
-experts, we created six uncertainty designs and compared them with the conventional topoplot
-in a user study. We tested whether showing uncertainty changes participants' ability to
-recognize the underlying spatial ERP pattern, how well the designs support judgments that
-require combining signal and uncertainty, and how participants experience and interpret
-them. The study combines formative expert interviews, controlled performance evaluation,
-subjective ratings, and open-ended qualitative explanations of participants' judgments and
-decisions.
-
-To our knowledge, this is the first controlled user study to compare uncertainty
-visualizations for EEG/ERP topoplots.
+To answer this question, we first interviewed nine EEG/ERP experts. They valued uncertainty
+in topoplots, but reported a lack of clear conventions and guidance for showing it. Based on
+the interviews and prior literature, we created six uncertainty designs and compared them
+with a basic topoplot, which shows only the voltage, in an online user study. We tested
+whether participants could still recognize the ERP pattern, how well they could combine
+voltage and uncertainty, and which designs they preferred and why. To our knowledge, this is
+the first controlled user study to compare uncertainty visualizations for EEG/ERP topoplots.
+Performance did not differ significantly between the designs and the basic topoplot, but
+participants had clear preferences.
 
 We make four contributions:
 
 + interviews with nine EEG/ERP experts on how they use topoplots and why they rarely show uncertainty in them, which guided our designs and tasks;
 + a design space of six uncertainty visualizations for topoplots;
-+ a user study with #ns.n_participants participants that compares these designs with the basic topoplot in performance, completion time, ratings and open-ended feedback;
++ a user study with #ns.n_participants participants, measuring performance, completion time, ratings and open-ended feedback;
 + recommendations on when to use each design.
 
 = Related Work
 
-== Uncertainty Is Often Missing from Scientific Reporting and Visualization
+== Uncertainty Is Often Missing from Scientific Reporting and Visualization <sec:missing>
 
 Uncertainty is often missing from published visualizations. In a review of online articles,
 only 14 of 449 visualizations of data intended for inference (3%) showed uncertainty,
@@ -198,10 +185,10 @@ confidence bands @petek2026general. Packages such as _ggdist_ add intervals and 
 distributions @kay2024ggdist. For 2D data, such as heatmaps and geographic maps, there is
 much less support. We found only 14 specialized tools (#sref("tab:tools")), first released
 between 2006 and 2025. Five are only for geographic maps, eight are for heatmaps or several
-plot types, and only one, _diegr_, is for topoplots. Twelve of the 14 tools add uncertainty
-to the plot itself, most often with bivariate colors, but also by reducing the resolution of
-uncertain regions or overlaying symbols. The other two show it on separate maps: _AGUILA_ in
-linked, interactive views and _diegr_ as the bounds of a confidence interval.
+plot types, and only one is for topoplots (@sec:eeg-uncertainty). Twelve of the 14 tools add
+uncertainty to the plot itself, most often with bivariate colors, but also by reducing the
+resolution of uncertain regions or overlaying symbols. The other two show it on separate
+maps, for example _AGUILA_ in linked, interactive views.
 
 Only three of the 14 tools have been tested in user studies that we could find, and none was
 clearly better than the maps it was compared with. Participants, who saw _AGUILA_ only in a
@@ -212,80 +199,96 @@ bivariate colors @correll2018task. The bivariate maps of _Vizumap_ changed some 
 compared with maps without uncertainty, but the study could not show whether these decisions
 were better @kuhnert2026lens.
 
-== Evaluating Uncertainty Visualizations
+== Evaluating Uncertainty Visualizations <sec:evaluating>
 
 
-Earlier studies found no single best way to show uncertainty in 2D data. We reviewed 25
-studies from 23 publications, selected from 426 (#sref("fig:lit-flow") and
-#sref("tab:lit-criteria")), which used perceptual tasks, probability judgments,
-decision-making tasks and subjective ratings (#sref("fig:lit-tasks")). Showing uncertainty
-by lightness led to significantly better performance than another visualization in all three
-studies that measured its performance (#sref("fig:lit-visualizations")), but participants
-never rated it best (#sref("fig:lit-preferences")). Adjacent maps, the most frequently
-tested, led to significantly better performance in 3 of 9 studies and were rated
-significantly higher in 2 of 6.
+Some ways to show uncertainty in 2D data work better than others, but none is best for every
+task. We reviewed 25 studies from 23 publications. #sref("fig:lit-flow") shows how we found
+and screened them, and
+#sref("tab:lit-criteria") lists the selection criteria. Two visualizations stand out: color lightness
+and adjacent maps. Making map areas or marker outlines lighter or darker to show uncertainty
+led to significantly better performance than another visualization in all three studies that
+measured its performance (performance results in
+#sref("fig:lit-visualizations")), but participants never rated it best (ratings in
+#sref("fig:lit-preferences")). Adjacent maps, the most frequently tested, led to
+significantly better performance in 3 of 9 studies and were rated significantly higher in 2
+of 6.
 
-_Perceptual studies_ assess how accurately and quickly participants identify areas with high
-uncertainty or compare its magnitude across different areas, typically measuring accuracy
-and response time @sanyal2009user. Whereas perceptual studies ask _where_ uncertainty is
-high, _probability-judgment studies_ ask participants to estimate properties of the depicted
-distributions, such as how likely one value is to exceed another, and score these estimates
-against the true values @hullman2015hypothetical. Both approaches provide objective
-measures.
+These results are also hard to compare, because studies of uncertainty visualization, for 1D
+or 2D data, measure different things @hullman2019pursuit. _Perceptual studies_ measure how
+accurately and quickly people find areas with high uncertainty or compare it between areas
+@sanyal2009user. _Probability-judgment studies_ ask people to estimate properties of the
+shown distribution, such as how likely one value is to exceed another
+@hullman2015hypothetical. _Decision-making studies_ test whether uncertainty changes
+people's choices @correll2018task or how good these choices are @fernandes2018uncertainty.
+_Subjective assessments_ ask whether a visualization is understandable, useful or preferred,
+and some studies combine them with tasks @greis2015investigating. _Expert interviews_ ask
+what experts need @schneider2022effective or how they would use the visualizations in their
+work @ristovski2019uncertainty. Most of the 25 studies we reviewed used perceptual tasks
+(18) or subjective ratings (13); #sref("fig:lit-tasks") shows the tasks of each study.
 
-Reading uncertainty is not the same as using it to make a decision. _Decision-making
-studies_ therefore go beyond interpretation accuracy. Correll et al. @correll2018task
-examined whether uncertainty affected participants' choices, whereas Fernandes et al.
-@fernandes2018uncertainty measured decision quality through expected payoffs. This
-distinction matters because a visualization can change how cautiously people behave without
-necessarily improving their decisions. _Subjective assessments_ address another question:
-whether a visualization is understandable, useful, or preferred. Studies combining ratings
-with behavioral tasks, such as Greis et al. @greis2015investigating, allow these outcomes to
-be examined separately.
+We combined several methods to learn both how well people perform with each design and what
+they think of it. We first interviewed experts to learn how they use topoplots and what they
+need. From the interviews, we derived two tasks: pattern comparison, assessing whether users
+can recognize EEG scalp patterns, and uncertainty integration, assessing whether they can
+use voltage and standard error together to detect the region with the highest
+signal-to-noise ratio. Subjective ratings measure participants' preferences, and open-ended
+feedback helps to understand them.
 
-No single evaluation measure captures all aspects of uncertainty visualization
-effectiveness. Reviews by Kinkeldey et al. @kinkeldey2014assess and Hullman et al.
-@hullman2019pursuit emphasize the importance of task selection and distinguishing perceptual
-performance from decision quality. Accordingly, our study combines two tasks: pattern
-comparison, assessing whether users can recognize EEG scalp patterns, and signal-to-noise
-integration, assessing whether they can use voltage and standard error together. Subjective
-ratings and open-ended feedback complement these performance measures by examining
-participants' experiences with each visualization design.
-== Uncertainty in EEG/ERP Visualization
+== Layouts for Showing Uncertainty <sec:layouts>
 
-In ERP waveforms, uncertainty can be shown, for example, with error bars or shaded bands for
-the standard error or a confidence interval @allen2012data @kappenman2021erp
-@pernet2011limo, although many published ERP plots omit it @mikheev2024art. EEG scalp maps
-can also display statistical results, such as test statistics or significance markers, but
-these do not directly show uncertainty in the estimated voltage @pernet2011limo.
+Uncertainty can be shown in different layouts @maceachren1992visualizing
+@kinkeldey2014assess. _Juxtaposed_ displays show the data and their uncertainty on separate
+maps. This leaves the data map unchanged, but readers must match locations across maps.
+_Superimposed_ displays encode both at the same location on a single map. Readers no longer
+need to match locations, but the visual cues for the data and the uncertainty may interfere
+with each other. A third option is _animation_: hypothetical outcome plots show a sequence
+of possible outcomes @hullman2015hypothetical. Readers judge the uncertainty at each
+location by how much the values vary from frame to frame.
 
-Some EEG tools already provide ways to visualize uncertainty. LIMO EEG calculates bootstrap
-confidence intervals for individual electrodes and time points, but its published examples
-show statistical scalp maps and confidence intervals on selected waveforms separately
-@pernet2011limo. The R package _diegr_ offers a more direct approach: its `plot_topo_mean()`
-function displays three scalp maps showing the lower confidence bound, mean, and upper
-confidence bound @gerslova2026diegr.
+We reviewed 13 publications that compared juxtaposed and superimposed maps on the same kind
+of data; #sref("tab:layout-criteria") lists the criteria for selecting them. Ten showed a
+value and its uncertainty, and three showed two variables without uncertainty. Neither
+layout was better overall.
 
-Neither publication tested its displays with users. Our study does this for uncertainty in
-the scalp voltage; uncertainty from interpolation or source localization is outside its
-scope.
+#sref("fig:lit-layout") compares task performance with the two layouts. In the uncertainty studies,
+juxtaposed maps were more often significantly better for reading the value or the
+uncertainty alone. For tasks that needed both, only three studies found a significant
+difference, two of them in favor of superimposed maps. #sref("fig:lit-ratings") compares
+subjective ratings of the two layouts. In the uncertainty studies, all significant
+differences favored juxtaposed maps.
 
+== Uncertainty in EEG/ERP Visualization <sec:eeg-uncertainty>
+
+Showing uncertainty in topoplots is important, because plots without it can be
+misinterpreted @mikheev2024art. The noise in an ERP depends on the number of trials and can
+differ strongly between participants @kappenman2021erp, so two topoplots that look alike may
+not be equally reliable. EEG scalp maps can display statistical results, such as test
+statistics or significance markers, but these do not directly show uncertainty in the
+estimated voltage @pernet2011limo.
+
+Yet uncertainty is uncommon in topoplots. In ERP waveforms, it can be shown, for example,
+with error bars or shaded bands for the standard error or a confidence interval
+@allen2012data @kappenman2021erp @pernet2011limo, although many published ERP plots omit it
+@mikheev2024art. For scalp maps, apart from our own package _UnfoldMakie.jl_
+@mikheev2025unfoldmakie (@sec:conclusion), we found only one EEG tool that shows
+uncertainty: the R package _diegr_. Its `plot_topo_mean()` function displays three maps with
+the lower confidence bound, the mean and the upper confidence bound @gerslova2026diegr.
 
 == Research Gap
 
-To our knowledge, no controlled study has compared uncertainty visualizations on topoplots,
-and results from other settings may not transfer
-(@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or
-symbols) or tested lay people or students. Studies that tested continuous 2D data with
-people trained in the field of the data (domain-trained) used geoscience maps
-@nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability
-@courteille2025best or a medical simulation @ristovski2019uncertainty, not EEG. These
-studies did not test bivariate color maps or hypothetical outcome plots. We therefore test
-whether each design keeps the voltage pattern readable and helps participants use
-uncertainty, and ask which designs they prefer. Expert interviews are also rare: only three
-of the 23 publications included them (#sref("fig:lit-tasks")), and only one of these used
-them to design the tasks @schneider2022effective.
+To our knowledge, no controlled study has compared uncertainty visualizations on topoplots.
+We see four gaps:
 
+- *Data and users.* Results from other settings may not transfer to EEG experts (@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or symbols) or tested lay people or students. Studies that tested continuous 2D data with people trained in the field of the data (domain-trained) did not use EEG, but geoscience maps @nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability @courteille2025best or a medical simulation @ristovski2019uncertainty.
+- *Pattern recognition.* Adding uncertainty can change the pattern people see: in one study, they saw fewer clusters within map regions when uncertainty was shown @maceachren1998reliability. But only 5 of the 25 studies in #sref("fig:lit-tasks") included a map without uncertainty, and none tested whether people still recognize a familiar pattern.
+- *Designs.* Hypothetical outcome plots were tested in three of the 23 publications @blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating, but never compared with adjacent or bivariate maps.
+- *Expert needs.* Only three of the 23 publications included expert interviews (#sref("fig:lit-tasks")), and only one used them to design the tasks @schneider2022effective.
+
+We address these gaps: we interviewed EEG/ERP experts, and then compared six uncertainty
+designs with a basic topoplot in two tasks, one of them on pattern recognition.
+
+#v(6pt)
 #figure(
   {
   set text(size: 8pt)
@@ -326,50 +329,49 @@ them to design the tasks @schneider2022effective.
   caption: [Data and participants in 31 publications across data types, including
     all 23 publications in #sref("fig:lit-tasks"). A publication can appear in
     several cells. None tested EEG topoplots.],
-  placement: auto,
+  placement: none,  // stays in the Research Gap section, before Section 3
 ) <tab:setting>
 
 = Formative Qualitative Study <sec:formative>
 
-We first conducted a formative qualitative study to understand how EEG/ERP researchers
-currently use topoplots, how they conceptualize uncertainty, and which barriers they
-encounter when communicating it in spatial EEG representations. The interviews also served
-to identify relevant user tasks and requirements for the subsequent visualization design and
-quantitative study.
+In the formative study, we asked experts how they use topoplots and why they rarely show
+uncertainty on them. Their answers guided the designs and tasks of our user study.
 
-== Experts and Interviews
+== Experts, Interviews and Analysis
 
-We conducted semi-structured interviews with nine experts in EEG/ERP research or clinical
-EEG. They worked in different contexts, including fundamental neuroscience, brain-computer
-interfaces and clinical practice (#sref("tab:interview-participants")).
+We conducted semi-structured interviews with nine experts: seven researchers working with
+EEG or MEG and two clinicians using EEG for diagnosis.
+#sref("tab:interview-participants") lists their fields, years of experience with EEG and main software.
 
-The interview guide had 14 main questions on six topics: the experts' background and
-visualization practices, their understanding and use of uncertainty, the purposes and
-audiences of their topoplots, ways to show uncertainty on topoplots, its value and barriers,
-and requirements for future tools (#sref("tab:interview-guide")). The experts received the
-main questions, and the interviewer also had optional follow-up questions. The questions
-were open-ended, and the interviewer did not suggest that uncertainty should or should not
-be shown.
+The interview guide had 14 main questions, from the experts' use of topoplots to ways of
+showing uncertainty on them. #sref("tab:interview-guide") lists all questions. The experts
+received the main questions, and the interviewer also had optional follow-up questions. The
+questions were open-ended. The interviewer sometimes gave examples, but only 10 of the 239
+coded statements expressed an idea that the interviewer had named first.
 
 The interviews lasted about 15--30 minutes. The experts consented to the recording, to
 public sharing of an anonymized transcript and to anonymized quotations. The recordings were
 transcribed with Voice AI, the speech-to-text service of the Academic Cloud/GWDG
 @gwdgVoiceAI, and anonymized before analysis.
 
-== Analysis and Implications for the Visualization Design
+The transcripts were coded with the assistance of a large language model (Claude Opus 5.5
+@anthropic2026opus55), following one fixed prompt with coding rules and a codebook of 71
+codes in nine categories. Two interviews were coded first as a pilot, and the rules and the
+codebook were revised before the other seven were coded. The model divided the experts'
+answers into meaning units, each expressing one idea, and assigned one code to each unit.
+One author then checked the codes against the transcripts. We then counted how many experts
+mentioned each code.
+#sref("fig:interview-codes") shows the main codes.
 
-The interviews were analyzed using a structured qualitative content-analysis approach.
-Responses were first organized according to the interview questions and then compared across
-experts to identify recurring practices, concerns, and requirements.
-#sref("fig:interview-codes") shows the codes that at least
-three of the nine experts mentioned.
+== Findings and Implications for the Visualization Design
 
-The experts saw value in communicating uncertainty, but rarely visualized spread-related
-uncertainty directly on topoplots. They reported ambiguity about how to represent it,
-limited support in the software they used, and a lack of clear conventions or guidance.
-Together with the individual implementations described in the related work, these findings
-motivate evaluating alternative designs and developing practical guidance for communicating
-uncertainty spatially.
+The experts valued uncertainty on topoplots, but rarely showed it. Eight of the nine experts
+said that showing uncertainty on topoplots would help, but seven did not show it on their
+own topoplots. They named three main reasons: researchers do not know a good way to show it,
+the software does not offer it, and nobody expects it (four experts each). Together with the
+individual implementations described in the related work, these findings motivate evaluating
+alternative designs and developing practical guidance for communicating uncertainty
+spatially.
 
 The experts' accounts referred both to variability or precision, such as standard deviation
 or standard error, and to statistical evidence or signal reliability, such as
@@ -378,7 +380,7 @@ different questions: significance does not directly describe the precision of a 
 estimate. Among the measures of variability, we chose the standard error, because it
 describes how precise the average voltage is.
 
-The two tasks of the quantitative study follow the most common uses of topoplots
+The two tasks of the quantitative study are based on how the experts use topoplots
 (#sref("fig:interview-codes")). Seven of the nine interviewed experts used topoplots as sanity
 checks against known spatial patterns, and three to compare conditions. Task 1 (pattern
 comparison) therefore asks participants to recognize an ERP pattern. Four experts used
@@ -388,11 +390,13 @@ search for the region with the highest signal-to-noise ratio (SNR), where the vo
 largest relative to its standard error. To find it, they need to read both the voltage and
 its uncertainty.
 
-The experts also proposed possible uncertainty designs. For example, R1 suggested showing
-three topoplots representing an uncertainty interval together with the estimate. This
-suggestion helped motivate the inclusion of the confidence interval map, a design with
-precedent in EEG visualization. We combined these interview-derived requirements with
-existing visualizations to define the design space evaluated in the subsequent study.
+The experts also proposed ways to show uncertainty, and several resemble designs we tested.
+Four suggested a second map of the uncertainty next to the voltage map, as in our adjacent
+plots. Four suggested fading uncertain areas through transparency or saturation, similar to
+our bivariate range design. One suggested showing the estimate together with maps of the
+lower and upper bounds of its confidence interval, as in our confidence interval map. We
+combined these ideas with existing visualizations to define the design space evaluated in
+our user study.
 
 = Design Space of Uncertainty Visualizations <sec:design>
 
@@ -401,28 +405,11 @@ together. Yet adding uncertainty to a topoplot can make the voltage pattern hard
 recognize. We tested six designs that distribute this information across maps, within one
 map, or across animation frames @maceachren1992visualizing @kinkeldey2014assess.
 
-_Juxtaposed_ displays show estimated voltage and its uncertainty on separate maps. This
-leaves the voltage map unchanged, but readers must match locations across maps. We paired
+Our designs cover all three layouts described in @sec:layouts. Two are juxtaposed: they pair
 the voltage map with either a map of the standard error (SE) or two maps showing the lower
-and upper bounds of the confidence interval (CI).
-
-_Superimposed_ displays encode voltage and uncertainty at the same location on a single map.
-Readers no longer need to match locations, but the visual cues for voltage and uncertainty
-may interfere with each other. Two designs encoded both quantities in color. A third used
-color for voltage and marker size for SE.
-
-Earlier studies that compared the two layouts on the same kind of data found no general
-winner
-(#sref("tab:layout-criteria") and #sref("fig:lit-layout")). Juxtaposed maps were more often
-significantly better for reading the value or the uncertainty alone. For tasks that needed
-both, only three uncertainty studies found a significant difference, two of them in favor of
-superimposed maps. In the uncertainty studies, all significant rating differences favored
-juxtaposed maps
-(#sref("fig:lit-ratings")).
-
-The sixth design, a hypothetical outcome plot (HOP), animates a sequence of possible voltage
-maps. Readers judge uncertainty at each location by how much the voltage varies from frame
-to frame.
+and upper bounds of the confidence interval (CI). Three are superimposed: two encode voltage
+and SE in color, and one uses color for voltage and marker size for SE. The sixth design is
+a hypothetical outcome plot (HOP), which animates a sequence of possible voltage maps.
 
 A basic topoplot showing voltage alone served as the baseline for all six designs. Across
 all seven conditions, we used binned color scales. Wherever possible, we mapped voltage to
@@ -478,7 +465,7 @@ In our study, we used the corners model of Strode et al. to make the combination
 matter for SNR stand out @strode2019operationalizing. In this model, each corner of the
 legend has its own hue and the middle values fade, so regions with strong voltage and low SE
 differ clearly from the rest. We adapted it to a continuous topoplot of signed voltage and
-SE, which is our own design.
+SE, which is our own design. #sref("fig:bivariate-pipeline") shows how the map is made.
 
 To make the colors easier to tell apart, we adjusted the _TeulingFig3_ palette
 @teuling2011bivariate so that neighboring colors differ more. We chose this palette because
@@ -604,15 +591,16 @@ ability to recognize the underlying spatial pattern in an EEG/ERP topoplot?
 its uncertainty to identify spatial regions with a high signal-to-noise ratio, and how does
 performance depend on the visualization?
 
-#emph[RQ3. Subjective evaluation:] Which designs do users find helpful and appealing, which would they use in a publication or talk, and why?
+#emph[RQ3. Subjective evaluation:] Which designs do users find helpful and appealing, which would they use in a publication or presentation, and why?
 
 == Participants
 
-We recruited researchers and students with experience in EEG/ERP through posts on five
-social media platforms.#footnote[LinkedIn, Mastodon, Threads, Telegram and Weibo.]
-Participants were not paid, but could enter an optional raffle of two Muse~2 EEG headsets by
-leaving their email address after the survey. The email addresses were stored separately
-from the answers.
+We recruited researchers and students with experience in EEG/ERP through the EEGLAB mailing
+list, two online forums#footnote[The forums of MNE and Brainstorm.] and posts on five social
+media platforms.#footnote[LinkedIn, Mastodon, Threads, Telegram and Weibo.] Participants
+were not paid, but could enter an optional raffle of two Muse~2 EEG headsets by leaving
+their email address after the survey. The email addresses were stored separately from the
+answers.
 
 #assert(
   ns.n_participants == nq.n_participants and ns.n_participants == nr.n_participants
@@ -666,7 +654,7 @@ The patterns were displayed using seven visualizations: a basic topoplot and the
 uncertainty designs from @sec:design. Each visualization was combined with each of the three
 ERP patterns, forming a $7 times 3$ within-participant design.
 
-All visualizations were implemented in Julia using Makie @danisch2021makie. We used this
+All visualizations were implemented in Julia using _Makie_ @danisch2021makie. We used this
 implementation to render the static plots and the HOP animations presented as stimuli in the
 online survey. #sref("tab:hop-implementations") compares our HOP animation with earlier
 ones.
@@ -764,10 +752,10 @@ for both tasks are shown in @fig:task-examples.
 === Subjective ratings
 
 Participants rated each of the seven visualizations on four 5-point items: _helpful for
-Task~1_, _helpful for Task~2_, _would use in publication or talk_, and _aesthetically
-appealing_. The two helpfulness items asked how helpful each visualization had been for
-completing that task correctly. Within each item the visualizations were listed in the same
-order for all participants, with the basic topoplot last.
+Task~1_, _helpful for Task~2_, _would use in publication or presentation_, and
+_aesthetically appealing_. The two helpfulness items asked how helpful each visualization
+had been for completing that task correctly. Within each item the visualizations were listed
+in the same order for all participants, with the basic topoplot last.
 #sref("tab:rating-items") gives each question word for word,
 with its response scale.
 
@@ -853,18 +841,19 @@ regions along the edge were clicked less often than their SNR scores predict.
 == Open-ended Feedback Content Analysis <sec:content-analysis>
 
 Responses to the open-ended feedback question were coded with large language model
-assistance (GPT-5.6 Sol @openai2026gpt56sol and Claude Opus 5.5 @anthropic2026opus55),
-following one fixed prompt with coding rules and a codebook, archived with the study
-materials. The models divided responses into evaluative meaning units, retaining
-participants' wording. Each unit was assigned to the visualization it evaluated (or to each
-of several visualizations, if it evaluated them together), one primary theme from the
-codebook, and an evaluation intensity from -2 (strongly negative) to +2 (strongly positive).
-For example, the meaning unit "couldn't distinguish colors mapping from legend to scalp" was
-assigned to "Bivariate corners", coded under "Colors easy to read", and given an evaluation
-intensity of -2. Missing, blank, and non-substantive responses were excluded. All codes were
-then checked against the coding rules and the full responses. Of the final #nf.n_units
-units, #nf.n_recoded had been moved from a single bivariate map to bivariate maps in
-general, and #nf.n_added had been missed or split from another unit. We removed
+assistance (GPT-5.6 Sol @openai2026gpt56sol, Claude Opus 5.5 @anthropic2026opus55 and Claude
+Opus 5.6 @anthropic2026opus56), following one fixed prompt with coding rules and a codebook,
+archived with the study materials. The models divided responses into evaluative meaning
+units, retaining participants' wording. Each unit was assigned to the visualization it
+evaluated (or to each of several visualizations, if it evaluated them together), one primary
+theme from the codebook, and an evaluation intensity from -2 (strongly negative) to +2
+(strongly positive). For example, the meaning unit
+"couldn't distinguish colors mapping from legend to scalp" was assigned to
+"Bivariate corners", coded under "Colors easy to read", and given an evaluation intensity of
+-2. Missing, blank, and non-substantive responses were excluded. All codes were then checked
+against the coding rules and the full responses. Of the final #nf.n_units units,
+#nf.n_recoded had been moved from a single bivariate map to bivariate maps in general, and
+#nf.n_added had been missed or split from another unit. We removed
 #nf.n_removed units, for example because they named no design. After this first coding,
 three themes were added ("Mistaken for time course", "Confusing scale direction" and
 "Visual clutter"), two were narrowed ("Accessibility" to "Color blindness accessibility" and
@@ -1198,9 +1187,10 @@ closely. For a quick check of many maps, the basic topoplot may be enough.
 == Preferences Diverged from Performance
 
 Participants preferred the designs that leave the familiar voltage map intact. Participants
-said they would rather use adjacent plots and the CI map in a publication or talk, and their
-feedback on these designs was mostly positive. The bivariate maps and marker size, which
-recolor or cover the voltage map, were rated less helpful for comparison and less appealing.
+said they would rather use adjacent plots and the CI map in a publication or presentation,
+and their feedback on these designs was mostly positive. The bivariate maps and marker size,
+which recolor or cover the voltage map, were rated less helpful for comparison and less
+appealing.
 
 Opinions about HOP were mixed. It was rated more appealing than the basic topoplot, and
 #nword(fdetail("Medium compatibility | suits talks or presentations")) participants said
@@ -1210,9 +1200,11 @@ looks like voltage changing over time.
 
 The preferred designs are juxtaposed and the less liked ones superimposed. This is supported
 by earlier uncertainty studies, in which all significant rating differences favored
-juxtaposed maps (#sref("fig:lit-ratings")). For performance, the evidence is mixed: when a
-task needed both the value and its uncertainty, two of three studies with a significant
-difference favored superimposed maps (#sref("fig:lit-layout")).
+juxtaposed maps (#sref("fig:lit-ratings")). Most existing tools, in contrast, add
+uncertainty to the plot itself (@sec:missing), so they do not offer the layout that our
+participants preferred. For performance, the evidence is mixed: when a task needed both the
+value and its uncertainty, two of three studies with a significant difference favored
+superimposed maps (#sref("fig:lit-layout")).
 
 These preferences do not show which design works best, because performance hardly differed.
 Other studies also found that people do not always prefer what works best: gradient plots
@@ -1394,16 +1386,23 @@ our animation with earlier HOPs.
 _Exploratory analyses._ The center-bias analysis was not planned. It should be confirmed
 with stimuli whose peaks are balanced between the center and the edge.
 
-= Conclusion
+= Conclusion <sec:conclusion>
 
 Uncertainty can be added to EEG/ERP topoplots without measurably impairing pattern
 comparison. However, none of the six designs helped participants find the region with the
 highest signal-to-noise ratio, and all of them cost time. Participants preferred designs
 that leave the familiar voltage map intact, adjacent plots and the CI map, over designs that
 recolor or cover it. Because performance hardly differed, we follow these preferences and
-recommend showing uncertainty next to the voltage map rather than inside it. Future studies
-should test the designs after practice, balance peak positions between the center and the
-edge of the head, and evaluate uncertainty displays in real analysis workflows.
+recommend showing uncertainty next to the voltage map rather than inside it.
+
+// TODO before submission: add the two bivariate maps to the public UnfoldMakie docs
+// (uncertain_topo.jl); on 29 Dec 2026 they showed only four designs. PR #427 alone is not enough.
+We implemented all six designs in our open-source Julia package _UnfoldMakie.jl_
+@mikheev2025unfoldmakie, so researchers can use them with their own data.
+
+Future studies should test the designs after practice, balance peak positions between the
+center and the edge of the head, and evaluate uncertainty displays in real analysis
+workflows.
 
 #heading(numbering: none)[Supplementary Material]
 

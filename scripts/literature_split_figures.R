@@ -85,6 +85,9 @@ task <- do.call(rbind, lapply(seq_len(n), function(i) {
   data.frame(row = i, key = strsplit(studies$tasks[i], ";")[[1]])
 }))
 stopifnot(all(task$key %in% names(tasks)))
+# Columns from the most to the least used (you, 29 Dec 2026); ties keep the order above.
+tasks <- tasks[order(-tabulate(match(task$key, names(tasks)), nbins = length(tasks)))]
+stopifnot(length(tasks) == 6)
 task$x <- match(task$key, names(tasks))
 rule <- geom_hline(yintercept = which(studies$first)[-1] - 0.5, colour = "grey80",
                    linewidth = 0.3)
@@ -103,10 +106,11 @@ experts <- read.csv(project_path("data", "interviews", "interview_participants.c
 stopifnot(!anyDuplicated(experts$Respondent),
           numbers$sample$n_participants == numbers$feedback$n_participants_total)
 # Only some survey participants wrote open-ended feedback: they get their own row with their N
-# (22 Dec 2026).
+# (22 Dec 2026): everyone who gave feedback, as in the paper text, also those who named no
+# design (29 Dec 2026).
 ours_n <- data.frame(row = n + c(3, 4, 5),
                      study = c("Interviews", "Open-ended feedback", "Survey"),
-                     n = c(nrow(experts), numbers$feedback$n_participants_coded,
+                     n = c(nrow(experts), numbers$feedback$n_participants_feedback,
                            numbers$sample$n_participants))
 ours_n$n_label <- as.character(ours_n$n)
 our_task_rows <- data.frame(row = rep(ours_n$row, c(1, 1, 2)),

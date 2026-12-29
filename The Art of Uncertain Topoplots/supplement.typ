@@ -9,7 +9,7 @@
     Visualizations for EEG/ERP Data],
   abstract: [This supplement has seven chapters: a review of studies of uncertainty
     visualization in 2D data, details of the expert interviews, a review of studies comparing
-    juxtaposed and superimposed maps, the data quality checks, the survey stimuli, the task
+    juxtaposed and superimposed maps, the data quality checks, the survey materials, the task
     analysis (statistical models, Task~2 robustness, completion time and the codebook of the
     open-ended feedback), and the subjective ratings.],
   authors: (
@@ -104,6 +104,13 @@
 // are placed by the first citation of any of their labels. A part the paper does not cite
 // stays right after the part before it. Every label the paper may cite must be listed in
 // its part's labels (checked below).
+
+// Each chapter starts on a new page, so no figure or table floats into the next chapter.
+// The template sets the body in columns(2), where pagebreak() is not allowed: place the
+// chapter's pending floats, then break to the next column, twice from the left column.
+#let chapter-break = place.flush() + context {
+  if here().position().x < page.width / 2 { colbreak(); colbreak() } else { colbreak() }
+}
 
 #let part-interview-participants = [
 #figure(
@@ -205,7 +212,12 @@
 #figure(
   // Print PDF at the full page width (pages/interviews.qmd, interview-code-matrix-3-print).
   image("figures/interview_code_matrix_figure.pdf", width: 100%),
-  caption: [Interview codes mentioned by at least three of the nine experts. Each row
+  caption: [Main interview codes, mentioned by at least three of the nine
+    experts.#footnote[Three codes mentioned by only two experts are also shown: "Shown
+    inconsistently" and "Never shown", to complete the answers on other EEG plots, and "To
+    locate abnormal brain areas in patients", a reason given by both clinicians. One code is
+    left out: eight experts said that uncertainty on topoplots would help, and the figure
+    shows only their reasons.] Each row
     is a code and reads as one sentence, from the question on the left; each column is an
     expert. A dot means the expert mentioned the idea, with or without a prompt.
     The bars on the right show how many experts mentioned each code.],
@@ -643,81 +655,104 @@
 #place.flush()
 ]
 
-#let part-hop = [
+// Chapter 5: one full-width block per section, so that a figure or table always follows the
+// text it belongs to. The blocks are floats across both columns; one that does not fit on the
+// page moves to the next as a whole.
+#let section-block(body) = place(top + left, float: true, scope: "parent", clearance: 1em,
+  block(width: 100%, body))
+// Text in two columns of about equal height (Typst does not balance columns itself).
+#let two-columns(body) = layout(size => {
+  let gutter = 12.24pt  // as in the template
+  let height = measure(block(width: (size.width - gutter) / 2, body)).height
+  block(height: height / 2 + 5pt, below: 10pt, columns(2, gutter: gutter, body))
+})
+
+#let part-hop = section-block[
 == HOP animation <sec:hop-animation>
 
+#two-columns[
 @tab:hop-implementations compares the animation of our HOP with earlier HOPs and with the
-animated uncertainty maps of Ehlschlaeger et al. @ehlschlaeger1997visualizing. Our
+animated uncertainty maps of Ehlschlaeger et al. @ehlschlaeger1997visualizing. Two choices
+made our HOP show the uncertainty inaccurately: the transition between outcomes, and drawing
+the outcomes independently at each electrode. Our
 animation crossfaded between outcomes without pausing on them. A frame that mixes outcomes
 $A$ and $B$ with weights $1 - w$ and $w$ deviates from the mean by
 $sqrt((1 - w)^2 + w^2)$ SE, because the random deviations of $A$ and $B$ partly cancel.
 Halfway ($w = 0.5$) this is 0.71 SE; averaged over the 10 frames of a transition, 0.87 SE.
-Ehlschlaeger et al. avoided this with the weights $cos(w pi \/ 2)$ and $sin(w pi \/ 2)$,
-whose squares sum to 1, so that every in-between frame keeps the full spread.
+Ehlschlaeger et al. avoided this in their "Optimal Route" movie with the weights
+$cos(w pi \/ 2)$ and $sin(w pi \/ 2)$, whose squares sum to 1, so that every in-between
+frame keeps the full spread.
+]
 
 #figure(
   kind: table,
   tbl(table(
-    columns: (1.1fr, 1.5fr, 0.9fr, 0.8fr, 1.5fr, 1.4fr, 0.9fr),
+    columns: (1.5fr, 1.7fr, 0.8fr, 0.8fr, 1.5fr, 0.9fr, 1.1fr),
     align: left,
-    inset: (x: 4pt, y: 3pt),
+    inset: (x: 4pt, y: 2pt),
     stroke: 0.4pt + luma(210),
-    table.header([*Study*], [*Frames show*], [*Time per outcome*], [*Outcome shown unmixed*],
-      [*Transition*], [*In-between frames keep the spread?*], [*Viewer control*]),
+    // One rule per column: "Not reported" if the paper does not say; times in s with one
+    // decimal; "time shown unmixed" counts every frame that shows a single outcome.
+    table.header([*Study*], [*Frames show*], [*Time per outcome*], [*Time shown unmixed*],
+      [*Transition*], [*Spread kept in between*], [*Viewer control*]),
+    // 29 realizations in 113 s, 2 s pause on each.
     [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Spatial Autocorrelation Included"
       movie],
-    [Shoreline under sea-level rise; spatially autocorrelated random fields],
-    [3.9 s (29 realizations in 113 s)],
-    [2 s (pause)],
-    [Linear interpolation],
-    [No: lower variance and wrong spatial autocorrelation (authors)],
-    [Video file],
-    [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Optimal Route Movie"],
-    [Elevation surface with route costs; spatially autocorrelated random fields],
-    [1.7 s (35 realizations in 61 s)],
-    [0 s (no pause)],
-    [Nonlinear interpolation (cos and sin weights), 8 in-between images],
-    [Yes: each in-between image is a valid realization],
-    [Video file],
+    [Shoreline maps; outcomes spatially correlated],
+    [3.9 s], [2.0 s], [Linear blend], [No], [Not reported],
+    // 35 realizations in 61 s; 306 images, so one unmixed image lasts 61 / 306 = 0.2 s.
+    [Ehlschlaeger et al. @ehlschlaeger1997visualizing, "Optimal Route" movie],
+    [Elevation and route-cost maps; outcomes spatially correlated],
+    [1.7 s], [0.2 s], [Cosine and sine weights, 8 in-between frames], [Yes], [Not reported],
+    // Every frame is one outcome; the animation advances every 400 ms.
     [Hullman et al. @hullman2015hypothetical],
-    [Abstract measurements of one or two variables],
-    [0.4 s],
-    [0.4 s],
-    [None described],
-    [No in-between frames],
-    [Pause, step back and forward, frame number],
+    [Plots of one or two variables],
+    [0.4 s], [0.4 s], [None], [Not applicable], [Pause, step back and forward],
+    // 1500 ms per sample, then a 500 ms transition.
     [Kale et al. @kale2019hypothetical, Exp.~1],
-    [Bar charts of 12 monthly job numbers],
-    [About 2 s],
-    [1.5 s],
-    [0.5 s animated transition, cubic easing (following the NYT)],
-    [Not discussed],
-    [Not reported],
+    [Bar charts of monthly job numbers],
+    [2.0 s], [1.5 s], [Cubic easing], [Not reported], [Not reported],
+    // 400 ms (regular) or 100 ms (fast) per sample; the paper mentions no transition.
     [Kale et al. @kale2019hypothetical, Exp.~2],
-    [Line charts of 12 monthly job numbers],
-    [Not reported],
-    [0.1 s or 0.4 s],
-    [Not described],
-    [Not discussed],
-    [Not reported],
+    [Line charts of monthly job numbers],
+    [0.4 s or 0.1 s], [0.4 s or 0.1 s], [Not reported], [Not reported], [Not reported],
+    // 10 frames per outcome at 12 frames/s = 0.83 s; the first and last are unmixed = 0.17 s.
     [Our HOP],
-    [ERP topoplots; electrode voltages drawn independently, then interpolated over the scalp],
-    [0.83 s (10 frames at 12 frames/s)],
-    [About 0.17 s (2 of 10 frames)],
-    [Linear mix of voltages with sine easing, 8 in-between frames],
-    [No: 0.71 SE halfway, 0.87 SE on average],
-    [None (GIF)],
+    [ERP topoplots; outcomes independent at each electrode],
+    [0.8 s], [0.2 s], [Linear blend with sine easing, 8 in-between frames], [No], [None],
   )),
-  caption: [Animation choices in earlier HOPs and animated uncertainty maps and in our HOP.
-    Time per outcome runs from one outcome to the next and includes the transition.],
-  placement: top,
-  scope: "parent",
+  caption: [Animation choices in earlier animations of uncertainty and in our HOP. Time per
+    outcome runs from one outcome to the next and includes the transition. Times are rounded
+    to 0.1 s.],
 ) <tab:hop-implementations>
 ]
 
-#let part-se-reference = [
+#let part-bivariate = section-block[
+== Bivariate color maps <sec:bivariate-maps>
+
+#two-columns[
+@fig:bivariate-pipeline shows how the bivariate corners map is made. Voltage and SE are first
+interpolated over the head, separately. Each point of the map then has two values, which
+together pick one cell of the legend, and the point gets the color of that cell. Colors
+themselves are never interpolated, so the map contains only the 25 colors of the legend. The
+bivariate range map is made in the same way, with other colors.
+]
+
+#figure(
+  // Print PDF from the UnfoldMakie worktree: uncertainty_project/working/debug/illustrations/
+  // illustrate_bivariate.jl, copied to figures/print/bivariate_pipeline.pdf.
+  image("figures/bivariate_pipeline.pdf", width: 90%),
+  caption: [How a bivariate map is made, for the example of #jref("teaser") of the main text. Voltage and SE at the
+    electrodes (1) are interpolated over the head (2). The two values of each map point pick a
+    cell of the legend (3), whose color is drawn in the map (4). The ring follows one electrode
+    (Pz) through all steps. Dots: electrodes. Hatched cells do not occur in the map.],
+) <fig:bivariate-pipeline>
+]
+
+#let part-se-reference = section-block[
 == Standard error of the stimuli <sec:se-reference>
 
+#grid(columns: (1fr, 1fr), column-gutter: 12.24pt, [
 The stimulus maps showed average-referenced voltages, but the SE came from ERP CORE's
 averaged ERPs, in ERP CORE's reference @kappenman2021erp: the average of all 33 sites for
 N170, and the average of P9 and P10 for P3 and MMN. For MMN, the SE of the difference wave
@@ -726,62 +761,31 @@ instead of $sqrt("SE"_1^2 + "SE"_2^2)$.
 
 We recomputed the SE from ERP CORE's single trials, after average referencing each trial.
 In all 30 stimuli, the trials reproduced the stimulus mean and SE exactly, and the SE that
-participants saw reproduced the Task 2 answer key. @tab:se-reference compares the two SEs
-and the Task 2 peak regions. The correct SE was about 0.7 times the shown SE for P3, about
-1.8 times for MMN, and about the same for N170. With the correct SE, the region with the
-highest SNR would have been another one in 8 of the 30 stimuli. P3 10 kept only 6 trials
-after artifact rejection, so its SE is itself very noisy.
+participants saw reproduced the Task 2 answer key.
+], [
+#h(1em)@tab:se-reference compares the two SEs: the shown SE was too large for P3, too small for
+MMN, and correct for N170. With the correct SE, another region would have had the highest
+SNR in 8 of the 30 stimuli.
 
 #figure(
+  // Summary of the table with one row per stimulus on the audit site (reports/limitations.md,
+  // "Standard error"); numbers from se_reference_check.jl in the UnfoldMakie worktree.
   kind: table,
   tbl(table(
-    columns: (auto, auto, auto, auto, auto, auto, auto, auto),
-    align: (left, right, right, left, left, left, right, right),
-    inset: (x: 4pt, y: 2pt),
+    columns: (auto, 1fr, auto),
+    align: (left, right, right),
+    inset: (x: 4pt, y: 3.5pt),
     stroke: 0.4pt + luma(210),
-    table.header([*Stimulus*], [*Trials*], [*Correct SE / shown SE*], [*Peak, shown SE*],
-      [*Peak, correct SE*], [*Peak changed*], [*Rank of shown peak (score)*],
-      [*Spearman $rho$*]),
-    [MMN 1], [185 + 552], [1.92 (1.43--2.61)], [R32], [R13/R15], [*Yes*], [7 (0.83)], [0.91],
-    [MMN 2], [161 + 468], [1.78 (1.43--2.95)], [R64], [R64], [No], [1 (1.00)], [0.83],
-    [MMN 11], [195 + 572], [2.13 (1.45--3.08)], [R63], [R63], [No], [1 (1.00)], [0.90],
-    [MMN 15], [194 + 568], [2.13 (1.39--3.94)], [R60], [R14], [*Yes*], [2 (0.98)], [0.85],
-    [MMN 16], [194 + 575], [1.82 (1.35--2.44)], [R64], [R31], [*Yes*], [2 (0.98)], [0.95],
-    [MMN 19], [200 + 584], [1.69 (1.10--2.73)], [R41], [R41], [No], [1 (1.00)], [0.96],
-    [MMN 20], [189 + 554], [1.67 (1.17--2.80)], [R41], [R41], [No], [1 (1.00)], [0.92],
-    [MMN 26], [200 + 584], [1.60 (1.24--3.31)], [R55], [R48/R55], [No], [1 (1.00)], [0.81],
-    [MMN 29], [184 + 531], [2.21 (1.64--3.23)], [R64], [R64], [No], [1 (1.00)], [0.92],
-    [MMN 30], [145 + 465], [1.55 (0.93--2.17)], [R41], [R41], [No], [1 (1.00)], [0.92],
-    [N170 6], [57], [0.99 (0.90--1.05)], [R60], [R60], [No], [1 (1.00)], [0.99],
-    [N170 7], [76], [1.00 (0.93--1.05)], [R53], [R15/R20/R53], [No], [1 (1.00)], [1.00],
-    [N170 8], [69], [0.99 (0.84--1.07)], [R51], [R51], [No], [1 (1.00)], [0.99],
-    [N170 10], [59], [0.98 (0.85--1.10)], [R01], [R01], [No], [1 (1.00)], [0.99],
-    [N170 12], [66], [0.97 (0.87--1.09)], [R64], [R64], [No], [1 (1.00)], [0.99],
-    [N170 15], [66], [0.99 (0.87--1.09)], [R56], [R56], [No], [1 (1.00)], [0.99],
-    [N170 16], [77], [0.99 (0.91--1.06)], [R61], [R61], [No], [1 (1.00)], [0.99],
-    [N170 24], [62], [0.98 (0.88--1.08)], [R56], [R56], [No], [1 (1.00)], [0.99],
-    [N170 26], [77], [1.00 (0.89--1.06)], [R61], [R61], [No], [1 (1.00)], [0.98],
-    [N170 27], [59], [0.98 (0.87--1.08)], [R56], [R56], [No], [1 (1.00)], [0.99],
-    [P3 4], [29], [0.69 (0.41--1.37)], [R62], [R30], [*Yes*], [10 (0.64)], [0.81],
-    [P3 7], [34], [0.68 (0.44--1.05)], [R63], [R63], [No], [1 (1.00)], [0.94],
-    [P3 8], [27], [0.47 (0.29--0.98)], [R45/R51], [R45], [No], [1 (1.00)], [0.86],
-    [P3 10], [6], [0.57 (0.18--1.32)], [R32], [R40], [*Yes*], [9 (0.48)], [0.78],
-    [P3 12], [29], [0.67 (0.46--1.13)], [R41], [R41], [No], [1 (1.00)], [0.91],
-    [P3 13], [29], [0.54 (0.30--0.98)], [R60], [R41], [*Yes*], [6 (0.84)], [0.89],
-    [P3 16], [39], [0.69 (0.43--1.37)], [R32], [R40], [*Yes*], [9 (0.70)], [0.94],
-    [P3 19], [38], [0.68 (0.44--0.95)], [R41], [R41], [No], [1 (1.00)], [0.95],
-    [P3 20], [38], [0.62 (0.45--1.27)], [R64], [R44], [*Yes*], [31 (0.48)], [0.81],
-    [P3 24], [33], [0.74 (0.44--1.31)], [R43], [R43], [No], [1 (1.00)], [0.91],
+    table.header([*ERP pattern*], [*Correct SE / shown SE*], [*Peak region changed*]),
+    [N170], [0.99 (0.97--1.00)], [0 of 10 stimuli],
+    [P3], [0.68 (0.47--0.74)], [5 of 10 stimuli],
+    [MMN], [1.80 (1.55--2.21)], [3 of 10 stimuli],
   )),
-  caption: [SE shown in the survey versus the SE recomputed from the single trials after
-    average referencing. Trials: trials after artifact rejection.#footnote[For
-    MMN: deviant + standard trials.] Correct SE / shown SE: median over electrodes (range).
-    Peak: Task 2 region with the highest SNR.#footnote[Tied regions are separated by "/". A
-    tie that includes the shown peak does not count as a change.] Rank of shown peak: its rank under the correct SE, with its rescaled
-    score. Spearman $rho$: rank correlation of the 64 region scores under the two SEs.],
-  placement: auto,
-  scope: "parent",
+  caption: [Correct SE divided by the SE shown in the survey: median over electrodes for each
+    stimulus, then median (range) over stimuli. Peak region: the one with the highest SNR.],
 ) <tab:se-reference>
+#v(-8pt)  // the template's space below a figure; here the block ends
+])
 ]
 
 #let part-quality = [
@@ -1110,17 +1114,18 @@ with the basic topoplot: #ntm.sensitivity_changes.map(r => [#lower(r.vistype) in
 #r.task (main rule: #r.cap\; all pages kept: #r.all\; IQR rule: #r.iqr)]).join("; ")].
 ]
 
-#let part-rating-items = [
+#let part-rating-items = section-block[
 == Rating items <sec:rating-items>
 
 @tab:rating-items gives the four rating items as participants saw them. Each item listed the
 seven visualizations in the same order, with the basic topoplot last.
+#v(4pt)
 
 #figure(
   kind: table,
   tbl(table(
-    columns: (1.1fr, 3.6fr, 1.3fr, 0.7fr),
-    align: left,
+    columns: (1fr, 2.7fr, auto, auto),
+    align: left + top,
     inset: (x: 4pt, y: 3pt),
     stroke: 0.4pt + luma(210),
     table.header([*Item*], [*Question, word for word*], [*Response scale*], [*When asked*]),
@@ -1132,10 +1137,10 @@ seven visualizations in the same order, with the basic topoplot last.
     [After Task~1],
     [Helpful for Task~2],
     [“Please rate how helpful or unhelpful each plot type was for completing previous task
-      correctly. The task was: ‘Click on the regions with highest signal-to-noise ratio.’”],
+      correctly. The task was: ‘Click on the region with highest signal-to-noise ratio.’”],
     [1 = very unhelpful … 5 = very helpful],
     [After Task~2],
-    [Would use in publication or talk],
+    [Would use in publication or presentation],
     [“I would prefer to use this visualization for representing signal mean and standard
       error in a publication or presentation?”],
     [1 = very unlikely … 5 = very likely],
@@ -1146,8 +1151,6 @@ seven visualizations in the same order, with the basic topoplot last.
     [After Task~2],
   )),
   caption: [Rating items. The item names are those used in #jref("fig:ratings") of the main text.],
-  placement: top,
-  scope: "parent",
 ) <tab:rating-items>
 ]
 
@@ -1219,11 +1222,13 @@ Suggestions for changing a design were not coded. @tab:suggestions lists those o
 ) <tab:suggestions>
 ]
 
-#let part-grid = [
+#let part-grid = section-block[
 == Task~2 response grid <sec:region-grid>
 
-In Task~2, participants clicked one of 64 regions on a grid next to the stimulus. The
-regions have nearly equal area (coefficient of variation of the areas 0.3%). They are cells
+#grid(columns: (1fr, 1fr), column-gutter: 12.24pt, [
+In Task~2, participants clicked one of 64 regions on a grid next to the stimulus.
+@fig:grid-labels shows this grid with the region labels used in the data; participants saw it
+without labels. The regions have nearly equal area (coefficient of variation of the areas 0.3%). They are cells
 of a power diagram, a weighted Voronoi partition, whose seeds lie in rows, mirrored left to
 right, with one column of seeds on the midline. Midline electrodes fall inside midline
 regions, and the grid is aligned with the electrode montage of the stimuli.
@@ -1233,28 +1238,29 @@ criteria: equal area, elongation (aspect ratio) and the distance from each elect
 nearest region border. All six had nearly equal areas. The selected layout, with ten midline
 seeds, kept the electrodes farthest from region borders (minimum distance 0.031 against at
 most 0.014 for the others, in head-template units), and its regions were among the least
-elongated (mean aspect ratio 1.27, maximum 1.72). @fig:grid-labels shows the final grid with
-the region labels used in the data. Participants saw the grid without labels.
+elongated (mean aspect ratio 1.27, maximum 1.72).
+], [
+#figure(
+  // Print PDF, one column (pages/hit_miss.qmd, same grid drawing as the center-bias map).
+  // Negative padding hides the empty margin inside the PDF.
+  pad(y: -6pt, image("figures/task2_region_grid_labels.pdf", width: 75%)),
+  gap: 4pt,
+  caption: [Final Task~2 grid with the region labels R01 (front) to R64 (back).],
+) <fig:grid-labels>
+])
+#v(4pt)
 
 #figure(
   // Print PDF from the grid generator (UnfoldMakie worktree, uncertainty_project/working/
   // grid/eeg_aligned_power_grid.jl, candidate_comparison_print_figure), copied to
   // figures/print/task2_grid_candidates.pdf.
-  image("figures/task2_grid_candidates.pdf", width: 100%),
+  image("figures/task2_grid_candidates.pdf", width: 85%),
   caption: [Six candidate grids of 64 regions, with 8 or 10 cells along the midline and
     three row patterns each. All six have nearly equal region areas (coefficient of
     variation 0.3%). Each panel gives the mean and maximum aspect ratio of the regions and
     the minimum distance from an electrode (dots) to a region border, in head-template
     units. The selected layout is marked with a star.],
-  placement: top,
-  scope: "parent",
 ) <fig:grid-candidates>
-
-#figure(
-  // Print PDF, one column (pages/hit_miss.qmd, same grid drawing as the center-bias map).
-  image("figures/task2_region_grid_labels.pdf", width: 100%),
-  caption: [Final Task~2 grid with the region labels R01 (front) to R64 (back).],
-) <fig:grid-labels>
 ]
 
 // Seven chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec,
@@ -1267,21 +1273,22 @@ the region labels used in the data. Participants saw the grid without labels.
     (labels: ("tab:lit-criteria", "fig:lit-flow", "fig:lit-tasks", "fig:lit-visualizations",
       "fig:lit-preferences", "tab:lit-glossary"), body: part-lit-evaluations),
   )),
-  (title: [Expert interviews], label: none, parts: (
-    (labels: ("tab:interview-participants",), body: part-interview-participants),
-    (labels: ("tab:interview-guide",), body: part-interview-guide),
-    (labels: ("fig:interview-codes",), body: part-interview-codes),
-  )),
   (title: [Review of juxtaposed and superimposed layouts], label: none, parts: (
     (labels: ("tab:layout-criteria", "fig:lit-layout-flow", "fig:lit-layout"),
       body: part-lit-layout),
     (labels: ("fig:lit-ratings",), body: part-lit-ratings),
   )),
+  (title: [Expert interviews], label: none, parts: (
+    (labels: ("tab:interview-participants",), body: part-interview-participants),
+    (labels: ("tab:interview-guide",), body: part-interview-guide),
+    (labels: ("fig:interview-codes",), body: part-interview-codes),
+  )),
   (title: [Data quality], label: "sec:quality-checks", parts: (
     (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks",
       "sec:sensitivity", "tab:task1-hard-items"), body: part-quality),
   )),
-  (title: [Survey stimuli], label: none, parts: (
+  (title: [Survey materials], label: none, parts: (
+    (labels: ("sec:bivariate-maps", "fig:bivariate-pipeline"), body: part-bivariate),
     (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
     (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
     (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
@@ -1331,12 +1338,6 @@ the region labels used in the data. Participants saw the grid without labels.
 // The template's empty teaser counts as an image figure; restart at S1.
 #counter(figure.where(kind: image)).update(0)
 
-// Each chapter starts on a new page, so no figure or table floats into the next chapter.
-// The template sets the body in columns(2), where pagebreak() is not allowed: place the
-// chapter's pending floats, then break to the next column, twice from the left column.
-#let chapter-break = place.flush() + context {
-  if here().position().x < page.width / 2 { colbreak(); colbreak() } else { colbreak() }
-}
 #for (i, c) in chapters.enumerate() {
   if i > 0 { chapter-break }
   let h = if c.label == none { heading(level: 1, c.title) } else [

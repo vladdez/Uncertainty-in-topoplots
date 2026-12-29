@@ -399,7 +399,7 @@ make_interview_code_matrix(3, simple = TRUE)
 #| fig-width: 14
 #| fig-height: !expr interview_matrix_height(0)
 #| out-width: 100%
-#| fig-alt: "Dot matrix of all 68 interview codes in nine categories (rows) by nine experts (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of experts who mentioned it."
+#| fig-alt: "Dot matrix of all 71 interview codes in nine categories (rows) by nine experts (columns, seven researchers and two clinicians). A filled dot marks a spontaneous mention, an open dot a mention after an interviewer prompt, and a cross a rejected reason for not showing uncertainty. Each code label ends with the number of experts who mentioned it."
 make_interview_code_matrix(0)
 ```
 
@@ -485,7 +485,7 @@ ggplot(interview_bar_data, aes(n, Code)) +
 
 ```{r interview-sensitivity-setup}
 #| include: false
-# Three checks of the codes in Figure S5 (mentioned by at least 3 of the 9 participants;
+# Three checks of the codes in Figure S8 (mentioned by at least 3 of the 9 participants;
 # you, 9 Dec 2026): researchers only (without the clinicians R4 and R5), spontaneous
 # mentions only, and meaning units instead of participants. Rejected reasons are not
 # counted in any of them.
@@ -523,13 +523,13 @@ interview_sens_rho <- suppressWarnings(
 interview_sens_new_res <- dplyr::filter(interview_sens, all < 3, researchers >= 3)
 ```
 
-Do the codes in Figure S5 depend on who was counted and how? The checks cover the `r nrow(interview_sens_main)` codes of the figure that at least 3 of the `r interview_n` experts mentioned.
+Do the codes in Figure S8 depend on who was counted and how? The checks cover the `r nrow(interview_sens_main)` codes of the figure that at least 3 of the `r interview_n` experts mentioned.
 
 - **Researchers only** (without the clinicians R4 and R5): `r interview_sens_kept_res` of the `r nrow(interview_sens_main)` codes are still mentioned by at least 3 of the `r interview_n_researchers` researchers.
 - **Spontaneous mentions only** (prompted mentions not counted): `r interview_sens_kept_spont` of the `r nrow(interview_sens_main)` codes keep at least 3 experts.
 - **Units instead of experts:** across all codes, the number of meaning units and the number of experts rank the codes almost alike (Spearman ρ = `r sprintf("%.2f", interview_sens_rho)`).
 
-The table lists the codes of Figure S5; a grey number marks a code that falls below 3 experts in that check.
+The table lists the codes of Figure S8; a grey number marks a code that falls below 3 experts in that check.
 
 ```{r interview-sensitivity-table}
 interview_sens_main |>
