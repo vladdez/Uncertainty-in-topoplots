@@ -533,16 +533,20 @@ directly how different the pattern could be. The SE itself is not drawn. Viewers
 it from how much the color at a given location changes between the maps: the larger the
 change, the higher the uncertainty.
 
+Other interval displays put both bounds into one map (#sref("tab:tools")). Interval rings
+and interval bars, offered by _SAAR_, show the lower bound, the estimate and the upper bound
+in one symbol @koo2018geovisualizing. Interval triangles, offered by _ncWMS2_, split each
+small square into two triangles, colored by the lower and the upper bound
+@blower2015communicating.
+
 Few studies of 2D data have tested interval displays, and none of these displays was
 consistently better than other uncertainty visualizations (#sref("fig:lit-visualizations")).
 Interval heatmaps, tested in one study about earthquake forecasts, show the lower and the
 upper bound as two separate maps. For reading the uncertainty, they were worse than adjacent
-maps @schneider2022effective. Interval rings, tested in two studies, show the lower bound,
-the estimate and the upper bound in one symbol. For reading the uncertainty, they were
-better than adjacent maps @ristovski2019uncertainty and worse than a map that shows
-uncertainty by lightness @gebauer2019uni. The web map server _ncWMS2_ puts both bounds into
-one map, by splitting each small square into two triangles, but we found no study that
-tested this display @blower2015communicating.
+maps @schneider2022effective. Interval rings, tested in two studies, were better than
+adjacent maps @ristovski2019uncertainty and worse than a map that shows uncertainty by
+lightness @gebauer2019uni. We found no study that compared interval bars or interval
+triangles with other displays.
 
 In neuroscience, CI maps are rare, and we found no study that tested them with users. For
 EEG, the R package _diegr_ offers them @gerslova2026diegr. For fMRI, Engel and Burton
