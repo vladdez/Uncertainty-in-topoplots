@@ -187,14 +187,11 @@ We make four contributions:
 
 == Uncertainty Is Often Missing from Scientific Reporting and Visualization
 
-Uncertainty is routinely omitted or incompletely communicated across scientific domains.
-Hullman reviewed online articles from leading publishers of data journalism, social science
-surveys and economic estimates: only 14 of 449 visualizations of data intended for inference
-(3%) showed uncertainty, although many of the visualization authors surveyed in the same
-paper considered it important @hullman2020why.
-#sref("tab:uncertainty-reporting") of the supplementary material summarizes this observation
-with evidence from neuroscience, ecosystem science, geospatial mapping, data journalism, and
-visualization software.
+Uncertainty is often missing from published visualizations. In a review of online articles,
+only 14 of 449 visualizations of data intended for inference (3%) showed uncertainty,
+although many visualization authors consider it important @hullman2020why.
+#sref("tab:uncertainty-reporting") shows similar evidence from other fields, including
+neuroscience.
 
 Common plotting software can show uncertainty in 1D data, for example with error bars and
 confidence bands @petek2026general. Packages such as _ggdist_ add intervals and whole
