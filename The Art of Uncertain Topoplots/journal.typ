@@ -200,14 +200,14 @@ visualization software.
 Plotting software supports uncertainty well for 1D data, but much less for 2D data, such as
 heatmaps and geographic maps. For 1D data, common plotting libraries can draw error bars and
 confidence bands @petek2026general, and packages such as _ggdist_ add intervals and whole
-distributions @kay2024ggdist. For 2D data, we found only 13 specialized tools
-(#sref("tab:tools")), first released between 2006 and 2025: five mainly for geographic maps, seven
-for heatmaps or plots in general, and only one, _diegr_, for topoplots. Eleven of them add
+distributions @kay2024ggdist. For 2D data, we found only 14 specialized tools
+(#sref("tab:tools")), first released between 2006 and 2025: six mainly for geographic maps, seven
+for heatmaps or plots in general, and only one, _diegr_, for topoplots. Twelve of them add
 uncertainty to the plot itself, for example by blending colors, reducing the resolution of
 uncertain regions, or overlaying symbols. The other two show it on separate maps: _AGUILA_
 in linked, interactive views and _diegr_ as the bounds of a confidence interval.
 
-Only three of the 13 tools have been tested in user studies that we could find, and none was
+Only three of the 14 tools have been tested in user studies that we could find, and none was
 clearly better than the maps it was compared with. Participants, who saw _AGUILA_ only in a
 video, found its interactive maps harder to interpret than static maps
 @senaratne2012usability. The value-suppressing palettes of _vsup_ steered participants away
@@ -540,7 +540,9 @@ upper bound as two separate maps. For reading the uncertainty, they were worse t
 maps @schneider2022effective. Interval rings, tested in two studies, show the lower bound,
 the estimate and the upper bound in one symbol. For reading the uncertainty, they were
 better than adjacent maps @ristovski2019uncertainty and worse than a map that shows
-uncertainty by lightness @gebauer2019uni.
+uncertainty by lightness @gebauer2019uni. The web map server _ncWMS2_ puts both bounds into
+one map, by splitting each small square into two triangles, but we found no study that
+tested this display @blower2015communicating.
 
 In neuroscience, CI maps are rare, and we found no study that tested them with users. For
 EEG, the R package _diegr_ offers them @gerslova2026diegr. For fMRI, Engel and Burton

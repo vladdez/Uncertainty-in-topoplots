@@ -519,13 +519,15 @@
 #place.flush()
 ]
 
-// Tools that draw a value and its uncertainty for 2D data (29 Dec 2026). Searched: CRAN,
+// Tools that draw a value and its uncertainty for 2D data (29 Dec 2026). Searched: Scopus (17 results) and IEEE Xplore (10; exports in
+// data/*_tools_search_2026-12-29.csv), CRAN,
 // PyPI, QGIS plugins, GitHub, arXiv, PubMed, web; all candidates with reasons are in
 // data/literature_tools_candidates.csv. Update the counts in Section 2.1 of the paper when a
 // tool is added. Year = first public release that could show uncertainty in 2D: Vizumap v1.0.0
 // (GitHub, Oct 2017), pixelate (first GitHub commits, Oct 2019), bootplot (PyPI, 2022), bartMan
 // 0.1.0 (CRAN, Apr 2024), ggdibbler 0.1.0 (CRAN, Jul 2025), diegr 0.1.0 (CRAN, Sep 2025),
-// ggincerta 0.1.0 (CRAN, Nov 2025); Koo: year of the paper;
+// ggincerta 0.1.0 (CRAN, Nov 2025); SAAR (GitHub, Apr 2018);
+// ncWMS2 (GitHub, edal-1.0-ALPHA, Sep 2014; all listed displays are already in it);
 // AGUILA: 2006 paper says it is freely available; vsup 1.0.1 (GitHub, Jan 2018), multiscales
 // (GitHub, Jun 2018), uncertaincolors (GitHub, Apr 2018), vsup for Python 0.1.0 (PyPI, May 2025).
 #let part-lit-tools = [
@@ -541,9 +543,12 @@
     [_AGUILA_ @pebesma2006dynamic], [2006], [Standalone application], [Geographic grids],
     [Interactive: quantile map; exceedance probability map; threshold comparison map],
     [Juxtaposed, linked], [@senaratne2012usability#footnote[Participants watched a video of the tool instead of using it.]],
+    [_ncWMS2_ @blower2015communicating], [2014], [Web map server (Java)], [Geographic grids],
+    [Bivariate map; lightness of areas; pattern density; contour lines of the uncertainty; interval triangles (lower and upper bound)],
+    [Superimposed], [–],
     [_Vizumap_ @lucchesi2021vizumap], [2017], [R], [Geographic regions],
     [Bivariate map; pixel map#super[†] (also animated); rotated markers; exceedance probability map], [Superimposed], [@kuhnert2026lens],
-    [ArcGIS#footnote[Commercial mapping software by Esri.] extension @koo2018geovisualizing], [2018#footnote[Year of the paper; we found no separate release date.]], [ArcGIS], [Geographic regions],
+    [_SAAR_ @koo2018geovisualizing @koo2018integrating], [2018], [Standalone application], [Geographic regions],
     [Lightness of markers; saturation of markers; marker size; pattern density; interval rings; interval bars],
     [Superimposed], [–],
     [_vsup_ @correll2018task], [2018], [JavaScript (D3)], [Any plot with a color scale],
@@ -559,14 +564,14 @@
     [_bartMan_ @inglis2024visualisations], [2024], [R], [Heatmaps of regression-tree models],
     [Value-suppressing palette], [Superimposed], [–],
     [_ggdibbler_ @mason2026ggdibbler], [2025], [R], [Any map of regions; heatmaps; contour plots],
-    [Pixel map#super[†]; overlaid contour lines (one set per sample)],
+    [Pixel map#super[†]\; overlaid contour lines (one set per sample)],
     [Superimposed], [–],
     [_vsup_ @goertz2025vsup], [2025], [Python], [Any plot with a color scale],
     [Value-suppressing palette], [Superimposed], [–],
     [_diegr_ @gerslova2026diegr], [2025], [R], [EEG topoplots],
     [Confidence interval map], [Juxtaposed], [–],
     [_ggincerta_ @ma2026reframing], [2025], [R], [Any map of regions; heatmaps],
-    [Bivariate map; value-suppressing palette; lightness, saturation or transparency of areas; pixel map#super[†]; rotated markers; face markers; dual map#super[†]], [Superimposed], [–],
+    [Bivariate map; value-suppressing palette; lightness, saturation or transparency of areas; pixel map#super[†]\; rotated markers; face markers; dual map#super[†]], [Superimposed], [–],
   ),
   caption: [Examples of software that shows a value and its uncertainty in 2D data, by the year
     of the first release with this function. Tools that show only statistical significance, general tools for bivariate colors and research prototypes without a public release are not included. †: explained in @tab:lit-glossary.],

@@ -1,7 +1,8 @@
 tool,first_release,source,decision,reason_or_display,user_study
 AGUILA,2006,https://dspace.library.uu.nl/handle/1874/415590,included,Quantile and exceedance-probability maps,"Yes: Senaratne et al. 2012 (81 participants; shown as a video clip, not interactive)"
+ncWMS2,2014,https://github.com/Reading-eScience-Centre/edal-java; Scopus,included,"Bivariate map, black shading, stippling, contours, confidence interval triangles",None in the paper
 Vizumap,2017,https://github.com/lydialucchesi/Vizumap,included,"Bivariate, pixel, glyph and exceedance maps","Yes: Kuhnert et al. 2026, preprint (39 participants; bivariate maps only)"
-Koo et al.,2018,ArcGIS; doi in refs.bib,included,"Overlaid symbols, coloring properties",None found
+SAAR (Koo et al.),2018,https://github.com/hyeongmokoo/SAAR,included,"Overlaid symbols, coloring properties, composite symbols (same three functions as in Koo et al. 2018)",Focus group of 13 on the program as a whole; maps not tested
 vsup (D3),2018,https://github.com/uwdata/vsup,included,Value-suppressing palette,Yes: Correll et al. 2018 (the palettes)
 multiscales,2018,https://github.com/clauswilke/multiscales,included,"Value-suppressing and other bivariate scales, documented for uncertainty",None found
 uncertaincolors,2018,https://github.com/JohannesBuchner/uncertaincolors,included,Error changes saturation,None found
@@ -27,3 +28,11 @@ bivariate-choropleth,,PyPI,excluded,General bivariate color tool,Not checked
 xclim,,https://github.com/Ouranosinc/xclim,excluded,Significance hatching only,Not checked
 FunMC2,,arXiv:2407.18015,excluded,"Uncertainty of contours and critical points, not a value map with its uncertainty",Not checked
 Coastal Inundation Under Climate Change,,QGIS plugins,excluded,Flood extent bands for one application; judged from the description only,Not checked
+UVisExplore,2023,https://github.com/mahsageshvadi/UncertaintyVisualization; Scopus,excluded,"Shows the uncertainty of image registration (position in mm), not of a displayed value","Yes: 9 participants, tumor resection game (abstract)"
+BEMUDA (Knura & Schiewe),2019,https://gitlab.com/g2lab/bemuda; Scopus,excluded,"One application: how far one can travel on a street network; uncertainty of the area's boundary, not of a value map",None in the 2021 paper
+Java toolkit of Bastin et al.,2002,doi:10.1016/S0098-3004(01)00051-6; Scopus,excluded,"No public release found; judged from the abstract, full text not accessible",Not checked
+spup,2017,CRAN; Scopus,excluded,Propagates uncertainty; no map function of its own (its vignette draws mean and SD maps with sp),Not checked
+Critical points (Athawale et al.),2025,doi:10.1109/TVCG.2024.3456393; Scopus,excluded,"Uncertainty of critical points, not a value map with its uncertainty",Not checked
+EnConVis,2021,https://github.com/ZhangMingdong/EnConVis; IEEE Xplore,excluded,"Uncertainty of contour lines in simulation ensembles, not a value map with its uncertainty",Domain experts' feedback only (abstract)
+Variable spatial spreading (Zhang et al.),2021,doi:10.1109/TVCG.2020.3030377; IEEE Xplore,excluded,Research prototype for simulation ensembles; no public release found; judged from the abstract,Domain experts' feedback only (abstract)
+Uncertainty spreadsheet (Streit et al.),2008,doi:10.1109/TVCG.2007.70426; IEEE Xplore,excluded,"General spreadsheet system, no 2D map described; judged from the abstract",Not checked
