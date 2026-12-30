@@ -258,12 +258,12 @@ feedback helps to understand them.
 
 Uncertainty can be shown in different layouts @maceachren1992visualizing
 @kinkeldey2014assess. _Juxtaposed_ displays show the data and their uncertainty on separate
-maps. This leaves the data map unchanged, but readers must match locations across maps.
-_Superimposed_ displays encode both at the same location on a single map. Readers no longer
-need to match locations, but the visual cues for the data and the uncertainty may interfere
-with each other. A third option is _animation_: hypothetical outcome plots show a sequence
-of possible outcomes @hullman2015hypothetical. Readers judge the uncertainty at each
-location by how much the values vary from frame to frame.
+maps @brodlie2012review. This leaves the data map unchanged, but readers must match
+locations across maps. _Superimposed_ displays encode both at the same location on a single
+map. Readers no longer need to match locations, but the visual cues for the data and the
+uncertainty may interfere with each other. A third option is _animation_: hypothetical
+outcome plots show a sequence of possible outcomes @hullman2015hypothetical. Readers judge
+the uncertainty at each location by how much the values vary from frame to frame.
 
 We reviewed 13 publications that compared juxtaposed and superimposed maps on the same kind
 of data; #sref("tab:layout-criteria") lists the criteria for selecting them. Ten showed a
@@ -528,14 +528,17 @@ legend cells again mark combinations that do not occur in the map (Figure~1c).
 == Marker size
 
 #design-map(image("figures/design_map_markers.pdf"))[
-In this design, markers are drawn on top of the voltage topoplot: color shows the voltage,
-and marker size shows the SE. Larger markers mean higher SE. Readers see both in one map,
-and the voltage colors stay unchanged, but the markers cover part of the map. Marker color
-or opacity can also show uncertainty @maceachren1992visualizing @brodlie2012review.
+In this design, color shows the voltage, and markers drawn on top show the SE: the larger
+the marker, the higher the SE. The voltage colors stay unchanged, but the markers cover part
+of the map. In a study with 2D data, marker size was better than coloring the surface by its
+uncertainty for counting peaks in the data, but worse for finding the places with the lowest
+or highest uncertainty @sanyal2009user.
 
-In our study, each electrode had an open black ring. The ring diameter grew linearly from
-the smallest to the largest SE of each map. A legend gave the SE for five ring sizes
-(Figure~1d). 
+In our study, each electrode was marked with a black ring, left open so that the voltage
+colors inside it stayed visible. The rings showed the SE only at the electrodes, where it
+was measured, without interpolation. Their diameter grew linearly with the SE, and the
+largest ring in each map was four times as wide as the smallest. Larger rings also had
+thicker lines. A legend gave the SE for five ring sizes (Figure~1d).
 ]
 
 == Confidence interval map (CI map)
