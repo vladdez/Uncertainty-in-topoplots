@@ -579,18 +579,22 @@ error bars for judging the order of two or three uncertain quantities
 reading the mean of a high-variance distribution @hullman2015hypothetical.
 
 For maps, the evidence is weaker. A systematic review found little evidence that animated
-displays work better than static ones @kinkeldey2014assess. In a later study, HOPs were
-better than outcomes shown side by side for locating a region whose values vary together
-@zhao2026evaluating. In another, they were better than two other maps for estimating the
-mean of a region, but worse than one of them, an interactive map, for reading probabilities
+displays work better than static ones @kinkeldey2014assess. In a later study with continuous
+2D data, HOPs were better than outcomes shown side by side for locating a region whose
+values vary together @zhao2026evaluating. In another, with maps of separate regions, they
+were the best of three designs for estimating the mean of a region. For probabilities, they
+were worse than an interactive map, but that map calculated the probabilities for the reader
 @srabanti2022comparative.
 
-In our study, the HOP faded smoothly through 10 random outcomes, about 0.8 s each, with one
-shared color scale (#sref("tab:hop-implementations")). The voltage at each electrode was
-drawn independently from a normal distribution with the estimated mean and SE. This
-animation had two flaws: the fading understated the uncertainty, and the independent draws
-ignored that neighboring electrodes are correlated (@sec:limitations). Figure~1f and the map
-in this section therefore show corrected outcomes.
+In our study, the HOP showed 10 random outcomes, about 0.8 s each, with one shared color
+scale
+(#sref("tab:hop-implementations")). The outcomes faded smoothly into each other. This avoided
+abrupt jumps, but slightly reduced the visible spread: averaged over all frames, the
+voltages varied by 0.87 SE instead of 1 SE. The voltage at each electrode was drawn
+independently from a normal distribution with the estimated mean and SE. This was a
+drawback: neighboring electrodes are correlated in real EEG, so our maps were patchier than
+real data would be, but this affects only the HOP results
+(@sec:limitations). Figure~1f and the map in this section therefore show corrected outcomes.
 ]
 
 = Quantitative User Study
@@ -1406,8 +1410,8 @@ independently at every electrode, while neighboring electrodes in real EEG are s
 correlated @luck2014introduction. The maps therefore showed small patches that real data
 would not show. Both problems can be fixed: a different weighting of the two outcomes keeps
 the full spread in every frame @ehlschlaeger1997visualizing, and averages of resampled
-single trials keep the correlation (Figure~1f). #sref("tab:hop-implementations") compares
-our animation with earlier HOPs.
+single trials keep the correlation
+(Figure~1f). #sref("tab:hop-implementations") compares our animation with earlier HOPs.
 
 _Exploratory analyses._ The center-bias analysis was not planned. It should be confirmed
 with stimuli whose peaks are balanced between the center and the edge.
