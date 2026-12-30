@@ -332,12 +332,12 @@ designs with a basic topoplot in two tasks, one of them on pattern recognition.
   placement: none,  // stays in the Research Gap section, before Section 3
 ) <tab:setting>
 
-= Formative Qualitative Study <sec:formative>
+= Expert Interviews <sec:formative>
 
-In the formative study, we asked experts how they use topoplots and why they rarely show
-uncertainty on them. Their answers guided the designs and tasks of our user study.
+We interviewed experts about how they use topoplots and why they rarely show uncertainty on
+them. Their answers guided the designs and tasks of our user study.
 
-== Experts, Interviews and Analysis
+== Participants and Analysis
 
 We conducted semi-structured interviews with nine experts: seven researchers working with
 EEG or MEG and two clinicians using EEG for diagnosis.

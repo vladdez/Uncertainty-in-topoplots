@@ -120,7 +120,7 @@
   kind: table,
   placement: top,
   scope: "parent",
-  caption: [Experts interviewed in the formative study. Years of EEG experience are
+  caption: [Interviewed experts. Years of EEG experience are
     approximate. For R7, the span from 2008 to 2026 includes breaks. Fields are
     grouped to protect anonymity.],
   table(
