@@ -276,7 +276,7 @@ with error bars or shaded bands for the standard error or a confidence interval
 uncertainty: the R package _diegr_. Its `plot_topo_mean()` function displays three maps with
 the lower confidence bound, the mean and the upper confidence bound @gerslova2026diegr.
 
-== Research Gap
+== Research Gap <sec:gap>
 
 To our knowledge, no controlled study has compared uncertainty visualizations on topoplots.
 We see four gaps:
@@ -360,7 +360,7 @@ against the transcripts and corrected the coding and the codebook where needed. 
 codebook had 71 codes in nine categories. We then counted how many experts mentioned each
 code.
 
-== Findings and Implications for the Visualization Design
+== Findings and Implications for the Visualization Design <sec:findings>
 
 The main ideas from the interviews are summarized below; #sref("fig:interview-codes") shows
 which expert mentioned each of them.
@@ -401,31 +401,32 @@ design space.
 
 = Design Space of Uncertainty Visualizations <sec:design>
 
-To locate the highest signal-to-noise ratio, readers must judge voltage and uncertainty
-together. Yet adding uncertainty to a topoplot can make the voltage pattern harder to
-recognize. We tested six designs that distribute this information across maps, within one
-map, or across animation frames @maceachren1992visualizing @kinkeldey2014assess.
+We compared six uncertainty designs with a baseline, a basic topoplot showing voltage alone.
+Together, the six designs:
 
-Our designs cover all three layouts described in @sec:layouts. Two are juxtaposed: they pair
-the voltage map with either a map of the standard error (SE) or two maps showing the lower
-and upper bounds of the confidence interval (CI). Three are superimposed: two encode voltage
-and SE in color, and one uses color for voltage and marker size for SE. The sixth design is
-a hypothetical outcome plot (HOP), which animates a sequence of possible voltage maps.
+- *Cover all three layouts* (@sec:layouts). Two designs are juxtaposed (adjacent plots and the confidence interval map), three are superimposed (bivariate corners, bivariate range and marker size), and one is animated (the hypothetical outcome plot, HOP).
+- *Include the experts' most frequent ideas* (@sec:findings): an adjacent uncertainty map and fading uncertain areas, as in bivariate range.
+- *Represent common and successful approaches* (@sec:missing and @sec:evaluating). Adjacent maps were tested most often (9 studies) and were significantly better than another visualization in 3 of them. Lightness, which shows uncertainty in bivariate range, was significantly better in all 3 studies that measured its performance. Among animated displays, only HOPs were significantly better (2 of 4 studies). Bivariate colors are the most common approach in existing tools (7 of 14).
+- *Fill gaps* (@sec:eeg-uncertainty and @sec:gap). Confidence interval maps exist for EEG but have not been tested with users, and HOPs have not been compared with adjacent or bivariate maps.
 
-A basic topoplot showing voltage alone served as the baseline for all six designs. Across
-all seven conditions, we used binned color scales. Wherever possible, we mapped voltage to
-10 colors from the diverging red--blue _RdBu_ scheme. The basic topoplot used 10 colors from
-_RdYlBu_. Both bivariate designs used a $5 times 5$ grid: five bins each for voltage and SE,
-25 colors in all. We binned the colors because binning can improve accuracy for value lookup
-and for finding the highest point in 2D scalar fields @padilla2017binning.
+In all seven conditions, voltage was shown in binned colors. Wherever possible, we mapped
+voltage to 10 colors from the diverging red--blue _RdBu_ scheme. Both bivariate designs used
+a $5 times 5$ grid: five bins each for voltage and standard error (SE), 25 colors in all. We
+binned the colors because binning can improve accuracy for value lookup and for finding the
+highest point in 2D scalar fields @padilla2017binning.
 
 == Basic topoplot
 
 #design-map(image("figures/design_map_basic.pdf"))[
-The basic topoplot shows only the estimated voltage, using a diverging color map: for
-instance, _RdBu_ uses red for positive voltages, blue for negative ones and a light color
-for zero. The stronger the voltage, the more intense the color. Most EEG/ERP researchers
-know this map well, but it does not show how reliable the voltage is.
+The basic topoplot shows only the estimated voltage, using a diverging color map: one color
+for positive voltages, another for negative ones and a light color for zero. The stronger
+the voltage, the more intense the color. Most EEG/ERP researchers know this map well, but it
+does not show how reliable the voltage is.
+
+In our study, the basic topoplot used 10 colors from _RdYlBu_: red for positive voltages,
+blue for negative ones and pale yellow near zero. The other voltage maps used _RdBu_, which
+is nearly white near zero. This made the basic topoplot recognizable as a separate design,
+because four of the uncertainty designs also contain a complete voltage map.
 ]
 
 == Adjacent plots
@@ -437,9 +438,9 @@ map uses the same kind of diverging color map as the basic topoplot. The SE map 
 sequential color scale, because SE is never negative. Each map is easy to read on its own,
 but readers must compare the two.
 
-In our study, the voltage map was on the left and the SE map on the right, in the _viridis_
-color scale, each with its own color bar (Figure~1a). The design was inspired by the EEGVIS
-toolbox @ehinger2018eegvis.
+In our study, the voltage map was on the left and the SE map on the right, in the continuous
+_viridis_ color scale, each with its own color bar (Figure~1a). The design was inspired by
+the EEGVIS toolbox @ehinger2018eegvis.
 ]
 
 == Bivariate corners
