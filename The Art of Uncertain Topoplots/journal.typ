@@ -248,15 +248,16 @@ location by how much the values vary from frame to frame.
 
 We reviewed 13 publications that compared juxtaposed and superimposed maps on the same kind
 of data; #sref("tab:layout-criteria") lists the criteria for selecting them. Ten showed a
-value and its uncertainty, and three showed two variables without uncertainty. Neither
-layout was better overall.
+value and its uncertainty, and three showed two variables without uncertainty. In the
+uncertainty studies, the layout that performed better depended on the task
+(#sref("fig:lit-layout")). Juxtaposed maps were more often significantly better for reading
+the value or the uncertainty alone. For tasks that needed both, only three studies found a
+significant difference, two of them in favor of superimposed maps.
 
-#sref("fig:lit-layout") compares task performance with the two layouts. In the uncertainty studies,
-juxtaposed maps were more often significantly better for reading the value or the
-uncertainty alone. For tasks that needed both, only three studies found a significant
-difference, two of them in favor of superimposed maps. #sref("fig:lit-ratings") compares
-subjective ratings of the two layouts. In the uncertainty studies, all significant
-differences favored juxtaposed maps.
+Subjective ratings were less mixed: all significant differences in the uncertainty studies
+favored juxtaposed maps, but they came from only two studies (#sref("fig:lit-ratings")).
+Better performance and higher ratings therefore do not always go together. We tested both
+layouts and measured both performance and ratings.
 
 == Uncertainty in EEG/ERP Visualization <sec:eeg-uncertainty>
 
@@ -340,60 +341,63 @@ We conducted semi-structured interviews with nine experts: seven researchers wor
 EEG or MEG and two clinicians using EEG for diagnosis.
 #sref("tab:interview-participants") lists their fields, years of experience with EEG and main software.
 
-The interview guide had 14 main questions, from the experts' use of topoplots to ways of
-showing uncertainty on them. #sref("tab:interview-guide") lists all questions. The experts
-received the main questions, and the interviewer also had optional follow-up questions. The
-questions were open-ended. The interviewer sometimes gave examples, but only 10 of the 239
-coded statements expressed an idea that the interviewer had named first.
+The interview guide had 14 open-ended main questions, from the experts' use of topoplots to
+ways of showing uncertainty on them (#sref("tab:interview-guide")). The experts were asked
+these questions, and the interviewer also had optional follow-ups and sometimes gave
+examples.
 
 The interviews lasted about 15--30 minutes. The experts consented to the recording, to
 public sharing of an anonymized transcript and to anonymized quotations. The recordings were
 transcribed with Voice AI, the speech-to-text service of the Academic Cloud/GWDG
-@gwdgVoiceAI, and anonymized before analysis.
+@gwdgVoiceAI, and the transcripts were anonymized before analysis.
 
 The transcripts were coded with the assistance of a large language model (Claude Opus 5.5
-@anthropic2026opus55), following one fixed prompt with coding rules and a codebook of 71
-codes in nine categories. Two interviews were coded first as a pilot, and the rules and the
-codebook were revised before the other seven were coded. The model divided the experts'
-answers into meaning units, each expressing one idea, and assigned one code to each unit.
-One author then checked the codes against the transcripts. We then counted how many experts
-mentioned each code.
-#sref("fig:interview-codes") shows the main codes.
+@anthropic2026opus55). Its prompt contained the coding rules and a codebook. The model
+divided the experts' answers into meaning units, each expressing one idea, and assigned one
+code to each unit. Two interviews were coded first as a pilot, and the rules and the
+codebook were revised before the other seven were coded. One author then checked the codes
+against the transcripts and corrected the coding and the codebook where needed. The final
+codebook had 71 codes in nine categories. We then counted how many experts mentioned each
+code.
 
 == Findings and Implications for the Visualization Design
 
-The experts valued uncertainty on topoplots, but rarely showed it. Eight of the nine experts
-said that showing uncertainty on topoplots would help, but seven did not show it on their
-own topoplots. They named three main reasons: researchers do not know a good way to show it,
-the software does not offer it, and nobody expects it (four experts each). Together with the
-individual implementations described in the related work, these findings motivate evaluating
-alternative designs and developing practical guidance for communicating uncertainty
-spatially.
+The main ideas from the interviews are summarized below; #sref("fig:interview-codes") shows
+which expert mentioned each of them.
 
-The experts' accounts referred both to variability or precision, such as standard deviation
-or standard error, and to statistical evidence or signal reliability, such as
-signal-to-noise ratios, test statistics, or significance values. These quantities answer
-different questions: significance does not directly describe the precision of a voltage
-estimate. Among the measures of variability, we chose the standard error, because it
-describes how precise the average voltage is.
+All 9 experts used topoplots in their research or clinical work. They valued uncertainty on
+topoplots, but rarely showed it: 8 said that showing it would help, but 7 did not show it on
+the topoplots they made. On their other EEG plots, 4 experts always showed uncertainty and 2
+showed it sometimes. They named three main reasons why topoplots lack uncertainty:
+researchers do not know a good way to show it, the software does not offer it, and it is
+neither a standard nor requested by reviewers (4 experts each). We therefore compared
+several ways to show uncertainty on topoplots, to give researchers practical guidance on
+which one to use.
 
-The two tasks of the quantitative study are based on how the experts use topoplots
-(#sref("fig:interview-codes")). Seven of the nine interviewed experts used topoplots as sanity
-checks against known spatial patterns, and three to compare conditions. Task 1 (pattern
-comparison) therefore asks participants to recognize an ERP pattern. Four experts used
-topoplots to localize brain activity, and five said that showing uncertainty would show how
+The experts had different ideas of uncertainty, but most understood it as the spread around
+an estimate. Seven named measures of spread, such as the standard deviation or standard
+error; some of them also used significance tests (3) or plotted single participants (3). The
+term was unfamiliar to 3 experts, including both clinicians. In our study tasks, we
+therefore used the spread around an estimate. It also keeps the voltage and its uncertainty
+separate, so we could test how people read both together, whereas a significance test
+combines them in one value. We measured the spread with the standard error, which describes
+how precise the average voltage shown on a topoplot is.
+
+The two tasks of the quantitative study are based on how the experts use topoplots. Most
+experts used them for sanity checks against known spatial patterns and for communicating
+results (7 each), and 3 used them to compare conditions or groups. Task 1 (pattern
+comparison) therefore asks participants to recognize an ERP pattern. Topoplots helped 4
+experts to localize brain activity, and 5 said that showing uncertainty would show how
 robust a result is. Task 2 (uncertainty integration) combines both needs: participants
 search for the region with the highest signal-to-noise ratio (SNR), where the voltage is
 largest relative to its standard error. To find it, they need to read both the voltage and
 its uncertainty.
 
-The experts also proposed ways to show uncertainty, and several resemble designs we tested.
-Four suggested a second map of the uncertainty next to the voltage map, as in our adjacent
-plots. Four suggested fading uncertain areas through transparency or saturation, similar to
-our bivariate range design. One suggested showing the estimate together with maps of the
-lower and upper bounds of its confidence interval, as in our confidence interval map. We
-combined these ideas with existing visualizations to define the design space evaluated in
-our user study.
+The experts also mentioned ways to show uncertainty, and several resemble designs we tested:
+a second map of the uncertainty next to the voltage map (4 experts), fading uncertain areas
+through transparency or saturation (4), and maps of the lower and upper bounds of the
+confidence interval (1). We combined these ideas with existing visualizations to define our
+design space.
 
 = Design Space of Uncertainty Visualizations <sec:design>
 
@@ -1195,8 +1199,8 @@ that it suits talks or presentations. However, it cannot be printed, some partic
 it hard to read, and #nword(fcell("Mistaken for time course | HOP").negative) said that it
 looks like voltage changing over time.
 
-The preferred designs are juxtaposed and the less liked ones superimposed. This is supported
-by earlier uncertainty studies, in which all significant rating differences favored
+The preferred designs are juxtaposed and the less liked ones superimposed. This agrees with
+two earlier uncertainty studies, in which all significant rating differences favored
 juxtaposed maps (#sref("fig:lit-ratings")). Most existing tools, in contrast, add
 uncertainty to the plot itself (@sec:missing), so they do not offer the layout that our
 participants preferred. For performance, the evidence is mixed: when a task needed both the
