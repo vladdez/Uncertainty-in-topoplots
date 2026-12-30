@@ -1,6 +1,25 @@
 #import "@preview/ieee-vgtc:0.0.4": journal
 #import "@preview/wrap-it:0.1.1": wrap-content
 
+// wrap-it handles each source line as its own piece of text and moves a whole line below the
+// map when only its last word does not fit. Joining the lines first avoids that gap. Spaces
+// on their own stay as they are, so that neighboring citations are still grouped ("[9, 49]").
+#let join-lines(kids) = {
+  let out = ()
+  let run = ""
+  for kid in kids + (none,) {
+    if kid != none and kid.func() == text { run += kid.text }
+    else if kid != none and kid.func() == [ ].func() { run += " " }
+    else {
+      if out.len() == 0 { run = run.trim(at: start) }
+      if run.trim() != "" { out.push(text(run)) } else if run != "" { out.push([ ]) }
+      run = ""
+      if kid != none { out.push(kid) }
+    }
+  }
+  out
+}
+
 // Small map at the start of a Design Space subsection, text flowing around it on the
 // right (as in Fernandes et al. 2018). No number, caption or frame. The maps come from
 // scripts/compose-design-maps.ps1 (figures/print/design_map_<name>.pdf, 40 pt high).
@@ -12,7 +31,7 @@
   let kids = if body.has("children") { body.children } else { (body,) }
   let breaks = range(kids.len()).filter(i => kids.at(i).func() == parbreak)
   let cut = if breaks.len() >= n { breaks.at(n - 1) } else { kids.len() }
-  wrap-content(box(img, inset: (top: 2pt, bottom: 2pt)), kids.slice(0, cut).join(),
+  wrap-content(box(img, inset: (top: 2pt, bottom: 2pt)), join-lines(kids.slice(0, cut)).join(),
     align: top + left, column-gutter: 6pt)
   if cut < kids.len() {
     context {
