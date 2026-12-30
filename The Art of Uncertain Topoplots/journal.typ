@@ -569,28 +569,28 @@ and shared one color scale so that their colors could be compared directly.
 #design-map(image("figures/design_map_hop.pdf"))[
 A hypothetical outcome plot (HOP) shows uncertainty as an animated sequence of plausible
 outcomes, each drawn at random from the distribution given by the estimate and its SE
-@hullman2015hypothetical. In a topoplot, the animation can look like voltage changing over
-time, but the order of the outcomes carries no meaning. Viewers infer the uncertainty from
-how much the color at a given location varies across outcomes: stable regions have a low SE,
-and flickering regions a high SE.
+@hullman2015hypothetical. The more the color at a location changes between outcomes, the
+higher the SE. In a topoplot, this can look like voltage changing over time, but the order
+of the outcomes carries no meaning.
 
-The benefit of HOPs depends on the task, and the evidence is stronger for one-dimensional
-data than for maps. With one-dimensional data, HOPs made it easier than error bars to judge
-the order of two or three uncertain quantities @hullman2015hypothetical and to tell trends
-apart @kale2019hypothetical, but harder to read the mean of a high-variance distribution
-@hullman2015hypothetical. For maps, a systematic review found little evidence that animated
-displays work better than static ones @kinkeldey2014assess. In two later studies, HOPs were
-the best design for some tasks: locating a region whose values vary together
-@zhao2026evaluating and estimating the mean of a region @srabanti2022comparative. For
-reading probabilities, an interactive map was better @srabanti2022comparative.
+The benefit of HOPs depends on the task. With one-dimensional data, they were better than
+error bars for judging the order of two or three uncertain quantities
+@hullman2015hypothetical and for telling trends apart @kale2019hypothetical, but worse for
+reading the mean of a high-variance distribution @hullman2015hypothetical.
 
-In our study, we adapted HOPs to topoplots. Our HOP showed 10 outcomes. In each, the voltage
-at every electrode was drawn independently from a normal distribution with the estimated
-mean and SE. The animation crossfaded from one outcome to the next. Each frame mixed the
-voltages of two consecutive outcomes, with a smooth (sine) easing. A transition took 10
-frames at 12 frames per second, about 0.8 s, and the animation did not pause on an outcome.
-All frames shared one color scale. Figure~1f and the map in this section show corrected
-outcomes instead, resampled from the single trials (@sec:limitations).
+For maps, the evidence is weaker. A systematic review found little evidence that animated
+displays work better than static ones @kinkeldey2014assess. In a later study, HOPs were
+better than outcomes shown side by side for locating a region whose values vary together
+@zhao2026evaluating. In another, they were better than two other maps for estimating the
+mean of a region, but worse than one of them, an interactive map, for reading probabilities
+@srabanti2022comparative.
+
+In our study, the HOP faded smoothly through 10 random outcomes, about 0.8 s each, with one
+shared color scale (#sref("tab:hop-implementations")). The voltage at each electrode was
+drawn independently from a normal distribution with the estimated mean and SE. This
+animation had two flaws: the fading understated the uncertainty, and the independent draws
+ignored that neighboring electrodes are correlated (@sec:limitations). Figure~1f and the map
+in this section therefore show corrected outcomes.
 ]
 
 = Quantitative User Study
