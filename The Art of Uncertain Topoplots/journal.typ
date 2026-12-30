@@ -546,36 +546,22 @@ thicker lines. A legend gave the SE for five ring sizes (Figure~1d).
 #design-map(image("figures/design_map_ci.pdf"))[
 A confidence interval (CI) map shows uncertainty as a range of plausible voltages, using
 three topoplots: the estimate and the lower and upper bounds of its confidence interval. All
-three maps show voltage, so readers can use the color scale they already know and see
-directly how different the pattern could be. The SE itself is not drawn. Viewers must infer
-it from how much the color at a given location changes between the maps: the larger the
-change, the higher the uncertainty.
+three show voltage, so readers can use the color scale they already know and see directly
+how different the pattern could be. The SE itself is not drawn: readers must infer it from
+how much the color at a location changes between the maps.
 
-Other interval displays put both bounds into one map (#sref("tab:tools")). Interval rings
-and interval bars, offered by _SAAR_, show the lower bound, the estimate and the upper bound
-in one symbol @koo2018geovisualizing. Interval triangles, offered by _ncWMS2_, split each
-small square into two triangles, colored by the lower and the upper bound
-@blower2015communicating.
-
-Few studies of 2D data have tested interval displays, and none of these displays was
-consistently better than other uncertainty visualizations (#sref("fig:lit-visualizations")).
-Interval heatmaps, tested in one study about earthquake forecasts, show the lower and the
-upper bound as two separate maps. For reading the uncertainty, they were worse than adjacent
-maps @schneider2022effective. Interval rings, tested in two studies, were better than
-adjacent maps @ristovski2019uncertainty and worse than a map that shows uncertainty by
-lightness @gebauer2019uni. We found no study that compared interval bars or interval
-triangles with other displays.
+This indirect reading may be a weakness. In a study of earthquake forecasts, uncertainty was
+read less accurately from two maps of the lower and upper bounds than from adjacent maps,
+which show it directly @schneider2022effective.
 
 In neuroscience, CI maps are rare, and we found no study that tested them with users. For
 EEG, the R package _diegr_ offers them @gerslova2026diegr. For fMRI, Engel and Burton
-proposed a similar display: a thresholded activation map with maps of the lower and upper
-confidence bounds @engel2013confidence. They tested two other designs with students, but
-left this one untested.
+proposed a thresholded activation map with maps of the lower and upper confidence bounds,
+but tested only two other designs @engel2013confidence.
 
 In our study, the bounds were one SE below and one SE above the mean, which corresponds to a
-68% confidence interval. The three maps formed a triangle, with the mean on top and the two
-bounds below (Figure~1e), and shared one color scale so that their colors could be compared
-directly.
+68% confidence interval. The three maps formed a triangle, with the mean on top (Figure~1e),
+and shared one color scale so that their colors could be compared directly.
 ]
 
 == Hypothetical outcome plot (HOP)
