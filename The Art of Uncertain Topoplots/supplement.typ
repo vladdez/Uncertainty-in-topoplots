@@ -7,11 +7,16 @@
   category: "Supplementary Material",
   title: [The Art of Uncertain Topoplots: Designing and Evaluating Uncertainty
     Visualizations for EEG/ERP Data],
-  abstract: [This supplement has seven chapters: a review of studies of uncertainty
-    visualization in 2D data, details of the expert interviews, a review of studies comparing
-    juxtaposed and superimposed maps, the data quality checks, the survey materials, the task
-    analysis (statistical models, Task~2 robustness, completion time and the codebook of the
-    open-ended feedback), and the subjective ratings.],
+  abstract: [This supplement provides the evidence, materials, and additional analyses behind
+    our study of six uncertainty visualizations for EEG/ERP topoplots. We first review how
+    often uncertainty is missing from publications, which software can show it, and how 2D
+    uncertainty visualizations and juxtaposed and superimposed maps were evaluated. We then
+    describe the nine expert interviews, with the interview guide and codes. For the user
+    study, we report the data quality checks and sensitivity analyses, and document the
+    stimuli, the Task~2 response grid, and the wording of the rating items. Finally, we give the
+    statistical models, robustness checks, and completion time analysis, followed by the
+    detailed ratings, the codebook of the open-ended feedback, and the design changes that
+    participants suggested.],
   authors: (
     (
       name: "Vladimir Mikheev",

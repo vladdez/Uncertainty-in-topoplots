@@ -1427,9 +1427,17 @@ workflows.
 
 #heading(numbering: none)[Supplementary Material]
 
-The supplement reviews prior studies and includes our interview guide and rating questions.
-It details our sensitivity analyses (#sref("sec:sensitivity")) and statistical models
-(#sref("sec:models")).
+The supplement has seven sections:
+
++ Evidence that uncertainty is often missing from publications, software that can show it,
+  and evaluations of 2D uncertainty visualizations
++ Studies of juxtaposed and superimposed maps
++ Interviewed experts, interview guide, and interview codes
++ Data quality checks and sensitivity analyses
++ Survey materials: bivariate color maps, HOP animation, standard errors of the stimuli,
+  Task~2 response grid, and rating items
++ Statistical models, Task~2 robustness checks and hit rates, and completion time
++ Detailed ratings, codebook of the open-ended feedback, and suggested design changes
 
 // References are generated automatically from refs.bib by the journal template.
 // TODO: Add and cite all manuscript references.
