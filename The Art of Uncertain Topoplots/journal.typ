@@ -283,7 +283,7 @@ We see four gaps:
 
 - *Data and users.* None of the 23 publications used EEG data (@tab:setting), and their results may not transfer to EEG experts. Twelve used discrete data (separate cells, regions, or symbols), and five tested continuous data only with lay people. The other six tested continuous data with domain-trained people or experts, but used geoscience maps @nadavgreenberg2008uncertainty @kubicek2011thematic @viard2011adjacent @senaratne2012usability @courteille2025best or a medical simulation @ristovski2019uncertainty.
 - *Pattern recognition.* Adding uncertainty can change the pattern people see: in one study, they saw fewer clusters within map regions when uncertainty was shown @maceachren1998reliability. But only 5 of the 25 studies in #sref("fig:lit-tasks") included a map without uncertainty, and none tested whether people still recognize a familiar pattern.
-- *Designs.* Hypothetical outcome plots were tested in three of the 23 publications @blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating, but never compared with adjacent or bivariate maps.
+- *Designs.* Hypothetical outcome plots were tested in three of the 23 publications @blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating, but not compared with adjacent or bivariate maps in any of them.
 - *Expert needs.* Only three of the 23 publications included expert interviews (#sref("fig:lit-tasks")), and only one used them to design the tasks @schneider2022effective.
 
 We address these gaps: we interviewed EEG/ERP experts, and then compared six uncertainty
@@ -407,7 +407,7 @@ Together, the six designs:
 - *Cover all three layouts* (@sec:layouts). Two designs are juxtaposed (adjacent plots and the confidence interval map), three are superimposed (bivariate corners, bivariate range and marker size), and one is animated (the hypothetical outcome plot, HOP).
 - *Include the experts' most frequent ideas* (@sec:findings): an adjacent uncertainty map and fading uncertain areas, as in bivariate range.
 - *Represent common and successful approaches* (@sec:missing and @sec:evaluating). Adjacent maps were tested most often (9 studies) and were significantly better than another visualization in 3 of them. Lightness, which shows uncertainty in bivariate range, was significantly better in all 3 studies that measured its performance. Among animated displays, only HOPs were significantly better (2 of 4 studies). Bivariate colors are the most common approach in existing tools (7 of 14).
-- *Fill gaps* (@sec:eeg-uncertainty and @sec:gap). Confidence interval maps exist for EEG but have not been tested with users, and HOPs have not been compared with adjacent or bivariate maps.
+- *Fill gaps* (@sec:eeg-uncertainty and @sec:gap). Confidence interval maps were proposed for EEG @gerslova2026diegr and fMRI @engel2013confidence, but we found no study in these fields that tested them with users or compared them with other designs. HOPs have been tested on maps @blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating, but we found no study comparing them with adjacent or bivariate maps.
 
 In all seven conditions, voltage was shown in binned colors. Wherever possible, we mapped
 voltage to 10 colors from the diverging red--blue _RdBu_ scheme. Both bivariate designs used
@@ -419,9 +419,9 @@ highest point in 2D scalar fields @padilla2017binning.
 
 #design-map(image("figures/design_map_basic.pdf"))[
 The basic topoplot shows only the estimated voltage, using a diverging color map: one color
-for positive voltages, another for negative ones and a light color for zero. The stronger
-the voltage, the more intense the color. Most EEG/ERP researchers know this map well, but it
-does not show how reliable the voltage is.
+for positive voltages, another for negative ones and a light color for zero. The further the
+voltage is from zero, the darker the color. Most EEG/ERP researchers know this map well, but
+it does not show how reliable the voltage is.
 
 In our study, the basic topoplot used 10 colors from _RdYlBu_: red for positive voltages,
 blue for negative ones and pale yellow near zero. The other voltage maps used _RdBu_, which
