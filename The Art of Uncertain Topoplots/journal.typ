@@ -280,7 +280,7 @@ the lower confidence bound, the mean and the upper confidence bound @gerslova202
 To our knowledge, no controlled study has compared uncertainty visualizations on topoplots.
 We see four gaps:
 
-- *Data and users.* Results from other settings may not transfer to EEG experts (@tab:setting). Many studies used 1D or discrete 2D data (separate cells, regions, or symbols) or tested lay people or students. Studies that tested continuous 2D data with people trained in the field of the data (domain-trained) did not use EEG, but geoscience maps @nadavgreenberg2008uncertainty @viard2011adjacent @senaratne2012usability @courteille2025best or a medical simulation @ristovski2019uncertainty.
+- *Data and users.* None of the 23 publications used EEG data (@tab:setting), and their results may not transfer to EEG experts. Twelve used discrete data (separate cells, regions, or symbols), and five tested continuous data only with lay people. The other six tested continuous data with domain-trained people or experts, but used geoscience maps @nadavgreenberg2008uncertainty @kubicek2011thematic @viard2011adjacent @senaratne2012usability @courteille2025best or a medical simulation @ristovski2019uncertainty.
 - *Pattern recognition.* Adding uncertainty can change the pattern people see: in one study, they saw fewer clusters within map regions when uncertainty was shown @maceachren1998reliability. But only 5 of the 25 studies in #sref("fig:lit-tasks") included a map without uncertainty, and none tested whether people still recognize a familiar pattern.
 - *Designs.* Hypothetical outcome plots were tested in three of the 23 publications @blenkinsop200alternative @srabanti2022comparative @zhao2026evaluating, but never compared with adjacent or bivariate maps.
 - *Expert needs.* Only three of the 23 publications included expert interviews (#sref("fig:lit-tasks")), and only one used them to design the tasks @schneider2022effective.
@@ -299,36 +299,33 @@ designs with a basic topoplot in two tasks, one of them on pattern recognition.
     columns: (auto, 1fr, 1fr, 1fr),
     align: left,
     stroke: none,
-    inset: (x: 3pt, y: 2.5pt),
+    inset: (x: 3pt, top: 3pt, bottom: 4.5pt),  // room for the brackets below the baseline
     table.hline(),
-    table.header([*Data*], [*Lay people*], [*Students*], [*Domain-trained*]),
+    table.header([*Data*], [*Lay people*], [*Domain-trained*], [*Experts*]),
     table.hline(stroke: 0.5pt),
-    [1D],
-    [@correll2014error @greis2015investigating @hullman2015hypothetical
-      @fernandes2018uncertainty @kale2019hypothetical],
-    [@sanyal2009user @gschwandtner2016visual], [–],
-    [2D continuous],
-    [@kubicek2011thematic @retchless2016guide @gebauer2019uni
-      @ristovski2019uncertainty @schneider2022effective @zhao2026evaluating],
-    [@sanyal2009user @nadavgreenberg2008uncertainty @viard2011adjacent
-      @kubicek2011thematic],
-    table.cell(fill: luma(225))[@nadavgreenberg2008uncertainty @viard2011adjacent
-      @senaratne2012usability @ristovski2019uncertainty @courteille2025best \ *Our study*],
-    [2D discrete], [@correll2018task @srabanti2022comparative @clive2023visual],
-    [@evans1997dynamic @maceachren1998reliability
-      @blenkinsop200alternative @leitner2000guidelines @edwards2001visualizing
-      @maceachren2012semiotics
-      @scholz2014uncertainty @islam2024visualizing],
-    [@evans1997dynamic @blenkinsop200alternative @aerts2003testing
-      @kardos2007assessing @maceachren2012semiotics],
-    [3D], [@sterzik2025], [–], [@sterzik2025],
+    [2D discrete],
+    [@correll2018task @srabanti2022comparative @clive2023visual @evans1997dynamic
+      @maceachren1998reliability @edwards2001visualizing @scholz2014uncertainty
+      @islam2024visualizing],
+    [@blenkinsop200alternative @leitner2000guidelines @scholz2014uncertainty],
+    [@evans1997dynamic @aerts2003testing @kardos2007assessing],
+    table.hline(stroke: 0.3pt + gray),
+    table.cell(colspan: 4)[2D continuous],
+    pad(left: 8pt)[Earth sciences],
+    [@kubicek2011thematic @retchless2016guide @gebauer2019uni @schneider2022effective],
+    [@nadavgreenberg2008uncertainty @viard2011adjacent @kubicek2011thematic
+      @senaratne2012usability],
+    [@nadavgreenberg2008uncertainty @courteille2025best],
+    pad(left: 8pt)[Radiology], [@ristovski2019uncertainty], [–], [@ristovski2019uncertainty],
+    pad(left: 8pt)[Abstract data], [@zhao2026evaluating @sanyal2009user], [–], [–],
+    pad(left: 8pt)[*EEG*], [–],
+    table.cell(colspan: 2, fill: luma(225), align: center)[*Our study*],
     table.hline(),
   )
   },
   kind: table,
-  caption: [Data and participants in 31 publications across data types, including
-    all 23 publications in #sref("fig:lit-tasks"). A publication can appear in
-    several cells. None tested EEG topoplots.],
+  caption: [Data and participants in our study in the context of 23 similar publications.
+    For more details, see #sref("fig:lit-tasks").],
   placement: none,  // stays in the Research Gap section, before Section 3
 ) <tab:setting>
 

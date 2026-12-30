@@ -1,8 +1,10 @@
 # Claim audit — journal Table 1 (`tab:setting`): data and participants
 
-15 December 2026, last updated 22 December 2026
+15 December 2026, last updated 30 December 2026
 
-**Status:** ground truth for Table 1 with 31 papers (Courteille et al. 2025 added 18 December 2026, Clive et al. 2023 on 22 December: D32, P39; Kardos et al. 2007 on 23 December: D33, P40) and §2.4, in [`journal.typ`](../../journal.typ) since 15 December 2026. Kubíček & Šašinka 2011 was added on 16 December (D22, P25, P26). Evans 1997, Blenkinsop et al. 2000 and Aerts et al. 2003 were added on 17 December (D23–D25, P27–P31). Since 23 December all 23 publications of the 2D review (Figure S2, [`literature_2d_screening.csv`](../../../data/literature_2d_screening.csv)) are in the table; the other 8 are the 1D and 3D studies and MacEachren et al. 2012.
+**Since 30 December 2026** Table 1 has only the 23 publications of the 2D review, grouped by field (rows) and by lay people, domain-trained people and experts (columns): see [Placement in Table 1](#placement-in-table-1). The 1D and 3D studies and MacEachren et al. 2012 failed the review criteria and left the table; their rows below are kept for the record with the old categories.
+
+**Status before 30 December:** ground truth for Table 1 with 31 papers (Courteille et al. 2025 added 18 December 2026, Clive et al. 2023 on 22 December: D32, P39; Kardos et al. 2007 on 23 December: D33, P40) and §2.4, in [`journal.typ`](../../journal.typ) since 15 December 2026. Kubíček & Šašinka 2011 was added on 16 December (D22, P25, P26). Evans 1997, Blenkinsop et al. 2000 and Aerts et al. 2003 were added on 17 December (D23–D25, P27–P31). Since 23 December all 23 publications of the 2D review (Figure S2, [`literature_2d_screening.csv`](../../../data/literature_2d_screening.csv)) are in the table; the other 8 are the 1D and 3D studies and MacEachren et al. 2012.
 **Wainer & Francolini 1980 was removed on 17 December** (your decision): two variables, no uncertainty, as in Figures S2–S4. It stays a precedent in Figure S7 (figure numbers of 22 December). Rows D16 and P15 are kept for the record.
 **Not to be confused with** [table-1.md](table-1.md), which audits an earlier Table 1 (`tab:uncertainty-reporting`, now in the supplement).
 
@@ -20,9 +22,45 @@ Every paper in a cell of Table 1 rests on two claims: its data (D rows) and its 
 | 2D continuous | a field with a value everywhere, also when drawn as a raster or in color classes |
 | 2D discrete | separate cells, regions or symbols |
 | 3D | spatial structures |
-| Lay | crowd workers or the general public |
-| Students | students, including those of the field |
-| Domain-trained | trained in the field of the data. A paper that tested students and professionals stands in both columns. Students count as students if they only study at a university and their expertise was not checked (you, 22 Dec 2026) |
+| Lay | no training in the field of the data, or at most an introductory course |
+| Domain-trained | studied the field of the data (or maps and GIS) beyond an introductory course |
+| Experts | work in the field of the data |
+
+The three participant groups replace lay people, students and domain-trained since 30 December 2026 (you). This reverses the students rule of 22 December. A paper that tested several groups stands in several columns.
+
+## Placement in Table 1
+
+Valid since 30 December 2026. The quotes are in the D and P rows.
+
+| Paper | Row | Lay | Domain-trained | Experts | Reason, if a judgment |
+|---|---|---|---|---|---|
+| Correll et al. 2018 | 2D discrete | x | | | |
+| Srabanti et al. 2022 | 2D discrete | x | | | |
+| Clive et al. 2023 | 2D discrete | x | | | |
+| MacEachren et al. 1998 | 2D discrete | x | | | "University community"; no training reported |
+| Islam & Brooks 2024 | 2D discrete | x | | | Students of computer science or ICT, not of the field |
+| Edwards & Nelson 2001 | 2D discrete | x | | | Took geography classes, but no cartographic courses or experience were required (p. 8) |
+| Evans 1997 | 2D discrete | x | | x | Novices from introductory courses; the authors' "experts" mix professionals and students |
+| Scholz & Lu 2014 | 2D discrete | x | x | | 32 students without GIS classes, 28 with three or more GIS, cartography or remote sensing classes (p. 5) |
+| Blenkinsop et al. 2000 | 2D discrete | | x | | MSc graduates and MSc students in GIS; Group 2 was at the start of the course |
+| Leitner & Buttenfield 2000 | 2D discrete | | x | | Most came from the Department of Geography; undergraduates partly from basic classes (p. 7) |
+| Aerts et al. 2003 | 2D discrete | | | x | Mainly planners and decision-makers; about 56% classified as expert |
+| Kardos et al. 2007 | 2D discrete | | | x | GIS users, many working in government; 24% expert by self-assessment |
+| Retchless & Brewer 2016 | Earth sciences | x | | | Climate |
+| Gebauer & Linsen 2019 | Earth sciences | x | | | Climate simulation |
+| Schneider et al. 2022 | Earth sciences | x | | | Aftershock forecasts |
+| Kubíček & Šašinka 2011 | Earth sciences | x | x | | Soil depth; open-day visitors, and 39 geography and geoinformatics students |
+| Nadav-Greenberg et al. 2008 | Earth sciences | | x | x | Wind speed; students with a course in atmospheric sciences (10 of 26 advanced), and professional forecasters |
+| Viard et al. 2011 | Earth sciences | | x | | Reservoir pressure; background in geology, only one expert among 123 |
+| Senaratne et al. 2012 | Earth sciences | | x | | Air pollution; self-reported background, mostly GIS |
+| Courteille et al. 2025 | Earth sciences | | | x | Soil quality; professional users of soil maps |
+| Ristovski et al. 2019 | Radiology | x | | x | Ablation simulation; four simulation experts, eight without expertise |
+| Sanyal et al. 2009 | Abstract data | x | | | Synthetic data, "to avoid being tied to any specific application domain"; mostly students, field not relevant |
+| Zhao & Berger 2026 | Abstract data | x | | | Scalar fields generated with a Gaussian process |
+
+**Counts in the "Data and users" gap (§2.5):** 12 discrete; 5 continuous with lay people only (Retchless, Gebauer, Schneider, Sanyal, Zhao); 6 continuous with domain-trained people or experts (Kubíček, Nadav-Greenberg, Viard, Senaratne, Courteille, Ristovski). 12 + 5 + 6 = 23.
+
+**Our study** spans domain-trained and experts: we recruited "researchers and students with experience in EEG/ERP".
 
 ## Data
 
@@ -76,36 +114,36 @@ Every paper in a cell of Table 1 rests on two claims: its data (D rows) and its 
 | P8 | Zhao & Berger 2026 | Lay | “Participants were recruited through Prolific” ([p. 6](../raw/zhao2026evaluating.md#page-006)) | exact |  |
 | P9 | Correll et al. 2018 | Lay | “We performed two crowdsourced experiments on Amazon's Mechanical Turk” ([p. 5](../raw/correll2018task.md#page-005)) | exact |  |
 | P10 | Sterzik et al. 2025 | Lay | “We deliberately recruited participants from the general public for our perceptual studies instead of relying on domain experts.” ([p. 7](../raw/sterzik2025.md#page-007)) | exact |  |
-| P11 | Sanyal et al. 2009 | Students | “The participants of our user study were mostly graduates and under-graduates of Mississippi State University.” ([p. 5](../raw/sanyal2009user.md#page-005)) | exact | Also "two senior participants who are researchers at the university". |
+| P11 | Sanyal et al. 2009 | Lay | “The participants of our user study were mostly graduates and under-graduates of Mississippi State University.” ([p. 5](../raw/sanyal2009user.md#page-005)) | exact | Also "two senior participants who are researchers at the university". |
 | P12 | Gschwandtner et al. 2016 | Students | “We had 73 participants which we recruited from our bachelor students in computer science” ([p. 4](../raw/gschwandtner2016visual.md#page-004)) | exact |  |
-| P13 | Nadav-Greenberg et al. 2008 | Students | “Participants were 26 students from the University of Washington.” ([p. 5](../raw/nadavgreenberg2008uncertainty.md#page-005)) | exact | Experiment 1. All had a course in atmospheric sciences; 10 of 26 were advanced or graduate students of the field. |
-| P14 | Viard et al. 2011 | Students | “117 MSc students from the Ecole Nationale” ([p. 6](../raw/viard2011adjacent.md#page-006))<br>“could not be considered as domain experts at this step of their training” ([p. 6](../raw/viard2011adjacent.md#page-006)) | exact | The second quote is the reason for this column. |
+| P13 | Nadav-Greenberg et al. 2008 | Domain-trained | “Participants were 26 students from the University of Washington.” ([p. 5](../raw/nadavgreenberg2008uncertainty.md#page-005)) | exact | Experiment 1. All had a course in atmospheric sciences; 10 of 26 were advanced or graduate students of the field. |
+| P14 | Viard et al. 2011 | Domain-trained | “117 MSc students from the Ecole Nationale” ([p. 6](../raw/viard2011adjacent.md#page-006))<br>“could not be considered as domain experts at this step of their training” ([p. 6](../raw/viard2011adjacent.md#page-006)) | exact | The second quote is why they are not experts. |
 | P15 | Wainer & Francolini 1980 | Students | “Sixteen graduate students in psychology at Johns Hopkins University participated in sessions lasting about 45 minutes.” ([p. 9](../raw/wainer1980colormaps.md#page-009)) | exact | **Not in Table 1 since 17 Dec.** |
-| P16 | MacEachren et al. 1998 | Students | “were solicited from the university community through advertising posted on campus and in the campus newspaper.” ([p. 7](../raw/maceachren1998reliability.md#p007-b006))<br>“Subject ages, although skewed toward that of college students, had a mean of 25” ([p. 7](../raw/maceachren1998reliability.md#p007-b006)) | exact | **Judgment, weakest cell:** the paper does not say that most were students. Alternative: lay. |
-| P17 | Edwards & Nelson 2001 | Students | “Eighty students taking geography classes at San Diego State University were recruited for testing.” ([p. 8](../raw/edwards2001visualizing.md#page-008)) | exact |  |
+| P16 | MacEachren et al. 1998 | Lay | “were solicited from the university community through advertising posted on campus and in the campus newspaper.” ([p. 7](../raw/maceachren1998reliability.md#p007-b006))<br>“Subject ages, although skewed toward that of college students, had a mean of 25” ([p. 7](../raw/maceachren1998reliability.md#p007-b006)) | exact | **Judgment:** the paper does not say that most were students, and reports no training. |
+| P17 | Edwards & Nelson 2001 | Lay | “Eighty students taking geography classes at San Diego State University were recruited for testing.” ([p. 8](../raw/edwards2001visualizing.md#page-008)) | exact |  |
 | P18 | MacEachren et al. 2012 | Students | “undergraduate students with a GIScience major, graduate students researching a GIScience topic” ([p. 3](../raw/maceachren2012semiotics.md#page-003)) | exact |  |
-| P19 | Scholz & Lu 2014 | Students | “The participants included 72 undergraduate students from two World Geography classes, one Remote Sensing class, and two Advanced GIS classes.” ([p. 5](../raw/scholz2014uncertainty.md#page-005)) | exact | 28 of them were GIS-experienced; not coded as domain-trained. |
-| P20 | Nadav-Greenberg et al. 2008 | Domain-trained | “Nine professional weather forecasters from the National Oceanic and Atmospheric Administration in Seattle volunteered to participate in this study.” ([p. 14](../raw/nadavgreenberg2008uncertainty.md#page-014)) | exact | Experiment 2. |
+| P19 | Scholz & Lu 2014 | Lay, domain-trained | “The participants included 72 undergraduate students from two World Geography classes, one Remote Sensing class, and two Advanced GIS classes.” ([p. 5](../raw/scholz2014uncertainty.md#page-005)) | exact | 28 of them were GIS-experienced (domain-trained), 32 had no GIS classes (lay). |
+| P20 | Nadav-Greenberg et al. 2008 | Experts | “Nine professional weather forecasters from the National Oceanic and Atmospheric Administration in Seattle volunteered to participate in this study.” ([p. 14](../raw/nadavgreenberg2008uncertainty.md#page-014)) | exact | Experiment 2. |
 | P21 | Viard et al. 2011 | Domain-trained | “Our study involved 123 participants with a background in geology, including one domain expert, 5 PhD students” ([p. 6](../raw/viard2011adjacent.md#page-006)) | exact | **Judgment:** background in the field of the data, but only one professional. |
 | P22 | Senaratne et al. 2012 | Domain-trained | “Out of the 81 participants, the frequency of users in GIS domain was 66 (31.7%), map visualisation was 52 (25%), statistics were 47 (22.6%)” ([p. 12](../raw/senaratne2012usability.md#page-012)) | exact | **Judgment:** self-reported; trained in spatial data, not in air pollution. 7 belonged to none of the five domains. |
 | P23 | MacEachren et al. 2012 | Domain-trained | “professionals working in GIScience and related fields were recruited for participation” ([p. 3](../raw/maceachren2012semiotics.md#page-003)) | exact |  |
 | P24 | Sterzik et al. 2025 | Domain-trained | “we consulted six domain experts” ([p. 5](../raw/sterzik2025.md#page-005)) | exact | Expert interviews, separate from the perceptual studies. |
 | P25 | Kubíček & Šašinka 2011 | Lay | “The third group of 50 participants was tested during the 'open door day' and was heterogeneous” ([p. 6](../raw/kubicek2011thematic.md#page-006)) | exact | **Judgment:** visitors of an open day, aged 15–61, with different spatial skills. Added 16 Dec. |
-| P26 | Kubíček & Šašinka 2011 | Students | “The first group comprised 15 students of the University of Defence” ([p. 6](../raw/kubicek2011thematic.md#page-006))<br>“The second group was created by 39 geography and geoinformatics students” ([p. 6](../raw/kubicek2011thematic.md#page-006)) | exact | **Judgment:** students of the field, so students, not domain-trained. Added 16 Dec. |
-| P27 | Evans 1997 | Students | “Novices were solicited from introductory-level geography courses.” ([p. 3](../raw/evans1997dynamic.md#page-003)) | exact | 22 of 66. Added 17 Dec. |
-| P28 | Evans 1997 | Domain-trained | “Experts are defined as professionals and students experienced in basing decisions on mapped data.” ([p. 5](../raw/evans1997dynamic.md#page-005)) | exact | 44 of 66. **Judgment:** trained in maps and mostly in remote sensing or GIS; some were students. Added 17 Dec. |
-| P29 | Blenkinsop et al. 2000 | Students | “Participants in the second phase of testing (Group 2) were 12 students” ([p. 4](../raw/blenkinsop200alternative.md#page-004)) | exact | At the start of the MSc course. Added 17 Dec. |
+| P26 | Kubíček & Šašinka 2011 | Domain-trained | “The first group comprised 15 students of the University of Defence” ([p. 6](../raw/kubicek2011thematic.md#page-006))<br>“The second group was created by 39 geography and geoinformatics students” ([p. 6](../raw/kubicek2011thematic.md#page-006)) | exact | **Judgment:** the second group studied the field, so domain-trained. Added 16 Dec. |
+| P27 | Evans 1997 | Lay | “Novices were solicited from introductory-level geography courses.” ([p. 3](../raw/evans1997dynamic.md#page-003)) | exact | 22 of 66. Added 17 Dec. |
+| P28 | Evans 1997 | Experts | “Experts are defined as professionals and students experienced in basing decisions on mapped data.” ([p. 5](../raw/evans1997dynamic.md#page-005)) | exact | 44 of 66. **Judgment:** trained in maps and mostly in remote sensing or GIS; some were students. Added 17 Dec. |
+| P29 | Blenkinsop et al. 2000 | Domain-trained | “Participants in the second phase of testing (Group 2) were 12 students” ([p. 4](../raw/blenkinsop200alternative.md#page-004)) | exact | At the start of the MSc course. Added 17 Dec. |
 | P30 | Blenkinsop et al. 2000 | Domain-trained | “19 participants who had completed the MSc in Geographical Information Systems at Leicester University (Group 1)” ([p. 4](../raw/blenkinsop200alternative.md#page-004)) | exact | **Judgment:** graduates of the field. The acknowledgments call both groups "cohorts of MSc students" (p. 11). Added 17 Dec. |
-| P31 | Aerts et al. 2003 | Domain-trained | “Participants in the survey were mainly recruited among planners and decision-makers.” ([p. 2](../raw/aerts2003testing.md#page-002)) | exact | **Judgment:** "About 56 percent of the participants were classified as expert" (p. 8); the others chose "other experience". The paper does not say that they were students or lay people. Added 17 Dec. |
-| P32 | Courteille et al. 2025 | Domain-trained | “The 263 respondents work in a wide diversity of organizations” (p. 6); recruited among “geomaticians, urban planners, consultants and researchers” (p. 4) (PDF `papers/studies/courteille2025best.pdf`) | exact | **Judgment:** professional users of soil maps, coded like Aerts et al. 2003 (planners). Added 18 Dec 2026. “Researchers are overrepresented (25%). Among the 57 respondents who did not indicate where they work, we notice a high share of students (19, or 33%).” (p. 6): 19 students are 7% of 263, so the group stays domain-trained under the students rule (you, 22 Dec 2026). |
+| P31 | Aerts et al. 2003 | Experts | “Participants in the survey were mainly recruited among planners and decision-makers.” ([p. 2](../raw/aerts2003testing.md#page-002)) | exact | **Judgment:** "About 56 percent of the participants were classified as expert" (p. 8); the others chose "other experience". The paper does not say that they were students or lay people. Added 17 Dec. |
+| P32 | Courteille et al. 2025 | Experts | “The 263 respondents work in a wide diversity of organizations” (p. 6); recruited among “geomaticians, urban planners, consultants and researchers” (p. 4) (PDF `papers/studies/courteille2025best.pdf`) | exact | **Judgment:** professional users of soil maps, coded like Aerts et al. 2003 (planners). Added 18 Dec 2026. “Researchers are overrepresented (25%). Among the 57 respondents who did not indicate where they work, we notice a high share of students (19, or 33%).” (p. 6): 19 students are 7% of 263, so the group stays with the experts. |
 | P33 | Gebauer & Linsen 2019 | Lay | “We selected 15 participants (4 female, age 22-26 years with 2 outliers at age 57 …) with no experience in uncertainty/ensemble visualization” (p. 2) (PDF `papers/studies/gebauer2019uni.pdf`) | exact | **Judgment (kept by you, 18 Dec 2026):** neither students nor the source are named; Lay as people without training in the data. Added 18 Dec 2026. |
 | P34 | Srabanti et al. 2022 | Lay | “We recruited 78 people … All participants had at least a bachelor's degree, and 46 of them had a graduate degree. Furthermore, all participants attended at least an undergraduate course in statistics” (p. 10) (PDF `papers/studies/srabanti2022comparative.pdf`) | exact | **Judgment (kept by you, 18 Dec 2026):** the source is not named; not students, not trained in rainfall or taxi data. Added 18 Dec 2026. |
-| P35 | Islam & Brooks 2024 | Students | “Most participants (97%) were undergraduate or graduate students” (p. 6) (PDF `papers/studies/islam2024visualizing.pdf`) | exact | Added 18 Dec 2026. |
-| P36 | Leitner & Buttenfield 2000 | Students | “Test subjects for the experiment were drawn from undergraduate and graduate classes at the State University of New York (SUNY) at Buffalo.” ([p. 7](../raw/leitner2000guidelines.md#p007-b001)) | exact | Mostly geography students. Added 21 Dec 2026. |
+| P35 | Islam & Brooks 2024 | Lay | “Most participants (97%) were undergraduate or graduate students” (p. 6) (PDF `papers/studies/islam2024visualizing.pdf`) | exact | Added 18 Dec 2026. |
+| P36 | Leitner & Buttenfield 2000 | Domain-trained | “Test subjects for the experiment were drawn from undergraduate and graduate classes at the State University of New York (SUNY) at Buffalo.” ([p. 7](../raw/leitner2000guidelines.md#p007-b001)) | exact | Mostly geography students. Added 21 Dec 2026. |
 | P37 | Ristovski et al. 2019 | Lay | “The user study was conducted with 12 participants with a computer science or mathematics background” and “Four of them were simulation experts, the others had no respective expertise.” (p. 9) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | **Judgment:** the eight without expertise, coded Lay like Gebauer & Linsen 2019 (P33); not named as students. Added 21 Dec 2026. |
-| P38 | Ristovski et al. 2019 | Domain-trained | “Four of them were simulation experts” (p. 9) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | The four simulation experts, in the same session as P37. A group that mixes both stands in both columns (Categories). Added 21 Dec 2026. |
+| P38 | Ristovski et al. 2019 | Experts | “Four of them were simulation experts” (p. 9) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | The four simulation experts, in the same session as P37. A group that mixes both stands in both columns (Categories). Added 21 Dec 2026. |
 | P39 | Clive et al. 2023 | Lay | “a purposive sampling online survey approach in order to reach a large national sample of active weather forecast users”, advertised on the MetService web site and social media and “shared with relevant special interest groups” ([p. 985](../raw/clive2023visual.md#p007-b003)) (PDF `papers/studies/clive2023visual.pdf`) | exact | **Judgment:** members of the public who use forecasts, not trained in meteorology; 68% held a university degree ([p. 987](../raw/clive2023visual.md#p009-b003)). Added 22 Dec 2026. |
-| P40 | Kardos et al. 2007 | Domain-trained | “Sixty one complete survey responses were received and collated. A significant majority of participants worked in Government (38%), GIS (14%), Education and Training (9%), Science (5%) or were Students (5%)” ([p. 100](../raw/kardos2007assessing.md#page-010)) (PDF `papers/studies/kardos2007assessing.pdf`) | exact | **Judgment:** GIS users recruited through 24 GIS list servers (p. 100); “All apart from one participant had used GI before”, 61% intermediate or advanced and 24% expert by self-assessment (p. 100). Coded like Aerts et al. 2003 (planners); the 5% students are not a group of their own. Added 23 Dec 2026. |
+| P40 | Kardos et al. 2007 | Experts | “Sixty one complete survey responses were received and collated. A significant majority of participants worked in Government (38%), GIS (14%), Education and Training (9%), Science (5%) or were Students (5%)” ([p. 100](../raw/kardos2007assessing.md#page-010)) (PDF `papers/studies/kardos2007assessing.pdf`) | exact | **Judgment:** GIS users recruited through 24 GIS list servers (p. 100); “All apart from one participant had used GI before”, 61% intermediate or advanced and 24% expert by self-assessment (p. 100). Coded like Aerts et al. 2003 (planners); the 5% students are not a group of their own. Added 23 Dec 2026. |
 
 ## Claims in the text of §2.4
 
@@ -121,7 +159,7 @@ Since 18 December 2026 §2.4 says "geographic maps" instead of naming each map (
 | T6 | Senaratne et al. 2012 | no bivariate color map, no HOP | “The uncertainty visualisation methods subjected in the usability assessment were: Adjacent Maps, Contouring, Symbols, Error Bars and Confidence Intervals, and Aguila.” ([p. 7](../raw/senaratne2012usability.md#page-007)) | exact | Complete list of the designs; neither is in it. Aguila was shown as a video of its interactive use, not as random outcomes. |
 | T7 | Courteille et al. 2025 | used geographic maps (soil quality) | “asked to select the map that offered the best support” for decisions on soil quality maps (p. 1, PDF `papers/studies/courteille2025best.pdf`) | exact | Added 18 Dec 2026. |
 | T8 | Courteille et al. 2025 | no bivariate color map, no HOP | Two static designs only: a separate uncertainty map (S) and grey dots on the map (D) (p. 3, PDF `papers/studies/courteille2025best.pdf`) | exact | Added 18 Dec 2026. |
-| T9 | Ristovski et al. 2019 | used a medical simulation (radiofrequency ablation) | “Uncertainty-aware visual analysis of radiofrequency ablation simulations” (p. 1, title) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | The only continuous 2D study with domain-trained people that is not a geographic map. Added 21 Dec 2026. |
+| T9 | Ristovski et al. 2019 | used a medical simulation (radiofrequency ablation) | “Uncertainty-aware visual analysis of radiofrequency ablation simulations” (p. 1, title) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | The only continuous 2D study with domain-trained people or experts that is not a geographic map. Added 21 Dec 2026. |
 | T10 | Ristovski et al. 2019 | no bivariate color map, no HOP | “The first alternative does not show any aggregated uncertainty information” (individual runs), “The second alternative showed the distribution plots for every voxel”, “The third alternative split the mean and standard deviation information into two separate images” (p. 9) (PDF `papers/studies/ristovski2019uncertainty.pdf`) | exact | Complete list: ring glyphs and these three alternatives. Single runs are compared by the user, not animated. Added 21 Dec 2026. |
 
 **Gaps in §2.4 since 29 December 2026** (bullet list; counts from [`literature_2d_outcomes.csv`](../../../data/literature_2d_outcomes.csv), 25 studies):
@@ -135,7 +173,7 @@ Since 18 December 2026 §2.4 says "geographic maps" instead of naming each map (
 
 ## To decide
 
-The paper now uses the choice in the column "Now". Write the decision into the last column.
+**Decisions 1 and 2 were replaced on 30 December 2026** by the groups in [Placement in Table 1](#placement-in-table-1): MacEachren 1998 is lay, Viard 2011 only domain-trained. Decisions 3 and 4 still hold. The table and the recommendation below are kept as history.
 
 | # | Question | Now | Alternative | If you choose the alternative | Your decision |
 |---|---|---|---|---|---|
