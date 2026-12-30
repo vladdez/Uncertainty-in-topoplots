@@ -490,29 +490,39 @@ We chose the grid size, palette and legend to make the colors easier to read. Wi
 three voltage bins (negative, near zero and positive), a weak and a strong positive voltage
 would look the same. We therefore used five bins, which separate weak from strong voltages
 on both sides of zero. We also limited SE to five bins, because a finer grid would have made
-the colors harder to tell apart. For the resulting 25 colors, we adjusted the _TeulingFig3_
-palette @teuling2011bivariate so that neighboring colors differ more. This palette scored
-well for similar tasks in a computational comparison @bernard2015colormaps, although on
-black backgrounds, not on white ones like ours (@sec:limitations). In the legend, we hatched
-the cells of combinations that do not occur in the map, so that readers can ignore them
+the colors harder to tell apart. The 25 colors approximate the _TeulingFig3_ palette
+@teuling2011bivariate: we estimated them from an image of it. In a pilot (@sec:procedure),
+the color for weak negative voltages at the lowest SE stood out more than the color for
+strong ones, which led to wrong answers in Task~2. We therefore made these two blues more
+distinct
+(#sref("tab:corners-palette")). The original palette scored well for similar tasks in a
+computational comparison @bernard2015colormaps, although on black backgrounds, not on white
+ones like ours
+(@sec:limitations). In the legend, we hatched the cells of combinations that do not occur in
+the map, so that readers can ignore them
 (Figure~1b).
 ]
 
 == Bivariate range
 
-#design-map(image("figures/design_map_range.pdf"), n: 2)[
-The range model of Strode et al. shows how one variable varies within the levels of another
-@strode2019operationalizing. MacEachren proposed a similar idea for uncertainty: hue shows
-the data, and saturation shows the uncertainty @maceachren1992visualizing.
+// Fading numbers: measured on 30 Dec 2026 from the 25 hex colours of _colorbox_range_2_light
+// (UnfoldMakie worktree, plot_fitting/individual_uncert.jl), CIELAB D65, Delta E = CIE76.
 
-In our study, SE faded the voltage colors while keeping their hue about the same, so the
-spatial pattern stayed readable. Voltage set the hue, from cool (negative) to warm
-(positive), as in a usual EEG/ERP topoplot. SE set the lightness and chroma: the higher the
-SE, the lighter and paler the color, as in Correll et al.’s Value-Suppressing Uncertainty
-Palettes @correll2018task. Viewers can thus see how SE varies within positive and negative
-regions. Like the corners design, this adaptation of the range model to a continuous
-topoplot is our own design. Hatched legend cells again mark combinations that do not occur
-in the map (Figure~1c).
+#design-map(image("figures/design_map_range.pdf"), n: 2)[
+This design uses the range model, another bivariate model of Strode et al., which shows how
+one variable varies within each level of another @strode2019operationalizing. Here, it shows
+the SE within each voltage level: hue shows the voltage, and the color fades as the SE
+increases. MacEachren proposed a similar idea for uncertainty: pure colors for certain
+values and grayish ones for uncertain values @maceachren1992visualizing.
+
+In our study, the hue went from cool (negative) to warm (positive), as in a usual EEG/ERP
+topoplot, to keep the spatial pattern readable. The higher the SE, the lighter and paler the
+color, as in the bivariate maps of Correll et al. @correll2018task. The 25 colors were fixed
+in advance (#sref("tab:range-palette")). From the lowest to the highest SE, strong voltage
+colors went from a lightness of 60 to 92, where 0 is black and 100 is white. All colors lost
+80--86% of their color strength (chroma), but their hue stayed nearly the same. As with the
+corners design, adapting the model to a continuous topoplot is our own design. Hatched
+legend cells again mark combinations that do not occur in the map (Figure~1c).
 ]
 
 == Marker size
@@ -781,7 +791,7 @@ in the same order for all participants, with the basic topoplot last.
 #sref("tab:rating-items") gives each question word for word,
 with its response scale.
 
-== Procedure
+== Procedure <sec:procedure>
 
 The study was conducted online. The first page told participants that participation was
 voluntary and that they could withdraw at any time without giving reasons. Responses were
@@ -798,6 +808,10 @@ and gave the remaining three ratings.
 At the end, participants were asked to leave feedback about each visualization. The question
 was:
 "Do you have any comments about the visualisations shown below? For example, please explain why you liked or disliked a particular visualisation, or why you found it helpful or unhelpful."
+
+Before the study, five people completed the full survey as a pilot. Afterwards, we put each
+Task~1 trial on its own page, clarified the Task~2 instructions and changed two colors of
+the bivariate corners map (@sec:design). The pilot answers were not analyzed.
 
 == Measures and Statistical Analysis
 
@@ -1369,9 +1383,10 @@ _Ratings._ The visualizations were listed in the same order in every rating item
 basic topoplot last. Position effects therefore cannot be separated from differences between
 designs, and this affects the basic topoplot, the reference for all comparisons.
 
-_Corner palette._ Bernard et al. rated the palette for black backgrounds, whereas our
-stimuli used a white one. We expect little effect, because the background touches only the
-edge of the head, but we cannot rule it out.
+_Corner palette._ Our colors only approximate the palette that Bernard et al. rated. They
+also rated it for black backgrounds, whereas our stimuli used a white one. We expect little
+effect of the background, because it touches only the edge of the head, but we cannot rule
+it out.
 
 _Marker scale._ Ring size was scaled per map, from its smallest to its largest SE. The same
 ring size could therefore stand for different SEs in different stimuli. The scaling also

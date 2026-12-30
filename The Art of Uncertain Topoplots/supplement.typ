@@ -736,7 +736,8 @@ frame keeps the full spread.
 interpolated over the head, separately. Each point of the map then has two values, which
 together pick one cell of the legend, and the point gets the color of that cell. Colors
 themselves are never interpolated, so the map contains only the 25 colors of the legend. The
-bivariate range map is made in the same way, with other colors.
+bivariate range map is made in the same way, with other colors. @tab:corners-palette and
+@tab:range-palette list the colors of both maps.
 ]
 
 #figure(
@@ -748,6 +749,111 @@ bivariate range map is made in the same way, with other colors.
     cell of the legend (3), whose color is drawn in the map (4). The ring follows one electrode
     (Pz) through all steps. Dots: electrodes. Hatched cells do not occur in the map.],
 ) <fig:bivariate-pipeline>
+
+// Hex colours of _colorbox_corner_teuling3 and _colorbox_range_2_light (UnfoldMakie worktree,
+// plot_fitting/individual_uncert.jl); L*, C* and h measured from them on 30 Dec 2026 (CIELAB,
+// D65), Delta E = CIE76 between neighbouring columns, smallest to largest of the four pairs.
+#let c(hex, body) = table.cell(fill: rgb(hex), text(fill: black, body))
+#v(8pt)
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (auto, 1fr, 1fr, 1fr, 1fr, 1fr, auto),
+    stroke: 0.4pt + luma(210),
+    align: (left, center, center, center, center, center, center),
+    table.header([*SE bin*], [*Strong negative*], [*Weak negative*], [*Near zero*],
+      [*Weak positive*], [*Strong positive*], [*$Delta E$ between neighbors*]),
+    [1 (lowest)],
+    c("#009BCB", [60 / 38 / 244]),
+    c("#687FF5", [57 / 67 / 293]),
+    c("#9482FC", [61 / 69 / 301]),
+    c("#AF5FE2", [55 / 77 / 315]),
+    c("#BD2EBB", [47 / 83 / 328]),
+    [11--51],
+    [2],
+    c("#55C7F0", [75 / 36 / 236]),
+    c("#97CCFE", [80 / 30 / 261]),
+    c("#CAC1FD", [81 / 32 / 298]),
+    c("#DE98DD", [72 / 45 / 327]),
+    c("#E35EAC", [59 / 62 / 345]),
+    [16--27],
+    [3],
+    c("#6EEAD4", [85 / 40 / 180]),
+    c("#B7F4E8", [92 / 22 / 181]),
+    c("#FDFEFA", [99 / 2 / 120]),
+    c("#FEC0C7", [83 / 24 / 13]),
+    c("#FC8191", [68 / 50 / 15]),
+    [19--30],
+    [4],
+    c("#75FBA7", [90 / 62 / 152]),
+    c("#B7FFB4", [94 / 46 / 141]),
+    c("#E9F3B2", [94 / 33 / 114]),
+    c("#FECB93", [85 / 36 / 72]),
+    c("#FF9264", [71 / 56 / 49]),
+    [19--30],
+    [5 (highest)],
+    c("#6FFF6C", [90 / 88 / 139]),
+    c("#A9FA71", [91 / 74 / 130]),
+    c("#D4E869", [88 / 63 / 112]),
+    c("#EFC64F", [81 / 63 / 88]),
+    c("#FE9629", [72 / 76 / 65]),
+    [19--32],
+  )),
+  caption: [Colors of the bivariate corners map. Each cell has the color of the legend cell and
+    gives its _lightness_ / _chroma_ / _hue_ angle in degrees (CIELAB). $Delta E$ is the color
+    difference between neighboring voltage bins in the same row (smallest to largest).],
+) <tab:corners-palette>
+
+#v(8pt)
+#figure(
+  kind: table,
+  tbl(table(
+    columns: (auto, 1fr, 1fr, 1fr, 1fr, 1fr, auto),
+    stroke: 0.4pt + luma(210),
+    align: (left, center, center, center, center, center, center),
+    table.header([*SE bin*], [*Strong negative*], [*Weak negative*], [*Near zero*],
+      [*Weak positive*], [*Strong positive*], [*$Delta E$ between neighbors*]),
+    [1 (lowest)],
+    c("#5D92DD", [60 / 44 / 276]),
+    c("#94B7BA", [72 / 12 / 206]),
+    c("#D5D597", [84 / 32 / 107]),
+    c("#E4A36F", [72 / 41 / 63]),
+    c("#ED673E", [60 / 69 / 44]),
+    [31--43],
+    [2],
+    c("#8AA6DB", [68 / 30 / 276]),
+    c("#B3CBCD", [80 / 9 / 206]),
+    c("#EBEAC0", [92 / 22 / 107]),
+    c("#EDBD99", [80 / 28 / 63]),
+    c("#ED8C6D", [68 / 47 / 44]),
+    [23--31],
+    [3],
+    c("#ABBCE0", [76 / 20 / 276]),
+    c("#D0E0E1", [88 / 6 / 204]),
+    c("#FCFBDE", [98 / 15 / 108]),
+    c("#F9D7BE", [88 / 19 / 64]),
+    c("#F0AB94", [76 / 31 / 44]),
+    [16--22],
+    [4],
+    c("#C7D2EA", [84 / 13 / 275]),
+    c("#EBF6F7", [96 / 4 / 207]),
+    c("#FBFAE7", [98 / 10 / 107]),
+    c("#FFF0DF", [96 / 10 / 77]),
+    c("#F7C7B7", [84 / 21 / 44]),
+    [6--18],
+    [5 (highest)],
+    c("#E2E8F7", [92 / 8 / 276]),
+    c("#F4FBFB", [98 / 2 / 199]),
+    c("#FBFAEE", [98 / 6 / 106]),
+    c("#FFF7ED", [98 / 6 / 80]),
+    c("#FFE2D8", [92 / 12 / 46]),
+    [3--10],
+  )),
+  caption: [Colors of the bivariate range map: how each voltage color fades as the SE
+    increases. Each cell has the color of the legend cell and gives its _lightness_ / _chroma_ /
+    _hue_ angle in degrees (CIELAB). $Delta E$ is the color difference between neighboring
+    voltage bins in the same row (smallest to largest).],
+) <tab:range-palette>
 ]
 
 #let part-se-reference = section-block[
@@ -1289,7 +1395,9 @@ elongated (mean aspect ratio 1.27, maximum 1.72).
       "sec:sensitivity", "tab:task1-hard-items"), body: part-quality),
   )),
   (title: [Survey materials], label: none, parts: (
-    (labels: ("sec:bivariate-maps", "fig:bivariate-pipeline"), body: part-bivariate),
+    (labels: ("sec:bivariate-maps", "fig:bivariate-pipeline", "tab:corners-palette",
+      "tab:range-palette"),
+      body: part-bivariate),
     (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
     (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
     (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
