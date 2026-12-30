@@ -451,15 +451,14 @@ because four of the uncertainty designs also contain a complete voltage map.
 == Adjacent plots
 
 #design-map(image("figures/design_map_adjacent.pdf"))[
-Adjacent plots, also called map pairs @maceachren1992visualizing or juxtaposed maps
-@brodlie2012review, show the voltage and its SE as two topoplots side by side. The voltage
-map uses the same kind of diverging color map as the basic topoplot. The SE map uses a
-sequential color scale, because SE is never negative. Each map is easy to read on its own,
-but readers must compare the two.
+Adjacent plots, also called map pairs @maceachren1992visualizing, show the voltage and its
+SE as two topoplots side by side. Nothing is added to the voltage map, and each topoplot has
+its own color scale. To judge the SNR, however, readers must find the same location in both
+maps and combine the two values.
 
-In our study, the voltage map was on the left and the SE map on the right, in the continuous
-_viridis_ color scale, each with its own color bar (Figure~1a). The design was inspired by
-the EEGVIS toolbox @ehinger2018eegvis.
+In our study, the voltage map was on the left and the SE map on the right (Figure~1a).
+Because SE is never negative, its map used a sequential color scale, the continuous
+_viridis_. The side-by-side layout was inspired by the EEGVIS toolbox @ehinger2018eegvis.
 ]
 
 == Bivariate corners
