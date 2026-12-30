@@ -466,34 +466,36 @@ _viridis_. The side-by-side layout was inspired by the EEGVIS toolbox @ehinger20
 #design-map(image("figures/design_map_corners.pdf"))[
 A bivariate color map shows two variables in one map by giving each pair of values its own
 color, explained in a two-dimensional legend. The U.S. Census Bureau @meyer1975census
-introduced such maps in the 1970s @strode2019operationalizing. Because both variables share
-one map, readers do not have to match locations across two maps. In earlier studies,
-bivariate maps were better than two separate maps for finding a place with a given value and
-uncertainty @correll2018task and for seeing how two variables relate @leonowicz2006two. In
-neuroscience, Ma et al. used a bivariate map to show fMRI activity together with its
-reliability, but did not test it with users @ma2026reframing.
+introduced such maps in the 1970s @strode2019operationalizing. In neuroscience, Ma et al.
+used one to show fMRI activity together with its reliability, but did not test it with users
+@ma2026reframing.
 
-The main criticism of bivariate maps is that people read them less accurately than two
-separate maps. Readers made more errors when reading values at specific locations
-@wainer1980colormaps and when judging the correlation between the variables
-@olson1981spectrally. A likely reason is that the colors are hard to tell apart and to match
-to the legend, as critics noted for the Census maps @strode2019operationalizing. More colors
-make this worse: Strode et al. could not find clearly distinct colors for a $4 times 4$ grid
-and used a $3 times 3$ grid instead @strode2019operationalizing.
+Whether a bivariate map works better than two separate maps depends on the task and the
+colors. Bivariate maps were better for finding a place with a given value and uncertainty
+@correll2018task, but worse for reading values at specific locations @wainer1980colormaps.
+For judging how two variables relate, the results differed: readers made more errors with
+the rainbow-like colors of the Census maps @olson1981spectrally, but fewer with two
+complementary hues that mix to gray @leonowicz2006two. The Census colors were criticized as
+hard to tell apart and to match to the legend @strode2019operationalizing. More colors make
+this worse: Strode et al. could not find clearly distinct colors for a $4 times 4$ grid and
+used a $3 times 3$ grid instead @strode2019operationalizing.
 
-In our study, we used the corners model of Strode et al. to make the combinations that
-matter for SNR stand out @strode2019operationalizing. In this model, each corner of the
-legend has its own hue and the middle values fade, so regions with strong voltage and low SE
-differ clearly from the rest. We adapted it to a continuous topoplot of signed voltage and
-SE, which is our own design. #sref("fig:bivariate-pipeline") shows how the map is made.
+In our study, we used the corners model of Strode et al., in which each corner of the legend
+has its own hue and the middle values fade @strode2019operationalizing. Regions with strong
+voltage and low SE, which matter most for SNR, therefore differ clearly from the rest.
+Adapting this model to a continuous topoplot of signed voltage and SE is our own design.
+#sref("fig:bivariate-pipeline") shows how the map is made.
 
-To make the colors easier to tell apart, we adjusted the _TeulingFig3_ palette
-@teuling2011bivariate so that neighboring colors differ more. We chose this palette because
-it scored well for similar tasks in a computational comparison, although only on black
-backgrounds @bernard2015colormaps; ours was white (@sec:limitations). We used five voltage
-bins, because a diverging scale needs a neutral middle, and three bins would not separate
-weak from strong voltages. We also hatched the legend cells of combinations that do not
-occur in the map, so that readers can ignore them (Figure~1b).
+We chose the grid size, palette and legend to make the colors easier to read. With only
+three voltage bins (negative, near zero and positive), a weak and a strong positive voltage
+would look the same. We therefore used five bins, which separate weak from strong voltages
+on both sides of zero. We also limited SE to five bins, because a finer grid would have made
+the colors harder to tell apart. For the resulting 25 colors, we adjusted the _TeulingFig3_
+palette @teuling2011bivariate so that neighboring colors differ more. This palette scored
+well for similar tasks in a computational comparison @bernard2015colormaps, although on
+black backgrounds, not on white ones like ours (@sec:limitations). In the legend, we hatched
+the cells of combinations that do not occur in the map, so that readers can ignore them
+(Figure~1b).
 ]
 
 == Bivariate range
