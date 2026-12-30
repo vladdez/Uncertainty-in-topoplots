@@ -49,33 +49,27 @@ base <- theme_minimal(base_size = print_text$text, base_family = "Lato") +
 # S1 retains all categories, including tasks without a scored outcome.
 # Open-ended feedback (key QF) requires collected and reported comments on an eligible
 # display, written or spoken (thinking aloud). It never enters either result matrix. See the
-# screening log. Expert interviews (EI): column `interviews` of the screening log. In an
-# included study (Nadav-Greenberg S2) they add a dot; interviews outside the included studies
-# (Ristovski S3, Schneider's formative ones as S2; both R2) get a row of their own under their
-# publication, labeled with their study number, like our interviews (22 Dec 2026). These rows are not among the included studies:
-# they count in the dot sums but not in the participant total. Labels as in journal.typ.
+# screening log. Expert interviews (EI; column `interviews` of the screening log) get a dot
+# like the task types, so their sum counts studies, and a panel of their own with the number of
+# interviewed experts. Both stand in the row of the included study they belong to
+# (Nadav-Greenberg S2) or in the first row of the publication: interviews outside the included
+# studies (Ristovski S3, Schneider S2; both R2) have no row, so the rows are exactly the
+# included studies (you, 30 Dec 2026). Labels as in journal.typ.
 tasks <- c(PT = "Perceptual task", SR = "Subjective rating", QF = "Open-ended feedback",
            EI = "Expert interviews", PJ = "Probability judgment", DM = "Decision-making")
 review_feedback <- nzchar(studies$qualitative_feedback)
 studies$tasks[review_feedback] <- paste0(studies$tasks[review_feedback], ";QF")
-review_interviews <- nzchar(studies$interviews)
-studies$tasks[review_interviews] <- paste0(studies$tasks[review_interviews], ";EI")
 studies_review <- studies  # restored for Figures S3 and S4 below
 iv <- subset(screen, nzchar(interviews) & selection != "include")
 stopifnot(all(iv$key %in% studies$key))
-iv$author_font <- studies$author_font[match(iv$key, studies$key)]
-iv$n <- as.integer(iv$n)
-iv$n_label <- as.character(iv$n)
-iv$id <- paste(iv$key, iv$study)
-iv$tasks <- "EI"
-iv$first <- FALSE
 studies$first <- !duplicated(studies$paper)
-studies <- rbind(studies, iv[names(studies)])
-studies$included <- studies$selection == "include"
-# Each interview row directly under its publication's studies.
-studies <- studies[order(match(studies$key, studies$key), !studies$included), ]
 n <- nrow(studies)
 studies$row <- seq_len(n)
+own_iv <- nzchar(studies$interviews)
+interviews <- data.frame(row = c(studies$row[own_iv], match(iv$key, studies$key)),
+                         n = c(studies$n[own_iv], as.integer(iv$n)))
+stopifnot(!anyDuplicated(interviews$row), all(interviews$n > 0))
+studies$tasks[interviews$row] <- paste0(studies$tasks[interviews$row], ";EI")
 # Labels as in Figures S3 and S4 (you, 23 Dec 2026): first surname and year; the study
 # number only for publications with more than one row.
 studies$author_label <- paste(sub(" (et al[.]|& .*)$", "", studies$paper), studies$year)
@@ -96,7 +90,7 @@ rule <- geom_hline(yintercept = which(studies$first)[-1] - 0.5, colour = "grey80
 stopifnot(!anyDuplicated(task[c("row", "key")]), !anyDuplicated(studies$id))
 y_sum <- n + 1.35
 sums <- data.frame(x = seq_along(tasks), label = tabulate(task$x, nbins = length(tasks)))
-total <- format(sum(studies$n[studies$included]), big.mark = ",")
+total <- format(sum(studies$n), big.mark = ",")
 # Reference rows come after the subtotal. Never append them to the screen
 # or to the literature outcomes used for the two subsequent figures.
 numbers <- jsonlite::read_json(project_path("The Art of Uncertain Topoplots", "numbers.json"),
@@ -123,6 +117,14 @@ sum_height <- 5.2
 sum_line <- geom_hline(yintercept = n + c(0.65, 2.1), colour = "grey60", linewidth = 0.3)
 y_scale <- scale_y_reverse(limits = c(n + 0.5 + sum_height, 0.5), expand = c(0, 0))
 
+# "Nadav-Greenberg 2008" breaks at the hyphen over its two rows, so the column can be narrower
+# (you, 30 Dec 2026).
+names_2d <- studies[studies$first, c("row", "author_label", "author_font")]
+long <- which(names_2d$author_label == "Nadav-Greenberg 2008")
+stopifnot(length(long) == 1, !studies$first[names_2d$row[long] + 1])
+names_2d <- rbind(names_2d, transform(names_2d[long, ], row = row + 1,
+                                      author_label = "Greenberg 2008"))
+names_2d$author_label[long] <- "Nadav-"
 labels <- ggplot(studies) + rule + sum_line +
   annotate("text", x = 1, y = y_sum, label = "Earlier studies", hjust = 1, size = txt, family = "Lato",
            colour = "grey15", fontface = "italic") +
@@ -130,7 +132,7 @@ labels <- ggplot(studies) + rule + sum_line +
            size = txt, family = "Lato", fontface = "bold") +
   geom_text(data = ours_n, aes(x = 1, y = row, label = study), hjust = 1,
             size = txt, family = "Lato") +
-  geom_text(data = studies[studies$first, ],
+  geom_text(data = names_2d,
             aes(x = 0, y = row, label = author_label, family = I(author_font)),
             hjust = 0, size = txt) +
   geom_text(aes(x = 1, y = row, label = study_label), hjust = 1, size = txt, family = "Lato",
@@ -148,22 +150,42 @@ task_panel <- ggplot(task, aes(x, row)) +
                      labels = tasks, position = "top", expand = c(0, 0)) +
   y_scale + base
 # Dots, not bars: a bar on a log axis has no true zero, so its length would mislead.
-n_panel <- ggplot(bind_rows(studies, ours_n), aes(y = row)) + rule + sum_line +
-  annotate("text", x = 1, y = y_sum, label = total, hjust = 0, size = txt, family = "Lato",
+n_panel <- ggplot(bind_rows(studies, ours_n[-1, ]), aes(y = row)) + rule + sum_line +
+  annotate("text", x = 2, y = y_sum, label = total, hjust = 0, size = txt, family = "Lato",
            fontface = "bold") +
   geom_point(aes(x = n), size = 1.6, colour = "grey50") +
-  geom_text(aes(x = n * 1.8, label = n_label), hjust = 0, size = txt, family = "Lato",
+  geom_text(aes(x = n * 2.5, label = n_label), hjust = 0, size = txt, family = "Lato",
             colour = "grey20") +
-  scale_x_log10(limits = c(1, 20000), breaks = c(10, 1000),
+  scale_x_log10(limits = c(2, 60000), breaks = c(10, 1000),
                 labels = c("10", "1,000"), position = "top", expand = c(0, 0)) +
-  y_scale + base + labs(x = "N (log)") +
+  y_scale + base + labs(x = "Participants (N)") +
   theme(axis.title.x.top = element_text(size = print_text$small, hjust = 0.5),
         axis.ticks.x.top = element_line(colour = "grey60", linewidth = 0.3),
         axis.text.x.top = element_text(size = print_text$small, angle = 0, hjust = 0.5,
                                        vjust = 0),
-        plot.margin = margin(0, 2, 0, 16))
+        plot.margin = margin(0, 2, 0, 14))
+# Number of interviewed experts; not gray, because it is a sample size like N.
+interview_panel <- ggplot(rbind(interviews, ours_n[1, c("row", "n")]), aes(y = row)) +
+  rule + sum_line +
+  annotate("text", x = 2.4, y = y_sum, label = sum(interviews$n), hjust = 1, size = txt,
+           family = "Lato", fontface = "bold") +
+  # Stars, not dots: people interviewed, not participants of the 25 studies (you, 30 Dec 2026).
+  geom_text(aes(x = 1.86), label = "\u2605", size = txt * 1.1, family = "Segoe UI Symbol",
+            colour = "grey50") +
+  geom_text(aes(x = 2.4, label = n), hjust = 1, size = txt, family = "Lato",
+            colour = "grey20") +
+  scale_x_continuous(limits = c(0.4, 2.4), breaks = 2.4, labels = "(N)",
+                     position = "top", expand = c(0, 0)) +
+  # Title, label and (invisible) tick as in n_panel, so both headers share their lines.
+  y_scale + base + labs(x = "Interviews") +
+  theme(axis.title.x.top = element_text(size = print_text$small, hjust = 1),
+        axis.ticks.x.top = element_line(colour = NA, linewidth = 0.3),
+        axis.text.x.top = element_text(size = print_text$small, angle = 0, hjust = 1,
+                                       vjust = 0),
+        plot.margin = margin(0, 2, 0, 4))
 fig_tasks <- labels + task_panel + free(n_panel, type = "label", side = "t") +
-  plot_layout(widths = c(1.87, 1.08, 0.9)) +  # six task columns since 22 Dec (were 2.0, 0.95)
+  free(interview_panel, type = "label", side = "t") +
+  plot_layout(widths = c(1.32, 1.26, 0.84, 0.58)) +
   plot_annotation(theme = theme(plot.margin = margin(0, 0, 0, 0)))
 overview_height <- (n + sum_height) * 10 + 54
 ggsave_print(project_path("figures", "print", "literature_tasks_figure.pdf"), fig_tasks,

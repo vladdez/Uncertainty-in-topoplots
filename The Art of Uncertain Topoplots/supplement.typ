@@ -248,7 +248,7 @@
   #figure(
     kind: table,
     caption: [Selection criteria for studies of uncertainty visualization in 2D data.
-      Of 75 publications read in full, 23 met all six criteria. @fig:lit-flow shows how the
+      Of 74 publications read in full, 23 met all six criteria. @fig:lit-flow shows how the
       publications were found and screened. @fig:lit-tasks summarizes
       tasks and sample sizes, @fig:lit-visualizations task performance, and
       @fig:lit-preferences subjective ratings.],
@@ -276,6 +276,7 @@
 
   // Flow chart and study matrix side by side, one column each, under the criteria
   // (23 Dec 2026).
+  #v(10pt)
   #grid(
     columns: (246pt, 246pt),
     column-gutter: 12pt,
@@ -292,13 +293,8 @@
     ) <fig:lit-flow>],
     [#figure(
       image("figures/literature_tasks_figure.pdf", width: 246pt),
-      caption: [Tasks and sample sizes in 25 studies of uncertainty visualization in 2D
-        data selected according to @tab:lit-criteria. Following Kinkeldey et al.
-        @kinkeldey2014assess, each participant group counts as one study. Dots indicate task types. Gray
-        columns highlight those used in our study. Two interview studies from the same
-        publications (Ristovski S3, Schneider S2) are listed in addition to the 25: the sums
-        count their dots but not their participants. Gray dots and numbers
-        show sample sizes (N) on a logarithmic scale.],
+      caption: [Tasks and sample sizes (N) of the 25 reviewed studies and our study.
+        Gray columns: used in our study.],
     ) <fig:lit-tasks>],
   )
 ])

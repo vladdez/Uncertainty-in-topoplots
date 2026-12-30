@@ -9,8 +9,8 @@
 #   excluded from title and abstract; "already screened", "screened: ..." = full text read;
 #   "full text" = full text still to screen; "open question" = waits for decision 13 (R3);
 #   "not retrieved" = no full text found (PRISMA 2020 "reports not retrieved", decision of 18 Dec);
-#   "screened: report" = another report of an included study (PRISMA 2020 "reports of included
-#   studies"; Silva 2020, decision of 21 Dec), shown under Included, not as an exclusion.
+#   "screened: report" = another report of an included study (Silva 2020 = Srabanti 2022,
+#   decision of 21 Dec): one study, one record, so it is left out of all counts (30 Dec 2026).
 # - data/literature_2d_screening.csv: full-text decisions, one line per study; a publication
 #   is included if one of its studies is. Five keys differ from the candidate list (e.g.
 #   preston2022 vs preston2022communicating); the counts are checked against each other.
@@ -24,6 +24,13 @@ stopifnot(!duplicated(cand$key),
           cand$first_pass %in% c("exclude", "already screened", "screened: include",
                                  "screened: exclude", "screened: report", "full text", "open question",
                                  "not retrieved"))
+
+# Two reports of one study count as one record, the included one.
+reports <- c(candidates = sum(cand$first_pass == "screened: report"),
+             screening = sum(scr$selection == "report"))
+stopifnot(reports[["candidates"]] == reports[["screening"]])
+cand <- cand[cand$first_pass != "screened: report", ]
+scr <- scr[scr$selection != "report", ]
 
 ## Counts ------------------------------------------------------------------------
 # Sources: reference lists of the four reviews first (Kinkeldey 2017 since 22 Dec 2026), then papers citing Hullman et al.
@@ -48,15 +55,14 @@ pub <- tapply(scr$selection, scr$key, function(s) {
 n_assessed <- length(pub)
 n_included <- sum(pub == "include")
 n_studies <- sum(scr$selection == "include")
-n_reports <- sum(pub == "report")
-full_out <- table(pub[!pub %in% c("include", "report")])
+full_out <- table(pub[pub != "include"])
 screened <- grepl("screened", cand$first_pass)
 # Both files must agree on how many full texts were read; the candidate list marks the
 # newer decisions itself ("screened: include" / "exclude"), which must not outnumber the log.
 stopifnot(n_assessed == sum(screened),
           sum(cand$first_pass == "screened: include") <= n_included,
-          sum(cand$first_pass == "screened: exclude") <= sum(!pub %in% c("include", "report")),
-          sum(cand$first_pass == "screened: report") == n_reports,
+          sum(cand$first_pass == "screened: exclude") <= sum(pub != "include"),
+          n_assessed == n_included + sum(full_out),
           n_full == n_assessed + sum(pending) + n_not_retrieved,
           sum(found) == nrow(cand))
 
@@ -85,9 +91,7 @@ boxes <- list(
   full = paste0("Full texts sought: ", n_full),
   assessed = paste0("Full texts assessed: ", n_assessed),
   included = c(paste0("Included: ", n_included, " publications"),
-               paste0("with ", n_studies, " studies"),
-               if (n_reports > 0)
-                 paste0("and ", n_reports, " more report", if (n_reports > 1) "s", " of them")),
+               paste0("with ", n_studies, " studies")),
   title_out = c(paste0("Excluded by title, abstract: ", sum(nrow(title_out))),
                 reasons(table(title_out$why))),
   # Beside "Full texts sought", as in PRISMA 2020. Publications still waiting are listed
