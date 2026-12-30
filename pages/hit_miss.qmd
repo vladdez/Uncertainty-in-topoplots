@@ -197,7 +197,7 @@ The topoplots and bar chart are rendered with UnfoldMakie by `uncertainty_projec
 
 ## Models
 
-Three logistic mixed models with the predictors of the Task 2 models, `vistype + pattern + position_c + (1 | ID) + (1 | stimulus) + (1 | stimulus:vistype)`: one for an exact **hit**, one for a **hit or neighbour hit**, and one for a **hit or runner-up hit**. The last term gives each of the 210 images (stimulus × visualization) its own intercept, because the ~15 responses to one image are not independent.
+Three logistic mixed models with the predictors of the Task 2 models, `vistype + pattern + position_c + (1 | ID) + (1 | stimulus) + (1 | stimulus:vistype)`: one for an exact **hit**, one for a **hit or neighbour hit**, and one for a **hit or runner-up hit**. The last term gives each of the 210 stimulus–design pairs (stimulus × visualization) its own intercept, because the ~15 responses to one pair are not independent.
 
 ```{r hit-miss-models}
 hit_miss_models <- list(
@@ -235,8 +235,8 @@ stopifnot(all(purrr::map_lgl(hit_miss_models, \(m) {
   m$fit$convergence == 0 && isTRUE(m$sdr$pdHess)
 })))
 
-# Expected rates averaged over participants, stimuli and images (random
-# intercepts integrated out), not the typical-image values of
+# Expected rates averaged over participants, stimuli and stimulus–design pairs (random
+# intercepts integrated out), not the typical-pair values of
 # emmeans(type = "response"); see marginal_response_by_vistype().
 hit_miss_predictions <- purrr::map(
   hit_miss_models,
@@ -299,7 +299,7 @@ hit_miss_estimates |>
                   "Hit or runner-up hit [95% CI]", "p vs Basic"),
     caption = paste(
       "Model-estimated probabilities, averaged equally over ERP patterns at the middle",
-      "presentation position and over participants, stimuli and images (random",
+      "presentation position and over participants, stimuli and stimulus–design pairs (random",
       "intercepts integrated out), so they are comparable with the observed shares.",
       "Intervals: 4,000 draws of the model parameters. p-values compare each",
       "visualization with Basic topoplot, Dunnett-adjusted for the six comparisons",
@@ -321,7 +321,7 @@ single comparisons with Basic above as exploratory.
 #| fig-height: 5.5
 #| fig-cap: >-
 #|   Model-estimated probabilities at the middle presentation position,
-#|   averaged over ERP patterns, participants, stimuli, and images. The white
+#|   averaged over ERP patterns, participants, stimuli, and stimulus–design pairs. The white
 #|   tick and percentage label show the estimate. Dark blue spans the pointwise
 #|   95% confidence interval and the light blue ends reach the 99% limits.
 #|   Both intervals use the same 4,000 model-parameter draws.
@@ -975,11 +975,11 @@ hit_miss_interpretation <- paste0(
 - Exact hits are rare for every visualization (`r scales::percent(min(outcome_shares$Hit), 1)`–`r scales::percent(max(outcome_shares$Hit), 1)`), but well above chance (`r scales::percent(mean(hit_miss$chance_hit), 0.1)`). `r table_vistype(best_hit$vistype)` has the most exact hits.
 - Counting neighbour hits `r if (best_close$vistype != best_hit$vistype) "changes the ranking" else "keeps the same leader"`: `r table_vistype(best_close$vistype)` lands on or next to the peak most often (`r scales::percent(best_close[["Hit or neighbour hit"]], 1)`), and `r table_vistype(worst_close$vistype)` least often (`r scales::percent(worst_close[["Hit or neighbour hit"]], 1)`).
 - Runner-up hits (ranks 2–5) are also above chance (`r scales::percent(mean(hit_miss$chance_runner), 0.1)`) for every visualization: from `r scales::percent(worst_runner[["Runner-up hit"]], 1)` for `r table_vistype(worst_runner$vistype)` to `r scales::percent(best_runner[["Runner-up hit"]], 1)` for `r table_vistype(best_runner$vistype)`. `r scales::percent(runner_neighbour_share, 1)` of the runner-up regions also border the peak.
-- **Model-estimated probabilities** (averaged over participants, stimuli and images).
+- **Model-estimated probabilities** (averaged over participants, stimuli and stimulus–design pairs).
   The probability of a hit ranged `r hit_miss_range_text("Hit")`. The probability of
   a hit or neighbour hit ranged `r hit_miss_range_text("Hit or neighbour hit")`. The
   probability of a hit or runner-up hit ranged `r hit_miss_range_text("Hit or runner-up hit")`.
-- Once each image gets its own intercept, the overall effect of visualization type is
+- Once each stimulus–design pair gets its own intercept, the overall effect of visualization type is
   `r if (all(hit_miss_overall$p >= 0.05)) "not statistically significant for any of the three outcomes" else if (all(hit_miss_overall$p < 0.05)) "significant for all three outcomes" else paste("significant for", knitr::combine_words(tolower(hit_miss_overall$outcome[hit_miss_overall$p < 0.05])), "only")`
   (hit `r overall_text("Hit")`; hit or neighbour hit `r overall_text("Hit or neighbour hit")`;
   hit or runner-up hit `r overall_text("Hit or runner-up hit")`).
@@ -1014,7 +1014,7 @@ hm_clear <- hit_miss_contrasts |>
 centre_peak_stimuli <- n_distinct(centre_peaks$stimulus[centre_peaks$border])
 
 # Supplement (statistical models): exact-hit and hit-or-neighbour models without
-# the image intercept.
+# the pair intercept.
 hm_lrt_values <- function(full, reduced) {
   chi <- as.numeric(2 * (logLik(full) - logLik(reduced)))
   df <- attr(logLik(full), "df") - attr(logLik(reduced), "df")

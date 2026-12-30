@@ -118,7 +118,7 @@ Details: [Task 1](task1.qmd).
 ::: {.panel-tabset}
 ### Estimates
 
-![Detection task: expected detection score E[y], averaged over participants, stimuli and images. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick: estimate (one interval per visualization, not adjusted for comparisons).](../figures/site/detection_score_ambiguation_figure.png){fig-alt="Two-tone bands of expected detection score for the seven visualizations, all between about 68% and 73% with overlapping intervals; Basic topoplot at 71%."}
+![Detection task: expected detection score E[y], averaged over participants, stimuli and stimulus–design pairs. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick: estimate (one interval per visualization, not adjusted for comparisons).](../figures/site/detection_score_ambiguation_figure.png){fig-alt="Two-tone bands of expected detection score for the seven visualizations, all between about 68% and 73% with overlapping intervals; Basic topoplot at 71%."}
 
 ::: {.print-pdf}
 Print PDF, one column: [detection_score_ambiguation_figure.pdf](../figures/print/detection_score_ambiguation_figure.pdf)
@@ -138,7 +138,7 @@ Print PDF, one column: [detection_score_contrast_figure.pdf](../figures/print/de
 uncertainty better than the basic map, which shows no uncertainty at all. What made
 detection easy or hard was mainly the stimulus, not the visualization.
 
-- **Tested:** once each image (stimulus × visualization) had its own random intercept,
+- **Tested:** once each stimulus–design pair (one stimulus in one visualization) had its own random intercept,
   the overall test of visualization type on the detection score was not significant
   (χ²(6) = 8.6, *p* = .20). <!-- task2: Key findings -->
 - **Descriptive:** expected detection scores ranged only from 68.0% (Bivariate corners)
@@ -161,7 +161,7 @@ next four strongest regions (ranks 2–5).
 ::: {.panel-tabset}
 #### Model estimates
 
-![Model-estimated probability of an exact hit, of a hit or neighbour hit, and of a hit or runner-up hit, averaged over ERP patterns, participants, stimuli and images. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick and label: estimate.](../figures/site/hit_miss_ambiguation_figure.png){fig-alt="Three panels of two-tone bands for the seven visualizations: exact hit about 14% to 22%, hit or neighbour hit about 36% to 47%, hit or runner-up hit about 47% to 57%; all intervals overlap."}
+![Model-estimated probability of an exact hit, of a hit or neighbour hit, and of a hit or runner-up hit, averaged over ERP patterns, participants, stimuli and stimulus–design pairs. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick and label: estimate.](../figures/site/hit_miss_ambiguation_figure.png){fig-alt="Three panels of two-tone bands for the seven visualizations: exact hit about 14% to 22%, hit or neighbour hit about 36% to 47%, hit or runner-up hit about 47% to 57%; all intervals overlap."}
 
 ::: {.print-pdf}
 Print PDF (vector, scale to full width): [hit_miss_ambiguation_figure.pdf](../figures/print/hit_miss_ambiguation_figure.pdf)

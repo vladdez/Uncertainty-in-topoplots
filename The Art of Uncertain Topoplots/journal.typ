@@ -818,8 +818,8 @@ _Tasks 1 and 2._ For Task~1, accuracy was analyzed with a logistic model. For Ta
 detection score was analyzed with an ordered beta model, which allows scores of exactly 0
 and 1, and the hits with logistic models. The models of both tasks also included the ERP
 pattern, the trial position and random intercepts for the stimuli. The Task~2 models had an
-additional random intercept for each image (one stimulus in one design), because some images
-were harder than others (#sref("tab:image-term")).
+additional random intercept for each stimulus–design pair, because some pairs were harder
+than others (#sref("tab:image-term")).
 
 _Completion time and ratings._ Completion times were skewed, because some trials took much
 longer than most. We therefore analyzed log time with a linear model that included trial
@@ -831,8 +831,8 @@ cumulative link models.
 _Comparisons._ For each outcome, we first tested the overall effect of design with a
 likelihood-ratio test and then compared each design with the basic topoplot, adjusting for
 the six comparisons (Dunnett). Accuracy, scores and hit rates are averaged over
-participants, stimuli and images. Ratings are expected values for a typical participant on
-the 1--5 scale.
+participants, stimuli and stimulus–design pairs. Ratings are expected values for a typical
+participant on the 1--5 scale.
 
 _Center bias._ This analysis was exploratory. We used a quasi-Poisson model to test whether
 regions along the edge were clicked less often than their SNR scores predict.
@@ -978,7 +978,7 @@ The seven visualizations performed similarly in both tasks (@fig:performance).
 
 In Task~1, the overall test of visualization was not significant ($chi^2
 (#nt.overall_df) =
-#nt.overall_chi$, _p_~=~#nt.overall_p_all). No comparison with the basic topoplot was significant. This does not prove that the designs are equally accurate. With bivariate range, for example, participants were #range-loss.at(0) percentage points less accurate than with the basic topoplot, and the true difference could be as large as #range-loss.at(1) points (@fig:performance\a). Two target images were unusually hard. Without them, the overall test was significant (_p_~=~#nt.overall_p_without), but still no single design differed from the basic topoplot (#sref("sec:sensitivity")).
+#nt.overall_chi$, _p_~=~#nt.overall_p_all). No comparison with the basic topoplot was significant. This does not prove that the designs are equally accurate. With bivariate range, for example, participants were #range-loss.at(0) percentage points less accurate than with the basic topoplot, and the true difference could be as large as #range-loss.at(1) points (@fig:performance\a). Two stimuli were unusually hard. Without them, the overall test was significant (_p_~=~#nt.overall_p_without), but still no single design differed from the basic topoplot (#sref("sec:sensitivity")).
 
 In Task~2, the overall test on the detection score was not significant ($chi^2
 (#n2.overall_df) = #n2.overall_chi$, _p_~=~#n2.overall_p), nor was any comparison with the basic

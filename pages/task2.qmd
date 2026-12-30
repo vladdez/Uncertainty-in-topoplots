@@ -656,12 +656,12 @@ model for continuous data with lower and upper bounds. *Political Analysis, 31*(
 
 - Each stimulus was rendered in all seven visualizations, giving
   `r n_distinct(interaction(task2_model$stimulus, task2_model$vistype, drop = TRUE))`
-  distinct images, and each image was seen by about
+  distinct stimulus–design pairs, and each pair was seen by about
   `r round(mean(table(interaction(task2_model$stimulus, task2_model$vistype, drop = TRUE))))`
   participants. Adding `(1 | stimulus:vistype)`
-  gives each image its own deviation from what its stimulus and visualization predict.
-  Without it, the responses to one image would count as independent evidence about the
-  visualization, although they share whatever made that particular image easy or hard.
+  gives each pair its own deviation from what its stimulus and visualization predict.
+  Without it, the responses to one pair would count as independent evidence about the
+  visualization, although they share whatever made that particular pair easy or hard.
 
 - ERP pattern and centered presentation position adjust the visualization comparisons for
   the displayed pattern and for linear change as participants progressed through the task.
@@ -750,7 +750,7 @@ stopifnot(
 tibble::tibble(
   model = c(
     "Base: visualization type + participant intercept",
-    "Extended: pattern + position + participant, stimulus and image intercepts"
+    "Extended: pattern + position + participant, stimulus and stimulus–design pair intercepts"
   ),
   parameters = c(
     attr(logLik(model_task2_base), "df"),
@@ -897,7 +897,7 @@ We also tested simpler participant-specific structures:
   during model building. It is not refitted on this page, so no result from it is
   reported here.
 
-We therefore retained participant, stimulus and image random intercepts in the primary model.
+We therefore retained participant, stimulus and stimulus–design pair random intercepts in the primary model.
 This does not show that visualization effects are identical for every participant. It
 means that these data cannot reliably estimate the full correlated structure.
 :::
@@ -974,10 +974,10 @@ model_table_note(
   is noticeably higher than μ.
 
 - E[y] is reported in two forms:
-  - **Averaged over participants, stimuli and images** (primary). The random intercepts
+  - **Averaged over participants, stimuli and stimulus–design pairs** (primary). The random intercepts
     are integrated out, so this is the expected score of a new participant on a new
     stimulus. It is directly comparable with observed means.
-  - **Typical participant, stimulus and image** (random effects set to zero).
+  - **Typical participant, stimulus and stimulus–design pair** (random effects set to zero).
 
 ```{r task2-expected-score}
 # Expected score of the ordered-beta model. glmmTMB stores the two cutpoints
@@ -1120,10 +1120,10 @@ model_table_note(
     "<li><strong>Estimand:</strong> E[y] = P(1) + (1 &minus; P(0) &minus; P(1)) &mu;, ",
     "including the probability of exact 0 and 1 scores.</li>",
     "<li><strong>Averaged over random effects:</strong> participant, stimulus and ",
-    "image intercepts integrated out (expected score of a new participant on a new ",
+    "stimulus–design pair intercepts integrated out (expected score of a new participant on a new ",
     "stimulus).</li>",
     "<li><strong>Random effects at zero:</strong> a typical participant, stimulus ",
-    "and image.</li>",
+    "and stimulus–design pair.</li>",
     "<li><strong>Presentation position and pattern:</strong> position 11; MMN, N170 ",
     "and P3 weighted equally.</li>",
     "<li><strong>Intervals:</strong> 2.5th and 97.5th percentiles of ",
@@ -1369,9 +1369,9 @@ model_table_note(
 
 **Figure method.** The points are expected detection scores E[y] from the extended
 ordered-beta mixed model
-`score ~ visualization type + pattern + centered position + (1 | participant) + (1 | stimulus) + (1 | image)`,
+`score ~ visualization type + pattern + centered position + (1 | participant) + (1 | stimulus) + (1 | stimulus:visualization)`,
 fitted with a logit link. E[y] includes the probability of exact 0 and 1 scores and is
-averaged over the participant, stimulus and image random intercepts. It is evaluated at
+averaged over the participant, stimulus and stimulus–design pair random intercepts. It is evaluated at
 the middle presentation position (`position_c = 0`, corresponding to position 11) and
 averaged equally over the MMN, N170, and P3 patterns. Error bars are pointwise 95%
 intervals from the parameter draws.
@@ -1382,7 +1382,7 @@ intervals from the parameter draws.
 
 ```{r task2-estimate-ambiguation}
 #| cache: false
-#| fig-cap: "Expected detection score E[y] of each visualization, averaged over participants, stimuli and images. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick: estimate. Both intervals from the same 4,000 parameter draws."
+#| fig-cap: "Expected detection score E[y] of each visualization, averaged over participants, stimuli and stimulus–design pairs. Dark band: pointwise 95% confidence interval; light ends: 99%; white tick: estimate. Both intervals from the same 4,000 parameter draws."
 #| fig-alt: "Two-tone bands of expected detection score for the seven visualizations, all between about 65% and 78%, overlapping; Basic topoplot at 71%."
 
 # Two-tone version of the estimate figure (ambiguation, Gschwandtner et al.
@@ -1465,7 +1465,7 @@ ggsave_print(
 
 ```{r}
 #| cache: false
-#| fig-cap: "Expected detection score E[y] of each visualization, averaged over participants, stimuli and images. Bars: pointwise 95% confidence intervals (one per visualization, not adjusted for comparisons)."
+#| fig-cap: "Expected detection score E[y] of each visualization, averaged over participants, stimuli and stimulus–design pairs. Bars: pointwise 95% confidence intervals (one per visualization, not adjusted for comparisons)."
 detection_score_limits <- c(
   floor(min(task2_estimates$lower_ci) / 0.05) * 0.05,
   ceiling(max(task2_estimates$upper_ci) / 0.05) * 0.05
@@ -1576,7 +1576,7 @@ familywise 95% confidence level.
 
 ```{r task2-basic-contrast-figure}
 #| cache: false
-#| fig-cap: "Difference in expected detection score E[y] of each visualization from Basic topoplot, averaged over participants, stimuli and images. Bars: Dunnett-adjusted simultaneous 95% confidence intervals for the six comparisons. Dashed line: no difference."
+#| fig-cap: "Difference in expected detection score E[y] of each visualization from Basic topoplot, averaged over participants, stimuli and stimulus–design pairs. Bars: Dunnett-adjusted simultaneous 95% confidence intervals for the six comparisons. Dashed line: no difference."
 task2_contrast_limit <- max(
   abs(c(task2_basic_contrasts$lower_ci, task2_basic_contrasts$upper_ci)),
   na.rm = TRUE
@@ -2059,7 +2059,7 @@ task2_peak_overall_text <- function(name) {
   sprintf("χ²(%d) = %.1f, p = %.2f", r$df, r$chi, r$p)
 }
 
-# Averaged over participants, stimuli and images (random intercepts integrated
+# Averaged over participants, stimuli and stimulus–design pairs (random intercepts integrated
 # out), as for E[y]; see marginal_response_by_vistype().
 task2_peak_response_estimates <- bind_rows(
   `Probability of exact peak` = marginal_response_by_vistype(task2_peak_hit_model),
@@ -2085,7 +2085,7 @@ task2_peak_response_estimates |>
     caption = paste(
       "Model-estimated values from the two-part model, averaged equally over ERP",
       "patterns at the middle presentation position and over participants, stimuli",
-      "and images (random intercepts integrated out). Intervals: 4,000 draws of the",
+      "and stimulus–design pairs (random intercepts integrated out). Intervals: 4,000 draws of the",
       "model parameters."
     ),
     table.attr = kable_table_attributes
@@ -2733,7 +2733,7 @@ task2_interpretation <- if (task2_any_primary_effect) {
   `r if (task2_lrt_p < 0.05) "improved" else "did not clearly improve"` the primary
   ordered-beta model, $\chi^2(`r task2_lrt_df`) = `r sprintf("%.2f", task2_lrt_chi)`$,
   *p* `r task2_summary_p(task2_lrt_p)`.
-- **Expected detection scores** (E[y], averaged over participants, stimuli and images).
+- **Expected detection scores** (E[y], averaged over participants, stimuli and stimulus–design pairs).
   They ranged from `r scales::percent(task2_summary_lowest$predicted_score, accuracy = 0.1)`
   for `r table_vistype(as.character(task2_summary_lowest$vistype))` to
   `r scales::percent(task2_summary_highest$predicted_score, accuracy = 0.1)` for
@@ -2769,7 +2769,7 @@ task2_interpretation <- if (task2_any_primary_effect) {
 # top-3 outcomes, predictive checks) are reported in the supplement, not here.
 task2_score_text <- \(x) sprintf("%.1f%%", 100 * x)
 
-# Supplement (statistical models): the primary model without the image intercept.
+# Supplement (statistical models): the primary model without the pair intercept.
 task2_lrt_values <- function(full, reduced) {
   chi <- as.numeric(2 * (logLik(full) - logLik(reduced)))
   df <- attr(logLik(full), "df") - attr(logLik(reduced), "df")

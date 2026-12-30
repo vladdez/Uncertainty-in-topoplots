@@ -243,9 +243,9 @@ window.Quarto = {
   <li><a href="#model-fit-comparison" id="toc-model-fit-comparison" class="nav-link" data-scroll-target="#model-fit-comparison">Model comparison</a></li>
   </ul></li>
   <li><a href="#conditional-logistic-paired-choice-sensitivity-analysis" id="toc-conditional-logistic-paired-choice-sensitivity-analysis" class="nav-link" data-scroll-target="#conditional-logistic-paired-choice-sensitivity-analysis">Paired-choice sensitivity analysis</a></li>
-  <li><a href="#task1-item-diagnostics" id="toc-task1-item-diagnostics" class="nav-link" data-scroll-target="#task1-item-diagnostics">Target-image diagnostics</a>
+  <li><a href="#task1-item-diagnostics" id="toc-task1-item-diagnostics" class="nav-link" data-scroll-target="#task1-item-diagnostics">Stimulus diagnostics</a>
   <ul class="collapse">
-  <li><a href="#task1-below-chance" id="toc-task1-below-chance" class="nav-link" data-scroll-target="#task1-below-chance">Images matched correctly less than 50% of the time</a></li>
+  <li><a href="#task1-below-chance" id="toc-task1-below-chance" class="nav-link" data-scroll-target="#task1-below-chance">Stimuli matched correctly less than 50% of the time</a></li>
   <li><a href="#task1-hard-refit" id="toc-task1-hard-refit" class="nav-link" data-scroll-target="#task1-hard-refit">Accuracy comparisons excluding those trials</a></li>
   </ul></li>
   <li><a href="#summary-of-the-task-1-accuracy-evidence" id="toc-summary-of-the-task-1-accuracy-evidence" class="nav-link" data-scroll-target="#summary-of-the-task-1-accuracy-evidence">Key findings</a></li>
@@ -686,7 +686,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb8-2"><a href="#cb8-2" aria-hidden="true" tabindex="-1"></a>  (<span class="dv">1</span> <span class="sc">|</span> ID) <span class="sc">+</span> (<span class="dv">1</span> <span class="sc">|</span> stimulus) <span class="sc">+</span> (<span class="dv">1</span> <span class="sc">|</span> wrong_image)</span></code></pre></div><button title="Copy to Clipboard" class="code-copy-button"><i class="bi"></i></button></div></li>
 <li><p>Some participants were generally more accurate than others. Because every participant completed 21 trials, we added a participant random intercept, which allows each participant to have their own baseline accuracy. The model then examines whether accuracy changed with visualization type or trial position across participants.</p></li>
 <li><p>ERP pattern was included as a fixed effect, so visualization comparisons account for systematic accuracy differences among MMN, N170, and P3 trials.</p></li>
-<li><p>Target and distractor stimuli were included as separate random intercepts. This gives each image its own baseline difficulty in each role and prevents unusually easy or difficult images from being mistaken for visualization effects.</p></li>
+<li><p>Target and distractor stimuli were included as separate random intercepts. This gives each stimulus its own baseline difficulty in each role and prevents unusually easy or difficult stimuli from being mistaken for visualization effects.</p></li>
 <li><p>These probabilities are model-based estimates of average accuracy for each visualisation type. Estimates were calculated for the midpoint of the experiment, weighted equally across the three ERP patterns, and averaged over participant and stimulus differences (random effects).</p></li>
 </ul>
 <div class="callout callout-style-default callout-note callout-titled" title="Choosing how to summarize predicted accuracy">
@@ -2153,7 +2153,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 </section>
 <section id="conditional-logistic-paired-choice-sensitivity-analysis" class="level2">
 <h2 class="anchored" data-anchor-id="conditional-logistic-paired-choice-sensitivity-analysis">Paired-choice sensitivity analysis</h2>
-<p>Task 1 is a paired-choice experiment: every trial presents one matching and one nonmatching candidate image. We therefore fitted a conditional logistic paired-choice model as a sensitivity analysis. Its candidate-image terms provide a Bradley–Terry representation of each image’s general tendency to be selected. Unlike the primary accuracy model, it assigns each of the 30 candidate images one shared attractiveness parameter regardless of whether that image is matching or nonmatching on a particular trial. It also adjusts for whether an image appeared as the second option.</p>
+<p>Task 1 is a paired-choice experiment: every trial presents one matching and one nonmatching candidate stimulus. We therefore fitted a conditional logistic paired-choice model as a sensitivity analysis. Its candidate-stimulus terms provide a Bradley–Terry representation of each stimulus’s general tendency to be selected. Unlike the primary accuracy model, it assigns each of the 30 candidate stimuli one shared attractiveness parameter regardless of whether that stimulus is matching or nonmatching on a particular trial. It also adjusts for whether a stimulus appeared as the second option.</p>
 <p>The data were represented by two rows per trial, with one row for each candidate and one selected candidate within each participant–trial choice set. Visualization effects were estimated as interactions with matching-candidate status because visualization type is constant within a choice set and its main effect therefore cancels. Standard errors were clustered by participant to account for each participant’s 21 choices.</p>
 <div class="cell">
 <details class="code-fold">
@@ -2460,10 +2460,10 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb28-3"><a href="#cb28-3" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;ul&gt;"</span>,</span>
 <span id="cb28-4"><a href="#cb28-4" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Model:&lt;/strong&gt; Conditional logistic paired-choice model with one "</span>,</span>
 <span id="cb28-5"><a href="#cb28-5" aria-hidden="true" tabindex="-1"></a>    <span class="st">"stratum per participant--trial.&lt;/li&gt;"</span>,</span>
-<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Bradley--Terry connection:&lt;/strong&gt; Candidate-image effects represent "</span>,</span>
-<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"each image's shared tendency to be selected across pairings.&lt;/li&gt;"</span>,</span>
-<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Image effects:&lt;/strong&gt; One shared fixed attractiveness parameter was "</span>,</span>
-<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">"estimated for each candidate image across matching and nonmatching roles.&lt;/li&gt;"</span>,</span>
+<span id="cb28-6"><a href="#cb28-6" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Bradley--Terry connection:&lt;/strong&gt; Candidate-stimulus effects represent "</span>,</span>
+<span id="cb28-7"><a href="#cb28-7" aria-hidden="true" tabindex="-1"></a>    <span class="st">"each stimulus's shared tendency to be selected across pairings.&lt;/li&gt;"</span>,</span>
+<span id="cb28-8"><a href="#cb28-8" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Stimulus effects:&lt;/strong&gt; One shared fixed attractiveness parameter was "</span>,</span>
+<span id="cb28-9"><a href="#cb28-9" aria-hidden="true" tabindex="-1"></a>    <span class="st">"estimated for each candidate stimulus across matching and nonmatching roles.&lt;/li&gt;"</span>,</span>
 <span id="cb28-10"><a href="#cb28-10" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Adjustment:&lt;/strong&gt; Matching-candidate effects were adjusted for ERP "</span>,</span>
 <span id="cb28-11"><a href="#cb28-11" aria-hidden="true" tabindex="-1"></a>    <span class="st">"pattern, presentation position, and whether the candidate was shown second.&lt;/li&gt;"</span>,</span>
 <span id="cb28-12"><a href="#cb28-12" aria-hidden="true" tabindex="-1"></a>    <span class="st">"&lt;li&gt;&lt;strong&gt;Repeated choices:&lt;/strong&gt; Robust standard errors were clustered by "</span>,</span>
@@ -2485,10 +2485,10 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <strong>Model:</strong> Conditional logistic paired-choice model with one stratum per participant–trial.
 </li>
 <li>
-<strong>Bradley–Terry connection:</strong> Candidate-image effects represent each image’s shared tendency to be selected across pairings.
+<strong>Bradley–Terry connection:</strong> Candidate-stimulus effects represent each stimulus’s shared tendency to be selected across pairings.
 </li>
 <li>
-<strong>Image effects:</strong> One shared fixed attractiveness parameter was estimated for each candidate image across matching and nonmatching roles.
+<strong>Stimulus effects:</strong> One shared fixed attractiveness parameter was estimated for each candidate stimulus across matching and nonmatching roles.
 </li>
 <li>
 <strong>Adjustment:</strong> Matching-candidate effects were adjusted for ERP pattern, presentation position, and whether the candidate was shown second.
@@ -2519,7 +2519,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <div id="callout-5" class="callout-5-contents callout-collapse collapse">
 <div class="callout-body-container callout-body">
 <ul>
-<li><strong>Conditional:</strong> The model compares the two candidate images within the same participant’s trial. It uses the fact that exactly one candidate was selected and removes the separate baseline for each trial. The term does not refer to an experimental condition.</li>
+<li><strong>Conditional:</strong> The model compares the two candidate stimuli within the same participant’s trial. It uses the fact that exactly one candidate was selected and removes the separate baseline for each trial. The term does not refer to an experimental condition.</li>
 <li><strong>Stratum:</strong> A stratum is one participant–trial choice set. It contains two rows: one for the matching candidate and one for the nonmatching candidate. The model compares candidates within this set, not candidates from different trials.</li>
 </ul>
 </div>
@@ -2527,20 +2527,20 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 </div>
 <section id="sensitivity-analysis-conclusion" class="level4">
 <h4 class="anchored" data-anchor-id="sensitivity-analysis-conclusion">Sensitivity-analysis conclusion</h4>
-<p>After accounting for candidate-image attractiveness, option position, ERP pattern, and presentation position, the joint participant-clustered Wald test indicated that visualization type changed preference for the matching candidate, <span class="math inline">\(\chi^2(6) = 13.00\)</span>, <em>p</em> = 0.043.</p>
+<p>After accounting for candidate-stimulus attractiveness, option position, ERP pattern, and presentation position, the joint participant-clustered Wald test indicated that visualization type changed preference for the matching candidate, <span class="math inline">\(\chi^2(6) = 13.00\)</span>, <em>p</em> = 0.043.</p>
 <p><strong>Dunnett-adjusted.</strong> No visualization type differed clearly from Basic topoplot: all six intervals included 1. The lowest point estimates were for Bivariate range (OR = 0.67, simultaneous 95% CI 0.43–1.03, adjusted <em>p</em> = 0.081) and Bivariate corners (OR = 0.70, simultaneous 95% CI 0.45–1.10, adjusted <em>p</em> = 0.177), but these intervals also included 1, so the data are compatible both with no difference and with a moderate reduction in the odds.</p>
-<p>The sensitivity analysis separates matching performance from images’ general tendency to be selected; it does not replace the primary mixed-effects accuracy analysis.</p>
+<p>The sensitivity analysis separates matching performance from the stimuli’s general tendency to be selected; it does not replace the primary mixed-effects accuracy analysis.</p>
 </section>
 </section>
 <section id="task1-item-diagnostics" class="level2">
-<h2 class="anchored" data-anchor-id="task1-item-diagnostics">Target-image diagnostics</h2>
-<p>In Task 1, participants pick which of two maps matches the target, so guessing gives 50%. This section checks whether any target image was matched correctly less often than that, why, and whether it changes the main comparison.</p>
+<h2 class="anchored" data-anchor-id="task1-item-diagnostics">Stimulus diagnostics</h2>
+<p>In Task 1, participants pick which of two maps matches the target, so guessing gives 50%. This section checks whether any stimulus was matched correctly less often than that, why, and whether it changes the main comparison.</p>
 <section id="task1-below-chance" class="level3">
-<h3 class="anchored" data-anchor-id="task1-below-chance">Images matched correctly less than 50% of the time</h3>
+<h3 class="anchored" data-anchor-id="task1-below-chance">Stimuli matched correctly less than 50% of the time</h3>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
-<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Answer-key checks: the matching candidate is the target image, its file is the</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb29"><pre class="sourceCode r code-with-copy"><code class="sourceCode r"><span id="cb29-1"><a href="#cb29-1" aria-hidden="true" tabindex="-1"></a><span class="co"># Answer-key checks: the matching candidate shows the stimulus, its file is the</span></span>
 <span id="cb29-2"><a href="#cb29-2" aria-hidden="true" tabindex="-1"></a><span class="co"># option named by the solution code, and "correct" equals answered == solution.</span></span>
 <span id="cb29-3"><a href="#cb29-3" aria-hidden="true" tabindex="-1"></a>task1_key_checks <span class="ot">&lt;-</span> task1 <span class="sc">|&gt;</span></span>
 <span id="cb29-4"><a href="#cb29-4" aria-hidden="true" tabindex="-1"></a>  <span class="fu">mutate</span>(</span>
@@ -2622,7 +2622,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb29-80"><a href="#cb29-80" aria-hidden="true" tabindex="-1"></a>    <span class="at">format =</span> <span class="st">"html"</span>,</span>
 <span id="cb29-81"><a href="#cb29-81" aria-hidden="true" tabindex="-1"></a>    <span class="at">align =</span> <span class="fu">c</span>(<span class="st">"l"</span>, <span class="st">"r"</span>, <span class="st">"r"</span>, <span class="st">"r"</span>, <span class="st">"r"</span>, <span class="st">"r"</span>, <span class="st">"r"</span>),</span>
 <span id="cb29-82"><a href="#cb29-82" aria-hidden="true" tabindex="-1"></a>    <span class="at">col.names =</span> <span class="fu">c</span>(</span>
-<span id="cb29-83"><a href="#cb29-83" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Target image"</span>,</span>
+<span id="cb29-83"><a href="#cb29-83" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Stimulus"</span>,</span>
 <span id="cb29-84"><a href="#cb29-84" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Trials"</span>,</span>
 <span id="cb29-85"><a href="#cb29-85" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Correct [95% CI]"</span>,</span>
 <span id="cb29-86"><a href="#cb29-86" aria-hidden="true" tabindex="-1"></a>      <span class="st">"p vs 50%"</span>,</span>
@@ -2631,7 +2631,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <span id="cb29-89"><a href="#cb29-89" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Correct when it is the distractor"</span></span>
 <span id="cb29-90"><a href="#cb29-90" aria-hidden="true" tabindex="-1"></a>    ),</span>
 <span id="cb29-91"><a href="#cb29-91" aria-hidden="true" tabindex="-1"></a>    <span class="at">caption =</span> <span class="fu">paste</span>(</span>
-<span id="cb29-92"><a href="#cb29-92" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Target images matched correctly less than half the time, all visualizations"</span>,</span>
+<span id="cb29-92"><a href="#cb29-92" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Stimuli matched correctly less than half the time, all visualizations"</span>,</span>
 <span id="cb29-93"><a href="#cb29-93" aria-hidden="true" tabindex="-1"></a>      <span class="st">"pooled. CI: exact binomial; p: binomial test against 50%."</span></span>
 <span id="cb29-94"><a href="#cb29-94" aria-hidden="true" tabindex="-1"></a>    ),</span>
 <span id="cb29-95"><a href="#cb29-95" aria-hidden="true" tabindex="-1"></a>    <span class="at">table.attr =</span> kable_table_attributes</span>
@@ -2639,10 +2639,10 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 </details>
 <div class="cell-output-display">
 <table class="table table-striped table-hover table-sm caption-top small">
-<caption>Target images matched correctly less than half the time, all visualizations pooled. CI: exact binomial; p: binomial test against 50%.</caption>
+<caption>Stimuli matched correctly less than half the time, all visualizations pooled. CI: exact binomial; p: binomial test against 50%.</caption>
 <thead>
 <tr class="header">
-<th style="text-align: left;" data-quarto-table-cell-role="th">Target image</th>
+<th style="text-align: left;" data-quarto-table-cell-role="th">Stimulus</th>
 <th style="text-align: right;" data-quarto-table-cell-role="th">Trials</th>
 <th style="text-align: right;" data-quarto-table-cell-role="th">Correct [95% CI]</th>
 <th style="text-align: right;" data-quarto-table-cell-role="th">p vs 50%</th>
@@ -2675,10 +2675,10 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 </div>
 </div>
 <ul>
-<li><strong>Not a coding error.</strong> The answer key was checked in all 3,213 trials: the correct option is the target image, its file belongs to the target’s ERP class, the other option is the logged distractor, and “correct” equals “answer = solution”.</li>
+<li><strong>Not a coding error.</strong> The answer key was checked in all 3,213 trials: the correct option is the logged stimulus, its file belongs to the target’s ERP class, the other option is the logged distractor, and “correct” equals “answer = solution”.</li>
 <li><strong>The problem is N170 distractors.</strong> Against a P3 distractor these targets are matched well; against an N170 distractor they are mostly missed. The worst pair was MMN_19 against N170_7 (9% correct, n = 11). The same holds, more mildly, for all MMN targets: 57.5% correct against N170 and 86.0% against P3 (table below).</li>
-<li><strong>The images are not confusing as distractors.</strong> When they were the wrong option, participants almost never chose them (94.7% correct for MMN_19 and 93.5% correct for MMN_29).</li>
-<li><strong>Why.</strong> The MMN and N170 templates both show a negative area at the front and a positive area at the back. These two MMN images are single-participant maps with a low voltage range (colour scales of only ±1.5 and ±1.7 µV), so the pattern is faint, and their positive area sits at the side, not at the back. Some N170 maps (for example N170_7, N170_12 and N170_16) look more like the MMN template than these two MMN maps do. Participants picked the map that looked more like the template, which here was the distractor (stimuli in <code>Experimental stimuli/stimuli/SE/</code>).</li>
+<li><strong>The stimuli are not confusing as distractors.</strong> When they were the wrong option, participants almost never chose them (94.7% correct for MMN_19 and 93.5% correct for MMN_29).</li>
+<li><strong>Why.</strong> The MMN and N170 templates both show a negative area at the front and a positive area at the back. These two MMN stimuli are single-participant maps with a low voltage range (colour scales of only ±1.5 and ±1.7 µV), so the pattern is faint, and their positive area sits at the side, not at the back. Some N170 maps (for example N170_7, N170_12 and N170_16) look more like the MMN template than these two MMN maps do. Participants picked the map that looked more like the template, which here was the distractor (stimuli in <code>Experimental stimuli/stimuli/SE/</code>).</li>
 </ul>
 <div class="cell">
 <details class="code-fold">
@@ -2813,8 +2813,8 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 <div class="cell-output-display">
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
-<p><img src="task1_files/figure-html/task1-hard-primary-figure-1.png" class="img-fluid figure-img" alt="Dot-and-interval plot of the six accuracy differences from Basic topoplot, each shown twice: on all trials (dark grey) and without the trials whose target was one of the two hard MMN images (orange). The two estimates for each visualization lie close together, and every interval crosses the zero line." width="1800"></p>
-<figcaption>Population-average accuracy difference from Basic topoplot on all trials (dark grey) and without the trials whose target was one of the two hard MMN images (orange). Bars: Dunnett-adjusted simultaneous 95% CIs for the six comparisons. Dashed line: no difference.</figcaption>
+<p><img src="task1_files/figure-html/task1-hard-primary-figure-1.png" class="img-fluid figure-img" alt="Dot-and-interval plot of the six accuracy differences from Basic topoplot, each shown twice: on all trials (dark grey) and without the trials whose target was one of the two hard MMN stimuli (orange). The two estimates for each visualization lie close together, and every interval crosses the zero line." width="1800"></p>
+<figcaption>Population-average accuracy difference from Basic topoplot on all trials (dark grey) and without the trials whose target was one of the two hard MMN stimuli (orange). Bars: Dunnett-adjusted simultaneous 95% CIs for the six comparisons. Dashed line: no difference.</figcaption>
 </figure>
 </div>
 </div>
@@ -2918,7 +2918,7 @@ Figure&nbsp;1: Example comparison trial. Participants selected the alternative w
 </div>
 </div>
 <ul>
-<li><strong>Status.</strong> The two images were chosen after looking at the data, so this comparison is exploratory and does not replace the primary analysis.</li>
+<li><strong>Status.</strong> The two stimuli were chosen after looking at the data, so this comparison is exploratory and does not replace the primary analysis.</li>
 </ul>
 </section>
 </section>

@@ -947,7 +947,7 @@ the data, this refit does not replace the primary analysis.
 _emmeans_ @lenth2026emmeans with Dunnett adjustment for the six comparisons. The overall test
 of visualization was a likelihood-ratio test against the same model without it. For
 accuracy, detection score and hits, estimates average over the random intercepts (a new
-participant, stimulus and image) at the middle trial position and over the three ERP
+participant, stimulus and stimulus–design pair) at the middle trial position and over the three ERP
 patterns. For ratings, estimates are expected ratings for a typical participant.
 
 #figure(
@@ -959,11 +959,11 @@ patterns. For ratings, estimates are expected ratings for a typical participant.
     stroke: 0.4pt + luma(210),
     table.header([*Outcome*], [*Model*], [*Fixed effects*], [*Random intercepts*]),
     [Task~1 accuracy], [Logistic (_lme4_, _glmmTMB_)], [Visualization, pattern, trial position],
-    [Participant, target stimulus, distractor stimulus],
+    [Participant, correct stimulus, distractor stimulus],
     [Task~2 detection score], [Ordered beta (_glmmTMB_)], [Visualization, pattern, trial position],
-    [Participant, stimulus, image (stimulus × visualization)],
+    [Participant, stimulus, stimulus–design pair],
     [Exact hit; hit or neighbor hit; hit or runner-up hit], [Logistic (_glmmTMB_)],
-    [Visualization, pattern, trial position], [Participant, stimulus, image],
+    [Visualization, pattern, trial position], [Participant, stimulus, stimulus–design pair],
     [Completion time (log seconds)], [Linear (_lme4_)], [Visualization, trial position],
     [Participant],
     [Ratings (four items)], [Cumulative link (_ordinal_)], [Visualization], [Participant],
@@ -975,10 +975,10 @@ patterns. For ratings, estimates are expected ratings for a typical participant.
     @lenth2026emmeans.],
 ) <tab:model-specs>
 
-*Why Task~2 models have an intercept per image.* Each image (one stimulus in one
-visualization) was seen by about 15 participants. Some images were harder than others, so
+*Why Task~2 models have an intercept per stimulus–design pair.* Each pair (one stimulus in one
+visualization) was seen by about 15 participants. Some pairs were harder than others, so
 their answers are not independent. @tab:image-term compares the Task~2 models with and
-without an intercept per image. The intercept improved the fit of every model, and no
+without an intercept per pair. The intercept improved the fit of every model, and no
 overall test of visualization remained significant once it was included.
 
 #let image-rows = (n2.image_term, nh.image_term.Hit, nh.image_term.at("Hit or neighbour hit"))
@@ -1000,7 +1000,7 @@ overall test of visualization remained significant once it was included.
     align: (left, left, right, left, left),
     inset: (x: 4pt, y: 3.5pt),
     stroke: 0.4pt + luma(210),
-    table.header([*Outcome*], [*AIC without → with*], [*Image SD*],
+    table.header([*Outcome*], [*AIC without → with*], [*Pair SD*],
       [*Overall test without*], [*Overall test with*]),
     [Detection score], it(n2.image_term), n2.image_term.image_sd,
     lrt(n2.image_term.overall_without), lrt(n2.image_term.overall_with),
@@ -1011,19 +1011,19 @@ overall test of visualization remained significant once it was included.
     lrt(nh.image_term.at("Hit or neighbour hit").overall_without),
     lrt(nh.image_term.at("Hit or neighbour hit").overall_with),
   )),
-  caption: [Task~2 models without and with an intercept per image. Image SD on the logit
+  caption: [Task~2 models without and with an intercept per stimulus–design pair. Pair SD on the logit
     scale. Overall test: likelihood-ratio test of visualization.],
 ) <tab:image-term>
 
-*Task~1 needs no intercept per image.* Adding the same term (target stimulus ×
+*Task~1 needs no intercept per stimulus–design pair.* Adding the same term (correct stimulus ×
 visualization) to the Task~1 model did not improve it: AIC #nt.image_term.aic_without →
-#nt.image_term.aic_with, image SD #nt.image_term.image_sd against #nt.image_term.stimulus_sd
+#nt.image_term.aic_with, pair SD #nt.image_term.image_sd against #nt.image_term.stimulus_sd
 for the stimulus, $chi^2 (#nt.image_term.term_df) = #nt.image_term.term_chi$,
 $p = #nt.image_term.term_p$. The overall test of visualization changed only from
 $chi^2 (#nt.overall_df) = #nt.overall_chi$, #p-eq(nt.overall_p_all) to
 $chi^2 (#nt.image_term.overall_df_with) = #nt.image_term.overall_chi_with$,
 #p-eq(nt.image_term.overall_p_with). The Task~1 model therefore keeps intercepts for
-participant, target and distractor only.
+participant, correct stimulus and distractor only.
 
 #assert(
   not nt.image_term.supported,

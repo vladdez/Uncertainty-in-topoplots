@@ -373,8 +373,8 @@ ggplot(task1_gradient_summary, aes(x = mean_accuracy, y = y_position)) +
   systematic accuracy differences among MMN, N170, and P3 trials.
 
 - Target and distractor stimuli were included as separate random intercepts. This gives
-  each image its own baseline difficulty in each role and prevents unusually easy or
-  difficult images from being mistaken for visualization effects.
+  each stimulus its own baseline difficulty in each role and prevents unusually easy or
+  difficult stimuli from being mistaken for visualization effects.
 
 - These probabilities are model-based estimates of average accuracy for each visualisation type.
 Estimates were calculated for the midpoint of the experiment, weighted equally across the three ERP patterns, and averaged over participant and stimulus differences (random effects).
@@ -1619,12 +1619,12 @@ that comparison-task accuracy differed overall among the seven visualization typ
 ## Paired-choice sensitivity analysis {#conditional-logistic-paired-choice-sensitivity-analysis}
 
 Task 1 is a paired-choice experiment: every trial presents one matching and one
-nonmatching candidate image. We therefore fitted a conditional logistic paired-choice
-model as a sensitivity analysis. Its candidate-image terms provide a Bradley--Terry
-representation of each image's general tendency to be selected. Unlike the primary
-accuracy model, it assigns each of the 30 candidate images one shared attractiveness
-parameter regardless of whether that image is matching or nonmatching on a particular
-trial. It also adjusts for whether an image appeared as the second option.
+nonmatching candidate stimulus. We therefore fitted a conditional logistic paired-choice
+model as a sensitivity analysis. Its candidate-stimulus terms provide a Bradley--Terry
+representation of each stimulus's general tendency to be selected. Unlike the primary
+accuracy model, it assigns each of the 30 candidate stimuli one shared attractiveness
+parameter regardless of whether that stimulus is matching or nonmatching on a particular
+trial. It also adjusts for whether a stimulus appeared as the second option.
 
 The data were represented by two rows per trial, with one row for each candidate and
 one selected candidate within each participant--trial choice set. Visualization effects
@@ -1879,10 +1879,10 @@ model_table_note(
     "<ul>",
     "<li><strong>Model:</strong> Conditional logistic paired-choice model with one ",
     "stratum per participant--trial.</li>",
-    "<li><strong>Bradley--Terry connection:</strong> Candidate-image effects represent ",
-    "each image's shared tendency to be selected across pairings.</li>",
-    "<li><strong>Image effects:</strong> One shared fixed attractiveness parameter was ",
-    "estimated for each candidate image across matching and nonmatching roles.</li>",
+    "<li><strong>Bradley--Terry connection:</strong> Candidate-stimulus effects represent ",
+    "each stimulus's shared tendency to be selected across pairings.</li>",
+    "<li><strong>Stimulus effects:</strong> One shared fixed attractiveness parameter was ",
+    "estimated for each candidate stimulus across matching and nonmatching roles.</li>",
     "<li><strong>Adjustment:</strong> Matching-candidate effects were adjusted for ERP ",
     "pattern, presentation position, and whether the candidate was shown second.</li>",
     "<li><strong>Repeated choices:</strong> Robust standard errors were clustered by ",
@@ -1898,7 +1898,7 @@ model_table_note(
 ```
 
 ::: {.callout-note collapse="true" title="Terms explanation"}
-- **Conditional:** The model compares the two candidate images within the same
+- **Conditional:** The model compares the two candidate stimuli within the same
   participant's trial. It uses the fact that exactly one candidate was selected and
   removes the separate baseline for each trial. The term does not refer to an
   experimental condition.
@@ -1925,7 +1925,7 @@ task1_bt_adjusted_sentence <- task1_effect_sentence(
 )
 ```
 
-After accounting for candidate-image attractiveness, option position, ERP pattern, and
+After accounting for candidate-stimulus attractiveness, option position, ERP pattern, and
 presentation position, the joint participant-clustered Wald test
 `r if (task1_bt_wald_p < 0.05) "indicated" else "did not clearly indicate"` that
 visualization type changed preference for the matching candidate,
@@ -1934,20 +1934,20 @@ $\chi^2(`r task1_bt_wald_df`) = `r sprintf("%.2f", task1_bt_wald_chisq)`$,
 
 **Dunnett-adjusted.** `r task1_bt_adjusted_sentence`
 
-The sensitivity analysis separates matching performance from images' general tendency
+The sensitivity analysis separates matching performance from the stimuli's general tendency
 to be selected; it does not replace the primary mixed-effects accuracy analysis.
 
-## Target-image diagnostics {#task1-item-diagnostics}
+## Stimulus diagnostics {#task1-item-diagnostics}
 
 In Task 1, participants pick which of two maps matches the target, so guessing gives
-50%. This section checks whether any target image was matched correctly less often than
+50%. This section checks whether any stimulus was matched correctly less often than
 that, why, and whether it changes the main comparison.
 
-### Images matched correctly less than 50% of the time {#task1-below-chance}
+### Stimuli matched correctly less than 50% of the time {#task1-below-chance}
 
 ```{r task1-item-diagnostic}
 #| cache: false
-# Answer-key checks: the matching candidate is the target image, its file is the
+# Answer-key checks: the matching candidate shows the stimulus, its file is the
 # option named by the solution code, and "correct" equals answered == solution.
 task1_key_checks <- task1 |>
   mutate(
@@ -2029,7 +2029,7 @@ task1_below_chance |>
     format = "html",
     align = c("l", "r", "r", "r", "r", "r", "r"),
     col.names = c(
-      "Target image",
+      "Stimulus",
       "Trials",
       "Correct [95% CI]",
       "p vs 50%",
@@ -2038,7 +2038,7 @@ task1_below_chance |>
       "Correct when it is the distractor"
     ),
     caption = paste(
-      "Target images matched correctly less than half the time, all visualizations",
+      "Stimuli matched correctly less than half the time, all visualizations",
       "pooled. CI: exact binomial; p: binomial test against 50%."
     ),
     table.attr = kable_table_attributes
@@ -2048,7 +2048,7 @@ task1_below_chance |>
 - **Not a coding error.** The answer key was checked in
   `r if (task1_key_failures == 0) "all" else paste("all but", task1_key_failures, "of the")`
   `r format(nrow(task1_key_checks), big.mark = ",")` trials: the correct option is the
-  target image, its file belongs to the target's ERP class, the other option is the
+  logged stimulus, its file belongs to the target's ERP class, the other option is the
   logged distractor, and "correct" equals "answer = solution".
 - **The problem is N170 distractors.** Against a P3 distractor these targets are matched
   well; against an N170 distractor they are mostly missed. The worst pair was
@@ -2057,11 +2057,11 @@ task1_below_chance |>
   n = `r task1_worst_pair$n`). The same holds, more mildly, for all MMN targets:
   `r sprintf("%.1f%%", 100 * task1_mmn_vs_n170$accuracy)` correct against N170 and
   `r sprintf("%.1f%%", 100 * task1_mmn_vs_p3$accuracy)` against P3 (table below).
-- **The images are not confusing as distractors.** When they were the wrong option,
+- **The stimuli are not confusing as distractors.** When they were the wrong option,
   participants almost never chose them
   (`r knitr::combine_words(sprintf("%.1f%% correct for %s", 100 * task1_below_chance$accuracy_as_distractor, task1_below_chance$stimulus))`).
 - **Why.** The MMN and N170 templates both show a negative area at the front and a
-  positive area at the back. These two MMN images are single-participant maps with a
+  positive area at the back. These two MMN stimuli are single-participant maps with a
   low voltage range (colour scales of only ±1.5 and ±1.7 µV), so the pattern is faint,
   and their positive area sits at the side, not at the back. Some N170 maps (for example
   N170_7, N170_12 and N170_16) look more like the MMN template than these two MMN maps
@@ -2097,7 +2097,7 @@ task1_class_accuracy |>
 
 ```{r task1-item-sensitivity}
 #| include: false
-# Sensitivity refit without the trials whose target image is below chance.
+# Sensitivity refit without the trials whose stimulus is below chance.
 # Documented here only; the primary analysis keeps every trial.
 task1_model_without_hard <- task1_model |>
   filter(!stimulus %in% task1_hard_targets) |>
@@ -2208,8 +2208,8 @@ task1_without_hard_contrast_any <- any(
 #| cache: false
 #| fig-width: 10
 #| fig-height: 7
-#| fig-cap: "Population-average accuracy difference from Basic topoplot on all trials (dark grey) and without the trials whose target was one of the two hard MMN images (orange). Bars: Dunnett-adjusted simultaneous 95% CIs for the six comparisons. Dashed line: no difference."
-#| fig-alt: "Dot-and-interval plot of the six accuracy differences from Basic topoplot, each shown twice: on all trials (dark grey) and without the trials whose target was one of the two hard MMN images (orange). The two estimates for each visualization lie close together, and every interval crosses the zero line."
+#| fig-cap: "Population-average accuracy difference from Basic topoplot on all trials (dark grey) and without the trials whose target was one of the two hard MMN stimuli (orange). Bars: Dunnett-adjusted simultaneous 95% CIs for the six comparisons. Dashed line: no difference."
+#| fig-alt: "Dot-and-interval plot of the six accuracy differences from Basic topoplot, each shown twice: on all trials (dark grey) and without the trials whose target was one of the two hard MMN stimuli (orange). The two estimates for each visualization lie close together, and every interval crosses the zero line."
 task1_hard_compare <- dplyr::bind_rows(
   task1_basic_contrasts |>
     mutate(vistype = as.character(vistype)) |>
@@ -2295,7 +2295,7 @@ task1_basic_contrasts |>
   )
 ```
 
-- **Status.** The two images were chosen after looking at the data, so this comparison
+- **Status.** The two stimuli were chosen after looking at the data, so this comparison
   is exploratory and does not replace the primary analysis.
 
 ```{r manuscript-numbers-task1}
@@ -2303,7 +2303,7 @@ task1_basic_contrasts |>
 #| cache: false
 # Numbers quoted in supplement.typ (Data quality checks: item-level checks and
 # Table S6); see write_manuscript_numbers(). The supplement's description of
-# why the hard images are hard (voltage range, lateral positivity, look-alike
+# why the hard stimuli are hard (voltage range, lateral positivity, look-alike
 # N170 maps) is written for MMN_19 and MMN_29; stop if the set changes.
 stopifnot(identical(sort(as.character(task1_hard_targets)), c("MMN_19", "MMN_29")))
 

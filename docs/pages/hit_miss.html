@@ -465,7 +465,7 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 </section>
 <section id="models" class="level2">
 <h2 class="anchored" data-anchor-id="models">Models</h2>
-<p>Three logistic mixed models with the predictors of the Task 2 models, <code>vistype + pattern + position_c + (1 | ID) + (1 | stimulus) + (1 | stimulus:vistype)</code>: one for an exact <strong>hit</strong>, one for a <strong>hit or neighbour hit</strong>, and one for a <strong>hit or runner-up hit</strong>. The last term gives each of the 210 images (stimulus × visualization) its own intercept, because the ~15 responses to one image are not independent.</p>
+<p>Three logistic mixed models with the predictors of the Task 2 models, <code>vistype + pattern + position_c + (1 | ID) + (1 | stimulus) + (1 | stimulus:vistype)</code>: one for an exact <strong>hit</strong>, one for a <strong>hit or neighbour hit</strong>, and one for a <strong>hit or runner-up hit</strong>. The last term gives each of the 210 stimulus–design pairs (stimulus × visualization) its own intercept, because the ~15 responses to one pair are not independent.</p>
 <div class="cell">
 <details class="code-fold">
 <summary>Code</summary>
@@ -504,8 +504,8 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 <span id="cb2-33"><a href="#cb2-33" aria-hidden="true" tabindex="-1"></a>  m<span class="sc">$</span>fit<span class="sc">$</span>convergence <span class="sc">==</span> <span class="dv">0</span> <span class="sc">&amp;&amp;</span> <span class="fu">isTRUE</span>(m<span class="sc">$</span>sdr<span class="sc">$</span>pdHess)</span>
 <span id="cb2-34"><a href="#cb2-34" aria-hidden="true" tabindex="-1"></a>})))</span>
 <span id="cb2-35"><a href="#cb2-35" aria-hidden="true" tabindex="-1"></a></span>
-<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Expected rates averaged over participants, stimuli and images (random</span></span>
-<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="co"># intercepts integrated out), not the typical-image values of</span></span>
+<span id="cb2-36"><a href="#cb2-36" aria-hidden="true" tabindex="-1"></a><span class="co"># Expected rates averaged over participants, stimuli and stimulus–design pairs (random</span></span>
+<span id="cb2-37"><a href="#cb2-37" aria-hidden="true" tabindex="-1"></a><span class="co"># intercepts integrated out), not the typical-pair values of</span></span>
 <span id="cb2-38"><a href="#cb2-38" aria-hidden="true" tabindex="-1"></a><span class="co"># emmeans(type = "response"); see marginal_response_by_vistype().</span></span>
 <span id="cb2-39"><a href="#cb2-39" aria-hidden="true" tabindex="-1"></a>hit_miss_predictions <span class="ot">&lt;-</span> purrr<span class="sc">::</span><span class="fu">map</span>(</span>
 <span id="cb2-40"><a href="#cb2-40" aria-hidden="true" tabindex="-1"></a>  hit_miss_models,</span>
@@ -568,7 +568,7 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 <span id="cb2-97"><a href="#cb2-97" aria-hidden="true" tabindex="-1"></a>                  <span class="st">"Hit or runner-up hit [95% CI]"</span>, <span class="st">"p vs Basic"</span>),</span>
 <span id="cb2-98"><a href="#cb2-98" aria-hidden="true" tabindex="-1"></a>    <span class="at">caption =</span> <span class="fu">paste</span>(</span>
 <span id="cb2-99"><a href="#cb2-99" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Model-estimated probabilities, averaged equally over ERP patterns at the middle"</span>,</span>
-<span id="cb2-100"><a href="#cb2-100" aria-hidden="true" tabindex="-1"></a>      <span class="st">"presentation position and over participants, stimuli and images (random"</span>,</span>
+<span id="cb2-100"><a href="#cb2-100" aria-hidden="true" tabindex="-1"></a>      <span class="st">"presentation position and over participants, stimuli and stimulus–design pairs (random"</span>,</span>
 <span id="cb2-101"><a href="#cb2-101" aria-hidden="true" tabindex="-1"></a>      <span class="st">"intercepts integrated out), so they are comparable with the observed shares."</span>,</span>
 <span id="cb2-102"><a href="#cb2-102" aria-hidden="true" tabindex="-1"></a>      <span class="st">"Intervals: 4,000 draws of the model parameters. p-values compare each"</span>,</span>
 <span id="cb2-103"><a href="#cb2-103" aria-hidden="true" tabindex="-1"></a>      <span class="st">"visualization with Basic topoplot, Dunnett-adjusted for the six comparisons"</span>,</span>
@@ -579,7 +579,7 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 </details>
 <div class="cell-output-display">
 <table class="table table-striped table-hover table-sm caption-top small">
-<caption>Model-estimated probabilities, averaged equally over ERP patterns at the middle presentation position and over participants, stimuli and images (random intercepts integrated out), so they are comparable with the observed shares. Intervals: 4,000 draws of the model parameters. p-values compare each visualization with Basic topoplot, Dunnett-adjusted for the six comparisons with Basic.</caption>
+<caption>Model-estimated probabilities, averaged equally over ERP patterns at the middle presentation position and over participants, stimuli and stimulus–design pairs (random intercepts integrated out), so they are comparable with the observed shares. Intervals: 4,000 draws of the model parameters. p-values compare each visualization with Basic topoplot, Dunnett-adjusted for the six comparisons with Basic.</caption>
 <thead>
 <tr class="header">
 <th style="text-align: left;" data-quarto-table-cell-role="th">Visualization</th>
@@ -727,7 +727,7 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 <div class="quarto-figure quarto-figure-center">
 <figure class="figure">
 <p><img src="hit_miss_files/figure-html/hit-miss-model-ambiguation-plot-1.png" class="img-fluid figure-img" alt="Three panels compare model-estimated probabilities of an exact hit, of a hit or neighbour hit and of a hit or runner-up hit across seven visualisation types. Each blue band shows the 95% interval in dark blue and extends to the 99% limits in light blue." width="2520"></p>
-<figcaption>Model-estimated probabilities at the middle presentation position, averaged over ERP patterns, participants, stimuli, and images. The white tick and percentage label show the estimate. Dark blue spans the pointwise 95% confidence interval and the light blue ends reach the 99% limits. Both intervals use the same 4,000 model-parameter draws. Design adapted from panel (f) of <a href="https://doi.org/10.1109/TVCG.2015.2467752">Gschwandtner et al.&nbsp;(2016)</a>.</figcaption>
+<figcaption>Model-estimated probabilities at the middle presentation position, averaged over ERP patterns, participants, stimuli, and stimulus–design pairs. The white tick and percentage label show the estimate. Dark blue spans the pointwise 95% confidence interval and the light blue ends reach the 99% limits. Both intervals use the same 4,000 model-parameter draws. Design adapted from panel (f) of <a href="https://doi.org/10.1109/TVCG.2015.2467752">Gschwandtner et al.&nbsp;(2016)</a>.</figcaption>
 </figure>
 </div>
 </div>
@@ -1223,8 +1223,8 @@ Figure&nbsp;4: Stimuli pooled within each ERP pattern. Region fill is the share 
 <li>Exact hits are rare for every visualization (15%–21%), but well above chance (1.6%). Adjacent plots has the most exact hits.</li>
 <li>Counting neighbour hits changes the ranking: Marker size lands on or next to the peak most often (49%), and Basic topoplot least often (39%).</li>
 <li>Runner-up hits (ranks 2–5) are also above chance (6.6%) for every visualization: from 27% for Bivariate corners to 38% for CI map. 53% of the runner-up regions also border the peak.</li>
-<li><strong>Model-estimated probabilities</strong> (averaged over participants, stimuli and images). The probability of a hit ranged from 14% for Basic topoplot to 22% for Adjacent plots (Basic topoplot 14%, 95% CI 9%–21%). The probability of a hit or neighbour hit ranged from 36% for Basic topoplot to 47% for Marker size (Basic topoplot 36%, 95% CI 27%–47%). The probability of a hit or runner-up hit ranged from 47% for Bivariate corners to 57% for CI map (Basic topoplot 48%, 95% CI 39%–57%).</li>
-<li>Once each image gets its own intercept, the overall effect of visualization type is not statistically significant for any of the three outcomes (hit χ²(6) = 6.9, p = 0.33; hit or neighbour hit χ²(6) = 9.4, p = 0.15; hit or runner-up hit χ²(6) = 7.2, p = 0.30).</li>
+<li><strong>Model-estimated probabilities</strong> (averaged over participants, stimuli and stimulus–design pairs). The probability of a hit ranged from 14% for Basic topoplot to 22% for Adjacent plots (Basic topoplot 14%, 95% CI 9%–21%). The probability of a hit or neighbour hit ranged from 36% for Basic topoplot to 47% for Marker size (Basic topoplot 36%, 95% CI 27%–47%). The probability of a hit or runner-up hit ranged from 47% for Bivariate corners to 57% for CI map (Basic topoplot 48%, 95% CI 39%–57%).</li>
+<li>Once each stimulus–design pair gets its own intercept, the overall effect of visualization type is not statistically significant for any of the three outcomes (hit χ²(6) = 6.9, p = 0.33; hit or neighbour hit χ²(6) = 9.4, p = 0.15; hit or runner-up hit χ²(6) = 7.2, p = 0.30).</li>
 <li><strong>Hit vs Basic topoplot</strong> (odds ratios, Dunnett-adjusted). No visualization type differed clearly from Basic topoplot: all six intervals included 1. The largest of these was for Adjacent plots (OR = 2.26, simultaneous 95% CI 0.98–5.22, adjusted <em>p</em> = 0.06), but its interval also included 1.</li>
 <li><strong>Hit or neighbour hit vs Basic topoplot</strong> (odds ratios, Dunnett-adjusted). No visualization type differed clearly from Basic topoplot: all six intervals included 1. The largest of these was for Marker size (OR = 2.23, simultaneous 95% CI 0.90–5.51, adjusted <em>p</em> = 0.11), but its interval also included 1.</li>
 <li><strong>Hit or runner-up hit vs Basic topoplot</strong> (odds ratios, Dunnett-adjusted). No visualization type differed clearly from Basic topoplot: all six intervals included 1. The largest of these was for CI map (OR = 1.66, simultaneous 95% CI 0.80–3.43, adjusted <em>p</em> = 0.29), but its interval also included 1.</li>
