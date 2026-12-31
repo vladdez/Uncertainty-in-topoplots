@@ -103,7 +103,7 @@
 #let journal-numbers = json("journal-numbers.json")
 #let jref(key) = journal-numbers.at(key, default: "Figure ??")
 
-// The supplement is built from the parts below, grouped into seven chapters in a fixed order
+// The supplement is built from the parts below, grouped into eight chapters in a fixed order
 // (chapters, near the end). scripts/compile-journal.ps1 writes the order in which the paper
 // first cites each label (supp-order.json); with follow-paper, the parts inside a chapter
 // are placed by the first citation of any of their labels. A part the paper does not cite
@@ -1370,8 +1370,9 @@ elongated (mean aspect ratio 1.27, maximum 1.72).
 ) <fig:grid-candidates>
 ]
 
-// Seven chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec,
-// with the open-ended feedback since 27 Dec). Inside a chapter, parts follow the paper.
+// Eight chapters in a fixed order (22 Dec 2026; Subjective ratings own chapter 23 Dec, with
+// the open-ended feedback since 27 Dec; Design details own chapter 31 Dec). Inside a chapter,
+// parts follow the paper.
 // A chapter's label, if any, sits on its heading; list it in one of its parts' labels too.
 #let chapters = (
   (title: [Review of 2D uncertainty visualization studies], label: none, parts: (
@@ -1390,16 +1391,19 @@ elongated (mean aspect ratio 1.27, maximum 1.72).
     (labels: ("tab:interview-guide",), body: part-interview-guide),
     (labels: ("fig:interview-codes",), body: part-interview-codes),
   )),
+  // Before the data quality, because the paper cites these tables first (Section 4).
+  (title: [Design details], label: none, parts: (
+    (labels: ("sec:bivariate-maps", "fig:bivariate-pipeline", "tab:corners-palette",
+      "tab:range-palette"),
+      body: part-bivariate),
+    (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
+  )),
   (title: [Data quality], label: "sec:quality-checks", parts: (
     (labels: ("sec:quality-checks", "tab:quality-summary", "sec:item-checks",
       "sec:sensitivity", "tab:task1-hard-items"), body: part-quality),
   )),
   (title: [Survey materials], label: none, parts: (
-    (labels: ("sec:bivariate-maps", "fig:bivariate-pipeline", "tab:corners-palette",
-      "tab:range-palette"),
-      body: part-bivariate),
     (labels: ("sec:se-reference", "tab:se-reference"), body: part-se-reference),
-    (labels: ("sec:hop-animation", "tab:hop-implementations"), body: part-hop),
     (labels: ("sec:region-grid", "fig:grid-candidates", "fig:grid-labels"), body: part-grid),
     (labels: ("sec:rating-items", "tab:rating-items"), body: part-rating-items),
   )),

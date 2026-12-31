@@ -223,8 +223,8 @@ were better @kuhnert2026lens.
 
 Some ways to show uncertainty in 2D data work better than others, but none is best for every
 task. We reviewed 25 studies from 23 publications. #sref("fig:lit-flow") shows how we found
-and screened them, and
-#sref("tab:lit-criteria") lists the selection criteria. Two visualizations stand out: color lightness
+and screened them, #sref("fig:lit-tasks") the tasks of each study, and
+#sref("tab:lit-criteria") the selection criteria. Two visualizations stand out: color lightness
 and adjacent maps. Making map areas or marker outlines lighter or darker to show uncertainty
 led to significantly better performance than another visualization in all three studies that
 measured its performance (performance results in
@@ -244,7 +244,7 @@ _Subjective assessments_ ask whether a visualization is understandable, useful o
 and some studies combine them with tasks @greis2015investigating. _Expert interviews_ ask
 what experts need @schneider2022effective or how they would use the visualizations in their
 work @ristovski2019uncertainty. Most of the 25 studies we reviewed used perceptual tasks
-(18) or subjective ratings (13); #sref("fig:lit-tasks") shows the tasks of each study.
+(18) or subjective ratings (13).
 
 We combined several methods to learn both how well people perform with each design and what
 they think of it. We first interviewed experts to learn how they use topoplots and what they
@@ -1436,15 +1436,15 @@ workflows.
 
 #heading(numbering: none)[Supplementary Material]
 
-The supplement has seven sections:
+The supplement has eight sections:
 
 + Evidence that uncertainty is often missing from publications, software that can show it,
   and evaluations of 2D uncertainty visualizations
 + Studies of juxtaposed and superimposed maps
 + Interviewed experts, interview guide, and interview codes
++ Design details: bivariate color maps and HOP animation
 + Data quality checks and sensitivity analyses
-+ Survey materials: bivariate color maps, HOP animation, standard errors of the stimuli,
-  Task~2 response grid, and rating items
++ Survey materials: standard errors of the stimuli, Task~2 response grid, and rating items
 + Statistical models, Task~2 robustness checks and hit rates, and completion time
 + Detailed ratings, codebook of the open-ended feedback, and suggested design changes
 
